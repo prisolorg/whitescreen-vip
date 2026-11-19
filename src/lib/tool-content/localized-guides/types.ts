@@ -9,6 +9,8 @@ export type LanguageGuides = {
   tools?: Record<string, LocalizedGuide>
   /** Keyword-led colour guides, keyed by colour id ('white' is the home page, 'black', 'red', …). */
   colors?: Record<string, LocalizedGuide>
+  /** Keyword-led background guides, keyed by background slug ('white-background', …). */
+  backgrounds?: Record<string, LocalizedGuide>
   /** "Quick answer" heading where the generic "What is the {tool}?" template reads badly, keyed by tool slug. */
   glanceHeadings?: Record<string, string>
 }

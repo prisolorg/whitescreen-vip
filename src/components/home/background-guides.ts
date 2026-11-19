@@ -16,6 +16,7 @@ import { AestheticBackgroundGuide } from '@/components/home/aesthetic-background
 import { BeigeBackgroundGuide } from '@/components/home/beige-background-guide'
 import { GreenScreenBackgroundGuide } from '@/components/home/green-screen-background-guide'
 import { DarkBackgroundGuide } from '@/components/home/dark-background-guide'
+import { GreenBackgroundGuide } from '@/components/home/green-background-guide'
 
 /**
  * English keyword-led guides for background pages. When a background has one, it replaces the templated
@@ -40,4 +41,5 @@ export const BACKGROUND_KEYWORD_GUIDES: Record<string, ComponentType> = {
   'beige-background': BeigeBackgroundGuide,
   'green-screen-background': GreenScreenBackgroundGuide,
   'dark-background': DarkBackgroundGuide,
+  'green-background': GreenBackgroundGuide,
 }

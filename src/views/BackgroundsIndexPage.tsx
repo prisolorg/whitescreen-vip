@@ -153,8 +153,13 @@ export function BackgroundsIndexPage({ items, categories, categoryMeta, text }: 
             <h1 className="text-xl font-extrabold leading-tight tracking-tight text-foreground sm:text-2xl md:text-3xl">
               {pageHeading}
             </h1>
-            <p className="mt-1 line-clamp-2 max-w-3xl text-xs leading-relaxed text-muted-foreground sm:text-sm">
+            <p className={`mt-1 max-w-3xl text-xs leading-relaxed text-muted-foreground sm:text-sm${!activeMeta && language === 'en' ? '' : ' line-clamp-2'}`}>
               {pageDescription}
+              {!activeMeta && language === 'en' && (
+                <>
+                  {' '}For live light rather than a file, open the <Link href="/" className="font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">White Screen</Link> and show white full screen.
+                </>
+              )}
             </p>
           </div>
           <span className="hidden shrink-0 text-xs text-muted-foreground lg:block">

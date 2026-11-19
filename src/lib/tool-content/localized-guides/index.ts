@@ -21,4 +21,5 @@ const BY_LANGUAGE: Partial<Record<LanguageCode, LanguageGuides>> = { de, es, fr,
 
 export const localizedToolGuide = (language: LanguageCode, slug: string): LocalizedGuide | undefined => BY_LANGUAGE[language]?.tools?.[slug]
 export const localizedColorGuide = (language: LanguageCode, colorId: string): LocalizedGuide | undefined => BY_LANGUAGE[language]?.colors?.[colorId]
+export const localizedBackgroundGuide = (language: LanguageCode, slug: string): LocalizedGuide | undefined => BY_LANGUAGE[language]?.backgrounds?.[slug]
 export const localizedGlanceHeading = (language: LanguageCode, slug: string): string | undefined => BY_LANGUAGE[language]?.glanceHeadings?.[slug]

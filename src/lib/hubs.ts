@@ -65,7 +65,7 @@ export const HUBS: Hub[] = [
     metaDescription:
       'Free online screen tests: dead pixels, refresh rate, ghosting, uniformity, burn-in, touch and color. Check any monitor, TV or phone in your browser.',
     intro:
-      'Screen tests are fullscreen patterns and measurements that show how well your display works. Run them to find dead pixels, measure the real refresh rate in Hz, spot ghosting, backlight bleed and burn-in, check a touchscreen for dead zones and judge color, all in your browser with nothing to install.',
+      'Screen tests are fullscreen patterns and measurements that show how well your display works. Run them to find dead pixels, measure the real refresh rate in Hz, spot ghosting, backlight bleed and burn-in, check a touchscreen for dead zones and judge color, all in your browser with nothing to install. The simplest one is the [white screen](/): a single bright field that shows dust, dark dead pixels and uneven backlight.',
     details: [
       {
         heading: 'Which test should I run first?',
@@ -181,7 +181,7 @@ export const HUBS: Hub[] = [
     metaDescription:
       'Free screen lights and sounds: an online ring light, Zoom lighting for video calls, and white, pink and brown noise generators with a sleep timer. No app.',
     intro:
-      'Light and sound tools turn your screen and speakers into something useful: a ring light or soft key light for video calls and selfies, and white, pink or brown noise to help you focus or fall asleep. Everything runs in your browser, on phones, laptops and TVs.',
+      'Light and sound tools turn your screen and speakers into something useful: a ring light or soft key light for video calls and selfies, and white, pink or brown noise to help you focus or fall asleep. Everything runs in your browser, on phones, laptops and TVs. For plain bright light at your desk or on a call, the [white screen tool](/) turns the whole display into a soft light panel.',
     details: [
       {
         heading: 'Light your face, then set the mood',

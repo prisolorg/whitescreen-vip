@@ -1,4 +1,5 @@
 import { Check, Sparkles, Star } from 'lucide-react'
+import { RichText } from '@/components/rich-text'
 import Link from 'next/link'
 import type { ToolGlance } from '@/lib/tool-content/glance'
 import { AUTHOR } from '@/lib/author'
@@ -38,7 +39,7 @@ export function ToolGlanceBlock({
               .replace('{count}', rating.count.toLocaleString('en-US'))}
           </p>
         )}
-        <p className="mt-3 max-w-3xl text-pretty text-lg leading-relaxed text-foreground/90">{glance.answer}</p>
+        <p className="mt-3 max-w-3xl text-pretty text-lg leading-relaxed text-foreground/90"><RichText text={glance.answer} /></p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border bg-card p-5">
             <h3 className="font-semibold">{t('keyFeatures', 'Key features')}</h3>

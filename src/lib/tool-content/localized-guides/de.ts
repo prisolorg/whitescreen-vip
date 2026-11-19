@@ -33,6 +33,24 @@ import { PinkScreenGuideDe } from '@/components/home/i18n/de/pink-screen-guide'
 import { WhiteScreenGuideDe } from '@/components/home/i18n/de/white-screen-guide'
 
 /** German (du-form, German UI button names, German search terms). */
+import { WhiteBackgroundGuideDe } from '@/components/home/i18n/de/white-background-guide'
+import { BlackBackgroundGuideDe } from '@/components/home/i18n/de/black-background-guide'
+import { GraphPaperGuideDe } from '@/components/home/i18n/de/graph-paper-guide'
+import { OrangeBackgroundGuideDe } from '@/components/home/i18n/de/orange-background-guide'
+import { RedBackgroundGuideDe } from '@/components/home/i18n/de/red-background-guide'
+import { BlueBackgroundGuideDe } from '@/components/home/i18n/de/blue-background-guide'
+import { YellowBackgroundGuideDe } from '@/components/home/i18n/de/yellow-background-guide'
+import { PinkBackgroundGuideDe } from '@/components/home/i18n/de/pink-background-guide'
+import { PurpleBackgroundGuideDe } from '@/components/home/i18n/de/purple-background-guide'
+import { GoldBackgroundGuideDe } from '@/components/home/i18n/de/gold-background-guide'
+import { PastelBackgroundGuideDe } from '@/components/home/i18n/de/pastel-background-guide'
+import { VirtualOfficeBackgroundGuideDe } from '@/components/home/i18n/de/virtual-office-background-guide'
+import { NeonBackgroundGuideDe } from '@/components/home/i18n/de/neon-background-guide'
+import { AestheticBackgroundGuideDe } from '@/components/home/i18n/de/aesthetic-background-guide'
+import { BeigeBackgroundGuideDe } from '@/components/home/i18n/de/beige-background-guide'
+import { GreenScreenBackgroundGuideDe } from '@/components/home/i18n/de/green-screen-background-guide'
+import { DarkBackgroundGuideDe } from '@/components/home/i18n/de/dark-background-guide'
+import { GreenBackgroundGuideDe } from '@/components/home/i18n/de/green-background-guide'
 export const de: LanguageGuides = {
   tools: {
     'dead-pixel-test': {
@@ -678,6 +696,134 @@ export const de: LanguageGuides = {
           answer:
             'Das Display betont Blau zu stark. Wähle Warm unter der Vorschau oder stell dein Display auf eine wärmere Farbtemperatur oder den sRGB-Modus.',
         },
+      ],
+    },
+  },
+  backgrounds: {
+    'green-background': {
+      Guide: GreenBackgroundGuideDe,
+      faqs: [
+        { question: "Ist das dasselbe wie ein Greenscreen für Videos?", answer: "Nein. Das ist ein dekoratives Grün. Zum Freistellen eines Hintergrunds in OBS, Zoom oder Videoeditoren nimm den Greenscreen-Hintergrund, das übliche helle Chroma-Grün." },
+        { question: "Welchen Hex-Code hat er?", answer: "Es ist #16A34A (RGB 22, 163, 74)." },
+      ],
+    },
+    'dark-background': {
+      Guide: DarkBackgroundGuideDe,
+      faqs: [
+        { question: "Warum #121212 statt reinem Schwarz?", answer: "Reines Schwarz neben weißer Schrift erzeugt einen sehr hohen Kontrast, den manche als ermüdend empfinden, und es verschluckt Schatten. Ein weiches Dunkelgrau ist ruhiger und lässt Tiefe sichtbar." },
+        { question: "Spart ein dunkler Hintergrund Akku?", answer: "Auf OLED-Bildschirmen ja: dunklere Pixel brauchen weniger Strom. Auf LCD-Bildschirmen bleibt die Hintergrundbeleuchtung an, daher ist die Ersparnis gering." },
+      ],
+    },
+    'green-screen-background': {
+      Guide: GreenScreenBackgroundGuideDe,
+      faqs: [
+        { question: "Warum nimmt man für Videohintergründe Grün statt Weiß?", answer: "Augen, Zähne und Hautreflexe enthalten weißes Licht, daher verschwinden Teile einer Person, wenn Weiß ausgestanzt wird. Reines Grün kommt in menschlicher Haut nicht vor und lässt sich sauber trennen." },
+        { question: "Was tun, wenn grünes Licht auf Schultern oder Haare fällt?", answer: "Vergrößere den Abstand zwischen dir und dem Greenscreen, senke die Bildschirmhelligkeit etwas oder aktiviere die Farbüberstrahlungs-Reduzierung („Spill Reduction“) in deiner Streaming-Software." },
+      ],
+    },
+    'beige-background': {
+      Guide: BeigeBackgroundGuideDe,
+      faqs: [
+        { question: "Welchen Hex-Code hat dieses Beige?", answer: "Es ist #EADBC8 (RGB 234, 219, 200). Die Webfarbe namens „beige“ (#F5F5DC) ist blasser und leicht grünlich." },
+        { question: "Ist Beige besser für meine Augen als Weiß?", answer: "Viele empfinden einen warmen, etwas dunkleren Hintergrund beim langen Lesen als angenehmer, aber Helligkeit und Raumlicht spielen eine größere Rolle als die genaue Farbe. Vergleiche diesen Hintergrund bei gleicher Helligkeit mit [reinem weißem Licht](/), um zu sehen, was dir besser liegt." },
+      ],
+    },
+    'aesthetic-background': {
+      Guide: AestheticBackgroundGuideDe,
+      faqs: [
+        { question: "Was bedeutet „ästhetischer Hintergrund“?", answer: "Meist ein weiches, angenehmes Bild mit sanften Farben und wenig Details, das Handy, Desktop oder Post ruhig und stimmig wirken lässt." },
+        { question: "Welche Farben werden verwendet?", answer: "Pfirsich #FBD3C1, Rosé #F5B5D6 und Immergrünblau #A9C1F2 in einem diagonalen Verlauf." },
+      ],
+    },
+    'neon-background': {
+      Guide: NeonBackgroundGuideDe,
+      faqs: [
+        { question: "Kann helles Neon auf Schwarz auf OLED-Bildschirmen einbrennen?", answer: "Statische Neon-Elemente, die tausende Stunden bei maximaler Helligkeit dauerhaft angezeigt werden, könnten Subpixel ungleichmäßig altern lassen. Nutze den Bildschirmschoner-Timer deines Monitors und zeige helle, statische Ränder nicht endlos an." },
+        { question: "Welche Hex-Codes nutzt dieser Neon-Hintergrund?", answer: "Elektrisches Cyan ist #00FFCC, Neon-Magenta #FF007F und der tiefe, obsidianfarbene Grund #0D0221." },
+      ],
+    },
+    'virtual-office': {
+      Guide: VirtualOfficeBackgroundGuideDe,
+      faqs: [
+        { question: "Wie füge ich das in Zoom hinzu?", answer: "Lade das 1080p-PNG herunter. Öffne in Zoom die Einstellungen, dann „Hintergrund und Effekte“ (in älteren Versionen „Hintergründe und Filter“), klicke auf das Plus-Symbol, wähle „Bild hinzufügen“ und wähle die Datei." },
+      ],
+    },
+    'pastel-background': {
+      Guide: PastelBackgroundGuideDe,
+      faqs: [
+        { question: "Was macht eine Farbe „pastell“?", answer: "Ein Pastellton ist eine blasse, abgeschwächte Farbe mit hoher Helligkeit und geringer Sättigung, als wäre viel Weiß beigemischt." },
+        { question: "Welche Farben stecken in diesem Hintergrund?", answer: "Mint #B8F0DC, Lavendel #D5CCF5 und Pfirsich #FFD9C2." },
+      ],
+    },
+    'gold-background': {
+      Guide: GoldBackgroundGuideDe,
+      faqs: [
+        { question: "Aus welchen Farben besteht dieses Gold?", answer: "Aus einem diagonalen Verlauf von #B8860B über #F6D77A bis #8A6512." },
+        { question: "Wirkt es gedruckt metallisch?", answer: "Es wirkt wie eine Gold-Illustration. Echter Metallglanz im Druck braucht Spezialfolie oder Metallic-Farbe, die keine Bilddatei nachbilden kann." },
+      ],
+    },
+    'purple-background': {
+      Guide: PurpleBackgroundGuideDe,
+      faqs: [
+        { question: "Welchen Hex-Code hat dieses Lila?", answer: "Es ist #7C3AED (RGB 124, 58, 237)." },
+        { question: "Kann ich ihn als Raumbeleuchtung nutzen?", answer: "Ja. Im Vollbild bei hoher Helligkeit taucht ein Monitor oder Fernseher den Raum in sanftes Lila. Ein Bildschirm ist schwächer als eine echte Lampe, daher wirkt es am besten in einem dunklen Raum." },
+      ],
+    },
+    'pink-background': {
+      Guide: PinkBackgroundGuideDe,
+      faqs: [
+        { question: "Darf ich das rosa Hintergrundbild kostenlos nutzen?", answer: "Ja. Das PNG entsteht in deinem Browser, wenn du unter „PNG herunterladen“ eine Größe wählst, ohne Wasserzeichen und ohne Anmeldung." },
+        { question: "Welchen Farbcode hat dieser rosa Hintergrund?", answer: "Das Standard-Rosa ist #F472B6, also rgb(244, 114, 182). Wähle einen anderen Farbton, und „CSS kopieren“ gibt dir dessen Code." },
+      ],
+    },
+    'yellow-background': {
+      Guide: YellowBackgroundGuideDe,
+      faqs: [
+        { question: "Darf ich das gelbe Hintergrundbild kostenlos nutzen?", answer: "Ja. Das PNG entsteht in deinem Browser, wenn du unter „PNG herunterladen“ eine Größe wählst, ohne Wasserzeichen und ohne Anmeldung." },
+      ],
+    },
+    'blue-background': {
+      Guide: BlueBackgroundGuideDe,
+      faqs: [
+        { question: "Darf ich das blaue Hintergrundbild kostenlos nutzen?", answer: "Ja. Das PNG entsteht in deinem Browser, wenn du unter „PNG herunterladen“ eine Größe wählst, ohne Wasserzeichen und ohne Anmeldung." },
+        { question: "Welchen Farbcode hat dieser blaue Hintergrund?", answer: "Das Standard-Blau ist #0066FF, also rgb(0, 102, 255). Wähle einen anderen Farbton, und „CSS kopieren“ gibt dir dessen Code." },
+      ],
+    },
+    'red-background': {
+      Guide: RedBackgroundGuideDe,
+      faqs: [
+        { question: "Darf ich das rote Hintergrundbild kostenlos nutzen?", answer: "Ja. Das PNG entsteht in deinem Browser, wenn du unter „PNG herunterladen“ eine Größe wählst, ohne Wasserzeichen und ohne Anmeldung." },
+      ],
+    },
+    'orange-background': {
+      Guide: OrangeBackgroundGuideDe,
+      faqs: [
+        { question: "Darf ich das orange Hintergrundbild kostenlos nutzen?", answer: "Ja. Das PNG entsteht in deinem Browser, wenn du unter „PNG herunterladen“ eine Größe wählst, ohne Wasserzeichen und ohne Anmeldung." },
+        { question: "Welchen Farbcode hat dieser orange Hintergrund?", answer: "Das Standard-Orange ist #FF7A00, also rgb(255, 122, 0). Wähle einen anderen Farbton, und „CSS kopieren“ gibt dir dessen Code." },
+      ],
+    },
+    'graph-paper': {
+      Guide: GraphPaperGuideDe,
+      faqs: [
+        { question: "Darf ich dieses Karopapier kostenlos drucken?", answer: "Ja. Tippe auf „PNG herunterladen“, wähle eine Größe und drucke es. Es gibt kein Wasserzeichen und keine Anmeldung." },
+        { question: "Gibt es das Karopapier als PDF?", answer: "Es gibt keinen PDF-Download. Öffne das PNG, drucke es und wähle im Druckdialog „Als PDF speichern“ statt eines Druckers." },
+        { question: "Wie groß sind die Kästchen?", answer: "Etwa 54 kleine Kästchen passen auf die kurze Seite jedes Bildes, mit einer kräftigen Linie alle 5. Auf Letter oder A4 gedruckt ist jedes kleine Kästchen etwa 4 mm groß." },
+      ],
+    },
+    'black-background': {
+      Guide: BlackBackgroundGuideDe,
+      faqs: [
+        { question: "Darf ich das schwarze Hintergrundbild kostenlos nutzen?", answer: "Ja. Das PNG entsteht in deinem Browser, wenn du unter „PNG herunterladen“ eine Größe wählst, ohne Wasserzeichen und ohne Anmeldung." },
+        { question: "Warum wirkt mein schwarzer Hintergrund grau?", answer: "Dein Bildschirm ist wahrscheinlich ein LCD, dessen Hintergrundbeleuchtung hinter dem Schwarz an bleibt. Senke die Helligkeit und das Raumlicht oder sieh ihn dir auf einem OLED-Bildschirm an, um echtes Schwarz zu sehen." },
+        { question: "Wie stelle ich einen schwarzen Hintergrund als Handy-Hintergrundbild ein?", answer: "Tippe auf „PNG herunterladen“, wähle Smartphone (1080 × 2400) und wähle das Bild dann in den Hintergrundbild-Einstellungen deines Handys aus." },
+      ],
+    },
+    'white-background': {
+      Guide: WhiteBackgroundGuideDe,
+      faqs: [
+        { question: "Darf ich das weiße Hintergrundbild kostenlos nutzen?", answer: "Ja. Das PNG entsteht in deinem Browser, wenn du unter „PNG herunterladen“ eine Größe wählst, ohne Wasserzeichen und ohne Anmeldung." },
+        { question: "Ist der weiße Hintergrund transparent?", answer: "Nein. Jedes Pixel ist deckend weiß (#FFFFFF). Für einen transparenten Hintergrund nimm stattdessen eine leere Ebene in deinem Bildbearbeitungsprogramm." },
+        { question: "Wie stelle ich einen weißen Hintergrund als Handy-Hintergrundbild ein?", answer: "Tippe auf „PNG herunterladen“, wähle Smartphone (1080 × 2400) und wähle das Bild dann in den Hintergrundbild-Einstellungen deines Handys aus." },
       ],
     },
   },

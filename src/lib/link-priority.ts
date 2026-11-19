@@ -45,6 +45,7 @@ export const H1_KEYWORD_VOLUME: Record<string, number> = {
   'fake-android-update': 90, // "update screen"
   'fake-windows-xp-update': 140, // "windows update prank"
   'orange-screen': 3900,
+  'magenta-screen': 50,
   'oled-gray-test': 3320, // "oled test"
   'yellow-screen': 3100,
   'green-screen': 6400, // CSV has no head term; "greenscreen" spelling

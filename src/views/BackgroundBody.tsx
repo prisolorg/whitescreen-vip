@@ -13,6 +13,7 @@ import { useTranslation } from '@/lib/i18n'
 import { absoluteUrl } from '@/lib/site'
 import { JsonLd } from '@/components/json-ld'
 import { BACKGROUND_KEYWORD_GUIDES } from '@/components/home/background-guides'
+import { localizedBackgroundGuide } from '@/lib/tool-content/localized-guides'
 
 /** The article under a background's preview. Static: rendered to HTML with no page JavaScript. */
 export function BackgroundBody({ slug }: { slug: string }) {
@@ -20,7 +21,10 @@ export function BackgroundBody({ slug }: { slug: string }) {
   const item = getBackground(slug, language)
   if (!item) return null
   const text = backgroundText(language).body
-  const Guide = language === 'en' ? BACKGROUND_KEYWORD_GUIDES[item.slug] : undefined
+  // English uses the keyword-led guide; other languages use its translation (with translated FAQs) when one exists.
+  const localized = language === 'en' ? undefined : localizedBackgroundGuide(language, item.slug)
+  const Guide = language === 'en' ? BACKGROUND_KEYWORD_GUIDES[item.slug] : localized?.Guide
+  const faqs = localized?.faqs ?? item.faqs
   const related = getBackgrounds(language).filter((b) => b.slug !== item.slug && b.category === item.category).slice(0, 3)
 
   const imageSchema = {
@@ -34,11 +38,11 @@ export function BackgroundBody({ slug }: { slug: string }) {
   }
 
   const faqSchema =
-    item.faqs && item.faqs.length > 0
+    faqs && faqs.length > 0
       ? {
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
-          mainEntity: item.faqs.map((faq) => ({
+          mainEntity: faqs.map((faq) => ({
             '@type': 'Question',
             name: faq.question,
             acceptedAnswer: {
@@ -199,14 +203,14 @@ export function BackgroundBody({ slug }: { slug: string }) {
         )}
 
         {/* Section 6: Frequently Asked Questions */}
-        {item.faqs && item.faqs.length > 0 && (
+        {faqs && faqs.length > 0 && (
           <section className="mt-8 rounded-2xl border border-border bg-card p-6 shadow-xs space-y-4">
             <div className="flex items-center gap-2">
               <HelpCircle className="size-5 text-primary" />
               <h2 className="text-lg sm:text-xl font-bold text-foreground">{text.faq}</h2>
             </div>
             <div className="space-y-3">
-              {item.faqs.map((faq, i) => (
+              {faqs.map((faq, i) => (
                 <div key={i} className="rounded-xl border border-border/70 p-4 bg-muted/20">
                   <h3 className="font-semibold text-xs sm:text-sm text-foreground">{faq.question}</h3>
                   <p className="mt-1.5 text-xs sm:text-sm text-muted-foreground leading-relaxed"><RichText text={faq.answer} /></p>

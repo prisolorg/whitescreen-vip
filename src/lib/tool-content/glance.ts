@@ -74,7 +74,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'orange-screen': {
     answer:
-      'An orange screen fills your display with warm orange (#FF8000). With far less blue than white, it works as a gentle night light, a sunset-style mood light and a warm fill light for video calls. Turn the brightness down for an amber glow that is easy on the eyes after dark.',
+      'An orange screen fills your display with warm orange (#FF8000). With far less blue than white, it works as a gentle night light, a sunset-style mood light and a warm fill light for video calls. Turn the brightness down for an amber glow that is easy on the eyes after dark. When you need full-strength, neutral light again, open the [white screen](/).',
     features: ['Warm #FF8000 with no blue channel', 'Brightness slider for a dim amber night light', 'Warm for a deeper, redder orange', 'Orange PNG download for backgrounds'],
     benefits: ['A night light with far less blue than white', 'Warm, flattering fill light for calls and photos', 'Sunset and autumn mood lighting in one tap'],
     sources: [RGB],
@@ -88,21 +88,21 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'purple-screen': {
     answer:
-      'A purple screen fills your display with vivid purple (#8000FF): full blue, half red and no green. People use it as a purple light for rooms, gaming setups and TikTok videos, and as a bold backdrop. Screens give off no ultraviolet, so it looks like a black light but cannot act as one.',
+      'A purple screen fills your display with vivid purple (#8000FF): full blue, half red and no green. People use it as a purple light for rooms, gaming setups and TikTok videos, and as a bold backdrop. Screens give off no ultraviolet, so it looks like a black light but cannot act as one. For neutral light instead of a colored glow, switch to the [white screen](/).',
     features: ['Vivid #8000FF in fullscreen', 'Warm for a redder purple, Cool for a bluer violet', 'Brightness down to 10% for dark purple', 'Purple PNG download in common sizes'],
     benefits: ['Instant purple light for rooms, streams and parties', 'Bold backdrop for photos and videos', 'Shows stuck green subpixels'],
     sources: [RGB],
   },
   'cyan-screen': {
     answer:
-      'A cyan screen fills your display with pure cyan (#00FFFF), lighting green and blue together with red switched off. That makes a stuck red subpixel or a missing color channel easy to see, and gives a crisp, cool accent light for desks and photos.',
+      'A cyan screen fills your display with pure cyan (#00FFFF), lighting green and blue together with red switched off. That makes a stuck red subpixel or a missing color channel easy to see, and gives a crisp, cool accent light for desks and photos. Run the same check on a [full white screen](/), where a dead pixel shows as a dark dot.',
     features: ['Pure #00FFFF with no red light', 'Checks the green and blue channels together', 'Brightness and Warmth controls', 'Cyan PNG download'],
     benefits: ['Exposes faulty red subpixels and color tint', 'Cool, modern accent light', 'Works on any screen with no app'],
     sources: [RGB],
   },
   'magenta-screen': {
     answer:
-      'A magenta screen fills your display with pure magenta (#FF00FF): red and blue at full power with no green, the most vivid color a screen can show. Use it as neon party light, a bold background or a quick check for stuck green subpixels.',
+      'A magenta screen fills your display with pure magenta (#FF00FF): red and blue at full power with no green, the most vivid color a screen can show. Use it as neon party light, a bold background or a quick check for stuck green subpixels. To check all three color channels at once, use the [white screen](/).',
     features: ['Pure #FF00FF in fullscreen', 'Warm leans hot pink, Cool leans violet', 'Brightness control from 10% to 100%', 'Magenta PNG download for wallpapers'],
     benefits: ['Neon-style light for parties and streams', 'Loudest possible background color', 'Shows stuck green subpixels and green tint'],
     sources: [RGB],
@@ -164,7 +164,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'oled-gray-test': {
     answer:
-      'An OLED test shows very dark gray steps near black, where OLED panels most often show problems. It reveals near-black banding, mura (blotchy patches), vertical lines and uneven shading that bright content hides on OLED TVs, monitors and phones.',
+      'An OLED test shows very dark gray steps near black, where OLED panels most often show problems. It reveals near-black banding, mura (blotchy patches), vertical lines and uneven shading that bright content hides on OLED TVs, monitors and phones. Tint and clouding at the bright end are easier to judge on a plain [white screen](/).',
     features: [
       'Near-black gray steps from 1% to 20%, plus a ramp',
       'Full-screen fields with no overlays',
@@ -176,7 +176,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'oled-burn-in-test': {
     answer:
-      'An OLED burn-in test shows solid fullscreen colors so faded logos, status bars, navigation buttons or game HUDs left by uneven pixel wear become visible. Burn-in is permanent wear; image retention is temporary and fades. Both are easiest to spot on gray, red and blue.',
+      'An OLED burn-in test shows solid fullscreen colors so faded logos, status bars, navigation buttons or game HUDs left by uneven pixel wear become visible. Burn-in is permanent wear; image retention is temporary and fades. Both are easiest to spot on gray, red and blue. A [full white screen](/) at high brightness is a quick first look, since worn areas can appear slightly dimmer or tinted.',
     features: [
       'Solid gray, red, green, blue and white fields',
       'Arrow keys to switch colors quickly',
@@ -200,7 +200,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'touch-screen-test': {
     answer:
-      'A touch screen test checks whether every part of your touchscreen responds. Tap every cell of a grid to find dead zones, draw lines to spot breaks or jitter, and place several fingers at once to see how many touch points your phone or tablet supports.',
+      'A touch screen test checks whether every part of your touchscreen responds. Tap every cell of a grid to find dead zones, draw lines to spot breaks or jitter, and place several fingers at once to see how many touch points your phone or tablet supports. Smudges that can confuse a touchscreen are easiest to see on a bright [white screen](/), so check and wipe the glass first.',
     features: [
       'Grid mode that marks each cell as you touch it, with coverage %',
       'Draw mode to find gaps, jumps and ghost touches',
@@ -228,7 +228,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'monitor-ghosting-test': {
     answer:
-      'A monitor ghosting test moves objects across the screen so you can see trails left behind by slow pixel response. Faint copies behind the object are ghosting; bright or inverted halos are overshoot from too much overdrive. Use it to pick the best overdrive setting.',
+      'A monitor ghosting test moves objects across the screen so you can see trails left behind by slow pixel response. Faint copies behind the object are ghosting; bright or inverted halos are overshoot from too much overdrive. Use it to pick the best overdrive setting. Trails are a motion problem; for still faults such as dead pixels or uneven backlight, use the [white screen](/) instead.',
     features: [
       'Three moving lanes at adjustable speed',
       'Light and dark backgrounds to reveal different transitions',
@@ -259,7 +259,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'screen-resolution-test': {
     answer:
-      'A screen resolution test shows your screen’s resolution in pixels, plus the browser viewport, device pixel ratio and color depth. Physical resolution is the CSS size multiplied by the pixel ratio, so a 1920 × 1080 laptop at 125% scaling reports 1536 × 864 CSS pixels.',
+      'A screen resolution test shows your screen’s resolution in pixels, plus the browser viewport, device pixel ratio and color depth. Physical resolution is the CSS size multiplied by the pixel ratio, so a 1920 × 1080 laptop at 125% scaling reports 1536 × 864 CSS pixels. To see every one of those pixels lit at once, for example to spot dead pixels or dust, open the [white screen](/).',
     features: ['Screen, viewport and physical resolution', 'Device pixel ratio and scaling', 'Color depth and orientation', 'Updates live when you resize or rotate'],
     benefits: ['Confirm you are really running 1080p, 1440p or 4K', 'Check Windows or macOS scaling', 'Instant, nothing to install'],
     sources: [WIKI('Display_resolution', 'Display resolution'), MDN('Window/devicePixelRatio', 'devicePixelRatio')],
@@ -340,7 +340,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'gradient-screen': {
     answer:
-      'A gradient screen fills your display with a smooth blend between colors you choose. Set the colors, angle and type, use it as soft ambient light or a wallpaper, check your display for color banding, and download the gradient as an image.',
+      'A gradient screen fills your display with a smooth blend between colors you choose. Set the colors, angle and type, use it as soft ambient light or a wallpaper, check your display for color banding, and download the gradient as an image. For one even field with no blend, the [online white screen](/) gives plain, uniform light.',
     features: ['Linear and radial gradients', 'Pick any colors and angle', 'Download as a high-resolution PNG', 'Fullscreen display'],
     benefits: ['Custom wallpapers in seconds', 'Good banding test for monitors', 'Free, no design app needed'],
     sources: [WIKI('Color_gradient', 'Color gradient'), WIKI('Color_banding', 'Color banding')],

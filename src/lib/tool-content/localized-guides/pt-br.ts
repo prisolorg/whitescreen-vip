@@ -33,6 +33,24 @@ import { PinkScreenGuidePtBr } from '@/components/home/i18n/pt-br/pink-screen-gu
 import { WhiteScreenGuidePtBr } from '@/components/home/i18n/pt-br/white-screen-guide'
 
 /** Brazilian Portuguese (forma "você", nomes de botões da interface em português, termos de busca brasileiros). */
+import { WhiteBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/white-background-guide'
+import { BlackBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/black-background-guide'
+import { GraphPaperGuidePtBr } from '@/components/home/i18n/pt-br/graph-paper-guide'
+import { OrangeBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/orange-background-guide'
+import { RedBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/red-background-guide'
+import { BlueBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/blue-background-guide'
+import { YellowBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/yellow-background-guide'
+import { PinkBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/pink-background-guide'
+import { PurpleBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/purple-background-guide'
+import { GoldBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/gold-background-guide'
+import { PastelBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/pastel-background-guide'
+import { VirtualOfficeBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/virtual-office-background-guide'
+import { NeonBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/neon-background-guide'
+import { AestheticBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/aesthetic-background-guide'
+import { BeigeBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/beige-background-guide'
+import { GreenScreenBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/green-screen-background-guide'
+import { DarkBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/dark-background-guide'
+import { GreenBackgroundGuidePtBr } from '@/components/home/i18n/pt-br/green-background-guide'
 export const ptbr: LanguageGuides = {
   tools: {
     'dvd-screensaver': {
@@ -690,6 +708,134 @@ export const ptbr: LanguageGuides = {
           answer:
             'A tela está puxando demais para o azul. Escolha Quente abaixo da prévia ou mude a tela para uma temperatura de cor mais quente ou para o modo sRGB.',
         },
+      ],
+    },
+  },
+  backgrounds: {
+    'green-background': {
+      Guide: GreenBackgroundGuidePtBr,
+      faqs: [
+        { question: "É a mesma coisa que uma tela verde para vídeo?", answer: "Não. É um verde decorativo. Para remover um fundo no OBS, no Zoom ou num programa de edição de vídeo, use o Fundo de tela verde, o verde chroma vivo padrão." },
+        { question: "Qual é o código hex?", answer: "É #16A34A (RGB 22, 163, 74)." },
+      ],
+    },
+    'dark-background': {
+      Guide: DarkBackgroundGuidePtBr,
+      faqs: [
+        { question: "Por que #121212 em vez de preto puro?", answer: "Preto puro ao lado de texto branco cria um contraste muito forte que algumas pessoas acham cansativo, e esconde as sombras. Um cinza-escuro suave é mais calmo e mantém a profundidade visível." },
+        { question: "Um fundo escuro economiza bateria?", answer: "Em telas OLED, sim: pixels mais escuros gastam menos energia. Em telas LCD, a luz de fundo continua acesa, então a economia é pequena." },
+      ],
+    },
+    'green-screen-background': {
+      Guide: GreenScreenBackgroundGuidePtBr,
+      faqs: [
+        { question: "Por que usar verde em vez de branco nos fundos de vídeo?", answer: "Olhos, dentes e reflexos na pele têm luz branca, então partes da pessoa sumiriam ao remover o branco. O verde puro não aparece na pele humana, o que permite uma separação limpa." },
+        { question: "E se a luz verde refletir nos meus ombros ou cabelo?", answer: "Afaste-se mais do fundo verde, diminua um pouco o brilho da tela ou ative a redução de vazamento de cor (“spill reduction”) no seu programa de streaming." },
+      ],
+    },
+    'beige-background': {
+      Guide: BeigeBackgroundGuidePtBr,
+      faqs: [
+        { question: "Qual é o código hex deste bege?", answer: "É #EADBC8 (RGB 234, 219, 200). A cor web chamada “beige” (#F5F5DC) é mais clara e levemente esverdeada." },
+        { question: "Bege é melhor para os olhos que branco?", answer: "Muita gente acha um fundo quente e um pouco mais escuro mais confortável para leituras longas, mas o brilho e a iluminação do ambiente importam mais que a cor exata. Compare este fundo com uma [luz branca pura](/) no mesmo brilho para ver o que funciona para você." },
+      ],
+    },
+    'aesthetic-background': {
+      Guide: AestheticBackgroundGuidePtBr,
+      faqs: [
+        { question: "O que significa “fundo estético”?", answer: "Normalmente, uma imagem suave e agradável, com cores delicadas e poucos detalhes, que dá a um celular, desktop ou post um visual calmo e harmonioso." },
+        { question: "Quais cores são usadas?", answer: "Pêssego #FBD3C1, rosa #F5B5D6 e azul-pervinca #A9C1F2 num degradê diagonal." },
+      ],
+    },
+    'neon-background': {
+      Guide: NeonBackgroundGuidePtBr,
+      faqs: [
+        { question: "Neon brilhante sobre preto pode marcar uma tela OLED?", answer: "Elementos neon estáticos mostrados sem parar por milhares de horas no brilho máximo podem envelhecer os subpixels de forma desigual. Use o timer de proteção de tela do monitor e evite exibir bordas brilhantes estáticas indefinidamente." },
+        { question: "Quais códigos hex este fundo neon usa?", answer: "O ciano elétrico é #00FFCC, o magenta neon #FF007F e o fundo obsidiana profundo #0D0221." },
+      ],
+    },
+    'virtual-office': {
+      Guide: VirtualOfficeBackgroundGuidePtBr,
+      faqs: [
+        { question: "Como adiciono ao Zoom?", answer: "Baixe o PNG em 1080p. No Zoom, abra Configurações, depois Planos de fundo e efeitos (Planos de fundo e filtros em versões antigas), clique no botão +, escolha Adicionar imagem e selecione o arquivo." },
+      ],
+    },
+    'pastel-background': {
+      Guide: PastelBackgroundGuidePtBr,
+      faqs: [
+        { question: "O que faz uma cor ser “pastel”?", answer: "Um pastel é uma cor clara e suavizada, com alta luminosidade e baixa saturação, como se fosse misturada com muito branco." },
+        { question: "Quais cores formam este fundo?", answer: "Menta #B8F0DC, lavanda #D5CCF5 e pêssego #FFD9C2." },
+      ],
+    },
+    'gold-background': {
+      Guide: GoldBackgroundGuidePtBr,
+      faqs: [
+        { question: "De quais cores é feito este dourado?", answer: "De um degradê diagonal que vai de #B8860B a #F6D77A e depois a #8A6512." },
+        { question: "Vai parecer metálico impresso?", answer: "Vai parecer uma ilustração dourada. Um brilho metálico de verdade no papel exige hot stamping ou tinta metalizada, o que nenhum arquivo de imagem consegue reproduzir." },
+      ],
+    },
+    'purple-background': {
+      Guide: PurpleBackgroundGuidePtBr,
+      faqs: [
+        { question: "Qual é o código hex deste roxo?", answer: "É #7C3AED (RGB 124, 58, 237)." },
+        { question: "Posso usar como luz ambiente?", answer: "Sim. Em tela cheia e com brilho alto, um monitor ou TV enche o ambiente com um brilho roxo suave. Uma tela ilumina menos que uma lâmpada de verdade, então funciona melhor num quarto escuro." },
+      ],
+    },
+    'pink-background': {
+      Guide: PinkBackgroundGuidePtBr,
+      faqs: [
+        { question: "A imagem de fundo rosa é grátis?", answer: "Sim. O PNG é criado no seu navegador quando você escolhe um tamanho em Baixar PNG, sem marca d’água nem cadastro." },
+        { question: "Qual é o código de cor deste fundo rosa?", answer: "O rosa padrão é #F472B6, ou rgb(244, 114, 182). Escolha outro tom e o Copiar CSS dá o código dele." },
+      ],
+    },
+    'yellow-background': {
+      Guide: YellowBackgroundGuidePtBr,
+      faqs: [
+        { question: "A imagem de fundo amarelo é grátis?", answer: "Sim. O PNG é criado no seu navegador quando você escolhe um tamanho em Baixar PNG, sem marca d’água nem cadastro." },
+      ],
+    },
+    'blue-background': {
+      Guide: BlueBackgroundGuidePtBr,
+      faqs: [
+        { question: "A imagem de fundo azul é grátis?", answer: "Sim. O PNG é criado no seu navegador quando você escolhe um tamanho em Baixar PNG, sem marca d’água nem cadastro." },
+        { question: "Qual é o código de cor deste fundo azul?", answer: "O azul padrão é #0066FF, ou rgb(0, 102, 255). Escolha outro tom e o Copiar CSS dá o código dele." },
+      ],
+    },
+    'red-background': {
+      Guide: RedBackgroundGuidePtBr,
+      faqs: [
+        { question: "A imagem de fundo vermelho é grátis?", answer: "Sim. O PNG é criado no seu navegador quando você escolhe um tamanho em Baixar PNG, sem marca d’água nem cadastro." },
+      ],
+    },
+    'orange-background': {
+      Guide: OrangeBackgroundGuidePtBr,
+      faqs: [
+        { question: "A imagem de fundo laranja é grátis?", answer: "Sim. O PNG é criado no seu navegador quando você escolhe um tamanho em Baixar PNG, sem marca d’água nem cadastro." },
+        { question: "Qual é o código de cor deste fundo laranja?", answer: "O laranja padrão é #FF7A00, ou rgb(255, 122, 0). Escolha outro tom e o Copiar CSS dá o código dele." },
+      ],
+    },
+    'graph-paper': {
+      Guide: GraphPaperGuidePtBr,
+      faqs: [
+        { question: "Este papel quadriculado é grátis para imprimir?", answer: "Sim. Toque em Baixar PNG, escolha um tamanho e imprima. Sem marca d’água nem cadastro." },
+        { question: "Posso ter o papel quadriculado em PDF?", answer: "Não há download em PDF. Abra o PNG, imprima e escolha Salvar como PDF na janela de impressão em vez de uma impressora." },
+        { question: "Qual o tamanho dos quadrados?", answer: "Cerca de 54 quadradinhos cabem no lado menor de qualquer imagem, com uma linha grossa a cada 5. Impresso em Carta ou A4, cada quadradinho tem uns 4 mm." },
+      ],
+    },
+    'black-background': {
+      Guide: BlackBackgroundGuidePtBr,
+      faqs: [
+        { question: "A imagem de fundo preto é grátis?", answer: "Sim. O PNG é criado no seu navegador quando você escolhe um tamanho em Baixar PNG, sem marca d’água nem cadastro." },
+        { question: "Por que meu fundo preto parece cinza?", answer: "Sua tela provavelmente é LCD, cuja luz de fundo continua acesa atrás do preto. Diminua o brilho e as luzes do ambiente, ou veja numa tela OLED para um preto de verdade." },
+        { question: "Como coloco um fundo preto como papel de parede do celular?", answer: "Toque em Baixar PNG, escolha Celular (1080 × 2400) e selecione a imagem nas configurações de papel de parede do celular." },
+      ],
+    },
+    'white-background': {
+      Guide: WhiteBackgroundGuidePtBr,
+      faqs: [
+        { question: "A imagem de fundo branco é grátis?", answer: "Sim. O PNG é criado no seu navegador quando você escolhe um tamanho em Baixar PNG, sem marca d’água e sem cadastro." },
+        { question: "O fundo branco é transparente?", answer: "Não. Cada pixel é branco sólido (#FFFFFF). Para um fundo transparente, use uma camada vazia no seu editor de imagens." },
+        { question: "Como coloco um fundo branco como papel de parede do celular?", answer: "Toque em Baixar PNG, escolha Celular (1080 × 2400) e depois selecione a imagem nas configurações de papel de parede do celular." },
       ],
     },
   },

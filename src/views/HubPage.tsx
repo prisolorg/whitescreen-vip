@@ -1,4 +1,5 @@
 import { Breadcrumbs } from '@/components/breadcrumbs'
+import { RichText, plainText } from '@/components/rich-text'
 import { FaqList } from '@/components/faq-list'
 import { JsonLd } from '@/components/json-ld'
 import { ToolGrid } from '@/components/tool-card'
@@ -34,7 +35,7 @@ export function HubPage({ path }: { path: string }) {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name,
-    description: summary,
+    description: plainText(summary),
     url: pageUrl,
     inLanguage: language === 'pt-br' ? 'pt-BR' : language,
     mainEntity: {
@@ -66,7 +67,7 @@ export function HubPage({ path }: { path: string }) {
           ]}
         />
         <h1 className="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">{name}</h1>
-        <p className="mt-3 max-w-3xl text-pretty text-lg leading-relaxed text-foreground/85">{summary}</p>
+        <p className="mt-3 max-w-3xl text-pretty text-lg leading-relaxed text-foreground/85"><RichText text={summary} /></p>
       </section>
       <section aria-label={name} className="mx-auto max-w-7xl px-4 sm:px-6">
         <ToolGrid tools={tools} />

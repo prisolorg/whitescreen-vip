@@ -29,8 +29,8 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Fill your display with pure yellow (#FFFF00). Check red and green subpixels together, add warm light or test color. Free and instant in any browser.',
   ],
   'orange-screen': [
-    'Orange Screen – Warm Fullscreen Orange Light (Free)',
-    'Open a fullscreen orange screen for warm night lighting, mood light or color tests. Adjust brightness, pick any shade. Free, no sign-up needed.',
+    'Orange Screen: Full Screen Orange Light & Night Light',
+    'Fill your screen with orange for a soft night light, party or Halloween glow and warm lighting for calls. Adjust brightness, download a PNG. Free',
   ],
   'pink-screen': [
     'Pink Screen – Fullscreen Pink Light in 1 Click (Free)',
@@ -45,8 +45,8 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Open a pure cyan screen (#00FFFF) to test green and blue subpixels, spot stuck red pixels or add a cool light. Free fullscreen, no download.',
   ],
   'magenta-screen': [
-    'Magenta Screen – Neon Fullscreen Magenta Light (Free)',
-    'Turn your display pure magenta (#FF00FF) for neon party light, a bold wallpaper or a quick green-channel check. Free fullscreen, PNG download.',
+    'Magenta Screen: Full Screen #FF00FF, Light & Test',
+    'Fill your screen with magenta for neon party light and stream backdrops, print a magenta test page from a PNG or spot stuck green pixels. Free',
   ],
   'gray-screen': [
     'Grey Screen – Dark, Light & 50% Gray Uniformity Test',

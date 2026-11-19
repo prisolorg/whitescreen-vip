@@ -77,7 +77,7 @@ export const SCREEN_PROBLEMS: readonly ScreenProblemItem[] = [
         heading: 'What a Stuck Pixel Looks Like and How It Differs from a Dead Pixel',
         subheading: 'Visual identification',
         paragraphs: [
-          'Modern displays are composed of millions of pixels, each subdivided into three subpixels: red, green, and blue. When a transistor controlling one of these liquid crystal sub-gates gets locked in an energized state, it produces a perpetual dot of saturated color.',
+          'Modern displays are composed of millions of pixels, each subdivided into three subpixels: red, green, and blue. When a transistor controlling one of these liquid crystal sub-gates gets locked in an energized state, it produces a perpetual dot of saturated color. A dead pixel, by contrast, stays dark and is easiest to spot on a [white screen](/).',
           'It is critical to distinguish a stuck pixel from a dead pixel, as their physical causes and prospects for recovery differ significantly.',
         ],
         comparisonTable: {
@@ -191,7 +191,7 @@ export const SCREEN_PROBLEMS: readonly ScreenProblemItem[] = [
       {
         heading: 'What is a Hot Pixel? Full-White Subpixel Saturation',
         paragraphs: [
-          'While a stuck pixel emits a single saturated color (red, green, or blue), a hot pixel emits brilliant pure white. This occurs when all three subpixel liquid crystal gates fail to block the backlight, or when all three OLED emitters run at full voltage.',
+          'While a stuck pixel emits a single saturated color (red, green, or blue), a hot pixel emits brilliant pure white. This occurs when all three subpixel liquid crystal gates fail to block the backlight, or when all three OLED emitters run at full voltage. Because it is always lit, a hot pixel disappears on the [online white screen](/), which is a quick way to tell it apart from a dead pixel that stays dark there.',
           'Hot pixels are significantly more distracting than single subpixel defects because full white contrasts violently against dark themes, letterboxed movies, and video games.',
         ],
       },
@@ -277,7 +277,7 @@ export const SCREEN_PROBLEMS: readonly ScreenProblemItem[] = [
       {
         heading: 'How to Recognize Backlight Bleed Along Display Bezels',
         paragraphs: [
-          'Liquid crystal displays rely on an LED backlight array positioned behind or along the edges (edge-lit) of the panel. A series of diffuser sheets and polarizers are sandwiched together inside the monitor frame.',
+          'Liquid crystal displays rely on an LED backlight array positioned behind or along the edges (edge-lit) of the panel. A series of diffuser sheets and polarizers are sandwiched together inside the monitor frame. Bleed shows on black, while clouding and dirty-screen patches show the other way round, as darker areas on a [white screen](/).',
           'Backlight bleed occurs when the bezel frame is pinched too tightly or when optical adhesive is unevenly applied, creating tiny gaps where raw backlight beams escape without being blocked by the liquid crystals.',
         ],
         bullets: [
@@ -375,7 +375,7 @@ export const SCREEN_PROBLEMS: readonly ScreenProblemItem[] = [
       {
         heading: 'Understanding IPS Glow: An Inherent Optical Characteristic',
         paragraphs: [
-          'In-Plane Switching (IPS) panels are celebrated for superior color accuracy and broad 178-degree viewing angles. However, the horizontal alignment of IPS liquid crystals cannot completely block all unpolarized light when viewed at steep oblique angles.',
+          'In-Plane Switching (IPS) panels are celebrated for superior color accuracy and broad 178-degree viewing angles. However, the horizontal alignment of IPS liquid crystals cannot completely block all unpolarized light when viewed at steep oblique angles. Glow fades on bright content, so on a [white screen](/) the corners look normal, which helps tell glow from a real defect.',
           'The result is a faint, glowing sheen that typically manifests in the corners of large displays (27-inch and larger) when seated at normal desktop distances.',
         ],
       },
@@ -457,7 +457,7 @@ export const SCREEN_PROBLEMS: readonly ScreenProblemItem[] = [
       {
         heading: 'What Permanent Screen Burn-In Means on OLED and Phosphor Panels',
         paragraphs: [
-          'On self-emissive screens like OLED, QD-OLED, AMOLED, and legacy plasma panels, each pixel emits its own light using organic compounds. Over tens of thousands of hours, these organic emitters gradually lose peak luminous efficiency.',
+          'On self-emissive screens like OLED, QD-OLED, AMOLED, and legacy plasma panels, each pixel emits its own light using organic compounds. Over tens of thousands of hours, these organic emitters gradually lose peak luminous efficiency. A bright [white screen](/) at full brightness makes the darker, worn shapes easier to see.',
           'If static elements—such as a taskbar, news ticker, game HUD, or browser header—remain in the exact same coordinates while surrounding pixels display moving content, the static pixels age faster. This differential wear creates an indelible imprint known as burn-in.',
         ],
       },

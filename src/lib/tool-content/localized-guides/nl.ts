@@ -33,6 +33,24 @@ import { PinkScreenGuideNl } from '@/components/home/i18n/nl/pink-screen-guide'
 import { WhiteScreenGuideNl } from '@/components/home/i18n/nl/white-screen-guide'
 
 /** Dutch (je-vorm, Dutch UI button names, Dutch search terms). */
+import { WhiteBackgroundGuideNl } from '@/components/home/i18n/nl/white-background-guide'
+import { BlackBackgroundGuideNl } from '@/components/home/i18n/nl/black-background-guide'
+import { GraphPaperGuideNl } from '@/components/home/i18n/nl/graph-paper-guide'
+import { OrangeBackgroundGuideNl } from '@/components/home/i18n/nl/orange-background-guide'
+import { RedBackgroundGuideNl } from '@/components/home/i18n/nl/red-background-guide'
+import { BlueBackgroundGuideNl } from '@/components/home/i18n/nl/blue-background-guide'
+import { YellowBackgroundGuideNl } from '@/components/home/i18n/nl/yellow-background-guide'
+import { PinkBackgroundGuideNl } from '@/components/home/i18n/nl/pink-background-guide'
+import { PurpleBackgroundGuideNl } from '@/components/home/i18n/nl/purple-background-guide'
+import { GoldBackgroundGuideNl } from '@/components/home/i18n/nl/gold-background-guide'
+import { PastelBackgroundGuideNl } from '@/components/home/i18n/nl/pastel-background-guide'
+import { VirtualOfficeBackgroundGuideNl } from '@/components/home/i18n/nl/virtual-office-background-guide'
+import { NeonBackgroundGuideNl } from '@/components/home/i18n/nl/neon-background-guide'
+import { AestheticBackgroundGuideNl } from '@/components/home/i18n/nl/aesthetic-background-guide'
+import { BeigeBackgroundGuideNl } from '@/components/home/i18n/nl/beige-background-guide'
+import { GreenScreenBackgroundGuideNl } from '@/components/home/i18n/nl/green-screen-background-guide'
+import { DarkBackgroundGuideNl } from '@/components/home/i18n/nl/dark-background-guide'
+import { GreenBackgroundGuideNl } from '@/components/home/i18n/nl/green-background-guide'
 export const nl: LanguageGuides = {
   tools: {
     'dvd-screensaver': {
@@ -679,6 +697,134 @@ export const nl: LanguageGuides = {
           answer:
             'Het scherm zet blauw te sterk aan. Kies Warm onder het voorbeeld, of zet je scherm op een warmere kleurtemperatuur of de sRGB-modus.',
         },
+      ],
+    },
+  },
+  backgrounds: {
+    'green-background': {
+      Guide: GreenBackgroundGuideNl,
+      faqs: [
+        { question: "Is dit hetzelfde als een greenscreen voor video?", answer: "Nee. Dit is een decoratief groen. Om een achtergrond weg te keyen in OBS, Zoom of videobewerkingssoftware gebruik je de Greenscreen-achtergrond, het standaard felle chromagroen." },
+        { question: "Wat is de hexcode?", answer: "Het is #16A34A (RGB 22, 163, 74)." },
+      ],
+    },
+    'dark-background': {
+      Guide: DarkBackgroundGuideNl,
+      faqs: [
+        { question: "Waarom #121212 in plaats van puur zwart?", answer: "Puur zwart naast witte tekst geeft een heel hard contrast dat sommige mensen vermoeiend vinden, en het verbergt schaduwen. Een zacht donkergrijs is rustiger en houdt diepte zichtbaar." },
+        { question: "Bespaart een donkere achtergrond batterij?", answer: "Op OLED-schermen wel: donkerdere pixels verbruiken minder stroom. Op LCD-schermen blijft de achtergrondverlichting aan, dus de besparing is klein." },
+      ],
+    },
+    'green-screen-background': {
+      Guide: GreenScreenBackgroundGuideNl,
+      faqs: [
+        { question: "Waarom wordt groen gebruikt in plaats van wit voor video-achtergronden?", answer: "Ogen, tanden en lichtreflecties op de huid bevatten wit licht, dus delen van een persoon verdwijnen als je wit wegkeyt. Puur groen komt niet voor in de menselijke huid, waardoor een schone scheiding mogelijk is." },
+        { question: "Wat als het groene licht afstraalt op mijn schouders of haar?", answer: "Ga verder van de groene achtergrond af, zet de schermhelderheid iets lager of zet kleuroverstraling-onderdrukking (‘spill reduction’) aan in je streamingsoftware." },
+      ],
+    },
+    'beige-background': {
+      Guide: BeigeBackgroundGuideNl,
+      faqs: [
+        { question: "Wat is de hexcode van dit beige?", answer: "Het is #EADBC8 (RGB 234, 219, 200). De webkleur met de naam ‘beige’ (#F5F5DC) is bleker en licht groenig." },
+        { question: "Is beige beter voor mijn ogen dan wit?", answer: "Veel mensen vinden een warme, iets donkerdere achtergrond prettiger bij lang lezen, maar helderheid en kamerverlichting tellen meer dan de precieze kleur. Vergelijk deze achtergrond met [puur wit licht](/) op dezelfde helderheid om te zien wat jou bevalt." },
+      ],
+    },
+    'aesthetic-background': {
+      Guide: AestheticBackgroundGuideNl,
+      faqs: [
+        { question: "Wat betekent ‘esthetische achtergrond’?", answer: "Meestal een zachte, aangename afbeelding met tere kleuren en weinig details, die een telefoon, bureaublad of post een rustige, samenhangende uitstraling geeft." },
+        { question: "Welke kleuren worden gebruikt?", answer: "Perzik #FBD3C1, roze #F5B5D6 en maagdenpalmblauw #A9C1F2 in een diagonaal verloop." },
+      ],
+    },
+    'neon-background': {
+      Guide: NeonBackgroundGuideNl,
+      faqs: [
+        { question: "Kan fel neon op zwart een OLED inbranden?", answer: "Statische neonelementen die duizenden uren achter elkaar op maximale helderheid worden getoond, kunnen subpixels ongelijk laten verouderen. Gebruik de schermbeveiligingstimer van je monitor en laat statische gloeiende randen niet eindeloos staan." },
+        { question: "Welke hexcodes gebruikt deze neonachtergrond?", answer: "Elektrisch cyaan is #00FFCC, neonmagenta #FF007F en de diepe obsidiaan achtergrond #0D0221." },
+      ],
+    },
+    'virtual-office': {
+      Guide: VirtualOfficeBackgroundGuideNl,
+      faqs: [
+        { question: "Hoe voeg ik hem toe aan Zoom?", answer: "Download de PNG in 1080p. Open in Zoom Instellingen, dan Achtergrond en effecten (Achtergronden en filters in oudere versies), klik op de knop +, kies Afbeelding toevoegen en selecteer het bestand." },
+      ],
+    },
+    'pastel-background': {
+      Guide: PastelBackgroundGuideNl,
+      faqs: [
+        { question: "Wat maakt een kleur ‘pastel’?", answer: "Een pastel is een lichte, gedempte kleur met een hoge helderheid en een lage verzadiging, alsof hij met veel wit is gemengd." },
+        { question: "Uit welke kleuren bestaat deze achtergrond?", answer: "Munt #B8F0DC, lavendel #D5CCF5 en perzik #FFD9C2." },
+      ],
+    },
+    'gold-background': {
+      Guide: GoldBackgroundGuideNl,
+      faqs: [
+        { question: "Uit welke kleuren bestaat dit goud?", answer: "Uit een diagonaal verloop van #B8860B via #F6D77A naar #8A6512." },
+        { question: "Ziet het er geprint metaalachtig uit?", answer: "Het ziet eruit als een gouden illustratie. Echte metaalglans op papier vraagt om foliedruk of metallic inkt, en dat kan geen enkel afbeeldingsbestand nabootsen." },
+      ],
+    },
+    'purple-background': {
+      Guide: PurpleBackgroundGuideNl,
+      faqs: [
+        { question: "Wat is de hexcode van dit paars?", answer: "Het is #7C3AED (RGB 124, 58, 237)." },
+        { question: "Kan ik dit als sfeerverlichting gebruiken?", answer: "Ja. Schermvullend en op hoge helderheid vult een monitor of tv de kamer met een zachte paarse gloed. Een scherm geeft minder licht dan een echte lamp, dus het werkt het best in een donkere kamer." },
+      ],
+    },
+    'pink-background': {
+      Guide: PinkBackgroundGuideNl,
+      faqs: [
+        { question: "Is de afbeelding van de roze achtergrond gratis?", answer: "Ja. De PNG wordt in je browser gemaakt wanneer je een formaat kiest onder PNG downloaden, zonder watermerk of account." },
+        { question: "Wat is de kleurcode van deze roze achtergrond?", answer: "Het standaard roze is #F472B6, oftewel rgb(244, 114, 182). Kies een andere tint en CSS kopiëren geeft je de code daarvan." },
+      ],
+    },
+    'yellow-background': {
+      Guide: YellowBackgroundGuideNl,
+      faqs: [
+        { question: "Is de afbeelding van de gele achtergrond gratis?", answer: "Ja. De PNG wordt in je browser gemaakt wanneer je een formaat kiest onder PNG downloaden, zonder watermerk of account." },
+      ],
+    },
+    'blue-background': {
+      Guide: BlueBackgroundGuideNl,
+      faqs: [
+        { question: "Is de afbeelding van de blauwe achtergrond gratis?", answer: "Ja. De PNG wordt in je browser gemaakt wanneer je een formaat kiest onder PNG downloaden, zonder watermerk of account." },
+        { question: "Wat is de kleurcode van deze blauwe achtergrond?", answer: "Het standaard blauw is #0066FF, oftewel rgb(0, 102, 255). Kies een andere tint en CSS kopiëren geeft je de code daarvan." },
+      ],
+    },
+    'red-background': {
+      Guide: RedBackgroundGuideNl,
+      faqs: [
+        { question: "Is de afbeelding van de rode achtergrond gratis?", answer: "Ja. De PNG wordt in je browser gemaakt wanneer je een formaat kiest onder PNG downloaden, zonder watermerk of account." },
+      ],
+    },
+    'orange-background': {
+      Guide: OrangeBackgroundGuideNl,
+      faqs: [
+        { question: "Is de afbeelding van de oranje achtergrond gratis?", answer: "Ja. De PNG wordt in je browser gemaakt wanneer je een formaat kiest onder PNG downloaden, zonder watermerk of account." },
+        { question: "Wat is de kleurcode van deze oranje achtergrond?", answer: "Het standaard oranje is #FF7A00, oftewel rgb(255, 122, 0). Kies een andere tint en CSS kopiëren geeft je de code daarvan." },
+      ],
+    },
+    'graph-paper': {
+      Guide: GraphPaperGuideNl,
+      faqs: [
+        { question: "Is dit ruitjespapier gratis te printen?", answer: "Ja. Druk op PNG downloaden, kies een formaat en druk het af. Geen watermerk of account." },
+        { question: "Kan ik het ruitjespapier als pdf krijgen?", answer: "Er is geen pdf-download. Open de PNG, druk hem af en kies Opslaan als pdf in het afdrukvenster in plaats van een printer." },
+        { question: "Hoe groot zijn de vakjes?", answer: "Er passen ongeveer 54 kleine vakjes langs de korte zijde van elke afbeelding, met een dikke lijn om de 5. Afgedrukt op Letter of A4 is elk klein vakje ongeveer 4 mm." },
+      ],
+    },
+    'black-background': {
+      Guide: BlackBackgroundGuideNl,
+      faqs: [
+        { question: "Is de afbeelding van de zwarte achtergrond gratis?", answer: "Ja. De PNG wordt in je browser gemaakt wanneer je een formaat kiest onder PNG downloaden, zonder watermerk of account." },
+        { question: "Waarom ziet mijn zwarte achtergrond er grijs uit?", answer: "Je scherm is waarschijnlijk een LCD, waarvan de achtergrondverlichting achter het zwart aan blijft. Zet de helderheid en de kamerverlichting lager, of bekijk hem op een OLED-scherm voor echt zwart." },
+        { question: "Hoe stel ik een zwarte achtergrond in als telefoonachtergrond?", answer: "Druk op PNG downloaden, kies Telefoon (1080 × 2400) en selecteer de afbeelding in de achtergrondinstellingen van je telefoon." },
+      ],
+    },
+    'white-background': {
+      Guide: WhiteBackgroundGuideNl,
+      faqs: [
+        { question: "Is de witte achtergrondafbeelding gratis?", answer: "Ja. De PNG wordt in je browser gemaakt als je een formaat kiest onder PNG downloaden, zonder watermerk en zonder account." },
+        { question: "Is de witte achtergrond transparant?", answer: "Nee. Elke pixel is effen wit (#FFFFFF). Voor een transparante achtergrond gebruik je een lege laag in je fotobewerker." },
+        { question: "Hoe stel ik een witte achtergrond in op mijn telefoon?", answer: "Druk op PNG downloaden, kies Telefoon (1080 × 2400) en selecteer de afbeelding daarna in de achtergrondinstellingen van je telefoon." },
       ],
     },
   },

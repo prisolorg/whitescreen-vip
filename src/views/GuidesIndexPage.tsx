@@ -50,6 +50,11 @@ export function GuidesIndexPage() {
           <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">{t('guidesHeading', 'Display guides & tutorials')}</h1>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
             {t('guidesIntro', 'Practical, step-by-step guides to monitor cleaning, dead pixel checks, display calibration and using your screen as a light.')}
+            {language === 'en' && (
+              <>
+                {' '}Many of them use the <Link href="/" className="font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">white screen tool</Link>, which turns any display into a bright, even field.
+              </>
+            )}
           </p>
         </header>
 

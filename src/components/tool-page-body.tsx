@@ -67,7 +67,7 @@ export function ToolPageBody({ slug }: { slug: string }) {
     name: heading,
     url: pageUrl,
     description: language === 'en' ? (TOOL_META[slug]?.[1] ?? localizedTool.description) : localizedTool.description,
-    abstract: glance?.answer,
+    abstract: glance?.answer && plainText(glance.answer),
     applicationCategory: APP_CATEGORY[tool.category],
     applicationSubCategory: localizedCat.name,
     operatingSystem: 'Windows, macOS, Linux, ChromeOS, Android, iOS',

@@ -33,6 +33,24 @@ import { PinkScreenGuideTr } from '@/components/home/i18n/tr/pink-screen-guide'
 import { WhiteScreenGuideTr } from '@/components/home/i18n/tr/white-screen-guide'
 
 /** Turkish (siz-form like the Turkish UI, Turkish UI button names, Turkish search terms). */
+import { WhiteBackgroundGuideTr } from '@/components/home/i18n/tr/white-background-guide'
+import { BlackBackgroundGuideTr } from '@/components/home/i18n/tr/black-background-guide'
+import { GraphPaperGuideTr } from '@/components/home/i18n/tr/graph-paper-guide'
+import { OrangeBackgroundGuideTr } from '@/components/home/i18n/tr/orange-background-guide'
+import { RedBackgroundGuideTr } from '@/components/home/i18n/tr/red-background-guide'
+import { BlueBackgroundGuideTr } from '@/components/home/i18n/tr/blue-background-guide'
+import { YellowBackgroundGuideTr } from '@/components/home/i18n/tr/yellow-background-guide'
+import { PinkBackgroundGuideTr } from '@/components/home/i18n/tr/pink-background-guide'
+import { PurpleBackgroundGuideTr } from '@/components/home/i18n/tr/purple-background-guide'
+import { GoldBackgroundGuideTr } from '@/components/home/i18n/tr/gold-background-guide'
+import { PastelBackgroundGuideTr } from '@/components/home/i18n/tr/pastel-background-guide'
+import { VirtualOfficeBackgroundGuideTr } from '@/components/home/i18n/tr/virtual-office-background-guide'
+import { NeonBackgroundGuideTr } from '@/components/home/i18n/tr/neon-background-guide'
+import { AestheticBackgroundGuideTr } from '@/components/home/i18n/tr/aesthetic-background-guide'
+import { BeigeBackgroundGuideTr } from '@/components/home/i18n/tr/beige-background-guide'
+import { GreenScreenBackgroundGuideTr } from '@/components/home/i18n/tr/green-screen-background-guide'
+import { DarkBackgroundGuideTr } from '@/components/home/i18n/tr/dark-background-guide'
+import { GreenBackgroundGuideTr } from '@/components/home/i18n/tr/green-background-guide'
 export const tr: LanguageGuides = {
   tools: {
     'dvd-screensaver': {
@@ -654,6 +672,134 @@ export const tr: LanguageGuides = {
           question: 'Pembe ekranım neden mor görünüyor?',
           answer: 'Ekran maviyi çok güçlü veriyordur. Önizlemenin altından Sıcak’ı seçin veya ekranınızı daha sıcak bir renk sıcaklığına ya da sRGB moduna geçirin.',
         },
+      ],
+    },
+  },
+  backgrounds: {
+    'green-background': {
+      Guide: GreenBackgroundGuideTr,
+      faqs: [
+        { question: "Bu, video için yeşil ekranla aynı şey mi?", answer: "Hayır. Bu dekoratif bir yeşildir. OBS, Zoom veya video düzenleme yazılımında bir arka planı silmek için standart parlak kroma yeşili olan Yeşil ekran arka planını kullanın." },
+        { question: "Hex kodu nedir?", answer: "#16A34A (RGB 22, 163, 74)." },
+      ],
+    },
+    'dark-background': {
+      Guide: DarkBackgroundGuideTr,
+      faqs: [
+        { question: "Neden saf siyah yerine #121212?", answer: "Beyaz yazının yanındaki saf siyah, bazı kişilerin yorucu bulduğu çok sert bir kontrast yaratır ve gölgeleri gizler. Yumuşak bir koyu gri daha sakindir ve derinliği görünür tutar." },
+        { question: "Koyu arka plan pil tasarrufu sağlar mı?", answer: "OLED ekranlarda evet: daha koyu pikseller daha az güç kullanır. LCD ekranlarda arka ışık açık kalır, bu yüzden tasarruf küçüktür." },
+      ],
+    },
+    'green-screen-background': {
+      Guide: GreenScreenBackgroundGuideTr,
+      faqs: [
+        { question: "Video arka planlarında neden beyaz yerine yeşil kullanılır?", answer: "Gözler, dişler ve tendeki ışık yansımaları beyaz ışık içerir; beyaz silindiğinde kişinin bazı bölümleri kaybolur. Saf yeşil insan teninde bulunmaz, bu da temiz bir ayrım sağlar." },
+        { question: "Yeşil ışık omuzlarıma veya saçıma yansırsa ne yapmalıyım?", answer: "Yeşil arka plandan daha uzağa geçin, ekran parlaklığını biraz düşürün veya yayın yazılımınızda renk taşmasını azaltma (“spill reduction”) özelliğini açın." },
+      ],
+    },
+    'beige-background': {
+      Guide: BeigeBackgroundGuideTr,
+      faqs: [
+        { question: "Bu bejin hex kodu nedir?", answer: "#EADBC8 (RGB 234, 219, 200). “beige” adlı web rengi (#F5F5DC) daha soluk ve hafif yeşilimsidir." },
+        { question: "Bej gözlerim için beyazdan daha mı iyi?", answer: "Birçok kişi uzun okumalarda sıcak ve biraz daha koyu bir arka planı daha rahat bulur, ancak parlaklık ve oda aydınlatması tam renkten daha önemlidir. Size neyin uyduğunu görmek için bu arka planı aynı parlaklıkta [saf beyaz ışıkla](/) karşılaştırın." },
+      ],
+    },
+    'aesthetic-background': {
+      Guide: AestheticBackgroundGuideTr,
+      faqs: [
+        { question: "“Estetik arka plan” ne demek?", answer: "Genellikle narin renkleri ve az ayrıntısı olan, bir telefona, masaüstüne veya gönderiye sakin ve uyumlu bir görünüm veren yumuşak, hoş bir görsel." },
+        { question: "Hangi renkler kullanılıyor?", answer: "Çapraz bir gradyanda şeftali #FBD3C1, pembe #F5B5D6 ve cezayir menekşesi mavisi #A9C1F2." },
+      ],
+    },
+    'neon-background': {
+      Guide: NeonBackgroundGuideTr,
+      faqs: [
+        { question: "Siyah üzerindeki parlak neon OLED’de iz bırakabilir mi?", answer: "Maksimum parlaklıkta binlerce saat kesintisiz gösterilen sabit neon öğeler alt piksellerin eşit olmayan şekilde yaşlanmasına yol açabilir. Monitörünüzün ekran koruyucu zamanlayıcısını kullanın ve sabit parlayan kenarları süresiz göstermekten kaçının." },
+        { question: "Bu neon arka plan hangi hex kodlarını kullanıyor?", answer: "Elektrik camgöbeği #00FFCC, neon macenta #FF007F ve derin obsidyen fon #0D0221." },
+      ],
+    },
+    'virtual-office': {
+      Guide: VirtualOfficeBackgroundGuideTr,
+      faqs: [
+        { question: "Bunu Zoom’a nasıl eklerim?", answer: "PNG’yi 1080p olarak indirin. Zoom’da Ayarlar’ı, ardından Arka Plan ve Efektler’i (eski sürümlerde Arka Planlar ve Filtreler) açın, + düğmesine tıklayın, Görüntü Ekle’yi seçin ve dosyayı seçin." },
+      ],
+    },
+    'pastel-background': {
+      Guide: PastelBackgroundGuideTr,
+      faqs: [
+        { question: "Bir rengi “pastel” yapan nedir?", answer: "Pastel, yüksek parlaklık ve düşük doygunluğa sahip, bolca beyazla karıştırılmış gibi duran açık ve yumuşatılmış bir renktir." },
+        { question: "Bu arka plan hangi renklerden oluşuyor?", answer: "Nane #B8F0DC, lavanta #D5CCF5 ve şeftali #FFD9C2." },
+      ],
+    },
+    'gold-background': {
+      Guide: GoldBackgroundGuideTr,
+      faqs: [
+        { question: "Bu altın hangi renklerden oluşuyor?", answer: "#B8860B’den #F6D77A’ya, oradan da #8A6512’ye giden çapraz bir gradyandan." },
+        { question: "Basıldığında metalik görünür mü?", answer: "Altın bir illüstrasyon gibi görünür. Kâğıtta gerçek metalik parlaklık için yaldız baskı veya metalik mürekkep gerekir; bunu hiçbir görsel dosyası taklit edemez." },
+      ],
+    },
+    'purple-background': {
+      Guide: PurpleBackgroundGuideTr,
+      faqs: [
+        { question: "Bu morun hex kodu nedir?", answer: "#7C3AED (RGB 124, 58, 237)." },
+        { question: "Bunu ortam ışığı olarak kullanabilir miyim?", answer: "Evet. Tam ekranda ve yüksek parlaklıkta bir monitör veya TV, odayı yumuşak bir mor ışıkla doldurur. Ekran gerçek bir lambadan daha az ışık verir, bu yüzden en iyi karanlık bir odada işe yarar." },
+      ],
+    },
+    'pink-background': {
+      Guide: PinkBackgroundGuideTr,
+      faqs: [
+        { question: "Pembe arka plan görseli ücretsiz mi?", answer: "Evet. PNG, PNG indir altında bir boyut seçtiğinizde tarayıcınızda oluşturulur; filigran veya kayıt yoktur." },
+        { question: "Bu pembe arka planın renk kodu nedir?", answer: "Varsayılan pembe #F472B6, yani rgb(244, 114, 182). Başka bir ton seçin, CSS kopyala size onun kodunu verir." },
+      ],
+    },
+    'yellow-background': {
+      Guide: YellowBackgroundGuideTr,
+      faqs: [
+        { question: "Sarı arka plan görseli ücretsiz mi?", answer: "Evet. PNG, PNG indir altında bir boyut seçtiğinizde tarayıcınızda oluşturulur; filigran veya kayıt yoktur." },
+      ],
+    },
+    'blue-background': {
+      Guide: BlueBackgroundGuideTr,
+      faqs: [
+        { question: "Mavi arka plan görseli ücretsiz mi?", answer: "Evet. PNG, PNG indir altında bir boyut seçtiğinizde tarayıcınızda oluşturulur; filigran veya kayıt yoktur." },
+        { question: "Bu mavi arka planın renk kodu nedir?", answer: "Varsayılan mavi #0066FF, yani rgb(0, 102, 255). Başka bir ton seçin, CSS kopyala size onun kodunu verir." },
+      ],
+    },
+    'red-background': {
+      Guide: RedBackgroundGuideTr,
+      faqs: [
+        { question: "Kırmızı arka plan görseli ücretsiz mi?", answer: "Evet. PNG, PNG indir altında bir boyut seçtiğinizde tarayıcınızda oluşturulur; filigran veya kayıt yoktur." },
+      ],
+    },
+    'orange-background': {
+      Guide: OrangeBackgroundGuideTr,
+      faqs: [
+        { question: "Turuncu arka plan görseli ücretsiz mi?", answer: "Evet. PNG, PNG indir altında bir boyut seçtiğinizde tarayıcınızda oluşturulur; filigran veya kayıt yoktur." },
+        { question: "Bu turuncu arka planın renk kodu nedir?", answer: "Varsayılan turuncu #FF7A00, yani rgb(255, 122, 0). Başka bir ton seçin, CSS kopyala size onun kodunu verir." },
+      ],
+    },
+    'graph-paper': {
+      Guide: GraphPaperGuideTr,
+      faqs: [
+        { question: "Bu kareli kâğıdı yazdırmak ücretsiz mi?", answer: "Evet. PNG indir’e basın, bir boyut seçin ve yazdırın. Filigran veya kayıt yoktur." },
+        { question: "Kareli kâğıdı PDF olarak alabilir miyim?", answer: "PDF indirmesi yoktur. PNG’yi açın, yazdırın ve yazdırma penceresinde yazıcı yerine PDF olarak kaydet’i seçin." },
+        { question: "Kareler ne kadar büyük?", answer: "Herhangi bir görselin kısa kenarına yaklaşık 54 küçük kare sığar ve her 5 karede bir kalın çizgi bulunur. Letter veya A4’e basıldığında her küçük kare yaklaşık 4 mm’dir." },
+      ],
+    },
+    'black-background': {
+      Guide: BlackBackgroundGuideTr,
+      faqs: [
+        { question: "Siyah arka plan görseli ücretsiz mi?", answer: "Evet. PNG, PNG indir altında bir boyut seçtiğinizde tarayıcınızda oluşturulur; filigran veya kayıt yoktur." },
+        { question: "Siyah arka planım neden gri görünüyor?", answer: "Ekranınız büyük olasılıkla LCD’dir ve arka ışığı siyahın arkasında açık kalır. Parlaklığı ve oda ışıklarını kısın ya da gerçek siyah için bir OLED ekranda bakın." },
+        { question: "Siyah arka planı telefon duvar kâğıdı nasıl yaparım?", answer: "PNG indir’e basın, Telefon (1080 × 2400) seçin, ardından görseli telefonunuzun duvar kâğıdı ayarlarından seçin." },
+      ],
+    },
+    'white-background': {
+      Guide: WhiteBackgroundGuideTr,
+      faqs: [
+        { question: "Beyaz arka plan görseli ücretsiz mi?", answer: "Evet. PNG, PNG indir altında bir boyut seçtiğinde tarayıcında oluşturulur; filigran ve kayıt yoktur." },
+        { question: "Beyaz arka plan şeffaf mı?", answer: "Hayır. Her piksel düz beyazdır (#FFFFFF). Şeffaf bir arka plan için görsel düzenleyicinde boş bir katman kullan." },
+        { question: "Beyaz arka planı telefon duvar kâğıdı nasıl yaparım?", answer: "PNG indir’e bas, Telefon (1080 × 2400) seç, ardından görseli telefonunun duvar kâğıdı ayarlarından seç." },
       ],
     },
   },

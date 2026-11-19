@@ -170,26 +170,8 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     ],
   },
   orange: {
-    sections: [
-      {
-        heading: 'A warm, low-blue light',
-        paragraphs: [
-          'Orange (#FF8000) is full red, half green and no blue. That makes it a warm, comfortable light for the evening: bright enough to read by at low brightness, with no blue light. It also works as a warm fill light for video calls if your room light is cold; for a softer setup see [Zoom lighting](/zoom-lighting) and the [video call lighting guide](/guides/white-screen-for-video-calls-and-zoom).',
-        ],
-      },
-      {
-        heading: 'Mood lighting and backdrops',
-        paragraphs: [
-          'A fullscreen orange screen on a TV or tablet makes simple ambient light for parties, autumn and Halloween decorations or product photos with a warm tone. For something that moves, try the [gradient screen](/gradient-screen) or the [color cycle](/color-cycle). If you need a file instead, download an orange PNG with the button above or browse [orange backgrounds](/backgrounds/orange-background).',
-        ],
-      },
-      {
-        heading: 'What orange shows about your display',
-        paragraphs: [
-          'Because the green subpixels run at half power here, orange is a good check that mid-level colors look even. A screen that turns orange into yellowish or reddish patches across the panel has uneven color response. The [screen color test](/screen-color-test) checks this more thoroughly.',
-        ],
-      },
-    ],
+    // English page body comes from OrangeScreenGuide (keyword-led); only the FAQs live here.
+    sections: [],
     faqs: [
       {
         question: 'Is orange light better than white at night?',
@@ -205,11 +187,11 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'How do I get an amber screen?',
-        answer: 'Open the [yellow screen](/yellow-screen) and choose Warm: it shows #FFC100, close to amber. On this page, lower the Brightness for a dimmer amber-orange glow.',
+        answer: 'On this page, lower the Brightness to about 50% for a dim amber-orange glow (#804000). For a yellower amber, use the yellow screen on Warm, which shows #FFC100.',
       },
       {
-        question: 'How do I get a light orange screen?',
-        answer: 'This screen only goes darker with the Brightness slider. For peach and pale orange, pick a shade on the [orange background](/backgrounds/orange-background) page.',
+        question: 'Can an orange screen test my display?',
+        answer: 'Roughly. Orange runs the green subpixels at half power, so patches that look yellowish or reddish across the panel point to uneven color. The [screen color test](/screen-color-test) checks this more thoroughly.',
       },
     ],
   },
@@ -292,26 +274,8 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     ],
   },
   magenta: {
-    sections: [
-      {
-        heading: 'Magenta, pink and purple are not the same',
-        paragraphs: [
-          'Magenta (#FF00FF) is red and blue at full power with green switched off, so it is brighter and more saturated than either neighbour. The [pink screen](/pink-screen) (#FF69B4) mixes in green and white for a softer, flattering light; the [purple screen](/purple-screen) (#8000FF) halves the red for a deeper, cooler violet. Pick magenta when you want the loudest color on the screen.',
-        ],
-      },
-      {
-        heading: 'Neon magenta light and backgrounds',
-        paragraphs: [
-          'Turn Brightness to 100%, switch off the room lights and double-tap for fullscreen: a laptop or tablet becomes a neon magenta light for parties, gaming setups or a stream backdrop. Warm pulls it toward hot pink, Cool toward violet. For a wallpaper, use Download to save a solid magenta PNG at 1080p, 2K, 4K, Phone size or a custom size. To move through magenta and other colors automatically, open the [color cycle](/color-cycle).',
-        ],
-      },
-      {
-        heading: 'A quick green-channel check',
-        paragraphs: [
-          'Because magenta has no green, a green subpixel stuck on shows as a pale, whitish dot, and any green tint makes magenta look dull or grayish instead of electric. That makes it a fast check on a new phone or monitor; for every channel in one place, run the [screen color test](/screen-color-test). Designers rely on the same rarity: magenta marks placeholders and missing textures, and it is the color that fringes a subject when [chroma key](/glossary/chroma-key) spill suppression goes too far.',
-        ],
-      },
-    ],
+    // English page body comes from MagentaScreenGuide (keyword-led); only the FAQs live here.
+    sections: [],
     faqs: [
       {
         question: 'Is magenta the same as pink?',
@@ -324,6 +288,10 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       {
         question: 'Is screen magenta the same as printer magenta?',
         answer: 'No. A screen mixes light, so #FF00FF is far brighter than the magenta ink in a printer (CMYK). Printed magenta looks darker and slightly redder, so do not use the screen to judge print colors.',
+      },
+      {
+        question: 'How do I get a light magenta or pink screen?',
+        answer: 'This screen only goes darker with the Brightness slider. For lighter shades, open the [pink background](/backgrounds/pink-background) page and pick a shade, or use Warm here for a hot pink-magenta.',
       },
     ],
   },

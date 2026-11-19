@@ -94,6 +94,8 @@ export const BACKGROUND_SHADES: Record<string, readonly BackgroundShade[]> = {
     { name: 'Kelly Green', hex: '#4CBB17' },
     { name: 'Emerald', hex: '#50C878' },
     { name: 'Mint', hex: '#3EB489' },
+    { name: 'Light Green', hex: '#90EE90' },
+    { name: 'Pistachio', hex: '#93C572' },
     { name: 'Forest Green', hex: '#228B22' },
     { name: 'Hunter Green', hex: '#355E3B' },
     { name: 'Dark Green', hex: '#006400' },

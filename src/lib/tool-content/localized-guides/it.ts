@@ -33,6 +33,24 @@ import { PinkScreenGuideIt } from '@/components/home/i18n/it/pink-screen-guide'
 import { WhiteScreenGuideIt } from '@/components/home/i18n/it/white-screen-guide'
 
 /** Italian (forma con il «tu», nomi dei pulsanti dell'interfaccia italiana, termini di ricerca italiani). */
+import { WhiteBackgroundGuideIt } from '@/components/home/i18n/it/white-background-guide'
+import { BlackBackgroundGuideIt } from '@/components/home/i18n/it/black-background-guide'
+import { GraphPaperGuideIt } from '@/components/home/i18n/it/graph-paper-guide'
+import { OrangeBackgroundGuideIt } from '@/components/home/i18n/it/orange-background-guide'
+import { RedBackgroundGuideIt } from '@/components/home/i18n/it/red-background-guide'
+import { BlueBackgroundGuideIt } from '@/components/home/i18n/it/blue-background-guide'
+import { YellowBackgroundGuideIt } from '@/components/home/i18n/it/yellow-background-guide'
+import { PinkBackgroundGuideIt } from '@/components/home/i18n/it/pink-background-guide'
+import { PurpleBackgroundGuideIt } from '@/components/home/i18n/it/purple-background-guide'
+import { GoldBackgroundGuideIt } from '@/components/home/i18n/it/gold-background-guide'
+import { PastelBackgroundGuideIt } from '@/components/home/i18n/it/pastel-background-guide'
+import { VirtualOfficeBackgroundGuideIt } from '@/components/home/i18n/it/virtual-office-background-guide'
+import { NeonBackgroundGuideIt } from '@/components/home/i18n/it/neon-background-guide'
+import { AestheticBackgroundGuideIt } from '@/components/home/i18n/it/aesthetic-background-guide'
+import { BeigeBackgroundGuideIt } from '@/components/home/i18n/it/beige-background-guide'
+import { GreenScreenBackgroundGuideIt } from '@/components/home/i18n/it/green-screen-background-guide'
+import { DarkBackgroundGuideIt } from '@/components/home/i18n/it/dark-background-guide'
+import { GreenBackgroundGuideIt } from '@/components/home/i18n/it/green-background-guide'
 export const it: LanguageGuides = {
   tools: {
     'dvd-screensaver': {
@@ -664,6 +682,134 @@ export const it: LanguageGuides = {
           answer:
             'Il display spinge troppo il blu. Scegli «Caldo» sotto l’anteprima, oppure imposta il display su una temperatura colore più calda o sulla modalità sRGB.',
         },
+      ],
+    },
+  },
+  backgrounds: {
+    'green-background': {
+      Guide: GreenBackgroundGuideIt,
+      faqs: [
+        { question: "È la stessa cosa di un green screen per i video?", answer: "No. È un verde decorativo. Per rimuovere uno sfondo in OBS, Zoom o in un programma di montaggio, usa lo Sfondo green screen, il verde chroma brillante standard." },
+        { question: "Qual è il codice hex?", answer: "È #16A34A (RGB 22, 163, 74)." },
+      ],
+    },
+    'dark-background': {
+      Guide: DarkBackgroundGuideIt,
+      faqs: [
+        { question: "Perché #121212 invece del nero puro?", answer: "Il nero puro accanto al testo bianco crea un contrasto molto forte che alcune persone trovano faticoso, e nasconde le ombre. Un grigio scuro morbido è più tranquillo e mantiene visibile la profondità." },
+        { question: "Uno sfondo scuro fa risparmiare batteria?", answer: "Sugli schermi OLED sì: i pixel più scuri consumano meno. Sugli schermi LCD la retroilluminazione resta accesa, quindi il risparmio è minimo." },
+      ],
+    },
+    'green-screen-background': {
+      Guide: GreenScreenBackgroundGuideIt,
+      faqs: [
+        { question: "Perché si usa il verde invece del bianco per gli sfondi video?", answer: "Occhi, denti e riflessi della pelle contengono luce bianca, quindi parti di una persona sparirebbero rimuovendo il bianco. Il verde puro non è presente nella pelle umana, e questo permette una separazione netta." },
+        { question: "Cosa faccio se la luce verde si riflette su spalle o capelli?", answer: "Allontanati di più dallo sfondo verde, abbassa un po’ la luminosità dello schermo o attiva la riduzione dello spill di colore nel tuo programma di streaming." },
+      ],
+    },
+    'beige-background': {
+      Guide: BeigeBackgroundGuideIt,
+      faqs: [
+        { question: "Qual è il codice hex di questo beige?", answer: "È #EADBC8 (RGB 234, 219, 200). Il colore web chiamato «beige» (#F5F5DC) è più pallido e leggermente verdognolo." },
+        { question: "Il beige è meglio del bianco per gli occhi?", answer: "Molti trovano uno sfondo caldo e un po’ più scuro più comodo per letture lunghe, ma luminosità e illuminazione della stanza contano più del colore esatto. Confronta questo sfondo con una [luce bianca pura](/) alla stessa luminosità per vedere cosa ti trovi meglio." },
+      ],
+    },
+    'aesthetic-background': {
+      Guide: AestheticBackgroundGuideIt,
+      faqs: [
+        { question: "Cosa significa «sfondo estetico»?", answer: "Di solito un’immagine morbida e piacevole, con colori delicati e pochi dettagli, che dà a un telefono, un desktop o un post un aspetto calmo e armonioso." },
+        { question: "Quali colori vengono usati?", answer: "Pesca #FBD3C1, rosa #F5B5D6 e blu pervinca #A9C1F2 in una sfumatura diagonale." },
+      ],
+    },
+    'neon-background': {
+      Guide: NeonBackgroundGuideIt,
+      faqs: [
+        { question: "Un neon brillante sul nero può segnare un OLED?", answer: "Elementi neon statici mostrati di continuo per migliaia di ore alla massima luminosità potrebbero far invecchiare i subpixel in modo non uniforme. Usa il timer del salvaschermo del monitor ed evita di mostrare all’infinito bordi luminosi statici." },
+        { question: "Quali codici hex usa questo sfondo neon?", answer: "Il ciano elettrico è #00FFCC, il magenta neon #FF007F e lo sfondo ossidiana profondo #0D0221." },
+      ],
+    },
+    'virtual-office': {
+      Guide: VirtualOfficeBackgroundGuideIt,
+      faqs: [
+        { question: "Come lo aggiungo a Zoom?", answer: "Scarica il PNG in 1080p. In Zoom apri Impostazioni, poi Sfondo ed effetti (Sfondi e filtri nelle versioni precedenti), clicca sul pulsante +, scegli Aggiungi immagine e seleziona il file." },
+      ],
+    },
+    'pastel-background': {
+      Guide: PastelBackgroundGuideIt,
+      faqs: [
+        { question: "Cosa rende un colore «pastello»?", answer: "Un pastello è un colore chiaro e attenuato, con alta luminosità e bassa saturazione, come se fosse mescolato con molto bianco." },
+        { question: "Quali colori compongono questo sfondo?", answer: "Menta #B8F0DC, lavanda #D5CCF5 e pesca #FFD9C2." },
+      ],
+    },
+    'gold-background': {
+      Guide: GoldBackgroundGuideIt,
+      faqs: [
+        { question: "Da quali colori è composto questo oro?", answer: "Da una sfumatura diagonale che va da #B8860B a #F6D77A e poi a #8A6512." },
+        { question: "Sembrerà metallico una volta stampato?", answer: "Sembrerà un’illustrazione dorata. Un vero brillio metallico in stampa richiede una lamina a caldo o un inchiostro metallizzato, che nessun file immagine può riprodurre." },
+      ],
+    },
+    'purple-background': {
+      Guide: PurpleBackgroundGuideIt,
+      faqs: [
+        { question: "Qual è il codice hex di questo viola?", answer: "È #7C3AED (RGB 124, 58, 237)." },
+        { question: "Posso usarlo come luce d’atmosfera?", answer: "Sì. A schermo intero e con luminosità alta, un monitor o una TV riempie la stanza di un viola tenue. Uno schermo illumina meno di una vera lampada, quindi funziona meglio in una stanza buia." },
+      ],
+    },
+    'pink-background': {
+      Guide: PinkBackgroundGuideIt,
+      faqs: [
+        { question: "L’immagine di sfondo rosa è gratuita?", answer: "Sì. Il PNG viene creato nel tuo browser quando scegli una dimensione sotto Scarica PNG, senza filigrana né registrazione." },
+        { question: "Qual è il codice colore di questo sfondo rosa?", answer: "Il rosa predefinito è #F472B6, cioè rgb(244, 114, 182). Scegli un’altra tonalità e Copia CSS ti dà il suo codice." },
+      ],
+    },
+    'yellow-background': {
+      Guide: YellowBackgroundGuideIt,
+      faqs: [
+        { question: "L’immagine di sfondo giallo è gratuita?", answer: "Sì. Il PNG viene creato nel tuo browser quando scegli una dimensione sotto Scarica PNG, senza filigrana né registrazione." },
+      ],
+    },
+    'blue-background': {
+      Guide: BlueBackgroundGuideIt,
+      faqs: [
+        { question: "L’immagine di sfondo blu è gratuita?", answer: "Sì. Il PNG viene creato nel tuo browser quando scegli una dimensione sotto Scarica PNG, senza filigrana né registrazione." },
+        { question: "Qual è il codice colore di questo sfondo blu?", answer: "Il blu predefinito è #0066FF, cioè rgb(0, 102, 255). Scegli un’altra tonalità e Copia CSS ti dà il suo codice." },
+      ],
+    },
+    'red-background': {
+      Guide: RedBackgroundGuideIt,
+      faqs: [
+        { question: "L’immagine di sfondo rosso è gratuita?", answer: "Sì. Il PNG viene creato nel tuo browser quando scegli una dimensione sotto Scarica PNG, senza filigrana né registrazione." },
+      ],
+    },
+    'orange-background': {
+      Guide: OrangeBackgroundGuideIt,
+      faqs: [
+        { question: "L’immagine di sfondo arancione è gratuita?", answer: "Sì. Il PNG viene creato nel tuo browser quando scegli una dimensione sotto Scarica PNG, senza filigrana né registrazione." },
+        { question: "Qual è il codice colore di questo sfondo arancione?", answer: "L’arancione predefinito è #FF7A00, cioè rgb(255, 122, 0). Scegli un’altra tonalità e Copia CSS ti dà il suo codice." },
+      ],
+    },
+    'graph-paper': {
+      Guide: GraphPaperGuideIt,
+      faqs: [
+        { question: "Questa carta a quadretti è gratuita da stampare?", answer: "Sì. Premi Scarica PNG, scegli una dimensione e stampala. Nessuna filigrana né registrazione." },
+        { question: "Posso avere la carta a quadretti in PDF?", answer: "Non c’è un download PDF. Apri il PNG, stampalo e scegli Salva come PDF nella finestra di stampa invece di una stampante." },
+        { question: "Quanto sono grandi i quadretti?", answer: "Circa 54 quadretti piccoli stanno sul lato corto di qualsiasi immagine, con una linea spessa ogni 5. Stampata su Letter o A4, ogni quadretto misura circa 4 mm." },
+      ],
+    },
+    'black-background': {
+      Guide: BlackBackgroundGuideIt,
+      faqs: [
+        { question: "L’immagine di sfondo nero è gratuita?", answer: "Sì. Il PNG viene creato nel tuo browser quando scegli una dimensione sotto Scarica PNG, senza filigrana né registrazione." },
+        { question: "Perché il mio sfondo nero sembra grigio?", answer: "Probabilmente il tuo schermo è un LCD, la cui retroilluminazione resta accesa dietro il nero. Abbassa la luminosità e le luci della stanza, o guardalo su uno schermo OLED per un nero vero." },
+        { question: "Come imposto uno sfondo nero come sfondo del telefono?", answer: "Premi Scarica PNG, scegli Telefono (1080 × 2400), poi seleziona l’immagine nelle impostazioni dello sfondo del telefono." },
+      ],
+    },
+    'white-background': {
+      Guide: WhiteBackgroundGuideIt,
+      faqs: [
+        { question: "L’immagine di sfondo bianco è gratuita?", answer: "Sì. Il PNG viene creato nel browser quando scegli una dimensione in Scarica PNG, senza filigrana e senza registrazione." },
+        { question: "Lo sfondo bianco è trasparente?", answer: "No. Ogni pixel è bianco pieno (#FFFFFF). Per uno sfondo trasparente usa invece un livello vuoto nel tuo editor di immagini." },
+        { question: "Come imposto uno sfondo bianco sul telefono?", answer: "Premi Scarica PNG, scegli Telefono (1080 × 2400), poi seleziona l’immagine nelle impostazioni dello sfondo del telefono." },
       ],
     },
   },

@@ -27,6 +27,8 @@ import { RedScreenGuide } from '@/components/home/red-screen-guide'
 import { PinkScreenGuide } from '@/components/home/pink-screen-guide'
 import { GreyScreenGuide } from '@/components/home/grey-screen-guide'
 import { PurpleScreenGuide } from '@/components/home/purple-screen-guide'
+import { OrangeScreenGuide } from '@/components/home/orange-screen-guide'
+import { MagentaScreenGuide } from '@/components/home/magenta-screen-guide'
 
 /** The reading part of a color page, rendered to static HTML with no JavaScript. */
 export function ColorPageBody({ color }: { color: ScreenColor }) {
@@ -48,7 +50,7 @@ export function ColorPageBody({ color }: { color: ScreenColor }) {
     name: localizedName,
     url: pageUrl,
     description: content.description,
-    abstract: glance?.answer,
+    abstract: glance?.answer && plainText(glance.answer),
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Windows, macOS, Linux, ChromeOS, Android, iOS',
     browserRequirements: 'Requires a modern web browser with JavaScript',
@@ -67,7 +69,7 @@ export function ColorPageBody({ color }: { color: ScreenColor }) {
   // Keyword-led English pages replace the generic use-case grid, guide and colour links (the gallery above has them).
   const KeywordGuide =
     language === 'en'
-      ? ({ black: BlackScreenGuide, yellow: YellowScreenGuide, green: GreenScreenGuide, blue: BlueScreenGuide, red: RedScreenGuide, pink: PinkScreenGuide, gray: GreyScreenGuide, purple: PurpleScreenGuide } as Record<string, ComponentType | undefined>)[color.id]
+      ? ({ black: BlackScreenGuide, yellow: YellowScreenGuide, green: GreenScreenGuide, blue: BlueScreenGuide, red: RedScreenGuide, pink: PinkScreenGuide, gray: GreyScreenGuide, purple: PurpleScreenGuide, orange: OrangeScreenGuide, magenta: MagentaScreenGuide } as Record<string, ComponentType | undefined>)[color.id]
       : localized?.Guide
   const faqSchema = guide && {
     '@context': 'https://schema.org',

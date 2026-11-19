@@ -33,6 +33,24 @@ import { YellowScreenGuideId } from '@/components/home/i18n/id/yellow-screen-gui
 import { PinkScreenGuideId } from '@/components/home/i18n/id/pink-screen-guide'
 
 /** Indonesian (Anda-form, Indonesian UI button names, Indonesian search terms). */
+import { WhiteBackgroundGuideId } from '@/components/home/i18n/id/white-background-guide'
+import { BlackBackgroundGuideId } from '@/components/home/i18n/id/black-background-guide'
+import { GraphPaperGuideId } from '@/components/home/i18n/id/graph-paper-guide'
+import { OrangeBackgroundGuideId } from '@/components/home/i18n/id/orange-background-guide'
+import { RedBackgroundGuideId } from '@/components/home/i18n/id/red-background-guide'
+import { BlueBackgroundGuideId } from '@/components/home/i18n/id/blue-background-guide'
+import { YellowBackgroundGuideId } from '@/components/home/i18n/id/yellow-background-guide'
+import { PinkBackgroundGuideId } from '@/components/home/i18n/id/pink-background-guide'
+import { PurpleBackgroundGuideId } from '@/components/home/i18n/id/purple-background-guide'
+import { GoldBackgroundGuideId } from '@/components/home/i18n/id/gold-background-guide'
+import { PastelBackgroundGuideId } from '@/components/home/i18n/id/pastel-background-guide'
+import { VirtualOfficeBackgroundGuideId } from '@/components/home/i18n/id/virtual-office-background-guide'
+import { NeonBackgroundGuideId } from '@/components/home/i18n/id/neon-background-guide'
+import { AestheticBackgroundGuideId } from '@/components/home/i18n/id/aesthetic-background-guide'
+import { BeigeBackgroundGuideId } from '@/components/home/i18n/id/beige-background-guide'
+import { GreenScreenBackgroundGuideId } from '@/components/home/i18n/id/green-screen-background-guide'
+import { DarkBackgroundGuideId } from '@/components/home/i18n/id/dark-background-guide'
+import { GreenBackgroundGuideId } from '@/components/home/i18n/id/green-background-guide'
 export const id: LanguageGuides = {
   tools: {
     'dvd-screensaver': {
@@ -300,6 +318,134 @@ export const id: LanguageGuides = {
         { question: 'Apa kode warna pink ini?', answer: 'Kodenya #FF69B4 (RGB 255, 105, 180), yang sering disebut hot pink. Pilih Hangat untuk pink koral, Sejuk untuk pink mawar, atau turunkan penggeser Kecerahan untuk pink yang lebih tua.' },
         { question: 'Bisakah layar merah muda menyala selama 10 jam?', answer: 'Bisa. Nyalakan Biarkan layar tetap menyala dan layar tetap menyala selama halaman terbuka, di browser yang mendukungnya. Colokkan laptop atau HP ke listrik untuk sesi yang panjang.' },
         { question: 'Mengapa layar merah muda saya terlihat ungu?', answer: 'Layar Anda menonjolkan biru terlalu kuat. Pilih Hangat di bawah pratinjau, atau ubah layar ke suhu warna yang lebih hangat atau mode sRGB.' },
+      ],
+    },
+  },
+  backgrounds: {
+    'green-background': {
+      Guide: GreenBackgroundGuideId,
+      faqs: [
+        { question: "Apakah ini sama dengan green screen untuk video?", answer: "Bukan. Ini hijau dekoratif. Untuk menghapus latar di OBS, Zoom, atau software edit video, gunakan Latar belakang green screen, hijau chroma terang yang standar." },
+        { question: "Apa kode hex-nya?", answer: "Kodenya #16A34A (RGB 22, 163, 74)." },
+      ],
+    },
+    'dark-background': {
+      Guide: DarkBackgroundGuideId,
+      faqs: [
+        { question: "Kenapa #121212, bukan hitam murni?", answer: "Hitam murni di samping teks putih menghasilkan kontras sangat tajam yang melelahkan bagi sebagian orang, dan menyembunyikan bayangan. Abu-abu tua yang lembut lebih tenang dan menjaga kedalaman tetap terlihat." },
+        { question: "Apakah latar belakang gelap menghemat baterai?", answer: "Di layar OLED, ya: piksel yang lebih gelap memakai daya lebih sedikit. Di layar LCD, lampu latar tetap menyala, jadi penghematannya kecil." },
+      ],
+    },
+    'green-screen-background': {
+      Guide: GreenScreenBackgroundGuideId,
+      faqs: [
+        { question: "Kenapa hijau dipakai alih-alih putih untuk latar video?", answer: "Mata, gigi, dan pantulan cahaya di kulit mengandung cahaya putih, jadi bagian tubuh seseorang akan hilang jika putih dihapus. Hijau murni tidak ada pada kulit manusia, sehingga pemisahannya bersih." },
+        { question: "Bagaimana jika cahaya hijau memantul ke bahu atau rambut saya?", answer: "Menjauhlah dari latar hijau, turunkan sedikit kecerahan layar, atau aktifkan pengurangan pantulan warna (“spill reduction”) di software streaming Anda." },
+      ],
+    },
+    'beige-background': {
+      Guide: BeigeBackgroundGuideId,
+      faqs: [
+        { question: "Apa kode hex krem ini?", answer: "Kodenya #EADBC8 (RGB 234, 219, 200). Warna web bernama “beige” (#F5F5DC) lebih pucat dan sedikit kehijauan." },
+        { question: "Apakah krem lebih baik untuk mata daripada putih?", answer: "Banyak orang merasa latar yang hangat dan sedikit lebih gelap lebih nyaman untuk membaca lama, tetapi kecerahan dan pencahayaan ruangan lebih berpengaruh daripada warna persisnya. Bandingkan latar ini dengan [cahaya putih murni](/) pada kecerahan yang sama untuk melihat mana yang cocok untuk Anda." },
+      ],
+    },
+    'aesthetic-background': {
+      Guide: AestheticBackgroundGuideId,
+      faqs: [
+        { question: "Apa arti “latar belakang estetik”?", answer: "Biasanya gambar yang lembut dan menyenangkan, dengan warna halus dan sedikit detail, yang memberi ponsel, desktop, atau postingan tampilan tenang dan serasi." },
+        { question: "Warna apa saja yang dipakai?", answer: "Persik #FBD3C1, merah muda #F5B5D6, dan biru periwinkle #A9C1F2 dalam gradien diagonal." },
+      ],
+    },
+    'neon-background': {
+      Guide: NeonBackgroundGuideId,
+      faqs: [
+        { question: "Bisakah neon terang di atas hitam membuat OLED burn-in?", answer: "Elemen neon statis yang ditampilkan terus-menerus selama ribuan jam di kecerahan maksimum bisa membuat subpiksel menua tidak merata. Gunakan timer screensaver monitor Anda dan hindari menampilkan tepi menyala yang statis tanpa henti." },
+        { question: "Kode hex apa yang dipakai latar belakang neon ini?", answer: "Sian elektrik adalah #00FFCC, magenta neon #FF007F, dan latar obsidian pekat #0D0221." },
+      ],
+    },
+    'virtual-office': {
+      Guide: VirtualOfficeBackgroundGuideId,
+      faqs: [
+        { question: "Bagaimana cara menambahkannya ke Zoom?", answer: "Unduh PNG dalam 1080p. Di Zoom, buka Pengaturan, lalu Latar Belakang & Efek (Latar Belakang & Filter di versi lama), klik tombol +, pilih Tambah Gambar, lalu pilih filenya." },
+      ],
+    },
+    'pastel-background': {
+      Guide: PastelBackgroundGuideId,
+      faqs: [
+        { question: "Apa yang membuat sebuah warna disebut “pastel”?", answer: "Pastel adalah warna terang yang diredam, dengan kecerahan tinggi dan saturasi rendah, seolah dicampur banyak putih." },
+        { question: "Warna apa saja yang membentuk latar belakang ini?", answer: "Mint #B8F0DC, lavender #D5CCF5, dan persik #FFD9C2." },
+      ],
+    },
+    'gold-background': {
+      Guide: GoldBackgroundGuideId,
+      faqs: [
+        { question: "Terdiri dari warna apa saja emas ini?", answer: "Dari gradien diagonal yang bergerak dari #B8860B ke #F6D77A lalu ke #8A6512." },
+        { question: "Apakah akan terlihat metalik saat dicetak?", answer: "Akan terlihat seperti ilustrasi emas. Kilau logam sungguhan di kertas butuh hot stamping atau tinta metalik, yang tidak bisa ditiru oleh file gambar apa pun." },
+      ],
+    },
+    'purple-background': {
+      Guide: PurpleBackgroundGuideId,
+      faqs: [
+        { question: "Apa kode hex ungu ini?", answer: "Kodenya #7C3AED (RGB 124, 58, 237)." },
+        { question: "Bisakah ini dipakai sebagai lampu suasana?", answer: "Bisa. Dalam layar penuh dengan kecerahan tinggi, monitor atau TV akan mengisi ruangan dengan cahaya ungu lembut. Layar lebih redup dari lampu sungguhan, jadi hasilnya paling bagus di ruangan gelap." },
+      ],
+    },
+    'pink-background': {
+      Guide: PinkBackgroundGuideId,
+      faqs: [
+        { question: "Apakah gambar latar belakang merah muda ini gratis?", answer: "Ya. PNG dibuat di browser Anda saat Anda memilih ukuran di Unduh PNG, tanpa watermark atau pendaftaran." },
+        { question: "Apa kode warna latar belakang merah muda ini?", answer: "Merah muda bawaan adalah #F472B6, atau rgb(244, 114, 182). Pilih nuansa lain dan Salin CSS akan memberi Anda kodenya." },
+      ],
+    },
+    'yellow-background': {
+      Guide: YellowBackgroundGuideId,
+      faqs: [
+        { question: "Apakah gambar latar belakang kuning ini gratis?", answer: "Ya. PNG dibuat di browser Anda saat Anda memilih ukuran di Unduh PNG, tanpa watermark atau pendaftaran." },
+      ],
+    },
+    'blue-background': {
+      Guide: BlueBackgroundGuideId,
+      faqs: [
+        { question: "Apakah gambar latar belakang biru ini gratis?", answer: "Ya. PNG dibuat di browser Anda saat Anda memilih ukuran di Unduh PNG, tanpa watermark atau pendaftaran." },
+        { question: "Apa kode warna latar belakang biru ini?", answer: "Biru bawaan adalah #0066FF, atau rgb(0, 102, 255). Pilih nuansa lain dan Salin CSS akan memberi Anda kodenya." },
+      ],
+    },
+    'red-background': {
+      Guide: RedBackgroundGuideId,
+      faqs: [
+        { question: "Apakah gambar latar belakang merah ini gratis?", answer: "Ya. PNG dibuat di browser Anda saat Anda memilih ukuran di Unduh PNG, tanpa watermark atau pendaftaran." },
+      ],
+    },
+    'orange-background': {
+      Guide: OrangeBackgroundGuideId,
+      faqs: [
+        { question: "Apakah gambar latar belakang oranye ini gratis?", answer: "Ya. PNG dibuat di browser Anda saat Anda memilih ukuran di Unduh PNG, tanpa watermark atau pendaftaran." },
+        { question: "Apa kode warna latar belakang oranye ini?", answer: "Oranye bawaan adalah #FF7A00, atau rgb(255, 122, 0). Pilih nuansa lain dan Salin CSS akan memberi Anda kodenya." },
+      ],
+    },
+    'graph-paper': {
+      Guide: GraphPaperGuideId,
+      faqs: [
+        { question: "Apakah kertas grafik ini gratis untuk dicetak?", answer: "Ya. Tekan Unduh PNG, pilih ukuran, lalu cetak. Tanpa watermark atau pendaftaran." },
+        { question: "Bisakah saya mendapatkan kertas grafik dalam PDF?", answer: "Tidak ada unduhan PDF. Buka PNG-nya, cetak, lalu pilih Simpan sebagai PDF di jendela cetak, bukan printer." },
+        { question: "Seberapa besar kotaknya?", answer: "Sekitar 54 kotak kecil muat di sisi pendek gambar apa pun, dengan garis tebal setiap 5 kotak. Dicetak di Letter atau A4, setiap kotak kecil sekitar 4 mm." },
+      ],
+    },
+    'black-background': {
+      Guide: BlackBackgroundGuideId,
+      faqs: [
+        { question: "Apakah gambar latar belakang hitam ini gratis?", answer: "Ya. PNG dibuat di browser Anda saat Anda memilih ukuran di Unduh PNG, tanpa watermark atau pendaftaran." },
+        { question: "Kenapa latar belakang hitam saya terlihat abu-abu?", answer: "Layar Anda kemungkinan LCD, yang lampu latarnya tetap menyala di balik warna hitam. Turunkan kecerahan dan lampu ruangan, atau lihat di layar OLED untuk hitam yang sesungguhnya." },
+        { question: "Bagaimana cara memasang latar belakang hitam sebagai wallpaper ponsel?", answer: "Tekan Unduh PNG, pilih Ponsel (1080 × 2400), lalu pilih gambarnya di pengaturan wallpaper ponsel Anda." },
+      ],
+    },
+    'white-background': {
+      Guide: WhiteBackgroundGuideId,
+      faqs: [
+        { question: "Apakah gambar latar belakang putih ini gratis?", answer: "Ya. PNG dibuat di browser Anda saat memilih ukuran di Unduh PNG, tanpa watermark dan tanpa daftar." },
+        { question: "Apakah latar belakang putih ini transparan?", answer: "Tidak. Setiap piksel berwarna putih solid (#FFFFFF). Untuk latar transparan, gunakan layer kosong di aplikasi edit gambar Anda." },
+        { question: "Bagaimana cara memasang latar belakang putih sebagai wallpaper ponsel?", answer: "Tekan Unduh PNG, pilih Ponsel (1080 × 2400), lalu pilih gambarnya di pengaturan wallpaper ponsel Anda." },
       ],
     },
   },

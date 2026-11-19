@@ -1077,9 +1077,9 @@ export const BACKGROUND_ITEMS: readonly BackgroundItem[] = [
     aliases: ['sage-green'],
     title: 'Green Background',
     h1: 'Green Background (#16A34A) — Plain Green Wallpaper & PNG',
-    metaTitle: 'Green Background (Plain Green #16A34A, Fullscreen & PNG)',
+    metaTitle: 'Green Background - Download a Free HD Plain Green PNG',
     metaDescription:
-      'A plain, fresh green background (#16A34A). Use it fullscreen or download a green wallpaper PNG in 1080p, 2K, 4K or phone size. Need chroma key? See Green Screen.',
+      'Download a free green background as an HD or 4K PNG, or show it full screen. Pick light green, pista, emerald or dark green for designs and editing. Free',
     category: 'solid',
     categoryLabel: 'Solid Color',
     shortDescription: 'Fresh leaf green (#16A34A) for calm wallpapers, slides and design backdrops.',
