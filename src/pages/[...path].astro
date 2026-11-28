@@ -42,9 +42,11 @@ const { route, lang, url } = Astro.props
 const seo = getPageSeo(route, '', lang)
 const page = resolvePage(route)
 const slug = 'slug' in page ? page.slug : 'path' in page ? page.path : ''
+// Colour screens (the homepage is the white screen) in another language offer the English page.
+const englishUrl = lang !== 'en' && (page.kind === 'home' || page.kind === 'color') ? getLocalizedPath(route, 'en') : undefined
 ---
 
-<Base seo={seo} url={url} hasTool={page.kind === 'home' || page.kind === 'color' || page.kind === 'tool' || page.kind === 'background'} hasAds={['home', 'color', 'tool', 'background', 'backgrounds'].includes(page.kind)}>
+<Base seo={seo} url={url} englishUrl={englishUrl}hasTool={page.kind === 'home' || page.kind === 'color' || page.kind === 'tool' || page.kind === 'background'} hasAds={['home', 'color', 'tool', 'background', 'backgrounds'].includes(page.kind)}>
   {page.kind === 'home' && <HomeIsland url={url} client:load />}
   {page.kind === 'home' && <StaticHomeBody url={url} />}
   {page.kind === 'color' && <ColorIsland url={url} colorId={page.colorId} client:load />}

@@ -16,9 +16,11 @@ interface Props {
   hasTool?: boolean
   /** Pages with ad units (tools, colors, home, backgrounds): only they run the ad-blocker check. */
   hasAds?: boolean
+  /** Localized colour screens: the English URL, shown in a thin "Switch to English" bar under the header. */
+  englishUrl?: string
 }
 
-const { seo, url, hasTool = false, hasAds = false } = Astro.props
+const { seo, url, hasTool = false, hasAds = false, englishUrl } = Astro.props
 const htmlLang = seo.lang === 'pt-br' ? 'pt-BR' : seo.lang
 ---
 
@@ -85,6 +87,16 @@ const htmlLang = seo.lang === 'pt-br' ? 'pt-BR' : seo.lang
   <body>
     <div class="flex min-h-screen flex-col bg-background text-foreground">
       <HeaderIsland url={url} client:load />
+      {
+        englishUrl && (
+          <div lang="en" data-nosnippet class="bg-black px-4 py-1.5 text-center text-[13px] leading-5 text-white">
+            This page is available in English.{' '}
+            <a href={englishUrl} hreflang="en" class="font-semibold text-white underline underline-offset-2 hover:no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-white">
+              Switch to English.
+            </a>
+          </div>
+        )
+      }
       <main id="main-content" class="flex-1">
         <slot />
       </main>
