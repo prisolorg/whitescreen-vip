@@ -1,40 +1,66 @@
 import Link from 'next/link'
-import { Section, link, p, ul } from '@/components/home/guide-parts'
+import { Section, h3, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Keyword-led sections for the Hacked Screen page (English H1: Hacked Screen Prank). Order follows search demand:
- * hacked screen / computer hacked screen (~1.5K) → hacked screen prank / fake hacked screen (~0.3K) →
- * "you have been hacked" screen (~0.1K, with a scam warning for real pop-ups).
+ * Sections for the Hacked Screen page (English H1: Hacked Screen Prank). The main keyword sits in the H1 only;
+ * other headings describe the task. Order follows demand: setting it up (~1.5K) →
+ * what it shows / fake hacked screen (~0.3K) → "you have been hacked" pop-ups (~0.1K, with a scam warning).
  */
 export function HackedScreenGuide() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      {/* Cluster: hacked screen / hacked screen prank / fake hacked screen / hack prank website (~1.7K) */}
-      <Section wide id="how-heading" title="Hacked Screen Prank: How to Set It Up">
+      <Section wide id="how-heading" title="How to Set Up the Prank">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Pick a style: Red alert or Green terminal.</li>
-          <li>Open More to type your own headline (SYSTEM HACKED by default) or hide the &ldquo;just kidding&rdquo; note.</li>
-          <li>Turn on Siren sound if you want an alarm.</li>
+          <li>Open More to type your own headline (up to 24 characters, SYSTEM HACKED by default).</li>
+          <li>Turn on Siren sound if you want an alarm to go with it.</li>
           <li>Double-tap or press F for fullscreen, then leave the computer for your friend to find.</li>
         </ol>
         <p className={p}>Press Esc to leave fullscreen and end the hacked screen prank.</p>
-      </Section>
-
-      {/* Cluster: what the fake hacked screen shows (computer hacked screen / getting hacked screen) */}
-      <Section wide id="shows-heading" title="What the Hacked Screen Prank Shows">
-        <ul className={ul}>
-          <li>A blinking &ldquo;security breach detected&rdquo; warning and a glitching headline.</li>
-          <li>Fake hacking steps such as &ldquo;Bypassing firewall&rdquo; and &ldquo;Decrypting password vault&rdquo;.</li>
-          <li>A progress bar and a 59-second countdown that both loop, so the fake hacked screen never really finishes.</li>
-          <li>Scrolling fake logs, scanlines and a pulsing red or green glow.</li>
-        </ul>
+        <h3 className={h3}>Red Alert or Green Terminal?</h3>
         <p className={p}>
-          Nothing is installed and nothing on the computer is touched. The hacked screen prank is only a web page.
+          Red alert looks like an emergency warning, with a pulsing red glow that grabs attention from across the room. Green terminal looks
+          like an old hacker console from the movies, which feels a little calmer and works well on camera.
+        </p>
+        <h3 className={h3}>The &ldquo;Just Kidding&rdquo; Note</h3>
+        <p className={p}>
+          A small line at the bottom says it is a harmless prank and how to exit. Leave it on for anyone who might really panic, or turn it
+          off under More for a more convincing scene.
         </p>
       </Section>
 
-      {/* Cluster: prank etiquette */}
-      <Section wide id="rules-heading" title="Hacked Screen Prank: Keep It Fun">
+      <Section wide id="shows-heading" title="What Appears on the Screen">
+        <ul className={ul}>
+          <li>A blinking &ldquo;security breach detected&rdquo; warning above a glitching headline.</li>
+          <li>Fake hacking steps such as &ldquo;Bypassing firewall&rdquo; and &ldquo;Decrypting password vault&rdquo;.</li>
+          <li>A progress bar and a 59-second countdown that both loop, so the &ldquo;attack&rdquo; never really finishes.</li>
+          <li>Scrolling fake logs, scanlines and a pulsing red or green glow.</li>
+        </ul>
+        <p className={p}>
+          Nothing is installed and nothing on the computer is touched. The hacked screen is only a web page with animations, and closing the tab ends it.
+        </p>
+      </Section>
+
+      <Section wide id="uses-heading" title="Good Times to Use It">
+        <ul className={ul}>
+          <li>
+            <strong className="text-foreground">April Fools&apos; Day:</strong> leave the hacked screen on a family laptop and wait for the reaction.
+          </li>
+          <li>
+            <strong className="text-foreground">Videos and short films:</strong> a believable &ldquo;we&apos;ve been breached&rdquo; moment
+            without showing a real system.
+          </li>
+          <li>
+            <strong className="text-foreground">Escape rooms and parties:</strong> a dramatic screen for a cyber-themed game.
+          </li>
+          <li>
+            <strong className="text-foreground">Security talks:</strong> show what scary pop-ups look like before explaining how to spot a
+            real scam.
+          </li>
+        </ul>
+      </Section>
+
+      <Section wide id="rules-heading" title="Keeping the Joke Friendly">
         <ul className={ul}>
           <li>Prank people who will laugh, and reveal the joke within a minute.</li>
           <li>Skip work computers, where it could alarm the IT team, and anyone easily scared.</li>
@@ -48,14 +74,13 @@ export function HackedScreenGuide() {
       </Section>
 
       {/* Cluster: you have been hacked screen / you've been hacked screen (~0.1K) */}
-      <Section wide id="real-heading" title="Not a Hacked Screen Prank? Real Warning Pop-Ups">
+      <Section wide id="real-heading" title="Seeing a Real “You’ve Been Hacked” Pop-Up?">
         <p className={p}>
-          A &ldquo;you have been hacked&rdquo; screen you didn&apos;t open yourself, asking you to call a number or pay, is almost always a
-          scam:
+          A hacked screen warning you didn&apos;t open yourself, asking you to call a number or pay, is almost always a scam:
         </p>
         <ul className={ul}>
           <li>Don&apos;t call the number, pay, or let anyone connect to your computer.</li>
-          <li>Close the browser; if it won&apos;t close, use Task Manager (Ctrl + Shift + Esc) or Force Quit on a Mac.</li>
+          <li>Close the browser. If it won&apos;t close, use your system&apos;s task manager or force-quit option.</li>
           <li>Run your antivirus, and change passwords from another device if you entered any.</li>
         </ul>
       </Section>

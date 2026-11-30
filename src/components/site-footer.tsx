@@ -87,10 +87,8 @@ export function SiteFooter() {
         {/* 6 Clean Columns: Screen Tests, Backgrounds, Screen Problems, Glossary, About Us, Legal */}
         <div className="grid gap-8 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
           {/* Group 1: Popular tools, by search demand */}
-          <div>
-            <h2 className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">
-              {t('popularTools', 'Popular Tools')}
-            </h2>
+          <nav aria-label={t('popularTools', 'Popular Tools')}>
+            <p className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">{t('popularTools', 'Popular Tools')}</p>
             <ul className="flex flex-col gap-2 text-xs sm:text-sm">
               {popularLinks.map((item) => (
                 <li key={item.href}>
@@ -103,13 +101,11 @@ export function SiteFooter() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Group 2: Backgrounds */}
-          <div>
-            <h2 className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">
-              {t('backgrounds', 'Backgrounds')}
-            </h2>
+          <nav aria-label={t('backgrounds', 'Backgrounds')}>
+            <p className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">{t('backgrounds', 'Backgrounds')}</p>
             <ul className="flex flex-col gap-2 text-xs sm:text-sm">
               {backgroundLinks.map((item) => (
                 <li key={item.href}>
@@ -122,13 +118,11 @@ export function SiteFooter() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Group 3: Screen Problems */}
-          <div>
-            <h2 className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">
-              {t('screenProblems', 'Screen Problems')}
-            </h2>
+          <nav aria-label={t('screenProblems', 'Screen Problems')}>
+            <p className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">{t('screenProblems', 'Screen Problems')}</p>
             <ul className="flex flex-col gap-2 text-xs sm:text-sm">
               {screenProblemLinks.map((item) => (
                 <li key={item.href}>
@@ -141,13 +135,11 @@ export function SiteFooter() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Group 4: Glossary */}
-          <div>
-            <h2 className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">
-              {t('glossary', 'Glossary')}
-            </h2>
+          <nav aria-label={t('glossary', 'Glossary')}>
+            <p className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">{t('glossary', 'Glossary')}</p>
             <ul className="flex flex-col gap-2 text-xs sm:text-sm">
               {glossaryLinks.map((item) => (
                 <li key={item.href}>
@@ -160,13 +152,11 @@ export function SiteFooter() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Group 5: About Us */}
-          <div>
-            <h2 className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">
-              {t('footerExplore', 'Explore')}
-            </h2>
+          <nav aria-label={t('footerExplore', 'Explore')}>
+            <p className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">{t('footerExplore', 'Explore')}</p>
             <ul className="flex flex-col gap-2 text-xs sm:text-sm">
               {aboutUsLinks.map((item) => (
                 <li key={item.href}>
@@ -179,13 +169,11 @@ export function SiteFooter() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Group 6: Legal */}
-          <div>
-            <h2 className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">
-              {t('legal', 'Legal')}
-            </h2>
+          <nav aria-label={t('legal', 'Legal')}>
+            <p className="mb-3 text-xs sm:text-sm font-semibold tracking-wide uppercase text-foreground">{t('legal', 'Legal')}</p>
             <ul className="flex flex-col gap-2 text-xs sm:text-sm">
               {legalLinks.map((item) => (
                 <li key={item.href}>
@@ -198,7 +186,7 @@ export function SiteFooter() {
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
         </div>
       </div>
 

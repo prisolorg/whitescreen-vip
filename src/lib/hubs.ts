@@ -125,25 +125,42 @@ export const HUBS: Hub[] = [
     metaDescription:
       'Harmless prank screens: fake Windows and Mac updates, blue screen of death, broken and hacked screens and fake meetings. Fullscreen, free, nothing installed.',
     intro:
-      'Prank screens are realistic, harmless fake screens that run in your browser: Windows, macOS, ChromeOS and Android update screens, the blue screen of death, a broken screen, a hacked screen with a hacker typer, TV color bars and fake video meetings. Open one, go fullscreen and press Esc when the joke is over. Nothing is installed or changed on the device.',
+      'Prank screens are realistic fake displays that run in a browser tab: update screens for Windows, macOS, ChromeOS, Android and Ubuntu, a blue screen of death, cracked glass, a hacker typer, TV color bars and fake video calls. Open one, go fullscreen and press Esc when the joke is over. Nothing is installed, downloaded or changed on the device.',
     details: [
       {
-        heading: 'Prank responsibly',
-        text: 'Keep it short and reveal the joke. Never use a fake update or error screen to scare someone into paying money or giving access to a device: that is a scam, not a prank.',
+        heading: 'Device-Matched Fakes',
+        text: 'A believable joke matches the machine in front of you. Use the Windows 10, 11 or XP update on a PC, the Mac update on a MacBook, the ChromeOS update on a school laptop and the Android update on a phone. The fake blue screen of death suits any Windows computer, and the broken screen prank works best on a phone or tablet, where cracked glass is easy to believe.',
       },
       {
-        heading: 'Also useful as props',
-        text: 'Film makers, streamers, teachers and escape rooms use these screens as believable props, because they look right on camera without touching a real system.',
+        heading: 'Fake Screen Setup',
+        text: 'Open the page on the target device, press F or the fullscreen button, then step away. The cursor hides when the mouse is still, and most update screens let you slow the progress or pause it on one number. Moving the mouse or tapping brings back the exit button, and Esc ends it straight away.',
+      },
+      {
+        heading: 'Pranks vs Scams',
+        text: 'Keep it short, reveal the joke quickly and skip shared work machines or anyone with unsaved work. Never use a fake update, crash or hacked message to make someone pay, call a number or hand over access to a device: that is a scam, not a joke.',
+      },
+      {
+        heading: 'Film Set Props',
+        text: 'Film makers, streamers, teachers and escape room designers use these prank screens as props, because they look right on camera without touching a real system. The fake radar, hacked screen and TV color bars suit control rooms and sci-fi sets, and fake meeting screens fill a call scene without real participants.',
       },
     ],
     faqs: [
       {
-        question: 'Are prank screens safe?',
-        answer: 'Yes. They are images and animations in a browser tab. They cannot install anything, read files or change settings.',
+        question: 'Can a Fake Screen Prank Harm My Computer or Phone?',
+        answer: 'No. Prank screens are images and animations in a browser tab. They cannot install anything, read files or change settings.',
       },
       {
-        question: 'How do I exit a prank screen?',
-        answer: 'Press Esc, or move the mouse or tap the screen to reveal the close button. Closing the tab also works.',
+        question: 'How Do I Exit a Fake Update or Error Screen?',
+        answer: 'Press Esc, or move the mouse or tap the screen to bring back the exit button. Closing the tab also works.',
+      },
+      {
+        question: 'Do Screen Pranks Work on Phones and Smart TVs?',
+        answer:
+          'Yes. Every one of these prank screens runs in a modern browser. On an iPhone, Safari doesn’t allow true fullscreen, so the screen fills the browser window instead.',
+      },
+      {
+        question: 'Are These Fake Screens Affiliated With Microsoft, Apple or Google?',
+        answer: 'No. They are independent simulations made for jokes and props, and are not affiliated with any operating system or app maker.',
       },
     ],
   },

@@ -53,8 +53,8 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'green-screen': {
     answer:
-      'A green screen fills your display with chroma key green (#00FF00). Creators put it behind a subject and remove it later in OBS, Premiere or CapCut, and because only the green subpixels light up, it also shows a dead red or blue subpixel during a pixel check.',
-    features: ['Bright #00FF00 chroma key green', 'Brightness and Warmth to match your camera and lights', 'Fullscreen on a monitor or TV as a keying backdrop', 'Green PNG download to key out in any video editor'],
+      'A green screen fills your display with bright green (#00FF00). Creators put it behind a small subject and remove it later in any video editor or streaming app, and because only the green subpixels light up, it also shows a dead red or blue subpixel during a pixel check.',
+    features: ['Bright #00FF00 green, or a chroma key shade at 70%', 'Brightness and Warmth to match your camera and lights', 'Fullscreen on a monitor or TV as a keying backdrop', 'Green PNG download to key out in any video editor'],
     benefits: ['A free backdrop when you have no green cloth', 'Even, flat color that keys cleanly', 'Checks the green channel and stuck pixels'],
     sources: [RGB, WIKI('Chroma_key', 'Chroma key')],
   },
@@ -118,8 +118,8 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
     answer:
       'A dead pixel test fills your screen with solid colors, one after another, so faulty pixels stand out. A dead pixel stays black on every color, a stuck pixel stays one bright color, and a hot pixel stays white. The full check takes about a minute on any monitor, laptop, TV or phone.',
     features: [
-      'Fullscreen white, black, red, green, blue and gray fields',
-      'Auto-cycle mode or step through colors with the arrow keys',
+      '9 fullscreen colors, from black and white to cyan, magenta and yellow',
+      'Auto-cycle every 1–10 seconds, or step with taps and arrow keys',
       'Works on LCD, IPS, VA, OLED and mini-LED panels',
       'Tips to tell dead, stuck and hot pixels apart',
     ],
@@ -179,7 +179,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
       'An OLED burn-in test shows solid fullscreen colors so faded logos, status bars, navigation buttons or game HUDs left by uneven pixel wear become visible. Burn-in is permanent wear; image retention is temporary and fades. Both are easiest to spot on gray, red and blue. A [full white screen](/) at high brightness is a quick first look, since worn areas can appear slightly dimmer or tinted.',
     features: [
       'Solid gray, red, green, blue and white fields',
-      'Arrow keys to switch colors quickly',
+      'Auto-cycle every 2–30 seconds, or arrow keys',
       'Tips to tell burn-in from temporary retention',
       'Optimized for OLED phones, TVs and monitors',
     ],
@@ -190,9 +190,9 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
     answer:
       'A screen burn-in test lets you check any display for ghost images, then run a fixer that cycles colors and noise across the screen. Temporary image retention often fades after 10 to 30 minutes of the fixer; permanent burn-in from worn pixels cannot be repaired by software.',
     features: [
-      'Check mode with solid colors and arrow-key stepping',
-      'Fixer mode: color sweep, color cycle and noise patterns',
-      'Built-in timer that stops the fixer automatically',
+      'Check mode with 7 solid fields, from 50% gray to black, plus auto-cycle',
+      'Fixer mode: white sweep, color cycle and color noise patterns',
+      '1–60 minute timer that stops the fixer automatically',
       'Works for OLED, plasma and LCD screens',
     ],
     benefits: ['Clear temporary retention without extra apps', 'See whether a mark is retention or burn-in', 'Free and safe for your display'],
@@ -243,7 +243,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
       'An FPS test (frame rate test) shows the same motion at different frames per second (FPS) side by side: 15, 24, 30, 60 and your screen’s maximum. It makes the difference between choppy and smooth motion visible and shows why 24 FPS films and 60 FPS games feel so different.',
     features: [
       'Five lanes at 15, 24, 30, 60 FPS and max',
-      'Adjustable speed to exaggerate or soften motion',
+      'Speed from 120 to 1,800 px/s to exaggerate or soften motion',
       'Shows your measured maximum refresh rate',
       'Pause and fullscreen controls',
     ],
@@ -267,7 +267,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'no-signal-screen': {
     answer:
       'TV color bars are the striped test pattern broadcasters used to line up pictures; a no signal screen is the message a TV shows when its HDMI or cable input is empty. Shown fullscreen, with color bars or a drifting message box, they make a convincing prank, film prop or placeholder for a spare display.',
-    features: ['Classic color bars or plain blue background', 'Drifting "No Signal" box like a real TV', 'Optional 1 kHz test tone and custom input name', 'Fullscreen with hidden cursor'],
+    features: ['SMPTE-style color bars, a bouncing box or a blue input screen', 'Custom message and input name', 'Optional 1 kHz test tone', 'Fullscreen with hidden cursor'],
     benefits: ['Easy, harmless prank', 'Prop for films, escape rooms and sets', 'Works on smart TVs through the browser'],
     sources: [WIKI('SMPTE_color_bars', 'SMPTE color bars'), WIKI('Test_card', 'Test card')],
   },
@@ -320,7 +320,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'ring-light': {
     answer:
       'An online ring light displays a bright ring on your screen that lights your face evenly from the front, like the lights photographers use. Adjust the ring size, thickness, warmth and brightness, then go fullscreen for selfies, video calls, makeup or product photos.',
-    features: ['Adjustable ring size and thickness', 'Warm to cool color temperature', 'Brightness control and fullscreen', 'Works on phones, tablets and laptops'],
+    features: ['Ring size 30–98% and thickness 3–30%', 'White from 2700 K to 6500 K, or pink, blue and purple', 'Brightness 20–100% and fullscreen', 'Works on phones, tablets and laptops'],
     benefits: ['Even, shadow-free light for free', 'Round catchlights in the eyes', 'Use any spare screen as a light'],
     sources: [WIKI('Ring_light', 'Ring light'), WIKI('Color_temperature', 'Color temperature')],
   },
@@ -348,16 +348,16 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'matrix-screensaver': {
     answer:
       'The Matrix screensaver shows columns of falling green characters, the "digital rain" made famous by the 1999 film The Matrix. It runs in your browser in fullscreen, and you can change the color, speed and character size for a desk, TV or streaming background.',
-    features: ['Katakana, binary or alphanumeric characters', 'Speed, density and character size controls', 'Fullscreen with hidden cursor', 'Green, blue, red or gold rain'],
+    features: ['Green, blue, red or gold rain', 'Katakana, binary or alphanumeric characters', 'Speed 1–10, density 1–5, size 12–32 px', 'Pause to freeze a still frame', 'Double-click fullscreen with hidden cursor'],
     benefits: ['Iconic look for idle screens and streams', 'No screensaver install on Windows or macOS', 'Free'],
     sources: [WIKI('Digital_rain', 'Digital rain'), WIKI('Screensaver')],
   },
   'flip-clock-screensaver': {
     answer:
       'A flip clock screensaver shows the time in large split-flap digits that flip over as each minute passes, like a retro alarm clock. Choose 12 or 24-hour time, show seconds and the date, and run it fullscreen on a spare monitor, tablet or TV.',
-    features: ['Animated split-flap digits', '12 and 24-hour formats with seconds and date', 'Light and dark themes', 'Keeps the screen awake in fullscreen'],
+    features: ['Animated split-flap digits', '12 and 24-hour formats with seconds and date', 'Light and dark themes', 'Cards that resize to any screen'],
     benefits: ['Turns an old tablet into a desk clock', 'Big, readable time across a room', 'Free, no app'],
-    sources: [WIKI('Flip_clock', 'Flip clock'), WAKE_LOCK],
+    sources: [WIKI('Flip_clock', 'Flip clock')],
   },
   'dvd-screensaver': {
     answer:
@@ -369,7 +369,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'motivational-quote-screensaver': {
     answer:
       'A motivational quote screensaver shows a new inspirational quote every few seconds in large, readable type, with an optional clock. It suits office lobbies, classrooms, gyms and home screens where people glance at it during the day.',
-    features: ['31 classic quotes from Seneca, Marcus Aurelius, Emerson and more', 'Rotation speed, themes and shuffle', 'Optional clock overlay', 'Fullscreen with keep-awake'],
+    features: ['30 classic quotes from Seneca, Marcus Aurelius, Emerson and more', '5 backgrounds: Night, Sunrise, Forest, Paper, Black', '5–60 seconds per quote, shuffle and pause', 'Optional corner clock', 'Arrow-key and Space shortcuts'],
     benefits: ['Positive display for shared spaces', 'Zero setup on smart TVs', 'Free'],
     sources: [WIKI('Screensaver')],
   },
@@ -383,7 +383,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'contrast-checker': {
     answer:
       'A color contrast checker compares a text color with its background and gives the contrast ratio, from 1:1 (no contrast) to 21:1 (black on white). WCAG 2 asks for at least 4.5:1 for normal text and 3:1 for large text and UI components at level AA, and 7:1 and 4.5:1 at level AAA.',
-    features: ['Color pickers and hex input', 'Contrast ratio with AA and AAA results', 'Live text, large text and button preview', 'Suggested passing color'],
+    features: ['Color pickers and hex input, including short codes', 'Five AA and AAA pass or fail badges', 'Live large text, body text and button preview', 'One-click passing color that keeps your hue', 'Swap text and background'],
     benefits: ['Meet WCAG contrast requirements', 'Readable text for everyone', 'Free, no sign-up'],
     sources: [
       { label: 'Understanding SC 1.4.3 Contrast (Minimum) (W3C)', url: 'https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html' },
@@ -406,22 +406,22 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'fake-windows-10-update': {
     answer:
-      'A fake Windows 10 update screen copies the blue "Working on updates" screen with the spinning dots and a percentage that slowly climbs. Shown fullscreen, it looks like the PC is busy updating, which makes it a classic harmless prank. Press Esc to exit.',
-    features: ['Spinning dots and rising percentage', 'Adjustable update speed', 'Fullscreen with hidden cursor', 'Exit any time with Esc'],
+      'A fake Windows 10 update screen copies the black "Working on updates" screen with the spinning dots and a percentage that slowly climbs. Shown fullscreen, it looks like the PC is busy updating, which makes it a classic harmless prank. Press Esc to exit.',
+    features: ['Spinning dots and rising percentage', 'Update speed from 1 to 10, plus Pause', 'Blue crash-screen twist', 'Fullscreen with hidden cursor, Esc to exit'],
     benefits: ['Convincing, harmless office prank', 'Prop for videos and tutorials', 'Nothing is installed or changed'],
     sources: [WIKI('Windows_Update', 'Windows Update')],
   },
   'fake-windows-11-update': {
     answer:
-      'A fake Windows 11 update screen shows the dark "Working on updates" screen with the spinner and a slowly rising percentage. Run it fullscreen to make a computer look busy updating, as a prank or a film prop, then press Esc to return.',
-    features: ['Windows 11-style spinner and text', 'Adjustable speed and Pause', 'Fullscreen with hidden cursor', 'Esc to exit'],
+      'A fake Windows 11 update screen shows the black "Working on updates" screen with a spinning ring and a slowly rising percentage. Run it fullscreen to make a computer look busy updating, as a prank or a film prop, then press Esc to return.',
+    features: ['Windows 11-style spinning ring and text', 'Update speed from 1 to 10, plus Pause', 'Blue crash-screen twist', 'Fullscreen with hidden cursor, Esc to exit'],
     benefits: ['Realistic, harmless prank', 'Clean prop for screen recordings', 'Free'],
     sources: [WIKI('Windows_Update', 'Windows Update')],
   },
   'fake-blue-screen-of-death': {
     answer:
       'A fake blue screen of death (BSOD) imitates the Windows stop error screen: the sad face, "Your PC ran into a problem", a stop code and a progress counter. It is purely visual: nothing crashes, and you exit with Esc. Choose Windows 10, Windows 11, the new black screen or classic XP.',
-    features: ['Windows 10, 11, black and classic XP styles', 'Real stop codes such as CRITICAL_PROCESS_DIED', 'Climbing percentage and QR-style block', 'Fullscreen with hidden cursor'],
+    features: ['Windows 10, 11, black and classic XP styles', 'Real stop codes such as CRITICAL_PROCESS_DIED', 'Counter that reaches 100% in 10 seconds to 2 minutes', 'Fullscreen with hidden cursor'],
     benefits: ['The most convincing computer prank there is', 'Accurate prop for films and tutorials', 'Completely harmless'],
     sources: [
       WIKI('Blue_screen_of_death', 'Blue screen of death'),
@@ -430,22 +430,22 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'fake-mac-update': {
     answer:
-      'A fake Mac update screen shows the black macOS update screen with a progress bar and the time remaining. In fullscreen it looks like the Mac is installing an update, for a harmless prank or a video prop. Press Esc to exit.',
-    features: ['macOS-style progress bar and time remaining', 'Adjustable update speed', 'Fullscreen with hidden cursor', 'Esc to exit'],
+      'A fake Mac update screen shows the macOS install screen, black or white, with a progress bar that stalls and jumps and an estimate of the time remaining. In fullscreen it looks like the Mac is installing an update, for a harmless prank or a video prop. Press Esc to exit.',
+    features: ['Black or white macOS-style install screen', 'Update time from 5 to 120 minutes', 'Restart and loading screen when the bar fills', 'Hidden cursor in fullscreen, Esc to exit'],
     benefits: ['Harmless prank for Mac users', 'Clean prop for videos', 'Free'],
     sources: [WIKI('MacOS', 'macOS')],
   },
   'fake-android-update': {
     answer:
-      'A fake Android update screen shows a system update in progress with a progress bar. Open it in fullscreen on a phone or tablet to make it look like it is updating, then tap the close button to reveal the prank.',
-    features: ['Android-style update screen and progress', 'Adjustable speed', 'Fullscreen on phones and tablets', 'Tap to exit'],
+      'A fake Android update screen shows "Installing system update" with a dashed green spinning ring, a green progress bar and a percentage that never finishes. Open it in fullscreen on a phone or tablet to make it look like it is updating, then tap the screen and the exit button to reveal the prank.',
+    features: ['Android-style update screen and progress', 'Update speed from 1 to 10, plus Pause', 'Fullscreen on phones and tablets', 'Tap the screen to show the exit button'],
     benefits: ['Prank that works on any phone', 'No app install', 'Free'],
     sources: [WIKI('Android_(operating_system)', 'Android (operating system)')],
   },
   'fake-windows-xp-update': {
     answer:
-      'A fake Windows XP update screen recreates the classic blue "Installing updates" screen from the early 2000s with its progress bar. Use it for nostalgic pranks, retro videos and film sets set in that era. Press Esc to exit.',
-    features: ['Classic XP-era update look', 'Progress bar and status text', 'Fullscreen with hidden cursor', 'Esc to exit'],
+      'A fake Windows XP update screen recreates the classic deep blue install screen from the early 2000s, with a yellow spinner and "Installing update 2 of 18" counting up. Use it for nostalgic pranks, retro videos and film sets set in that era. Press Esc to exit.',
+    features: ['Classic XP-era update look', 'Update count from 1 to 18', 'Speed from 1 to 10, plus Pause', 'Fullscreen with hidden cursor, Esc to exit'],
     benefits: ['Instant nostalgia', 'Period-accurate prop', 'Free'],
     sources: [WIKI('Windows_XP', 'Windows XP')],
   },
@@ -458,36 +458,36 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'fake-chrome-os-update': {
     answer:
-      'A fake ChromeOS update screen shows a Chromebook-style update in progress. Run it fullscreen on a Chromebook or any computer to make it look like the system is updating, as a harmless prank or a demo prop, then press Esc to exit.',
-    features: ['ChromeOS-style update screen', 'Adjustable progress speed', 'Fullscreen with hidden cursor', 'Esc to exit'],
+      'A fake ChromeOS update screen shows a Chromebook-style update in progress: a four-color spinning ring, "Updating your device" and a slow blue progress bar. Run it fullscreen on a Chromebook or any computer to make it look like the system is updating, as a harmless prank or a demo prop, then press Esc to exit.',
+    features: ['ChromeOS-style update screen', 'Update speed from 1 to 10, plus Pause', 'Progress that restarts after 100%', 'Fullscreen with hidden cursor, Esc to exit'],
     benefits: ['Works on school and work Chromebooks', 'Harmless prank', 'Free'],
     sources: [WIKI('ChromeOS')],
   },
   'fake-ubuntu-update': {
     answer:
-      'A fake Ubuntu update screen shows Linux package updates scrolling in a terminal with progress lines. It looks like a real system upgrade, which makes it a fun prank for developers and a believable prop for videos about Linux.',
-    features: ['Scrolling apt-style update output', 'Ubuntu-like terminal colors', 'Fullscreen display', 'Esc to exit'],
+      'A fake Ubuntu update screen shows a Linux-style boot splash: an aubergine background, pulsing orange dots and an "Installing updates" percentage that slowly climbs. It looks like a real system upgrade, which makes it a fun prank for developers and a believable prop for videos about Linux.',
+    features: ['Aubergine boot splash with pulsing orange dots', 'Update Speed from 1 to 10, plus Pause', 'Optional blue crash-screen twist', 'Fullscreen, Esc to exit'],
     benefits: ['Developer-friendly prank', 'Realistic terminal prop', 'Free'],
     sources: [WIKI('Ubuntu')],
   },
   'fake-zoom-meeting': {
     answer:
       'A fake Zoom meeting screen shows a Zoom-style video call with a grid of participants, a toolbar and your own camera preview. It is for pranks, film props, screenshots and practising on camera. Your camera feed stays on your device and is never recorded or uploaded.',
-    features: ['Participant grid with names and mute icons', 'Your live camera preview, also in fullscreen', 'Recording badge and Zoom-style toolbar', 'Editable meeting title'],
+    features: ['Gallery view with names, mute icons and a green speaker border', 'Optional live camera preview, never recorded', 'Recording badge and Zoom-style toolbar', 'Meeting title up to 40 characters'],
     benefits: ['Realistic call prop for videos', 'Practise presenting on camera', 'Private: nothing leaves your device'],
     sources: [MDN('MediaDevices/getUserMedia', 'getUserMedia()')],
   },
   'fake-teams-meeting': {
     answer:
       'A fake Microsoft Teams meeting screen shows a Teams-style call with participant tiles, the meeting toolbar and your camera preview. Use it for pranks, film props or rehearsing a presentation. The camera preview stays in your browser and is never recorded.',
-    features: ['Teams-style tiles and controls', 'Live camera preview in fullscreen', 'Meeting timer', 'Editable meeting title'],
+    features: ['Teams-style tiles, top bar and speaker ring', 'Optional live camera preview, never recorded', 'Meeting timer that counts up', 'Meeting title up to 40 characters'],
     benefits: ['Believable office prop', 'Rehearse calls safely', 'Private and free'],
     sources: [MDN('MediaDevices/getUserMedia', 'getUserMedia()')],
   },
   'fake-google-meet': {
     answer:
       'A fake Google Meet screen shows a Meet-style video call with participant tiles, the bottom control bar and your own camera preview. It works for pranks, videos and presentation practice, and your camera image never leaves your device.',
-    features: ['Meet-style tiles and control bar', 'Live camera preview in fullscreen', 'Call timer and editable meeting title', 'No Google sign-in required'],
+    features: ['Meet-style tiles and control bar', 'Live camera preview in fullscreen', 'Live clock, meeting code and editable meeting title', 'No Google sign-in required'],
     benefits: ['Realistic prop for films and tutorials', 'Practise on camera', 'Private and free'],
     sources: [MDN('MediaDevices/getUserMedia', 'getUserMedia()')],
   },
@@ -500,7 +500,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'fake-radar-screen': {
     answer:
       'A fake radar screen shows a classic circular radar display, called a plan position indicator, with a rotating sweep line, fading contacts and range rings. Readouts and optional pings make it a convincing prop for films, escape rooms, games and sci-fi pranks.',
-    features: ['Rotating sweep with afterglow', 'Moving contacts and range rings', 'Bearing and range readouts', 'Optional sonar-style ping'],
+    features: ['Rotating sweep with afterglow, 4 to 40 rpm', 'Up to 24 drifting contacts with labels', 'Green, amber or blue, plus live UTC clock', 'Optional sonar-style ping'],
     benefits: ['Instant sci-fi or military prop', 'Great for escape rooms and stage sets', 'Free and offline-friendly'],
     sources: [WIKI('Plan_position_indicator', 'Plan position indicator'), WIKI('Radar')],
   },

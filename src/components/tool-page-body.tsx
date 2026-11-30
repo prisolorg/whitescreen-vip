@@ -103,7 +103,7 @@ export function ToolPageBody({ slug }: { slug: string }) {
     <>
       <JsonLd data={appSchema} />
       {faqSchema && <JsonLd data={faqSchema} />}
-      {glance && <ToolGlanceBlock name={heading} heading={language === 'en' ? TOOL_GLANCE_HEADING_EN[slug] : localizedGlanceHeading(language, slug)} glance={glance} rating={ratingFor(toolPath(slug))} />}
+      {glance && <ToolGlanceBlock name={heading} heading={language === 'en' ? TOOL_GLANCE_HEADING_EN[slug] : localizedGlanceHeading(language, slug)} {...(language === 'en' && ['broken-screen', 'fake-google-meet', 'zoom-lighting', 'dvd-screensaver', 'hacker-typer'].includes(slug) ? { featuresHeading: 'Key Features', benefitsHeading: 'Why People Use It' } : {})} glance={glance} rating={ratingFor(toolPath(slug))} />}
       {/* Studio layout: the phone's first ad comes after this first content section. */}
       {STUDIO_TOOL_PAGES && <InlineAd className="mx-auto my-6 px-3 md:hidden" />}
       {keywordGuide && <keywordGuide.Guide />}
@@ -171,7 +171,7 @@ export function ToolPageBody({ slug }: { slug: string }) {
         <section aria-labelledby="faq-heading" className="py-14">
           <div className={keywordGuide ? 'mx-auto max-w-6xl px-4 sm:px-6' : 'mx-auto max-w-3xl px-4 sm:px-6'}>
             <h2 id="faq-heading" className="mb-6 text-2xl font-semibold tracking-tight">
-              {keywordGuide ? 'FAQ' : t('faqTitle', 'Frequently asked questions')}
+              {t('faqTitle', 'Frequently Asked Questions')}
             </h2>
             <div className={keywordGuide ? 'max-w-3xl' : undefined}>
               <FaqList faqs={content.faqs} />
@@ -183,9 +183,9 @@ export function ToolPageBody({ slug }: { slug: string }) {
       {learnMore.length > 0 && (
         <section aria-labelledby="learn-heading" className="py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <h2 id="learn-heading" className="text-2xl font-semibold tracking-tight">
+            <p id="learn-heading" className="text-2xl font-semibold tracking-tight">
               {articleText.learnHeading.replace('{tool}', localizedTool.name)}
-            </h2>
+            </p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {learnMore.map((item) => (
                 <li key={item.href}>

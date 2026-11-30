@@ -291,11 +291,11 @@ export function GlossaryDetailPage({ slug }: { slug: string }) {
         </section>
 
         {/* Other Glossary Terms Navigation */}
-        <section className="border-t border-border/80 pt-8">
+        <section aria-label={text.exploreTerms} className="border-t border-border/80 pt-8">
           <div className="flex items-center justify-between mb-4">
-            <h2 className="text-base sm:text-lg font-bold text-foreground">
+            <p className="text-base sm:text-lg font-bold text-foreground">
               {text.exploreTerms}
-            </h2>
+            </p>
             <Link href="/glossary" className="text-xs font-semibold text-primary hover:underline">
               {text.fullGlossary}
             </Link>

@@ -54,7 +54,7 @@ export const EN_TEXT = {
   exploreTerm: 'Explore term',
   noTerms: 'No glossary term matched your search.',
   // "Learn more" block on tool pages
-  learnHeading: 'Guides and fixes that use the {tool}',
+  learnHeading: 'Related Guides and Fixes',
   kindGuide: 'Guide',
   kindProblem: 'Screen problem',
 }

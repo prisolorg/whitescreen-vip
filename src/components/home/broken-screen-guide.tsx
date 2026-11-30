@@ -10,9 +10,9 @@ export function BrokenScreenGuide() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       {/* Cluster: cracked screen / crack screen / screen crack (~24K) + shattered / smashed / realistic (~1.3K) */}
-      <Section wide id="styles-heading" title="Broken Screen Styles: Cracked, Shattered and LCD Damage">
+      <Section wide id="styles-heading" title="Crack Styles: Shattered Glass, Spider Web and LCD Damage">
         <p className={p}>
-          Pick a crack style under the preview, then tap or click anywhere to crack the glass at that point. Every tap adds another screen crack,
+          Pick a broken screen style under the preview, then tap or click anywhere to crack the glass at that point. Every tap adds another screen crack,
           so the cracked screen spreads just like real glass.
         </p>
         <Table
@@ -30,22 +30,22 @@ export function BrokenScreenGuide() {
       </Section>
 
       {/* Cluster: broken computer screen / cracked computer screen / laptop / PC / Chromebook / TV (~9.5K) + phone (~750) */}
-      <Section wide id="computer-heading" title="Broken Screen Prank on a Computer, Laptop or Chromebook">
+      <Section wide id="computer-heading" title="How to Set It Up on a Computer, Laptop or Chromebook">
         <ul className={ul}>
-          <li>To fake a broken computer screen, open this page on the laptop, PC, Chromebook or smart TV you want to prank.</li>
+          <li>To fake a broken computer screen, open this broken screen prank on the laptop, PC, Chromebook or smart TV you want to prank.</li>
           <li>Choose Screen off or Wallpaper under More so the cracked computer screen looks like the real desktop.</li>
           <li>Press F or tap Fullscreen, then add a couple of cracks where the screen would take a hit.</li>
           <li>Step back and wait. The cursor hides on its own when nobody moves the mouse.</li>
         </ul>
-        <h3 className={h3}>Broken Phone Screen Prank on iPhone, Android or iPad</h3>
+        <h3 className={h3}>Using It on an iPhone, Android Phone or iPad</h3>
         <p className={p}>
-          Open the page in the phone&apos;s browser, choose Lock screen, tap Fullscreen and crack the glass near a corner, where
+          Open the broken screen prank in the phone&apos;s browser, choose Lock screen, tap Fullscreen and crack the glass near a corner, where
           real drops usually land. Turn the crack sound on for the full effect.
         </p>
       </Section>
 
       {/* Cluster: broken screen prank / cracked screen prank / fake broken screen (~7.8K) */}
-      <Section wide id="prank-heading" title="Broken Screen and Cracked Screen Prank Tips">
+      <Section wide id="prank-heading" title="Tips for the Best Reaction (and Keeping It Fun)">
         <ul className={ul}>
           <li>
             <strong className="text-foreground">Keep it short.</strong> The best fake broken screen pranks end with a quick reveal and a laugh.
@@ -54,7 +54,7 @@ export function BrokenScreenGuide() {
             <strong className="text-foreground">Pick the right person.</strong> Skip anyone who would be truly upset about a broken device.
           </li>
           <li>
-            <strong className="text-foreground">Reveal it fast.</strong> Press Esc or close the tab and the screen is back to normal.
+            <strong className="text-foreground">Reveal it fast.</strong> Press Esc or close the tab and the broken screen disappears.
             Nothing on the device changes.
           </li>
         </ul>
@@ -65,17 +65,17 @@ export function BrokenScreenGuide() {
       </Section>
 
       {/* Cluster: broken screen image / picture / prank wallpaper / realistic broken screen wallpaper (~4.5K) */}
-      <Section wide id="image-heading" title="Broken Screen Image and Wallpaper">
+      <Section wide id="image-heading" title="Cracked Screen Wallpaper and Image Download">
         <p className={p}>
           Want a broken screen picture instead of a live effect? Crack the glass the way you like, then open More and use Download PNG. Set
-          the image as your phone&apos;s lock screen or your computer&apos;s wallpaper for a prank that lasts all day.
+          the broken screen image as your phone&apos;s lock screen or your computer&apos;s wallpaper for a prank that lasts all day.
         </p>
       </Section>
 
       {/* Repair intent: broken screen / broken computer screen / damaged screen / see cracks (~190) */}
-      <Section wide id="real-heading" title="Real Broken Screen? How to Check for Damage">
+      <Section wide id="real-heading" title="Real Damage? How to Tell a Fake Crack From a Real One">
         <p className={p}>
-          Not here for a prank? These quick checks help you tell real damage from a software problem:
+          Not here for a prank? These quick checks help you tell a real broken screen from a software problem:
         </p>
         <Table
           caption="Signs of a really broken screen"

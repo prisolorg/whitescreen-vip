@@ -117,7 +117,7 @@ export const HOME_CONTENT: Record<
       },
     ],
     faqEyebrow: 'FAQ',
-    faqTitle: 'Frequently asked questions',
+    faqTitle: 'Frequently Asked Questions',
     faqs: [
       {
         question: 'What is a white screen tool?',

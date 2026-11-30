@@ -90,7 +90,7 @@ export const fakeScreenContent: Record<string, ToolContent> = {
     name: 'Windows 10',
     brand: 'Microsoft',
     intro:
-      'A full-screen recreation of the blue “Working on updates” screen with a spinning loader and slowly rising percentage. It is a harmless simulation for pranks and props.',
+      'A full-screen recreation of the black “Working on updates” screen with a spinning loader and slowly rising percentage. It is a harmless simulation for pranks and props.',
     extraFaq: {
       question: 'Can I control how fast it progresses?',
       answer: 'Yes. The Update Speed slider sets how fast the percentage climbs, and Pause holds it in place so the update looks stuck.',
@@ -103,17 +103,17 @@ export const fakeScreenContent: Record<string, ToolContent> = {
       'A full-screen recreation of the modern dark “Working on updates” screen with the circular loader. A harmless simulation that hides your browser in fullscreen.',
     extraFaq: {
       question: 'How is it different from the Windows 10 version?',
-      answer: 'It uses the darker background and simpler layout seen on newer systems.',
+      answer: 'It shows a thin spinning ring with the percentage on its own line, instead of six spinning dots.',
     },
   }),
   'fake-mac-update': updateContent({
     name: 'macOS',
     brand: 'Apple',
     intro:
-      'A full-screen recreation of a Mac installing an update: a simple logo mark, a thin progress bar and an estimated time remaining. A harmless simulation.',
+      'A full-screen recreation of a Mac installing an update: the logo, a thin progress bar and an estimated time remaining, on black or white. A harmless simulation.',
     extraFaq: {
-      question: 'Does it use the real Apple logo?',
-      answer: 'No. It uses a neutral generic mark to avoid trademark misuse, while keeping the familiar layout.',
+      question: 'Can I change how long it takes?',
+      answer: 'Yes. Set Update time from 5 to 120 minutes and choose where the bar starts under More.',
     },
   }),
   'fake-android-update': updateContent({
@@ -131,7 +131,7 @@ export const fakeScreenContent: Record<string, ToolContent> = {
     name: 'Windows XP',
     brand: 'Microsoft',
     intro:
-      'A nostalgic recreation of the classic XP-style installing updates dialog with a green block progress bar. A harmless simulation for fun and props.',
+      'A nostalgic recreation of the classic XP-era install screen: deep blue, a yellow spinner and an update count out of 18. A harmless simulation for fun and props.',
     extraFaq: {
       question: 'Why does it look so retro?',
       answer: 'It mimics the early-2000s dialog style for a nostalgic, recognizable look.',
@@ -177,10 +177,10 @@ export const fakeScreenContent: Record<string, ToolContent> = {
     name: 'Ubuntu',
     brand: 'Canonical',
     intro:
-      'A full-screen recreation of a Linux boot-time update with a terminal-style log scrolling by and a progress indicator. A harmless simulation.',
+      'A full-screen recreation of a Linux boot-time update with an aubergine splash, pulsing orange dots and a climbing percentage. A harmless simulation.',
     extraFaq: {
-      question: 'Are the log lines real commands?',
-      answer: 'No. They are pre-written text for show and nothing is executed on your computer.',
+      question: 'Does it run any real commands?',
+      answer: 'No. It only shows an animated update screen, and nothing is executed on your computer.',
     },
   }),
   'fake-video-call': callContent({

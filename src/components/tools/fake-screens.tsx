@@ -132,9 +132,9 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
                     />
                   ))}
                 </div>
-                <h2 className="text-xl sm:text-2xl font-light tracking-wide text-neutral-100">
+                <p className="text-xl sm:text-2xl font-light tracking-wide text-neutral-100">
                   {tx('Working on updates {n}% complete.').replace('{n}', String(percent))}
-                </h2>
+                </p>
                 <p className="mt-2 text-sm sm:text-base text-neutral-400">
                   {tx("Don't turn off your PC. This will take a while.")}
                 </p>
@@ -146,9 +146,9 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
               <div className="flex size-full flex-col items-center justify-center bg-[#000000] p-6 text-center">
                 {/* Fluent ring */}
                 <div className="size-16 mb-8 rounded-full border-4 border-neutral-700 border-t-white animate-spin" />
-                <h2 className="text-xl sm:text-2xl font-normal tracking-tight text-white">
+                <p className="text-xl sm:text-2xl font-normal tracking-tight text-white">
                   {tx('Working on updates')}
-                </h2>
+                </p>
                 <div className="mt-2 font-mono text-lg text-neutral-300">{percent}%</div>
                 <p className="mt-3 text-sm text-neutral-400">
                   {tx('Please keep your computer on and plugged in.')}
@@ -191,9 +191,9 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
             {os === 'winxp-update' && (
               <div className="flex size-full flex-col items-center justify-center bg-[#001D85] p-6 text-center">
                 <div className="size-16 rounded-full border-4 border-yellow-400 border-t-transparent animate-spin mb-6" />
-                <h2 className="text-2xl font-bold text-white tracking-wide">
+                <p className="text-2xl font-bold text-white tracking-wide">
                   {tx('Please wait...')}
-                </h2>
+                </p>
                 <p className="mt-3 text-lg text-neutral-200">
                   {tx('Installing update {n} of 18...').replace('{n}', String(Math.min(18, Math.max(1, Math.floor(percent / 5)))))}
                 </p>
@@ -207,9 +207,9 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
             {os === 'android' && (
               <div className="flex size-full flex-col items-center justify-center bg-black p-6 text-center">
                 <div className="size-20 mb-8 rounded-full border-4 border-[#3DDC84] border-dashed animate-spin" />
-                <h2 className="text-xl sm:text-2xl font-medium text-white">
+                <p className="text-xl sm:text-2xl font-medium text-white">
                   {tx('Installing system update')}
-                </h2>
+                </p>
                 <div className="w-64 h-1.5 rounded-full bg-neutral-800 overflow-hidden mt-6">
                   <div className="h-full bg-[#3DDC84]" style={{ width: `${percent}%` }} />
                 </div>
@@ -221,9 +221,9 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
             {os === 'chrome' && (
               <div className="flex size-full flex-col items-center justify-center bg-neutral-900 p-6 text-center">
                 <div className="size-16 mb-8 rounded-full border-4 border-blue-500 border-t-yellow-400 border-r-red-500 border-b-green-500 animate-spin" />
-                <h2 className="text-xl sm:text-2xl font-light text-white">
+                <p className="text-xl sm:text-2xl font-light text-white">
                   {tx('Updating your device')}
-                </h2>
+                </p>
                 <div className="w-64 h-1 rounded-full bg-neutral-800 overflow-hidden mt-6">
                   <div className="h-full bg-blue-500" style={{ width: `${percent}%` }} />
                 </div>

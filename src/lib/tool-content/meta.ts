@@ -149,8 +149,8 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Create a fullscreen gradient in any colors and angle. Use it as ambient light, a wallpaper or a banding test, and download it as an image. Free.',
   ],
   'matrix-screensaver': [
-    'Matrix Screen – Online Matrix Screen Saver (Free)',
-    'Run the green Matrix screen saver online: falling code in fullscreen, in green, blue, red or gold. Change speed and characters. Free, no install.',
+    'Matrix Screensaver – Falling Green Code in Fullscreen (Free)',
+    'Run a Matrix screensaver online: falling code in fullscreen in green, blue, red or gold, with katakana, binary or letters. Free, no install.',
   ],
   'flip-clock-screensaver': [
     'Flip Clock Screensaver – Fullscreen Retro Clock (Free)',
@@ -162,7 +162,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'motivational-quote-screensaver': [
     'Motivational Quotes Screensaver – Fullscreen Quotes (Free)',
-    'Show motivational quotes in fullscreen on a study table, desk or TV: 31 classic quotes, 5 backgrounds and an optional clock. Free, no app.',
+    'Show motivational quotes in fullscreen on a study table, desk or TV: 30 classic quotes, 5 backgrounds and an optional clock. Free, no app.',
   ],
   'countdown-timer': [
     'Countdown Timer – Big Fullscreen Online Timer (Free)',
@@ -194,7 +194,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'fake-mac-update': [
     'Fake Mac Update Screen – macOS Prank in Fullscreen',
-    'Display a realistic fake macOS update screen with the progress bar in fullscreen. Prank friends or cover a break. Free and completely harmless.',
+    'Show a realistic fake macOS update screen in fullscreen: black or white, a progress bar that stalls and jumps, 5–120 minutes. Free and harmless.',
   ],
   'fake-android-update': [
     'Fake Android Update Screen – Phone Prank (Free)',
@@ -202,7 +202,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'fake-windows-xp-update': [
     'Fake Windows XP Update Screen – Retro Prank (Free)',
-    'Bring back the classic Windows XP "Installing updates" screen in fullscreen. Nostalgic prank or retro prop for videos. Free and harmless.',
+    'Bring back the classic Windows XP "Installing update 2 of 18" screen in fullscreen. Nostalgic prank or retro prop for videos. Free and harmless.',
   ],
   'fake-windows-xp-boot': [
     'Fake Windows XP Boot Screen – Retro Startup (Free)',
@@ -214,7 +214,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'fake-ubuntu-update': [
     'Fake Ubuntu Update Screen – Linux Prank (Free)',
-    'Display a fake Ubuntu Linux update screen with scrolling terminal output in fullscreen. Harmless prank for friends and coworkers. Free.',
+    'Show a fake Ubuntu Linux update screen in fullscreen, with a climbing percentage you can speed up or pause. A harmless prank for friends and coworkers.',
   ],
   'fake-zoom-meeting': [
     'Fake Zoom Meeting Screen – Look Busy on a Call (Free)',

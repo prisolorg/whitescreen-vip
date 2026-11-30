@@ -72,7 +72,7 @@ export function HomePageBody() {
           {usesStudioLayout('white') && <InlineAd className="mx-auto my-6 px-3 md:hidden" />}
           <ColorImage color={SCREEN_COLORS[0]} name={t('homeTitle', 'White Screen')} />
           <homeGuide.Guide />
-          <Section id="faq" title="FAQ" className="border-t">
+          <Section id="faq" title={t('faqTitle', 'Frequently Asked Questions')} className="border-t">
             <div className="max-w-3xl">
               <FaqList faqs={homeGuide.faqs} />
             </div>

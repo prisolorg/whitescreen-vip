@@ -164,9 +164,9 @@ export function BackgroundDetailPage({ item, more, categories, text }: Backgroun
   // category buttons, the all-backgrounds link last.
   const relatedSection = studio ? (
     <section aria-labelledby="more-backgrounds" className="mt-3 flex flex-col gap-3">
-      <h2 id="more-backgrounds" className="text-base font-bold tracking-tight sm:text-lg">
+      <p id="more-backgrounds" className="text-base font-bold tracking-tight sm:text-lg">
               {text.moreBackgrounds}
-            </h2>
+            </p>
           <ul className="grid grid-cols-3 gap-2 sm:gap-3 lg:grid-cols-6">
             {more.map((bg) => (
               <li key={bg.slug}>
@@ -213,9 +213,9 @@ export function BackgroundDetailPage({ item, more, categories, text }: Backgroun
   ) : (
         <section aria-labelledby="more-backgrounds" className="mt-2 flex flex-col gap-3">
           <div className="flex items-baseline justify-between gap-3">
-            <h2 id="more-backgrounds" className="text-base font-bold tracking-tight sm:text-lg">
+            <p id="more-backgrounds" className="text-base font-bold tracking-tight sm:text-lg">
               {text.moreBackgrounds}
-            </h2>
+            </p>
             <Link href="/backgrounds" className="shrink-0 text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400">
               {text.allBackgroundsLink}
             </Link>

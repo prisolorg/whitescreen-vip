@@ -23,19 +23,29 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: DvdScreensaverGuide,
     faqs: [
       {
-        question: 'Is this the official DVD logo?',
+        question: 'Is This the Official DVD Logo?',
         answer:
           'No. The DVD screensaver draws a DVD-style logo in your browser and is not affiliated with the DVD Format/Logo Licensing Corporation, which owns the DVD Video logo.',
       },
       {
-        question: 'Why does the DVD screensaver logo change color?',
+        question: 'Why Does the Logo Change Color?',
         answer:
-          'Like the classic DVD player screensaver, the logo picks a new color every time it touches an edge, and it never repeats the same color twice in a row.',
+          'Like the classic DVD player screensaver, the logo picks a new color from a set of ten every time it touches an edge, and it never repeats the same color twice in a row.',
       },
       {
-        question: 'Can I use the DVD screensaver as a real screensaver on Windows or Mac?',
+        question: 'Can I Set It as My Computer’s Screensaver?',
         answer:
           'It runs in your browser instead of installing as a system screensaver. Open it fullscreen whenever your computer is idle; your system’s own screensaver and sleep settings still apply.',
+      },
+      {
+        question: 'How Often Does It Hit a Corner?',
+        answer:
+          'It depends on the screen shape, the logo size and the starting point. Some sizes give frequent corner hits, others very few. Change the logo size or resize the window for a new path.',
+      },
+      {
+        question: 'Does It Work on a Smart TV?',
+        answer:
+          'Yes. Open the page in your TV’s web browser, or cast a browser tab from your computer or phone, then go fullscreen.',
       },
     ],
   },
@@ -43,16 +53,16 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: BrokenScreenGuide,
     faqs: [
       {
-        question: 'Can the broken screen prank damage my screen?',
-        answer: 'No. It is only an image drawn in your browser. Press Esc or close the tab and the screen is back to normal.',
+        question: 'Can It Damage My Screen?',
+        answer: 'No. The broken screen prank is only an image drawn in your browser. Press Esc or close the tab and the screen is back to normal.',
       },
       {
-        question: 'Does the broken screen prank work on a Chromebook?',
+        question: 'Does It Work on a Chromebook?',
         answer:
-          'Yes. It works in any modern browser, including Chromebooks, Windows and Mac computers, phones, tablets and smart TV browsers. Nothing is installed.',
+          'Yes. The broken screen prank works in any modern browser, including Chromebooks, Windows and Mac computers, phones, tablets and smart TV browsers. Nothing is installed.',
       },
       {
-        question: 'How do I use a cracked screen prank responsibly?',
+        question: 'How Do I Play This Prank Responsibly?',
         answer: 'Keep it short, choose someone who will laugh, never use it to get money or information, and reveal the joke right away.',
       },
     ],
@@ -61,18 +71,26 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: FakeZoomMeetingGuide,
     faqs: [
       {
-        question: 'Is this fake Zoom meeting connected to Zoom?',
+        question: 'Is It Connected to Zoom?',
         answer:
-          'No. It is an independent Zoom-style simulation and is not affiliated with Zoom Video Communications. Nobody can join, and nothing is sent anywhere.',
+          'No. The fake Zoom meeting is an independent simulation and is not affiliated with Zoom Video Communications. Nobody can join, and nothing is sent anywhere.',
       },
       {
-        question: 'Does the fake Zoom meeting use my camera?',
+        question: 'Does It Use My Camera?',
         answer:
           'Only if you turn on Enable Camera Preview. Your video appears in your own tile and never leaves your device; nothing is recorded or uploaded. The microphone is never used.',
       },
       {
-        question: 'Does the fake Zoom meeting have audio?',
+        question: 'Does It Have Audio?',
         answer: 'No, it is silent. For a fake meeting video, add sound or chatter in your video editor.',
+      },
+      {
+        question: 'Why Does It Say Recording?',
+        answer: 'The Recording badge is part of the look, to make the call feel real. Nothing is being recorded: the page never captures your screen, camera or microphone.',
+      },
+      {
+        question: 'Can I Change the Meeting Title?',
+        answer: 'Yes. Open More and type up to 40 characters. On a phone the title is hidden to save space, so check it on a larger screen.',
       },
     ],
   },
@@ -80,16 +98,24 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: FakeWindowsUpdateGuide,
     faqs: [
       {
-        question: 'Can a fake Windows update screen harm my computer?',
-        answer: 'No. It is only a page in your browser. Nothing is installed or changed, and pressing Esc or closing the tab ends it.',
+        question: 'Can It Harm My Computer?',
+        answer: 'No. The fake Windows update screen is only a page in your browser. Nothing is installed or changed, and pressing Esc or closing the tab ends it.',
       },
       {
-        question: 'Can I make the fake Windows update look stuck?',
-        answer: 'Yes. Press Pause and the percentage stops where it is. Open More to change how fast it climbs.',
+        question: 'Can I Make the Update Look Stuck?',
+        answer: 'Yes. Press Pause and the percentage stops where it is. Open More and set Update Speed from 1 to 10 to change how fast it climbs.',
       },
       {
-        question: 'Does the fake Windows update work on a Mac or Chromebook?',
+        question: 'Does the Percentage Ever Reach 100%?',
+        answer: 'It does, then starts again from 0, so the update never really ends. Press Esc whenever you want to stop.',
+      },
+      {
+        question: 'Does It Work on a Mac or Chromebook?',
         answer: 'Yes. It runs in any modern browser, so you can show a fake Windows update on a Mac, Chromebook or tablet too.',
+      },
+      {
+        question: 'Is This Affiliated With Microsoft?',
+        answer: 'No. This is an independent, entertainment-only simulation and is not affiliated with, endorsed by or sponsored by Microsoft. Product names belong to their owners.',
       },
     ],
   },
@@ -97,32 +123,45 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: FakeBsodGuide,
     faqs: [
       {
-        question: 'Can a fake blue screen of death harm my computer?',
-        answer: 'No. It is an image in your browser. Your computer keeps running normally, and pressing Esc or closing the tab ends it.',
+        question: 'Can It Harm My Computer?',
+        answer: 'No. The fake blue screen of death is an image in your browser. Your computer keeps running normally, and pressing Esc or closing the tab ends it.',
       },
       {
-        question: 'Why is the blue screen of death black now?',
+        question: 'Why Is the Crash Screen Black Now?',
         answer: 'Newer Windows 11 releases show the crash screen in black instead of blue. Choose Black (new) in the Style menu for that look.',
       },
       {
-        question: 'Can I change the stop code on the blue screen of death?',
-        answer: 'Yes. Open More and pick a stop code, such as CRITICAL_PROCESS_DIED or MEMORY_MANAGEMENT. It updates on the screen straight away.',
+        question: 'Can I Change the Stop Code?',
+        answer: 'Yes. Open More and pick one of eight stop codes, such as CRITICAL_PROCESS_DIED or MEMORY_MANAGEMENT. It updates on the screen straight away.',
+      },
+      {
+        question: 'Does the QR Code Work?',
+        answer: 'No. It is a decorative block of squares that only looks like a QR code, so scanning it does nothing.',
+      },
+      {
+        question: 'What Happens When It Reaches 100%?',
+        answer: 'The counter stays on 100% complete, as if the PC is about to restart. Press Restart counter to run it again from 0%.',
       },
     ],
-  },  'fake-windows-11-update': {
+  },
+  'fake-windows-11-update': {
     Guide: FakeWindows11UpdateGuide,
     faqs: [
       {
-        question: 'Is the fake Windows 11 update real?',
-        answer: 'No. It is a page in your browser that looks like the Windows 11 update screen. Nothing is installed, and Esc or closing the tab ends it.',
+        question: 'Is It a Real Update?',
+        answer: 'No. The fake Windows 11 update is a page in your browser that looks like the update screen. Nothing is installed, and Esc or closing the tab ends it.',
       },
       {
-        question: 'How long does the fake Windows 11 update take?',
+        question: 'How Long Does It Take?',
         answer: 'It never finishes: the percentage restarts after 100%. Use Pause to hold it on one number, or open More to change the speed.',
       },
       {
-        question: 'Can I run the fake Windows 11 update on a Mac or Chromebook?',
-        answer: 'Yes. It runs in any modern browser, so the Windows 11 update screen works on Macs, Chromebooks, tablets and phones too.',
+        question: 'Can I Run It on a Mac or Chromebook?',
+        answer: 'Yes. It runs in any modern browser, so the fake Windows 11 update works on Macs, Chromebooks, tablets and phones too.',
+      },
+      {
+        question: 'How Is It Different From the Windows 10 Version?',
+        answer: 'Windows 11 shows a thin spinning ring with the percentage on its own line. The Windows 10 screen uses six spinning dots with the percentage inside the sentence.',
       },
     ],
   },
@@ -130,12 +169,24 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: FakeMacUpdateGuide,
     faqs: [
       {
-        question: 'Is this fake Mac update made by Apple?',
-        answer: 'No. It is an independent simulation of a macOS-style update screen and is not affiliated with Apple. Nothing is installed or changed on your Mac.',
+        question: 'Is It a Real Update?',
+        answer: 'No. The fake Mac update is an animation in a normal browser tab. It installs nothing, changes nothing and asks for no information. Press Esc to exit at any time.',
       },
       {
-        question: 'Can I make the fake Mac update take hours?',
-        answer: 'Set the update time to 120 minutes under More. When the bar fills, the screen restarts and the update begins again, so it can run as long as you like.',
+        question: 'Can It Run for Hours?',
+        answer: 'Yes. Set Update time to 120 minutes under More. When the bar fills, the screen restarts and a new install begins, so it keeps going until you press Esc.',
+      },
+      {
+        question: 'Why Does the Progress Bar Stop Moving?',
+        answer: 'On purpose. Real macOS installs speed up and stall, so the fake Mac update pauses for a while, then jumps ahead. Each run uses a different pattern.',
+      },
+      {
+        question: 'Can I Hide the Time Remaining?',
+        answer: 'Yes. Turn off Time remaining under More and only the logo and progress bar stay on screen.',
+      },
+      {
+        question: 'Is This Affiliated With Apple?',
+        answer: 'No. This is an independent, entertainment-only simulation and is not affiliated with, endorsed by or sponsored by Apple. Product names belong to their owners.',
       },
     ],
   },
@@ -165,16 +216,22 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: FlipClockGuide,
     faqs: [
       {
-        question: 'Does the flip clock keep my screen on?',
-        answer: 'Yes, in fullscreen. Supported browsers keep the screen awake while it is fullscreen, so it can run all day as a desk clock.',
+        question: 'Will the Flip Clock Keep My Screen On?',
+        answer:
+          'Not by itself. The flip clock screensaver doesn’t block your device’s sleep timer, so set the screen timeout to never or the longest option and keep it plugged in.',
       },
       {
-        question: 'Can I show 12-hour time?',
-        answer: 'Yes. Turn off 24-Hour Format and the clock switches to 12-hour time with an AM or PM label.',
+        question: 'Can I Show 12-Hour Time?',
+        answer: 'Yes. Turn off 24-Hour Format and the clock switches to 12-hour time, with AM or PM in the corner of the hours card.',
       },
       {
-        question: 'Can I use it as a screensaver on Windows or Mac?',
-        answer: 'It runs in your browser rather than installing as a system screensaver. Open it fullscreen on a spare screen or whenever your computer is idle.',
+        question: 'Can I Install It as a Windows or Mac Screensaver?',
+        answer:
+          'No. The flip clock screensaver runs in your browser rather than installing as a system screensaver. Open it in fullscreen on a spare screen, or whenever your computer is idle.',
+      },
+      {
+        question: 'Which Time Zone Does the Clock Use?',
+        answer: 'Your device’s own clock and time zone. To show another zone, change the time zone in your device settings.',
       },
     ],
   },
@@ -182,17 +239,25 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: ZoomLightingGuide,
     faqs: [
       {
-        question: 'Can I use Zoom lighting on the same laptop as my call?',
+        question: 'Can I Use It on the Same Laptop as My Call?',
         answer:
-          'It works best on a second screen, tablet or phone placed behind your webcam, so the call stays visible. On a single laptop, fullscreen lighting would cover your Zoom window.',
+          'It works best on a second screen, tablet or phone placed behind your webcam, so the call stays visible. On a single laptop, fullscreen Zoom lighting would cover your call window.',
       },
       {
-        question: 'What is the best color temperature for Zoom lighting?',
+        question: 'What Is the Best Color Temperature for Video Calls?',
         answer: 'Neutral (4500 K) suits most rooms. Choose Daylight (6500 K) to match window light, or Warm (3000 K) for a softer evening look.',
       },
       {
-        question: 'Is it free?',
-        answer: 'Yes. It is free in any browser, with no app or sign-up, and works with Zoom, Teams, Google Meet and any other video call.',
+        question: 'Does It Work With Teams and Google Meet?',
+        answer: 'Yes. The light comes from your screen, not from the call app, so Zoom lighting works with any video call, recording or livestream.',
+      },
+      {
+        question: 'Will It Make My Glasses Glare?',
+        answer: 'A very bright screen close to your face can reflect in glasses. Lower the brightness, switch to Frame mode, or raise the screen a little above eye level.',
+      },
+      {
+        question: 'Is It Free?',
+        answer: 'Yes. It is free in any browser, with no app or sign-up.',
       },
     ],
   },

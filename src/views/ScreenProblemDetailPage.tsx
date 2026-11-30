@@ -276,8 +276,8 @@ export function ScreenProblemDetailPage({ slug }: { slug: string }) {
         )}
 
         {/* Contextual Internal Links */}
-        <section className="mt-10 rounded-2xl border border-border bg-card p-6 shadow-xs space-y-3">
-          <h2 className="text-base sm:text-lg font-bold text-foreground">{text.relatedGuides}</h2>
+        <section aria-label={text.relatedGuides} className="mt-10 rounded-2xl border border-border bg-card p-6 shadow-xs space-y-3">
+          <p className="text-base sm:text-lg font-bold text-foreground">{text.relatedGuides}</p>
           <div className="grid gap-2.5 sm:grid-cols-2">
             {item.contextualLinks.map((cl, i) => (
               <CardLink
@@ -302,7 +302,7 @@ export function ScreenProblemDetailPage({ slug }: { slug: string }) {
           <section className="mt-8 rounded-2xl border border-border bg-card p-6 shadow-xs space-y-4">
             <div className="flex items-center gap-2">
               <HelpCircle className="size-5 text-primary" />
-              <h2 className="text-lg sm:text-xl font-bold text-foreground">{t('faqTitle', 'Frequently asked questions')}</h2>
+              <h2 className="text-lg sm:text-xl font-bold text-foreground">{t('faqTitle', 'Frequently Asked Questions')}</h2>
             </div>
             <div className="space-y-3">
               {item.faqs.map((faq, i) => (
@@ -316,9 +316,9 @@ export function ScreenProblemDetailPage({ slug }: { slug: string }) {
         )}
 
         {/* Related Problems Grid & Clear Path Back */}
-        <section className="mt-12 pt-8 border-t border-border/80">
+        <section aria-label={text.exploreProblems} className="mt-12 pt-8 border-t border-border/80">
           <div className="flex items-center justify-between mb-4 flex-wrap gap-2">
-            <h2 className="text-base sm:text-lg font-bold text-foreground">{text.exploreProblems}</h2>
+            <p className="text-base sm:text-lg font-bold text-foreground">{text.exploreProblems}</p>
             <Link
               href="/screen-problems"
               className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline"

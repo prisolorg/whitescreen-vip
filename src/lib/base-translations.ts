@@ -95,7 +95,7 @@ export const BASE_TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     benefitsTitle: 'Why use WhiteScreen.vip',
     useCasesTitle: 'Common use cases',
     howToUseTitle: 'How to use the white screen',
-    faqTitle: 'Frequently asked questions',
+    faqTitle: 'Frequently Asked Questions',
     colorScreensTitle: 'Explore other color screens',
     colorScreensDesc: 'Each color has its own page, so you can bookmark or share a direct link.',
     moreColors: 'More colors',

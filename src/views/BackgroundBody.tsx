@@ -180,8 +180,8 @@ export function BackgroundBody({ slug }: { slug: string }) {
 
         {/* Section 5: Contextual Internal Links */}
         {!Guide && (
-        <section className="mt-8 rounded-2xl border border-border bg-card p-6 shadow-xs space-y-3">
-          <h2 className="text-base sm:text-lg font-bold text-foreground">{text.relatedGuides}</h2>
+        <section aria-label={text.relatedGuides} className="mt-8 rounded-2xl border border-border bg-card p-6 shadow-xs space-y-3">
+          <p className="text-base sm:text-lg font-bold text-foreground">{text.relatedGuides}</p>
           <div className="grid gap-2.5 sm:grid-cols-2">
             {item.contextualLinks.map((cl, i) => (
               <CardLink

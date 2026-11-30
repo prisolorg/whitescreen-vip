@@ -14,32 +14,32 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'Does a black screen save battery?',
-        answer: 'On OLED phones, tablets and laptops, yes: black pixels are switched off. On LCD screens the backlight stays on, so it saves very little. Lowering brightness saves more on LCDs.',
+        question: 'Does it save battery?',
+        answer: 'On OLED phones, tablets and laptops, yes: a black screen switches those pixels off. On LCD screens the backlight stays on, so it saves very little. Lowering brightness saves more on LCDs.',
       },
       {
-        question: 'Will a black screen keep my computer awake?',
-        answer: 'Yes, while the page is open with Keep screen awake turned on, in browsers that support it. Your normal sleep settings return when you close the page or turn the option off.',
+        question: 'Will it keep my computer awake?',
+        answer: 'Yes, while the black screen is open with Keep screen awake turned on, in browsers that support it. Your normal sleep settings return when you close the page or turn the option off.',
       },
       {
-        question: 'Is a black screen the same as turning off my monitor?',
-        answer: 'No. The monitor stays on and your computer keeps running; the screen just shows pure black. On OLED it looks off because the pixels are dark, while an LCD still lights its backlight.',
+        question: 'Is it the same as turning off my monitor?',
+        answer: 'No. The monitor stays on and your computer keeps running; the display just shows a black screen. On OLED it looks off because the pixels are dark, while an LCD still lights its backlight.',
       },
       {
         question: 'Can I set a black home screen or lock screen on my phone?',
         answer: 'Yes. Pick Phone in the Download menu, or type your phone’s exact size under Custom size, and set it as your home or lock screen wallpaper.',
       },
       {
-        question: 'How do I make a black screen video?',
-        answer: 'Download a 1080p or 4K black PNG and place it in your video editor’s timeline, then stretch it to the length you need.',
+        question: 'How do I make a black video?',
+        answer: 'Download a 1080p or 4K black screen PNG and place it in your video editor’s timeline, then stretch it to the length you need.',
       },
       {
         question: 'Is black or white better for cleaning a monitor?',
         answer: 'Black shows fingerprints, streaks and smudges clearly, especially with a light at an angle. For dust, a [white screen](/) works better. Turn the display off before you wipe it.',
       },
       {
-        question: 'How do I download a black screen image?',
-        answer: 'Press Download under the preview and pick 1080p, 2K, 4K, Phone (1080×2400) or a custom size up to 8K. You get a pure black PNG you can use as a wallpaper, lock screen or a black frame in a video edit.',
+        question: 'How do I download a black image?',
+        answer: 'Press Download under the preview and pick 1080p, 2K, 4K, Phone (1080×2400) or a custom size up to 8K. You get a pure black screen PNG you can use as a wallpaper, lock screen or a black frame in a video edit.',
       },
       {
         question: 'How do I make my screen black on Windows, Mac or a phone?',
@@ -52,24 +52,24 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'Can I use a red screen on my iPhone or Android phone?',
-        answer: 'Yes. Open this page in your phone’s browser, tap the fullscreen icon and turn on Keep screen awake. Lower the Brightness slider for a dim night light.',
+        question: 'Can I Use It on My iPhone or Android Phone?',
+        answer: 'Yes. Open the red screen in your phone’s browser, tap the fullscreen icon and turn on Keep screen awake. Lower the Brightness slider for a dim night light.',
       },
       {
-        question: 'Why does my red screen look orange?',
+        question: 'Why Does It Look Orange?',
         answer: 'Usually the display’s color mode or a warm night filter (Night Shift, Night Light) is shifting it. Turn those off and use the standard or sRGB mode, then check again.',
       },
       {
-        question: 'Can a red screen work as a darkroom safelight?',
+        question: 'Can It Work as a Darkroom Safelight?',
         answer: 'No. Its red is not filtered narrowly enough and it is far too bright for film or photo paper. Use a proper safelight for light-sensitive materials.',
       },
       {
-        question: 'How do I get a dark red screen?',
+        question: 'How Do I Get a Dark Red Shade?',
         answer: 'Lower the Brightness slider to 30–60%. The screen shows a deep, dark red that works as a dim night light. At 100% you get bright red (#FF0000).',
       },
       {
-        question: 'Is a red screen a good night light?',
-        answer: 'Yes. A dim red light disturbs dark-adapted vision less than white or blue light, which is why astronomers and pilots use red at night. Lower the brightness and turn on Keep screen awake.',
+        question: 'Is It a Good Night Light?',
+        answer: 'Yes. A dim red screen disturbs dark-adapted vision less than white or blue light, which is why astronomers and pilots use red at night. Lower the brightness and turn on Keep screen awake.',
       },
     ],
   },
@@ -78,24 +78,24 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'What is the green screen of death?',
-        answer: 'It is the green version of the Windows blue screen of death, shown when a Windows Insider Preview build crashes. Xbox consoles can also get stuck on a green loading screen. Want to show one for fun? Try the [fake blue screen of death](/fake-blue-screen-of-death).',
+        question: 'What Is the “Green Screen of Death”?',
+        answer: 'It is the green version of the Windows blue crash screen, shown when a preview (test) build of Windows crashes. Want to show one for fun? Try the [fake blue screen of death](/fake-blue-screen-of-death).',
       },
       {
-        question: 'Can I use a green screen on my phone?',
+        question: 'Can I Use It on My Phone?',
         answer: 'Yes, for small objects and close-ups. Open this page, turn brightness up, go fullscreen and turn on Keep screen awake. For anything bigger than the phone, use green fabric or a background in your editor.',
       },
       {
-        question: 'Does this green screen website remove my background?',
-        answer: 'No. This page shows solid green and lets you download green images. The background removal happens in your video or streaming app, such as OBS, CapCut, Zoom or Teams.',
+        question: 'Does This Page Remove My Background?',
+        answer: 'No. The green screen page shows solid green and lets you download green images. The background removal happens in your video editor, streaming software or video-call app.',
       },
       {
-        question: 'What color is a green screen?',
+        question: 'What Color Is Chroma Key Green?',
         answer: 'This page shows pure green (#00FF00). Studio chroma key green is a slightly darker, less saturated green, but any bright, even green keys well. Light your subject separately so no green spills onto them.',
       },
       {
-        question: 'How do I get a light green screen?',
-        answer: 'This screen only goes darker with the Brightness slider. For lighter greens such as mint, pick a shade on the [green background](/backgrounds/green-background) page.',
+        question: 'How Do I Get a Light Green Shade?',
+        answer: 'This screen only goes darker with the Brightness slider. For lighter greens such as mint, pick a shade from the green background collection.',
       },
     ],
   },
@@ -104,27 +104,27 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'Is this blue screen the Windows blue screen of death?',
-        answer: 'No. This is a plain blue color screen for lighting, testing and editing. It shows no error and does not affect your computer. Looking for the error screen as a prank? Try the [fake blue screen of death](/fake-blue-screen-of-death).',
+        question: 'Is This the Windows Crash Screen?',
+        answer: 'No. This blue screen is a plain color for lighting, testing and editing. It shows no error and does not affect your computer. Looking for the error screen as a prank? Try the [fake blue screen of death](/fake-blue-screen-of-death).',
       },
       {
-        question: 'Can I use a blue screen on my laptop, PC or phone?',
+        question: 'Does It Work on a Laptop, PC or Phone?',
         answer: 'Yes. It works in any modern browser. Double-tap for fullscreen, turn on Keep screen awake, and use the Brightness slider to set the shade.',
       },
       {
-        question: 'Why does a pure blue screen look so dark?',
-        answer: 'Our eyes are least sensitive to blue, so pure blue looks much darker than green or red at the same brightness. That is normal and not a fault.',
+        question: 'Why Does Pure Blue Look So Dark?',
+        answer: 'Our eyes are least sensitive to blue, so a pure blue screen looks much darker than green or red at the same brightness. That is normal and not a fault.',
       },
       {
-        question: 'How do I get a navy or dark blue screen?',
+        question: 'How Do I Get Navy or Dark Blue?',
         answer: 'Set the Brightness slider to 50% and the screen shows #000080, which is exactly navy blue. Go lower for an even darker blue.',
       },
       {
-        question: 'How do I get a light blue screen?',
-        answer: 'Open the [cyan screen](/cyan-screen) for a bright light blue, or pick a sky or baby blue shade on the [blue background](/backgrounds/blue-background) page.',
+        question: 'How Do I Get Light Blue?',
+        answer: 'Open the cyan screen for a bright light blue, or pick a sky or baby blue shade from the blue background collection.',
       },
       {
-        question: 'Does a blue screen give off harmful blue light?',
+        question: 'Does It Give Off Harmful Blue Light?',
         answer: 'No more than any bright screen. Blue light late at night can make it harder for some people to fall asleep, so use an orange or red screen in the evening instead.',
       },
     ],
@@ -174,23 +174,23 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'Is orange light better than white at night?',
-        answer: 'Yes, at low brightness. Orange contains no blue light, which is the part of white light most linked to staying alert.',
+        question: 'Is Orange Light Better Than White at Night?',
+        answer: 'Yes, at low brightness. An orange screen has no blue channel, and blue is the part of white light most linked to staying alert.',
       },
       {
-        question: 'Why does my orange look red?',
+        question: 'Why Does It Look Red on My Display?',
         answer: 'A warm night filter or a vivid color mode can push orange toward red. Switch to the standard or sRGB mode to see the true color.',
       },
       {
-        question: 'Can I use an orange screen as a photo light?',
-        answer: 'Yes, for close-up subjects. A tablet or monitor at full brightness gives a soft warm light; move it closer for more light rather than raising the brightness further.',
+        question: 'Can I Use It as a Photo Light?',
+        answer: 'Yes, for close-up subjects. A tablet or monitor showing an orange screen at full brightness gives a soft, warm light; move it closer for more light rather than raising the brightness further.',
       },
       {
-        question: 'How do I get an amber screen?',
-        answer: 'On this page, lower the Brightness to about 50% for a dim amber-orange glow (#804000). For a yellower amber, use the yellow screen on Warm, which shows #FFC100.',
+        question: 'How Do I Get an Amber Shade?',
+        answer: 'Lower the Brightness to about 50% for a dim amber-orange glow (#804000). For a yellower amber, use the yellow screen on Warm, which shows #FFC100.',
       },
       {
-        question: 'Can an orange screen test my display?',
+        question: 'Can It Check My Display for Uneven Color?',
         answer: 'Roughly. Orange runs the green subpixels at half power, so patches that look yellowish or reddish across the panel point to uneven color. The [screen color test](/screen-color-test) checks this more thoroughly.',
       },
     ],
@@ -200,23 +200,23 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'What color code is this pink?',
+        question: 'What Color Code Is This Pink?',
         answer: 'It is #FF69B4 (RGB 255, 105, 180), often called hot pink. Choose Warm for a coral pink, Cool for a rose pink, or lower the Brightness slider for a darker pink.',
       },
       {
-        question: 'Can I keep a pink screen on for 10 hours?',
-        answer: 'Yes. Turn on Keep screen awake and the display stays on as long as the page is open, in browsers that support it. Plug in your laptop or phone for long sessions.',
+        question: 'Can It Stay On for 10 Hours?',
+        answer: 'Yes. Turn on Keep screen awake and the pink screen stays on as long as the page is open, in browsers that support it. Plug in your laptop or phone for long sessions.',
       },
       {
-        question: 'Why does my pink screen look purple?',
+        question: 'Why Does It Look Purple?',
         answer: 'The display is pushing blue too strongly. Choose Warm under the preview, or switch your display to a warmer color temperature or the sRGB mode.',
       },
       {
-        question: 'How do I get a light or baby pink screen?',
-        answer: 'Use the [light pink background](/backgrounds/light-pink-background) page, which shows soft pink (#FFB6C1) in fullscreen and as a PNG. This page is hot pink and only gets darker with the Brightness slider.',
+        question: 'How Do I Get Light or Baby Pink?',
+        answer: 'Use the light pink background page, which shows soft pink (#FFB6C1) in fullscreen and as a PNG. This pink screen is hot pink and only gets darker with the Brightness slider.',
       },
       {
-        question: 'Why is my monitor showing a pink tint?',
+        question: 'Why Is My Monitor Showing a Pink Tint?',
         answer: "If your real screen looks pink everywhere, check the video cable first, then reset the display's color settings and update the graphics driver. If the tint stays, test with a white screen; a pink cast on white points to a cable or panel fault.",
       },
     ],
@@ -226,20 +226,20 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'Can a purple screen work as a UV light?',
-        answer: 'No. Displays do not emit UV, so a purple light screen cannot make fluorescent paint glow or reveal UV ink.',
+        question: 'Can It Work as a UV or Black Light?',
+        answer: 'No. Displays do not emit ultraviolet, so a purple screen cannot make fluorescent paint glow or reveal UV ink.',
       },
       {
-        question: 'What color code is this purple?',
-        answer: 'It is #8000FF (RGB 128, 0, 255), a vivid violet. Choose Warm for a redder purple, Cool for a bluer violet, or lower Brightness for dark purple.',
+        question: 'What Color Code Is This Purple?',
+        answer: 'It is #8000FF (RGB 128, 0, 255), a vivid violet. Warm shows a redder #80008D, Cool a bluer #6F00FF, and 50% brightness a dark #400080.',
       },
       {
-        question: 'Why does purple look blue on my screen?',
-        answer: 'Your display’s red is weaker than its blue, or a cool color temperature is set. Try a warmer or sRGB mode.',
+        question: 'Why Does It Look Blue on My Display?',
+        answer: 'Your display’s red is weaker than its blue, or a cool color temperature is set. Choose Warm under the preview, or switch the display to a warmer or sRGB mode.',
       },
       {
-        question: 'How do I get a light purple screen?',
-        answer: 'For lilac, lavender or mauve, pick a shade on the [purple background](/backgrounds/purple-background) page. This screen is vivid purple and gets darker, not lighter, with the Brightness slider.',
+        question: 'How Do I Get Light Purple or Lavender?',
+        answer: 'Pick lilac, lavender or mauve on the purple background page. This purple screen is vivid violet and gets darker, not lighter, with the Brightness slider.',
       },
     ],
   },

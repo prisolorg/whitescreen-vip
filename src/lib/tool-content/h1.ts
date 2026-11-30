@@ -19,8 +19,7 @@ export const TOOL_H1_EN: Record<string, string> = {
   'no-signal-screen': 'TV Color Bars & No Signal Screen',
   // "grey screen" 5.5K vs "gray screen" 2.5K; the URL and menus keep Gray.
   'gray-screen': 'Grey Screen',
-  // "matrix screen" 390 vs "matrix screensaver" 200; the tool keeps its Screensaver name elsewhere.
-  'matrix-screensaver': 'Matrix Screen',
+  'matrix-screensaver': 'Matrix Screensaver',
   // Plural is the natural search form ("motivational quotes"); the page also targets "motivational" (2.4K).
   'motivational-quote-screensaver': 'Motivational Quotes Screensaver',
   // Add "Screen": "update screen" and "android update screen" are how people search.
@@ -36,6 +35,14 @@ export const TOOL_GLANCE_HEADING_EN: Record<string, string> = {
   'monitor-test': 'What Is a Screen Test?',
   'oled-gray-test': 'What Is an OLED Test?',
   'no-signal-screen': 'What Are TV Color Bars and No Signal Screens?',
+  'broken-screen': 'What Is the Broken Screen Prank?',
+  'fake-google-meet': 'What Is a Fake Google Meet Screen?',
+  'zoom-lighting': 'What Is Zoom Lighting?',
+  'dvd-screensaver': 'What Is the DVD Screensaver?',
+  'hacker-typer': 'What Is Hacker Typer?',
+  'hacked-screen': 'What Is the Hacked Screen Prank?',
+  'screen-refresh-rate-test': 'What Is a Refresh Rate Test?',
+  'fake-ubuntu-update': 'What Is a Fake Ubuntu Update Screen?',
 }
 
 /**

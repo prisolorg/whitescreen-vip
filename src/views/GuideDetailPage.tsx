@@ -260,7 +260,7 @@ export function GuideDetailPage({ slug }: { slug: string }) {
             <div className="flex items-center gap-2 mb-4">
               <HelpCircle className="size-5 text-primary" aria-hidden="true" />
               <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
-                {t('guideFaq', 'Frequently asked questions')}
+                {t('guideFaq', 'Frequently Asked Questions')}
               </h2>
             </div>
             <div className="space-y-3">
@@ -281,9 +281,9 @@ export function GuideDetailPage({ slug }: { slug: string }) {
         {/* Contextual Call to Action to Tool & Pillar Pages */}
         <section className="mt-12 rounded-2xl border bg-gradient-to-r from-primary/10 via-card to-background p-6 text-center sm:text-left sm:flex sm:items-center sm:justify-between gap-6 shadow-sm">
           <div>
-            <h3 className="text-base sm:text-lg font-bold text-foreground">
+            <p className="text-base sm:text-lg font-bold text-foreground">
               {t('guideReady', 'Ready to test your display now?')}
-            </h3>
+            </p>
             <p className="mt-1 text-xs sm:text-sm text-muted-foreground">
               {t('guideReadyText', 'Run free browser tests, check for dead pixels, or open any of the 12 color screens.')}
             </p>
@@ -321,12 +321,12 @@ export function GuideDetailPage({ slug }: { slug: string }) {
 
         {/* Related Guides Section */}
         {relatedArticles.length > 0 && (
-          <section className="mt-12 border-t pt-8">
+          <section aria-label={t('guideRelated', 'Related display guides')} className="mt-12 border-t pt-8">
             <div className="flex items-center gap-2 mb-5">
               <BookOpen className="size-5 text-primary" aria-hidden="true" />
-              <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
+              <p className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
                 {t('guideRelated', 'Related display guides')}
-              </h2>
+              </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {relatedArticles.map((rel) => (
@@ -339,9 +339,9 @@ export function GuideDetailPage({ slug }: { slug: string }) {
                     <span className="text-[11px] font-semibold text-primary uppercase tracking-wider">
                       {rel.category}
                     </span>
-                    <h3 className="mt-1.5 text-sm font-bold text-foreground group-hover:text-primary transition-colors line-clamp-2">
+                    <p className="mt-1.5 text-sm font-bold text-foreground group-hover:text-primary transition-colors line-clamp-2">
                       {rel.title}
-                    </h3>
+                    </p>
                     <p className="mt-1.5 text-xs text-muted-foreground line-clamp-3 leading-relaxed">
                       {rel.metaDescription}
                     </p>

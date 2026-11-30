@@ -12,30 +12,52 @@ import { tx } from '@/lib/tx'
  * and why to use it. Written so a reader (or a search engine) gets the answer without scrolling.
  */
 export function ToolGlanceBlock({
-  name,
   glance,
-  heading,
   featuresHeading,
   benefitsHeading,
   rating,
+  ratingOnly,
 }: {
   name: string
   glance: ToolGlance
+  /** Kept for callers; no longer rendered (the "What is …?" heading was removed site-wide). */
   heading?: string
   /** Optional overrides for the two card headings (the English homepage sets its own). */
   featuresHeading?: string
   benefitsHeading?: string
   /** Visitor rating at build time; shown here (on every screen) to match the page's AggregateRating data. */
   rating?: RatingSummary
+  /** Show only the rating and author line: no answer text, no feature or benefit cards. */
+  ratingOnly?: boolean
 }) {
   const { t } = useTranslation()
+  if (ratingOnly) {
+    return (
+      <section aria-label={t('ratingLabel', 'Rating')} className="pb-2 pt-6">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-1 px-4 text-sm text-muted-foreground sm:px-6">
+          {rating && (
+            <p className="flex items-center gap-1.5">
+              <Star aria-hidden="true" className="size-4 fill-amber-400 text-amber-400" />
+              {tx('{average} out of 5 · {count} ratings')
+                .replace('{average}', rating.average.toFixed(1))
+                .replace('{count}', rating.count.toLocaleString('en-US'))}
+            </p>
+          )}
+          <p>
+            {t('builtBy', 'Built and tested by')}{' '}
+            <Link href={AUTHOR.path} rel="author" className="font-medium text-foreground underline-offset-4 hover:underline">
+              {AUTHOR.name}
+            </Link>
+          </p>
+        </div>
+      </section>
+    )
+  }
   return (
     <section aria-labelledby="answer-heading" className="pb-4 pt-8">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
-        <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{t('quickAnswer', 'Quick answer')}</p>
-        <h2 id="answer-heading" className="mt-1 text-2xl font-semibold tracking-tight">
-          {heading ?? t('whatIsTool', 'What is the {tool}?').replace('{tool}', name)}
-        </h2>
+        {/* No "What is the …?" heading: it repeated on every page. The eyebrow labels the section instead. */}
+        <p id="answer-heading" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{t('quickAnswer', 'Quick answer')}</p>
         {rating && (
           <p className="mt-2 flex items-center gap-1.5 text-sm text-muted-foreground">
             <Star aria-hidden="true" className="size-4 fill-amber-400 text-amber-400" />
@@ -47,7 +69,7 @@ export function ToolGlanceBlock({
         <p className="mt-3 max-w-3xl text-pretty text-lg leading-relaxed text-foreground/90"><RichText text={glance.answer} /></p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border bg-card p-5">
-            <h3 className="font-semibold">{featuresHeading ?? t('keyFeatures', 'Key features')}</h3>
+            <p className="font-semibold">{featuresHeading ?? t('keyFeatures', 'Key features')}</p>
             <ul className="mt-3 flex flex-col gap-2">
               {glance.features.map((feature) => (
                 <li key={feature} className="flex gap-2.5 text-sm leading-relaxed text-foreground/85">
@@ -58,7 +80,7 @@ export function ToolGlanceBlock({
             </ul>
           </div>
           <div className="rounded-xl border bg-card p-5">
-            <h3 className="font-semibold">{benefitsHeading ?? t('whyUseIt', 'Why use it')}</h3>
+            <p className="font-semibold">{benefitsHeading ?? t('whyUseIt', 'Why use it')}</p>
             <ul className="mt-3 flex flex-col gap-2">
               {glance.benefits.map((benefit) => (
                 <li key={benefit} className="flex gap-2.5 text-sm leading-relaxed text-foreground/85">
@@ -87,9 +109,9 @@ export function ToolSources({ sources }: { sources: { label: string; url: string
   return (
     <section aria-labelledby="sources-heading" className="pb-14">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        <h2 id="sources-heading" className="text-lg font-semibold tracking-tight">
+        <p id="sources-heading" className="text-lg font-semibold tracking-tight">
           {t('sourcesHeading', 'Sources and further reading')}
-        </h2>
+        </p>
         <ul className="mt-3 flex list-disc flex-col gap-1.5 pl-5 text-sm text-muted-foreground">
           {sources.map((source) => (
             <li key={source.url}>

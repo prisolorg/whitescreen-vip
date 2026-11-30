@@ -81,7 +81,7 @@ export function HubPage({ path }: { path: string }) {
             </div>
           ))}
           <h2 className="mb-6 mt-4 text-2xl font-semibold tracking-tight">
-            {isEnglish ? 'FAQ' : t('faqTitle', 'Frequently asked questions')}
+            {t('faqTitle', 'Frequently Asked Questions')}
           </h2>
           <FaqList faqs={content.faqs} />
         </section>

@@ -97,7 +97,7 @@ export const UI_TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     guideStepsHint: 'Tick each step as you go.',
     guideGuidelines: 'Key guidelines',
     guideTips: 'Inspection tips',
-    guideFaq: 'Frequently asked questions',
+    guideFaq: 'Frequently Asked Questions',
     guideReady: 'Ready to test your display now?',
     guideReadyText: 'Run free browser tests, check for dead pixels, or open any of the 12 color screens.',
     guideRelated: 'Related display guides',

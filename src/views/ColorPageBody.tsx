@@ -85,7 +85,7 @@ export function ColorPageBody({ color }: { color: ScreenColor }) {
     <>
       <JsonLd data={schema} />
       {faqSchema && <JsonLd data={faqSchema} />}
-      {glance && <ToolGlanceBlock name={localizedName} heading={language === 'en' ? undefined : localizedGlanceHeading(language, `${color.id}-screen`)} glance={glance} rating={ratingFor(color.path)} />}
+      {glance && <ToolGlanceBlock name={localizedName} heading={language === 'en' ? ({ black: 'What Is a Black Screen?', red: 'What Is a Red Screen?', green: 'What Is a Green Screen?' } as Record<string, string>)[color.id] : localizedGlanceHeading(language, `${color.id}-screen`)} {...(language === 'en' && color.id === 'black' ? { featuresHeading: 'Key Features', benefitsHeading: 'Why People Use It' } : {})} glance={glance} rating={ratingFor(color.path)} ratingOnly={language === 'en' && color.id === 'pink'} />}
       {usesStudioLayout(color.id) && <InlineAd className="mx-auto my-6 px-3 md:hidden" />}
       <ColorImage color={color} name={localizedName} />
       {KeywordGuide && <KeywordGuide />}
@@ -125,7 +125,7 @@ export function ColorPageBody({ color }: { color: ScreenColor }) {
         </Section>
       )}
       {guide && (
-        <Section id="faq" title="FAQ" className="border-t">
+        <Section id="faq" title={t('faqTitle', 'Frequently Asked Questions')} className="border-t">
           <div className="max-w-3xl">
             <FaqList faqs={guide.faqs} />
           </div>
