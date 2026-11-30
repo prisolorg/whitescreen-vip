@@ -5,7 +5,7 @@
  */
 export const TOOL_META: Record<string, [title: string, description: string]> = {
   'white-screen': [
-    'White Screen | Bright Full Screen Light | whitescreen.vip',
+    'White Screen – Go Full Screen at 100% Brightness (Free)',
     'Open a bright white screen in full screen with 1 click. Use it for Zoom lighting, video calls, photography, monitor cleaning and dead pixel tests. Free.',
   ],
   'black-screen': [
