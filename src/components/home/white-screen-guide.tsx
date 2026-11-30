@@ -1,26 +1,27 @@
+import type { ReactNode } from 'react'
 import Link from 'next/link'
 import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Keyword-led sections for the White Screen page (English). Order follows search demand:
- * bright white screen → blank / pure white screen → white screen for light → background images → white screen test.
+ * Keyword-led sections for the White Screen page (English), in the heading order the user set on 2026-11-30:
+ * bright → blank → light source → test → practical uses → background downloads.
  */
 
 export function WhiteScreenGuide() {
   return (
     <>
       {/* Cluster: bright white screen (~23.8K/mo) */}
-      <Section id="bright-heading" title="Bright White Screen: Get the Brightest White Your Display Can Show">
+      <Section id="bright-heading" title="Bright White Screen: Maximum Brightness on Any Display">
         <p className={p}>
           The bright white screen above is pure white (#FFFFFF) at 100%, the brightest color any display can show. How bright it
           actually looks depends on your device&apos;s own brightness setting, because a website can&apos;t raise the hardware
           backlight for you.
         </p>
 
-        <h3 className={h3}>How to Make the White Screen Brighter</h3>
+        <h3 className={h3}>How to Push Brightness Past the Default</h3>
         <ul className={ul}>
           <li>Keep the Brightness slider under the screen at 100% and choose Neutral or Cool.</li>
-          <li>Turn your device brightness all the way up (table below).</li>
+          <li>Turn your device brightness all the way up (table below); most devices don&apos;t start at their maximum.</li>
           <li>Switch off anything that tints or dims white: Night Light, Night Shift, True Tone, eye-comfort and battery-saver modes.</li>
           <li>Double-tap the screen to go full screen so no browser bars dim the edges.</li>
         </ul>
@@ -37,7 +38,7 @@ export function WhiteScreenGuide() {
           ]}
         />
 
-        <h3 className={h3}>Is a Very Bright Screen Safe for Your Eyes?</h3>
+        <h3 className={h3}>Is Maximum Brightness Safe for Your Eyes?</h3>
         <p className={p}>
           A steady white screen doesn&apos;t flicker or flash, but full brightness in a dark room can feel harsh. Lower the slider or
           pick Warm when you only need soft light, and look away for a moment every 20 minutes if you use it for a long time.
@@ -45,7 +46,7 @@ export function WhiteScreenGuide() {
       </Section>
 
       {/* Cluster: blank / plain (~13.6K) + pure / all / full white (~8.5K) */}
-      <Section id="blank-heading" title="Blank White Screen: A Plain, Pure White Screen With Nothing On It">
+      <Section id="blank-heading" title="Blank White Screen With Nothing on It">
         <p className={p}>
           A blank white screen is just that: an all white screen with no text, icons or cursor. A plain white screen like this works as a
           clean backdrop, a light panel or a way to clear your screen in one tap.
@@ -56,7 +57,11 @@ export function WhiteScreenGuide() {
           <li>Press Esc or double-tap again to leave fullscreen.</li>
         </ul>
 
-        <h3 className={h3}>Pure White vs Warm, Soft and Off-White Screens</h3>
+        <h3 className={h3}>Pure White vs Warm, Soft and Off-White Shades</h3>
+        <p className={p}>
+          Blank and pure white are the same thing here: a screen filled with #FFFFFF and nothing else. For a softer look, use the Cool,
+          Neutral and Warm buttons and the Brightness slider.
+        </p>
         <Table
           caption="Shades of white you can get with the Cool, Neutral and Warm buttons"
           head={['Shade', 'How to get it', 'Best for']}
@@ -70,7 +75,7 @@ export function WhiteScreenGuide() {
       </Section>
 
       {/* Cluster: white screen for light / flashlight / lighting (~10.2K) */}
-      <Section id="light-heading" title="White Screen for Light: Use Your Screen as a Lamp">
+      <Section id="light-heading" title="Using Your Display as a Light Source">
         <p className={p}>
           Your screen makes a soft, even light source, and at full brightness it gives off a surprisingly bright white light. Turn the
           Brightness slider and device brightness up, choose a warmth, and switch on Keep screen awake so the light doesn&apos;t go out
@@ -87,10 +92,32 @@ export function WhiteScreenGuide() {
             ['Quick flashlight', 'Neutral', 'Fullscreen on your phone at full brightness'],
           ]}
         />
-        <h3 className={h3}>Use Your Phone or Laptop as a Flashlight</h3>
+
+        <h3 className={h3}>Phone or Laptop as a Flashlight</h3>
         <p className={p}>
           Open this white screen on your phone, turn brightness to max and double-tap for fullscreen. This light screen is gentler than the
           camera flash, which makes it handy for finding things in a dark room without waking anyone.
+        </p>
+
+        <h3 className={h3}>Reading Light for Books and Notes</h3>
+        <p className={p}>
+          An online bright white background works as a reading light for books, documents and study notes at whatever brightness you choose,
+          without a separate lamp. Unlike a bulky table lamp, it takes up no extra space and goes wherever your device goes.
+        </p>
+        <p className={p}>
+          Keep evening light low, though. &ldquo;Compared with dim light, exposure to room light before bedtime suppressed melatonin onset
+          in 99% of individuals and shortened melatonin duration by about 90 minutes,&rdquo; notes a study in the Journal of Clinical
+          Endocrinology &amp; Metabolism (
+          <a href="https://pubmed.ncbi.nlm.nih.gov/21193540/" className={link} target="_blank" rel="noopener noreferrer">
+            Gooley et al., 2011
+          </a>
+          ). Choose Warm and a lower brightness at night.
+        </p>
+
+        <h3 className={h3}>Emergency Light During Power Cuts</h3>
+        <p className={p}>
+          When the power goes out, a white full screen on a charged phone, tablet or laptop gives enough light to move around a dark room.
+          It is gentler on the eyes than a phone flashlight; turn on Keep screen awake so it stays lit.
         </p>
         <p className={p}>
           Want more control? Try the <Link href="/ring-light" className={link}>Ring Light</Link> for a circular catchlight or{' '}
@@ -98,10 +125,50 @@ export function WhiteScreenGuide() {
         </p>
       </Section>
 
-      {/* Cluster: white screen background / page / image (~5K) */}
-      <Section id="background-heading" title="White Screen Background and Image Downloads">
+      {/* Cluster: white screen test (~2.3K) + dust / cleaning / cracks */}
+      <Section id="test-heading" title="White Screen Test for Dead Pixels and Dust">
         <p className={p}>
-          Need a white screen as a file? Use Download under the screen to save a pure white PNG at the size you need. Your chosen
+          A full white screen is the quickest display check for dead pixels, uneven backlight, color tint and dust. Go fullscreen at full
+          brightness and look across the whole panel.
+        </p>
+
+        <h3 className={h3}>What to Look For During the Test</h3>
+        <Table
+          caption="What a white screen test can reveal"
+          head={['What you see', 'What it may mean', 'Next step']}
+          rows={[
+            ['Black or dark dots', 'Dead pixels', <Link key="d" href="/dead-pixel-test" className={link}>Dead pixel test</Link>],
+            ['Patches, dark corners or clouds', 'Uneven backlight', <Link key="u" href="/gray-screen" className={link}>Grey screen</Link>],
+            ['White looks yellow, blue or pink', 'Color settings or panel tint', <Link key="c" href="/screen-color-test" className={link}>Screen color test</Link>],
+            ['Faint shapes of old images', 'Burn-in or image retention', <Link key="b" href="/screen-burn-in-test" className={link}>Burn-in test</Link>],
+            ['Specks that move when you wipe', 'Dust or smudges, not pixels', 'Clean the screen and check again'],
+          ]}
+        />
+        <p className={p}>
+          Then switch to the <Link href="/black-screen" className={link}>black screen</Link>: stuck pixels and backlight bleed show up best on
+          black. The <Link href="/blue-screen" className={link}>Blue Screen</Link> helps spot color accuracy issues.
+        </p>
+
+        <h3 className={h3}>Spotting Dust and Smudges Before Cleaning</h3>
+        <p className={p}>
+          Bright white makes fingerprints, dust and streaks easy to see on monitors, TVs and phones. Dust wipes away; a dead pixel stays put
+          as a dark dot. Turn the display off, wipe it with a microfiber cloth and a screen-safe cleaner, then open the white screen again to
+          check for spots you missed.
+        </p>
+
+        <h3 className={h3}>Checking a Phone for Cracks or Damage</h3>
+        <p className={p}>
+          Hairline cracks, pressure marks and dark spots stand out against bright white. Tilt the phone under a light as well, since some
+          cracks only show at an angle.
+        </p>
+      </Section>
+
+      <WhiteScreenUses />
+
+      {/* Cluster: white screen background / page / image (~5K) */}
+      <Section id="background-heading" title="Background Images to Download (PNG & JPG)">
+        <p className={p}>
+          Need a white screen as a file? Use Download under the screen to save a pure white PNG or JPG at the size you need. Your chosen
           brightness and warmth are applied to the image.
         </p>
         <ul className={ul}>
@@ -123,56 +190,88 @@ export function WhiteScreenGuide() {
           collection.
         </p>
       </Section>
-
-      {/* Cluster: white screen test (~2.3K) */}
-      <Section id="test-heading" title="White Screen Test: What to Look For">
-        <p className={p}>
-          A full white screen is the quickest display check. Go fullscreen at full brightness and look across the whole panel.
-        </p>
-        <Table
-          caption="What a white screen test can reveal"
-          head={['What you see', 'What it may mean', 'Next step']}
-          rows={[
-            ['Black or dark dots', 'Dead pixels', <Link key="d" href="/dead-pixel-test" className={link}>Dead pixel test</Link>],
-            ['Patches, dark corners or clouds', 'Uneven backlight', <Link key="u" href="/gray-screen" className={link}>Grey screen</Link>],
-            ['White looks yellow, blue or pink', 'Color settings or panel tint', <Link key="c" href="/screen-color-test" className={link}>Screen color test</Link>],
-            ['Faint shapes of old images', 'Burn-in or image retention', <Link key="b" href="/screen-burn-in-test" className={link}>Burn-in test</Link>],
-            ['Specks that move when you wipe', 'Dust or smudges, not pixels', 'Clean the screen and check again'],
-          ]}
-        />
-        <p className={p}>
-          Then switch to the <Link href="/black-screen" className={link}>black screen</Link>: stuck pixels and backlight bleed show up best on black.
-        </p>
-      </Section>
     </>
   )
 }
 
-/** FAQs for long-tail intents that have no section of their own (blank vs pure, tracing, cleaning). */
-export const WHITE_SCREEN_EXTRA_FAQS = [
+/** Practical uses: one H2, one H3 per group of related uses. */
+const USES: { title: string; body: ReactNode[] }[] = [
   {
-    question: 'What is the difference between a blank white screen and a pure white screen?',
-    answer:
-      'They are the same thing here: a screen filled with pure white (#FFFFFF) and nothing else. Choose Warm or lower the brightness if you want a softer, off-white look.',
+    title: 'Product and Portrait Photography Backdrop',
+    body: [
+      'A bright white screen spreads light evenly, so you can light the subject without harsh shadows and keep colors accurate. For product photos, use it as a small backdrop or fill light for constant, shadow-free light that makes ecommerce listings and still-life shots stand out.',
+      'In portrait photography, a full white background highlights a person’s features and expressions under gentle light, which suits headshots and profile photos. A screen stays cool, unlike hot studio lamps, and works well beside a window as fill light.',
+    ],
   },
   {
-    question: 'Can I use a white screen for tracing?',
-    answer:
-      'Yes. A tablet or monitor at full brightness works as a simple lightbox. Tape your paper in place and trace gently without pressing hard on the screen.',
+    title: 'Fill Light for Video Calls and YouTube',
+    body: [
+      'Struggling with poor light from windows or doors during calls and interviews? A white light screen gives you steady, even fill light for video calls. With adjustable brightness and full-screen mode it lights your face softly, so you look clear and confident on every call.',
+      'As a YouTube background, a blank white screen gives a clean, minimal look that keeps product reviews, tutorials and talking-head videos front and center.',
+    ],
   },
   {
-    question: 'Does a white screen help me clean my monitor?',
-    answer:
-      'A white screen makes dust, fingerprints and streaks easy to spot. Turn the display off before wiping it, then open the white screen again to check for spots you missed.',
+    title: 'Makeup and Grooming Light',
+    body: [
+      'A blank white screen gives bright, daylight-like light on your face for makeup, shaving and grooming, so colors look true and details stand out. Choose Neutral for accurate shades or Warm for a softer look.',
+    ],
   },
   {
-    question: 'Can I use a white screen as a light for Zoom calls?',
-    answer:
-      'Yes. Put a laptop, tablet or second monitor in front of you at full brightness, just behind or beside your camera. Choose Warm for a softer, more natural skin tone.',
+    title: 'Tracing, Flipbooks and Animation Frames',
+    body: [
+      'A blank white screen can act as a virtual lightbox. Lay paper over a tablet at full brightness to trace sketches, practice calligraphy or cut stencils; tape the paper down and trace gently without pressing hard on the screen.',
+      'Animators use the same even light to align drawings frame by frame and spot errors before flipping through the pages, which is how a flipbook creates the illusion of movement.',
+    ],
   },
   {
-    question: 'Can a white screen show cracks or damage on my phone?',
-    answer:
-      'It helps. Hairline cracks, pressure marks and dark spots stand out against bright white. Tilt the phone under a light as well, since some cracks only show at an angle.',
+    title: 'Study Sessions and Dual-Monitor Focus',
+    body: [
+      'A plain white page with nothing on it removes distractions from your field of view, which makes it easier to stay on task while you study. In a dual-display setup, a complete white screen on one monitor acts as a soft desk light while the other holds your work.',
+    ],
   },
-] as const
+  {
+    title: 'Eye Breaks Between Light and Dark Modes',
+    body: [
+      'When you work for long stretches, switch to a plain white page or a full black screen for a short break. A blank screen gives your eyes a rest from busy content, which helps you feel more comfortable when you get back to work.',
+    ],
+  },
+  {
+    title: 'Presentations, Timers and Simple Digital Signage',
+    body: [
+      <>
+        A white color screen behind your slides or on a second display keeps attention on your content, and a bright background makes a
+        timer easy to read from across the room in kitchens and classrooms. For a full-screen countdown, open the{' '}
+        <Link href="/countdown-timer" className={link}>countdown timer</Link>.
+      </>,
+      'For simple digital signage, overlay text or images on a white screen and you have an eye-catching display for announcements and promotions in shops and at events.',
+    ],
+  },
+  {
+    title: 'Viewing X-Ray Films and Negatives',
+    body: [
+      'Need a quick backlight to look at an X-ray film or a film negative? A white screen with adjustable brightness turns a laptop, tablet or monitor into a simple, portable viewer, which can help students, dental and veterinary staff, photographers, or anyone looking at their own films at home.',
+      'It is a convenience, not a medical device: for diagnosis, rely on a proper viewer or the digital images and your clinician’s reading.',
+    ],
+  },
+]
+
+function WhiteScreenUses() {
+  return (
+    <Section id="uses-heading" title="20+ Practical Uses">
+      <p className={p}>
+        People use this white screen tool for everything from photography to screen testing. Beyond the light and testing ideas above, here
+        are more practical ways to put it to work.
+      </p>
+      {USES.map((use) => (
+        <div key={use.title}>
+          <h3 className={h3}>{use.title}</h3>
+          {use.body.map((para, i) => (
+            <p key={i} className={p}>
+              {para}
+            </p>
+          ))}
+        </div>
+      ))}
+    </Section>
+  )
+}

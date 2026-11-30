@@ -15,11 +15,16 @@ export function ToolGlanceBlock({
   name,
   glance,
   heading,
+  featuresHeading,
+  benefitsHeading,
   rating,
 }: {
   name: string
   glance: ToolGlance
   heading?: string
+  /** Optional overrides for the two card headings (the English homepage sets its own). */
+  featuresHeading?: string
+  benefitsHeading?: string
   /** Visitor rating at build time; shown here (on every screen) to match the page's AggregateRating data. */
   rating?: RatingSummary
 }) {
@@ -42,7 +47,7 @@ export function ToolGlanceBlock({
         <p className="mt-3 max-w-3xl text-pretty text-lg leading-relaxed text-foreground/90"><RichText text={glance.answer} /></p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border bg-card p-5">
-            <h3 className="font-semibold">{t('keyFeatures', 'Key features')}</h3>
+            <h3 className="font-semibold">{featuresHeading ?? t('keyFeatures', 'Key features')}</h3>
             <ul className="mt-3 flex flex-col gap-2">
               {glance.features.map((feature) => (
                 <li key={feature} className="flex gap-2.5 text-sm leading-relaxed text-foreground/85">
@@ -53,7 +58,7 @@ export function ToolGlanceBlock({
             </ul>
           </div>
           <div className="rounded-xl border bg-card p-5">
-            <h3 className="font-semibold">{t('whyUseIt', 'Why use it')}</h3>
+            <h3 className="font-semibold">{benefitsHeading ?? t('whyUseIt', 'Why use it')}</h3>
             <ul className="mt-3 flex flex-col gap-2">
               {glance.benefits.map((benefit) => (
                 <li key={benefit} className="flex gap-2.5 text-sm leading-relaxed text-foreground/85">
