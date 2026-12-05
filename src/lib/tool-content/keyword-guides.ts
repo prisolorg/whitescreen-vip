@@ -54,12 +54,16 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     faqs: [
       {
         question: 'Can It Damage My Screen?',
-        answer: 'No. The broken screen prank is only an image drawn in your browser. Press Esc or close the tab and the screen is back to normal.',
+        answer: 'No. The cracks are only an image drawn in your browser. Press Esc or close the tab and the display is back to normal.',
       },
       {
         question: 'Does It Work on a Chromebook?',
         answer:
-          'Yes. The broken screen prank works in any modern browser, including Chromebooks, Windows and Mac computers, phones, tablets and smart TV browsers. Nothing is installed.',
+          'Yes. This screen-crack simulation runs online in any modern browser, including Chromebooks, Windows and Mac computers, phones, tablets and smart TVs. Nothing is installed.',
+      },
+      {
+        question: 'Why Do My First Cracks Disappear?',
+        answer: 'Only the latest eight impacts stay on screen, so the oldest one fades out as you add more. Switching the crack style also clears them.',
       },
       {
         question: 'How Do I Play This Prank Responsibly?',
