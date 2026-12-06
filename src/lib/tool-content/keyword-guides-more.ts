@@ -177,7 +177,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     faqs: [
       {
         question: 'Does It Show Real Radar or Aircraft Data?',
-        answer: 'No. Every contact on the fake radar screen is randomly generated in your browser. It is for entertainment and props only.',
+        answer: 'No. Every contact on this fake radar is randomly generated in your browser. It is for entertainment and props only.',
       },
       {
         question: 'Why Do the Blips Fade?',

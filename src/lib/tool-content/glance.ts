@@ -294,7 +294,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'broken-screen': {
     answer:
-      'This cracked screen prank fills your display with a realistic cracked-glass image: impact point, spreading cracks and optional LCD ink damage, with a crack sound. Leave it on a friend’s phone or computer, then reveal the joke by tapping the close button or pressing Esc.',
+      'The broken screen prank fills your display with a realistic cracked-glass image: impact point, spreading cracks and optional LCD ink damage, with a crack sound. Leave it on a friend’s phone or computer, then reveal the joke by tapping the close button or pressing Esc.',
     features: ['Six crack styles, from spider web to bleeding LCD', 'Tap or click to add up to 8 impacts', 'Crack sound, on by default', 'Wallpaper, lock screen, screen off or white backgrounds', 'Download PNG at your screen resolution'],
     benefits: ['Classic harmless prank that looks real', 'Works on phones, tablets and PCs', 'No app install, nothing is changed on the device'],
   },

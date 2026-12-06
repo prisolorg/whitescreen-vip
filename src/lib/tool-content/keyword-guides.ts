@@ -59,7 +59,7 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Does It Work on a Chromebook?',
         answer:
-          'Yes. This screen-crack simulation runs online in any modern browser, including Chromebooks, Windows and Mac computers, phones, tablets and smart TVs. Nothing is installed.',
+          'Yes. This screen prank runs online in any modern browser, including Chromebooks, Windows and Mac computers, phones, tablets and smart TVs. Nothing is installed.',
       },
       {
         question: 'Why Do My First Cracks Disappear?',
