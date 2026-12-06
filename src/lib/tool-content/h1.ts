@@ -13,10 +13,10 @@ export const TOOL_H1_EN: Record<string, string> = {
   'screen-resolution-test': 'What Is My Screen Resolution?',
   // "screen test" 28.6K vs "monitor test" 6.7K.
   'monitor-test': 'Screen Test',
-  // "oled test" 3.3K; "oled gray test" has no measurable volume.
-  'oled-gray-test': 'OLED Test',
-  // "tv color bars" 1.3K; "no signal screen" has no measurable volume.
-  'no-signal-screen': 'TV Color Bars & No Signal Screen',
+  // "oled grey uniformity test" 8.1K; "oled test" 5.4K and "oled gray test" 4.4K kept as partial matches.
+  'oled-gray-test': 'OLED Grey Uniformity Test',
+  // "no signal screen" 1.9K; "tv color bars" 1.6K goes in the meta title.
+  'no-signal-screen': 'No Signal Screen',
   // "grey screen" 5.5K vs "gray screen" 2.5K; the URL and menus keep Gray.
   'gray-screen': 'Grey Screen',
   'matrix-screensaver': 'Matrix Screensaver',
@@ -26,15 +26,17 @@ export const TOOL_H1_EN: Record<string, string> = {
   'fake-android-update': 'Fake Android Update Screen',
   'fake-windows-xp-update': 'Fake Windows XP Update Screen',
   // "fake chromebook" 140, "chromebook update/updating screen" 220 vs "fake chrome os update" ~0.
-  'fake-chrome-os-update': 'Fake Chromebook Update Screen',
+    'fake-chrome-os-update': 'Fake Chromebook Update Screen',
+  // "apple update screen" 170, "mac update screen" 110 vs "fake mac update" 50.
+  'fake-mac-update': 'Fake Mac Update Screen',
 }
 
 /** English "Quick answer" headings where "What is the {H1}?" would read badly. */
 export const TOOL_GLANCE_HEADING_EN: Record<string, string> = {
   'screen-resolution-test': 'What Is Screen Resolution?',
   'monitor-test': 'What Is a Screen Test?',
-  'oled-gray-test': 'What Is an OLED Test?',
-  'no-signal-screen': 'What Are TV Color Bars and No Signal Screens?',
+  'oled-gray-test': 'What Is an OLED Grey Uniformity Test?',
+  'no-signal-screen': 'What Is a No Signal Screen?',
   'broken-screen': 'What Is the Broken Screen Prank?',
   'fake-google-meet': 'What Is a Fake Google Meet Screen?',
   'zoom-lighting': 'What Is Zoom Lighting?',
@@ -42,7 +44,8 @@ export const TOOL_GLANCE_HEADING_EN: Record<string, string> = {
   'hacker-typer': 'What Is Hacker Typer?',
   'hacked-screen': 'What Is the Hacked Screen Prank?',
   'screen-refresh-rate-test': 'What Is a Refresh Rate Test?',
-  'fake-ubuntu-update': 'What Is a Fake Ubuntu Update Screen?',
+    'fake-ubuntu-update': 'What Is a Fake Ubuntu Update Screen?',
+  'fake-mac-update': 'What Is a Fake Mac Update Screen?',
 }
 
 /**

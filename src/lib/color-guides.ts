@@ -87,11 +87,11 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'Does This Page Remove My Background?',
-        answer: 'No. The green screen page shows solid green and lets you download green images. The background removal happens in your video editor, streaming software or video-call app.',
+        answer: 'No. This page shows solid green and lets you download a green screen image. The background removal happens in your video editor, streaming software or video-call app.',
       },
       {
         question: 'What Color Is Chroma Key Green?',
-        answer: 'This page shows pure green (#00FF00). Studio chroma key green is a slightly darker, less saturated green, but any bright, even green keys well. Light your subject separately so no green spills onto them.',
+        answer: 'This page shows pure green (#00FF00). Studio green is a slightly darker, less saturated shade, but any bright, even green keys well. Light your subject separately so no green spills onto them.',
       },
       {
         question: 'How Do I Get a Light Green Shade?',
@@ -134,15 +134,15 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     sections: [],
     faqs: [
       {
-        question: 'Is a yellow screen easier on the eyes?',
+        question: 'Is yellow easier on the eyes?',
         answer: 'Yellow has no blue light, which many people find more relaxing in the evening. Full-brightness yellow is still bright, so lower the Brightness slider for a softer warm light.',
       },
       {
-        question: 'Can I make the yellow screen warmer or softer?',
+        question: 'Can I make it warmer or softer?',
         answer: 'Yes. Choose Warm for a golden yellow and lower the Brightness slider for a dimmer, soft light.',
       },
       {
-        question: 'Can I download a yellow screen image?',
+        question: 'Can I download a yellow image?',
         answer: 'Yes. Use Download under the preview to save a yellow PNG at 1080p, 2K, 4K or phone size, or at any custom size up to 8K.',
       },
     ],

@@ -77,7 +77,7 @@ export function GreyScreenGuide() {
         <p className={p}>
           Some unevenness is normal on large panels. The{' '}
           <Link href="/guides/screen-uniformity-test" className={link}>screen uniformity test guide</Link> explains what counts as a defect. On
-          OLED, use the <Link href="/oled-gray-test" className={link}>OLED test</Link> for near-black banding and the{' '}
+          OLED, use the <Link href="/oled-gray-test" className={link}>OLED grey uniformity test</Link> for near-black banding and the{' '}
           <Link href="/oled-burn-in-test" className={link}>OLED burn-in test</Link> for faint logos and bars.
         </p>
       </Section>

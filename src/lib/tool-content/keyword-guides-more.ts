@@ -118,7 +118,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Will It Change My Phone?',
         answer:
-          'No. The fake Android update is a web page in fullscreen. Nothing is downloaded or installed, and a tap on the exit button or the back gesture takes you straight out.',
+          'No. The fake Android update screen is a web page in fullscreen. Nothing is downloaded or installed, and a tap on the exit button or the back gesture takes you straight out.',
       },
       {
         question: 'Does the Update Ever Finish?',
@@ -301,9 +301,9 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
         answer: 'Yes. Choose Green, Blue, Red or Gold under the screen. Open More for characters, speed, density and character size.',
       },
       {
-        question: 'What Are the Falling Matrix Characters?',
+        question: 'Which Characters Appear?',
         answer:
-          'By default the Matrix screensaver uses half-width Japanese katakana mixed with digits and symbols. Switch Characters to Binary for 0s and 1s, or Alphanumeric for letters and numbers.',
+          'By default the rain uses half-width Japanese katakana mixed with digits and symbols. Switch Characters to Binary for 0s and 1s, or Alphanumeric for letters and numbers.',
       },
       {
         question: 'How Do I Exit Fullscreen?',
@@ -321,7 +321,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Can I Save a Quote as a Wallpaper?',
         answer:
-          'There is no download, but you can pause the motivational quotes screensaver on a quote in fullscreen and take a screenshot to use as a phone wallpaper or lock screen.',
+          'There is no download, but you can pause the quote screensaver on a line in fullscreen and take a screenshot to use as a phone wallpaper or lock screen.',
       },
       {
         question: 'Can I Show a Clock With the Quotes?',
@@ -342,24 +342,24 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: OledBurnInGuide,
     faqs: [
       {
-        question: 'How Long Does Burn-In Take to Develop?',
+        question: 'How Long Does Wear Take?',
         answer:
           'Usually thousands of hours of the same static image at high brightness. Normal, varied use rarely causes it within the first few years; a fixed logo or taskbar shown for many hours a day can do it sooner.',
       },
       {
         question: 'Can This Test Fix It?',
         answer:
-          'No. The OLED burn-in test only shows burn-in. Permanent burn-in is worn pixels; your display’s pixel refresh can make it less visible. Temporary image retention fades on its own.',
+          'No. It only shows the shapes. Worn pixels are permanent; your display’s pixel refresh can make them less visible. Temporary image retention fades on its own.',
       },
       {
-        question: 'Is It Burn-In or Image Retention?',
+        question: 'Is It Wear or Retention?',
         answer:
-          'Play varied content for an hour, then run the OLED burn-in test again. A shape that fades was image retention; one that stays the same is burn-in.',
+          'Play varied content for an hour, then run the OLED burn-in test again. A shape that fades was image retention; one that stays the same is permanent pixel wear.',
       },
       {
-        question: 'Does QLED Get Burn-In?',
+        question: 'Does QLED Get It Too?',
         answer:
-          'QLED is an LCD with a backlight, so true burn-in is very rare. A ghost image on a QLED is almost always image retention, which fades.',
+          'QLED is an LCD with a backlight, so true pixel wear is very rare. A ghost image on a QLED is almost always image retention, which fades.',
       },
       {
         question: 'Can I Run It on My Phone?',
@@ -372,7 +372,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: RingLightGuide,
     faqs: [
       {
-        question: 'Can a Screen Replace a Real Ring Light?',
+        question: 'Can a Screen Replace an LED Light?',
         answer:
           'For video calls, selfies and makeup, a bright screen works surprisingly well. A real LED light is brighter and better for filming in a dark room or from far away.',
       },
@@ -444,22 +444,22 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     faqs: [
       {
         question: 'How Long Does It Take?',
-        answer: 'About a minute. Step through all 9 colors of the dead pixel test in fullscreen and look over the whole screen on each one.',
+        answer: 'About a minute. Step through all 9 colors in fullscreen and look over the whole screen on each one.',
       },
       {
-        question: 'Is One Dead Pixel Normal?',
+        question: 'Is One Faulty Pixel Normal?',
         answer:
           'It happens, and many makers only replace a screen after a set number of faulty pixels. Check the warranty policy for your monitor, laptop or phone.',
       },
       {
         question: 'What Is the Difference Between Dead and Stuck Pixels?',
         answer:
-          'A dead pixel never lights up and looks black. A stuck pixel stays on one color, like red, green or blue, and can sometimes be fixed by flashing colors over it.',
+          'A dead one never lights up and looks black. A stuck pixel stays on one color, like red, green or blue, and can sometimes be fixed by flashing colors over it.',
       },
       {
         question: 'Can Dead Pixels Spread?',
         answer:
-          'Usually not. A single dead pixel tends to stay as it is. A cluster that grows over days often points to physical damage or a failing panel, which is worth a warranty claim.',
+          'Usually not. A single dead dot tends to stay as it is. A cluster that grows over days often points to physical damage or a failing panel, which is worth a warranty claim.',
       },
       {
         question: 'Does It Work on OLED Screens?',
@@ -619,7 +619,11 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Does It Work on LCD Screens?',
-        answer: 'Yes, but on an LCD this OLED test mostly shows backlight glow and bleed on dark gray. For those, the screen uniformity test is a better fit.',
+        answer: 'Yes, but on an LCD this OLED grey test mostly shows backlight glow and bleed on dark gray. For those, the screen uniformity test is a better fit.',
+      },
+      {
+        question: 'How Do I Spot Dirty Screen Effect?',
+        answer: 'Open the 5% or 10% field in fullscreen and look slowly across the screen. It is the quickest way to check your OLED for dirty screen effect: smudges that stay in place while your eyes move are DSE.',
       },
       {
         question: 'What Brightness Should I Use?',
@@ -641,7 +645,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Does It Actually Hack Anything?',
         answer:
-          'No. Hacker Typer only shows pre-written text on your own screen. It runs no commands, connects to no network and touches no files.',
+          'No. It only shows pre-written fake code on your own screen. It runs no commands, connects to no network and touches no files.',
       },
       {
         question: 'How Do I Get Access Granted?',
@@ -661,7 +665,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Why Doesn’t the F Key Open Fullscreen?',
         answer:
-          'Because every key types code in Hacker Typer. Use the Fullscreen button instead, and press Esc to leave.',
+          'Because every key types code here. Use the Fullscreen button instead, and press Esc to leave.',
       },
       {
         question: 'Is It Safe to Use at School or Work?',
@@ -725,21 +729,25 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     faqs: [
       {
         question: 'How Do I Show It on My TV?',
-        answer: 'Open the no signal screen in your TV’s browser, or cast or plug in a laptop, then press F or the Fullscreen button.',
+        answer: 'Open the no signal screen in your TV’s browser, or cast or plug in a laptop, then press F or the Fullscreen button. It is the easiest way to show color bars on any TV.',
+      },
+      {
+        question: 'Is It Safe to Leave On?',
+        answer: 'For an evening, yes. Like any still image, it can leave faint temporary marks on some OLED TVs if it stays on for many hours, so turn it off when the party or shoot ends.',
       },
       {
         question: 'Can I Change the Message?',
         answer: 'Yes. Open More to type your own message (up to 24 characters) and input name (up to 16), such as HDMI 2 or AV.',
       },
       {
-        question: 'What Is the Beep That Plays With Color Bars?',
+        question: 'What Is the Beep With the Bars?',
         answer:
-          'A steady 1 kHz test tone that broadcasters played with TV color bars to line up audio levels. Turn it on with the 1 kHz tone button.',
+          'A steady 1 kHz test tone that broadcasters played with test patterns to line up audio levels. Turn it on with the 1 kHz tone button.',
       },
       {
-        question: 'Can I Calibrate My TV With These Color Bars?',
+        question: 'Can I Calibrate My TV With This?',
         answer:
-          'Not accurately. The TV color bars here are drawn by the browser for the look, without the reference signals a proper calibration pattern needs.',
+          'Not accurately. The SMPTE color bars here are drawn by the browser for the look, without the reference signals a proper calibration pattern needs.',
       },
     ],
   },

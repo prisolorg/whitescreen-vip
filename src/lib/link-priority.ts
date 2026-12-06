@@ -46,12 +46,12 @@ export const H1_KEYWORD_VOLUME: Record<string, number> = {
   'fake-windows-xp-update': 140, // "windows update prank"
   'orange-screen': 3900,
   'magenta-screen': 50,
-  'oled-gray-test': 3320, // "oled test"
+  'oled-gray-test': 8100, // "oled grey uniformity test"
   'yellow-screen': 3100,
   'green-screen': 6400, // CSV has no head term; "greenscreen" spelling
   'blue-screen': 1300, // CSV has no head term; "bluescreen" spelling
   'hacked-screen': 1430, // "hacked screen"
-  'no-signal-screen': 1290, // "tv color bars"
+  'no-signal-screen': 1900, // "no signal screen"
   'fake-windows-11-update': 1210,
   'fake-zoom-meeting': 1000,
   'zoom-lighting': 560,
@@ -73,7 +73,7 @@ export function byKeywordVolume<T extends { slug: string }>(items: readonly T[])
  */
 const LINK_LABEL_EN: Record<string, string> = {
   'screen-resolution-test': 'My Screen Resolution',
-  'no-signal-screen': 'TV Color Bars',
+  'no-signal-screen': 'No Signal Screen',
 }
 
 export function linkLabelEn(slug: string, fallback: string) {

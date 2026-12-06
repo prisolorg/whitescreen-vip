@@ -67,7 +67,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'yellow-screen': {
     answer:
-      'A yellow screen fills your display with pure yellow (#FFFF00): red and green at full strength with blue switched off. That makes it a warm, blue-free light for reading, calls and evenings, a cheerful backdrop for photos, and a quick check for a dead red or green subpixel.',
+      'A yellow screen fills your display with pure yellow (yellow hex code #FFFF00): red and green at full strength with blue switched off. That makes it a warm, blue-free light for reading, calls and evenings, a cheerful backdrop for photos, and a quick check for a dead red or green subpixel.',
     features: ['Pure #FFFF00 with no blue light', 'Warm for a golden yellow, Cool for a lemon yellow', 'Brightness down to 10% for a soft reading light', 'Yellow PNG download for wallpapers and designs'],
     benefits: ['Warm light without the blue of a white screen', 'Bright, cheerful backdrop for photos and videos', 'Shows dead red or green subpixels'],
     sources: [RGB],
@@ -116,7 +116,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'dead-pixel-test': {
     answer:
-      'A dead pixel test fills your screen with solid colors, one after another, so faulty pixels stand out. A dead pixel stays black on every color, a stuck pixel stays one bright color, and a hot pixel stays white. The full check takes about a minute on any monitor, laptop, TV or phone.',
+      'A dead pixel test fills your screen with solid colors, one after another, so faulty pixels stand out. A dead one stays black on every color, a stuck pixel stays one bright color, and a hot pixel stays white. The full check takes about a minute on any monitor, laptop, TV or phone.',
     features: [
       '9 fullscreen colors, from black and white to cyan, magenta and yellow',
       'Auto-cycle every 1–10 seconds, or step with taps and arrow keys',
@@ -164,7 +164,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'oled-gray-test': {
     answer:
-      'An OLED test shows very dark gray steps near black, where OLED panels most often show problems. It reveals near-black banding, mura (blotchy patches), vertical lines and uneven shading that bright content hides on OLED TVs, monitors and phones. Tint and clouding at the bright end are easier to judge on a plain [white screen](/).',
+      'An OLED grey uniformity test shows very dark gray steps near black, where OLED panels most often show problems. It reveals near-black banding, mura (blotchy patches), vertical lines and uneven shading that bright content hides on OLED TVs, monitors and phones. Tint and clouding at the bright end are easier to judge on a plain [white screen](/).',
     features: [
       'Near-black gray steps from 1% to 20%, plus a ramp',
       'Full-screen fields with no overlays',
@@ -176,7 +176,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'oled-burn-in-test': {
     answer:
-      'An OLED burn-in test shows solid fullscreen colors so faded logos, status bars, navigation buttons or game HUDs left by uneven pixel wear become visible. Burn-in is permanent wear; image retention is temporary and fades. Both are easiest to spot on gray, red and blue. A [full white screen](/) at high brightness is a quick first look, since worn areas can appear slightly dimmer or tinted.',
+      'An OLED burn-in test shows solid fullscreen colors so faded logos, status bars, navigation buttons or game HUDs left by uneven pixel wear become visible. Pixel wear is permanent; image retention is temporary and fades. Both are easiest to spot on gray, red and blue. A [full white screen](/) at high brightness is a quick first look, since worn areas can appear slightly dimmer or tinted.',
     features: [
       'Solid gray, red, green, blue and white fields',
       'Auto-cycle every 2–30 seconds, or arrow keys',
@@ -266,7 +266,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'no-signal-screen': {
     answer:
-      'TV color bars are the striped test pattern broadcasters used to line up pictures; a no signal screen is the message a TV shows when its HDMI or cable input is empty. Shown fullscreen, with color bars or a drifting message box, they make a convincing prank, film prop or placeholder for a spare display.',
+      'A no signal screen is the message a TV shows when its HDMI or cable input is empty; TV color bars are the striped test pattern broadcasters used to line up pictures. Shown fullscreen, with bars or a drifting message box, they make a convincing prank, film prop or placeholder for a spare display.',
     features: ['SMPTE-style color bars, a bouncing box or a blue input screen', 'Custom message and input name', 'Optional 1 kHz test tone', 'Fullscreen with hidden cursor'],
     benefits: ['Easy, harmless prank', 'Prop for films, escape rooms and sets', 'Works on smart TVs through the browser'],
     sources: [WIKI('SMPTE_color_bars', 'SMPTE color bars'), WIKI('Test_card', 'Test card')],
@@ -300,7 +300,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'hacker-typer': {
     answer:
-      'Hacker Typer turns random typing into realistic code on screen, so anyone can look like a movie hacker. Press any keys and lines of real-looking source code appear; trigger "Access Granted" or "Access Denied" pop-ups to complete the scene for pranks, videos or a laugh.',
+      'Hacker Typer turns random keys into realistic hacker typing on screen, so anyone can look like a movie hacker. Press any keys and lines of real-looking source code appear; trigger "Access Granted" or "Access Denied" pop-ups to complete the scene for pranks, videos or a laugh.',
     features: ['Real code streams out as you mash keys', 'Access Granted and Access Denied alerts', 'Adjustable typing speed and colors', 'Fullscreen terminal look'],
     benefits: ['Instant hacker scene for videos and pranks', 'Fun way to introduce kids to code', 'Free, nothing to install'],
   },
@@ -347,7 +347,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'matrix-screensaver': {
     answer:
-      'The Matrix screensaver shows columns of falling green characters, the "digital rain" made famous by the 1999 film The Matrix. It runs in your browser in fullscreen, and you can change the color, speed and character size for a desk, TV or streaming background.',
+      'The Matrix screensaver shows columns of falling green characters, the green digital rain from late-1990s sci-fi. It runs in your browser in fullscreen, and you can change the color, speed and character size for a desk, TV or streaming background.',
     features: ['Green, blue, red or gold rain', 'Katakana, binary or alphanumeric characters', 'Speed 1–10, density 1–5, size 12–32 px', 'Pause to freeze a still frame', 'Double-click fullscreen with hidden cursor'],
     benefits: ['Iconic look for idle screens and streams', 'No screensaver install on Windows or macOS', 'Free'],
     sources: [WIKI('Digital_rain', 'Digital rain'), WIKI('Screensaver')],
@@ -406,7 +406,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'fake-windows-10-update': {
     answer:
-      'A fake Windows 10 update screen copies the black "Working on updates" screen with the spinning dots and a percentage that slowly climbs. Shown fullscreen, it looks like the PC is busy updating, which makes it a classic harmless prank. Press Esc to exit.',
+      'A fake Windows 10 update copies the black "Working on updates" screen with the spinning dots and a percentage that slowly climbs. Shown fullscreen, it looks like the PC is busy updating, which makes it a classic harmless prank. Press Esc to exit.',
     features: ['Spinning dots and rising percentage', 'Update speed from 1 to 10, plus Pause', 'Blue crash-screen twist', 'Fullscreen with hidden cursor, Esc to exit'],
     benefits: ['Convincing, harmless office prank', 'Prop for videos and tutorials', 'Nothing is installed or changed'],
     sources: [WIKI('Windows_Update', 'Windows Update')],
@@ -438,7 +438,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'fake-android-update': {
     answer:
       'A fake Android update screen shows "Installing system update" with a dashed green spinning ring, a green progress bar and a percentage that never finishes. Open it in fullscreen on a phone or tablet to make it look like it is updating, then tap the screen and the exit button to reveal the prank.',
-    features: ['Android-style update screen and progress', 'Update speed from 1 to 10, plus Pause', 'Fullscreen on phones and tablets', 'Tap the screen to show the exit button'],
+    features: ['Android-style install screen and progress', 'Update speed from 1 to 10, plus Pause', 'Fullscreen on phones and tablets', 'Tap the screen to show the exit button'],
     benefits: ['Prank that works on any phone', 'No app install', 'Free'],
     sources: [WIKI('Android_(operating_system)', 'Android (operating system)')],
   },

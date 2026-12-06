@@ -357,7 +357,7 @@ export const screenTestContent: Record<string, ToolContent> = {
   'screen-burn-in-test': {
     title: 'Screen Burn-In Test – Check & Fix Image Retention',
     intro:
-      'Check any screen (OLED, LCD or plasma) for burn-in and image retention, then try to clear it. In Check mode, step through 50% gray, dark gray, white, black and pure red, green and blue fields; faint taskbars, logos, keyboards or game HUDs that stay visible are burn-in or retention. In Fixer mode, run a white bar sweep, a color cycle or color noise for a set time, which often clears temporary retention on LCDs and OLEDs. For OLED-specific checks, see the [OLED Burn-In Test](/oled-burn-in-test/) and the [OLED Test](/oled-gray-test/).',
+      'Check any screen (OLED, LCD or plasma) for burn-in and image retention, then try to clear it. In Check mode, step through 50% gray, dark gray, white, black and pure red, green and blue fields; faint taskbars, logos, keyboards or game HUDs that stay visible are burn-in or retention. In Fixer mode, run a white bar sweep, a color cycle or color noise for a set time, which often clears temporary retention on LCDs and OLEDs. For OLED-specific checks, see the [OLED Burn-In Test](/oled-burn-in-test/) and the [OLED Grey Uniformity Test](/oled-gray-test/).',
     steps: [
       'Turn the brightness up and go fullscreen in a dim room.',
       'In Check mode, use the arrows or field buttons to step through each color. 50% gray shows burn-in best.',

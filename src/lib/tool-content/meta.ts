@@ -18,7 +18,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'green-screen': [
     'Green Screen – Fullscreen Chroma Key Green (Free)',
-    'Open a pure green screen (#00FF00) in fullscreen for chroma key backdrops, dead pixel checks and photo lighting. Free, instant, no download.',
+    'Green screen in fullscreen: pure #00FF00 or chroma key green for video backdrops, keying, pixel checks and photo light. Free, no download.',
   ],
   'blue-screen': [
     'Blue Screen – Open a Full Blue Display Instantly (Free)',
@@ -26,7 +26,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'yellow-screen': [
     'Yellow Screen – Full Yellow Display in 1 Click (Free)',
-    'Fill your display with pure yellow (#FFFF00). Check red and green subpixels together, add warm light or test color. Free and instant in any browser.',
+    'Yellow screen in one click: fill your display with solid yellow (yellow hex code #FFFF00) for warm light, photos or a pixel check. Free.',
   ],
   'orange-screen': [
     'Orange Screen: Full Screen Orange Light & Night Light',
@@ -53,8 +53,8 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Open a fullscreen grey screen in 5 gray levels, from dark grey to light gray. Check uniformity, clouding and backlight bleed, or download a PNG. Free.',
   ],
   'dead-pixel-test': [
-    'Dead Pixel Test – Find Dead & Stuck Pixels in 1 Minute',
-    'Check any monitor, laptop, TV or phone for dead and stuck pixels with fullscreen color cycles. Run it before your return window closes. Free.',
+    'Dead Pixel Test – Stuck Pixel Checker for Any Screen (Free)',
+    'Dead pixel test for any monitor, laptop, TV or phone: 9 fullscreen colors reveal dead, stuck and hot pixels in a minute, before your return window closes. Free.',
   ],
   'screen-uniformity-test': [
     'Screen Uniformity Test – Spot Backlight Bleed (Free)',
@@ -65,12 +65,12 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Free online screen test: 7 fullscreen patterns check your monitor or laptop display for color, gamma, sharpness and banding. No download.',
   ],
   'oled-gray-test': [
-    'OLED Test – Near-Black Gray, Banding & Mura Check (Free)',
-    'Free OLED test: dark gray steps from 1% to 20% and a near-black ramp reveal banding, mura and black crush on any OLED phone, TV or monitor.',
+    'OLED Grey Uniformity Test – Banding & Mura Check (Free)',
+    'Free OLED grey uniformity test: dark gray steps from 1% to 20% and a near-black ramp reveal banding, mura and black crush on any OLED phone, TV or monitor.',
   ],
   'oled-burn-in-test': [
-    'OLED Burn-In Test – See Retention Before It Sets (Free)',
-    'Check OLED phones and TVs for burn-in and image retention with fullscreen color fields. Spot faded logos and status bars early. Free test.',
+    'OLED Burn-In Test – Retention Check for Phone & TV (Free)',
+    'OLED burn-in test with fullscreen gray, red, green, blue and white fields. Spot faded logos, status bars and image retention on phones, TVs and monitors. Free.',
   ],
   'screen-burn-in-test': [
     'Screen Burn-In Test – Check & Fix Image Retention (Free)',
@@ -101,8 +101,8 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'See your screen resolution, browser viewport, pixel ratio and color depth instantly. Find out if you are really running 1080p, 1440p or 4K.',
   ],
   'no-signal-screen': [
-    'TV Color Bars & No Signal Screen – Fullscreen (Free)',
-    'Show TV color bars with a NO SIGNAL box, a bouncing message or a blue input screen in fullscreen, with an optional 1 kHz tone. Free.',
+    'No Signal Screen – TV Color Bars & HDMI Prank (Free)',
+    'No signal screen with TV color bars, a bouncing HDMI message or a blue input screen in fullscreen, plus an optional 1 kHz tone. Free.',
   ],
   'white-noise-generator': [
     'White Noise Generator – Free Online White Noise for Focus',
@@ -122,7 +122,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'hacker-typer': [
     'Hacker Typer – Type Like a Movie Hacker (Free Prank)',
-    'Mash any key and look like a movie hacker as real code fills the screen. Trigger "Access Granted" alerts in fullscreen. Free, no install.',
+    'Hacker Typer turns any key you mash into real-looking code, so you look like a movie hacker. Trigger "Access Granted" in fullscreen. Free.',
   ],
   'hacked-screen': [
     'Hacked Screen Prank – Fake "You Have Been Hacked" Screen',
@@ -134,7 +134,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'ring-light': [
     'Ring Light Online – Free Screen Ring Light for Selfies',
-    'Turn your screen into a ring light for selfies, video calls and makeup. Adjust size, warmth and brightness, then go fullscreen. Free, no app.',
+    'Ring light online for selfies, video calls and makeup: adjust size, warmth and brightness, then go fullscreen. Free, no app.',
   ],
   'visual-noise': [
     'Visual Noise – Animated Fog, Plasma & Grain (Free)',
@@ -149,20 +149,20 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Create a fullscreen gradient in any colors and angle. Use it as ambient light, a wallpaper or a banding test, and download it as an image. Free.',
   ],
   'matrix-screensaver': [
-    'Matrix Screensaver – Falling Green Code in Fullscreen (Free)',
-    'Run a Matrix screensaver online: falling code in fullscreen in green, blue, red or gold, with katakana, binary or letters. Free, no install.',
+    'Matrix Screensaver – Digital Rain & Code Background (Free)',
+    'Matrix screensaver online: falling code in fullscreen in green, blue, red or gold, with katakana, binary or letters. For desks, TVs and streams. Free, no install.',
   ],
   'flip-clock-screensaver': [
-    'Flip Clock Screensaver – Fullscreen Retro Clock (Free)',
-    'Turn any screen into a retro flip clock with animated split-flap digits, 12/24-hour time and date. Perfect for desks and TVs. Free, no app.',
+    'Flip Clock Screensaver – Fullscreen Clock with Seconds (Free)',
+    'Flip clock screensaver with animated split-flap digits, 12/24-hour time, seconds and date. Turn any desk, tablet or TV into a fullscreen clock. Free, no app.',
   ],
   'dvd-screensaver': [
     'DVD Screensaver – Bouncing Logo, Watch It Hit the Corner',
     'Watch the classic bouncing DVD logo change color on every wall and celebrate the corner hit. Adjust speed and size, go fullscreen. Free.',
   ],
   'motivational-quote-screensaver': [
-    'Motivational Quotes Screensaver – Fullscreen Quotes (Free)',
-    'Show motivational quotes in fullscreen on a study table, desk or TV: 30 classic quotes, 5 backgrounds and an optional clock. Free, no app.',
+    'Motivational Quotes Screensaver – Wallpaper & TV Display (Free)',
+    'Motivational quotes screensaver: 30 classic inspirational quotes, 5 calm backgrounds and an optional clock for a desk, office TV or classroom. Free.',
   ],
   'countdown-timer': [
     'Countdown Timer – Big Fullscreen Online Timer (Free)',
@@ -173,8 +173,8 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Free color contrast checker: pick text and background colors to see the WCAG contrast ratio, AA and AAA pass or fail, and a passing color.',
   ],
   'pomodoro-timer': [
-    'Pomodoro Timer – 25/5 Focus Timer Online (Free)',
-    'Stay focused with a free Pomodoro timer: 25-minute focus, short and long breaks, auto-start and a chime. Big fullscreen display, no sign-up.',
+    'Pomodoro Timer – 25 Minute Focus & Study Timer Online (Free)',
+    'Pomodoro timer online: 25-minute focus, short and long breaks, auto-start and a chime, with a big fullscreen countdown for study or work. Free, no sign-up.',
   ],
   stopwatch: [
     'Online Stopwatch – Fullscreen Stopwatch With Laps (Free)',
@@ -182,7 +182,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'fake-windows-10-update': [
     'Fake Windows Update Screen – Windows 10 Update Prank (Free)',
-    'Open a realistic fake Windows update screen in fullscreen: "Working on updates", a climbing percentage and a BSOD twist. Free, harmless prank.',
+    'Fake Windows update screen in fullscreen: "Working on updates", a climbing percentage and a BSOD twist for a harmless prank. Free.',
   ],
   'fake-windows-11-update': [
     'Fake Windows 11 Update Screen – Realistic Prank (Free)',
@@ -190,15 +190,15 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'fake-blue-screen-of-death': [
     'Fake Blue Screen of Death – Windows BSOD Prank (Free)',
-    'Show a realistic Windows 10, 11 or XP blue screen of death with a sad face, stop code and progress counter. Harmless fullscreen prank. Free.',
+    'Fake blue screen of death for Windows 10, 11 or XP, with a sad face, stop code and progress counter. Harmless fullscreen prank. Free.',
   ],
   'fake-mac-update': [
-    'Fake Mac Update Screen – macOS Prank in Fullscreen',
-    'Show a realistic fake macOS update screen in fullscreen: black or white, a progress bar that stalls and jumps, 5–120 minutes. Free and harmless.',
+    'Fake Mac Update Screen – Stalling macOS Prank (Free)',
+    'Fake Mac update screen in fullscreen: black or white macOS install look, a progress bar that stalls and jumps, 5–120 minutes. Harmless prank. Free.',
   ],
   'fake-android-update': [
-    'Fake Android Update Screen – Phone Prank (Free)',
-    'Show a fake Android system update screen in fullscreen on any phone or tablet. A harmless prank that looks real. Free, no app to install.',
+    'Fake Android Update Screen – System Update Phone Prank (Free)',
+    'Fake Android update screen in fullscreen: green spinning ring, "Installing system update" and a looping progress bar on any phone or tablet. No app. Free.',
   ],
   'fake-windows-xp-update': [
     'Fake Windows XP Update Screen – Retro Prank (Free)',

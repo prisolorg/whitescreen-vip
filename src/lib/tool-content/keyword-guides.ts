@@ -115,7 +115,7 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Does It Work on a Mac or Chromebook?',
-        answer: 'Yes. It runs in any modern browser, so you can show a fake Windows update on a Mac, Chromebook or tablet too.',
+        answer: 'Yes. It is a fake loading screen that runs in any modern browser, so you can show a fake Windows update on a Mac, Chromebook or tablet too.',
       },
       {
         question: 'Is This Affiliated With Microsoft?',
@@ -132,7 +132,7 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Why Is the Crash Screen Black Now?',
-        answer: 'Newer Windows 11 releases show the crash screen in black instead of blue. Choose Black (new) in the Style menu for that look.',
+        answer: 'Newer Windows 11 releases show a black screen of death instead of blue. Choose Black (new) in the Style menu for that look.',
       },
       {
         question: 'Can I Change the Stop Code?',
@@ -174,7 +174,7 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     faqs: [
       {
         question: 'Is It a Real Update?',
-        answer: 'No. The fake Mac update is an animation in a normal browser tab. It installs nothing, changes nothing and asks for no information. Press Esc to exit at any time.',
+        answer: 'No. The fake Mac update screen is an animation in a normal browser tab. It installs nothing, changes nothing and asks for no information. Press Esc to exit at any time.',
       },
       {
         question: 'Can It Run for Hours?',
@@ -182,7 +182,7 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Why Does the Progress Bar Stop Moving?',
-        answer: 'On purpose. Real macOS installs speed up and stall, so the fake Mac update pauses for a while, then jumps ahead. Each run uses a different pattern.',
+        answer: 'On purpose. Real macOS installs speed up and stall, so this one pauses for a while, then jumps ahead. Each run uses a different pattern.',
       },
       {
         question: 'Can I Hide the Time Remaining?',
@@ -198,7 +198,7 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: PomodoroTimerGuide,
     faqs: [
       {
-        question: 'What is a Pomodoro timer?',
+        question: 'What Is Pomodoro?',
         answer:
           'A Pomodoro timer splits work into focused blocks, usually 25 minutes, with a short break after each one and a longer break after four. It follows the Pomodoro Technique by Francesco Cirillo.',
       },
@@ -207,11 +207,11 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
         answer: 'Traditionally 25 minutes of focus followed by a 5-minute break. You can change both, for example to 50 and 10 minutes, under More.',
       },
       {
-        question: 'Does the Pomodoro timer work on my phone?',
+        question: 'Does It Work on My Phone?',
         answer: 'Yes. Open it in your phone’s browser and press Start. Keep the tab open so you hear the chime when a phase ends.',
       },
       {
-        question: 'Is this Pomodoro timer free?',
+        question: 'Is It Free?',
         answer: 'Yes. It is completely free, with no sign-up, no app and no ads in the timer itself.',
       },
     ],
@@ -220,9 +220,9 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     Guide: FlipClockGuide,
     faqs: [
       {
-        question: 'Will the Flip Clock Keep My Screen On?',
+        question: 'Will It Keep My Screen On?',
         answer:
-          'Not by itself. The flip clock screensaver doesn’t block your device’s sleep timer, so set the screen timeout to never or the longest option and keep it plugged in.',
+          'Not by itself. The page doesn’t block your device’s sleep timer, so set the screen timeout to never or the longest option and keep it plugged in.',
       },
       {
         question: 'Can I Show 12-Hour Time?',
