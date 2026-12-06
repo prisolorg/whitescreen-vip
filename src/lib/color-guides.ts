@@ -15,15 +15,15 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     faqs: [
       {
         question: 'Does it save battery?',
-        answer: 'On OLED phones, tablets and laptops, yes: a black screen switches those pixels off. On LCD screens the backlight stays on, so it saves very little. Lowering brightness saves more on LCDs.',
+        answer: 'On OLED phones, tablets and laptops, yes: a black display switches those pixels off. On LCD screens the backlight stays on, so it saves very little. Lowering brightness saves more on LCDs.',
       },
       {
         question: 'Will it keep my computer awake?',
-        answer: 'Yes, while the black screen is open with Keep screen awake turned on, in browsers that support it. Your normal sleep settings return when you close the page or turn the option off.',
+        answer: 'Yes, while the page is open with Keep screen awake turned on, in browsers that support it. Your normal sleep settings return when you close the page or turn the option off.',
       },
       {
         question: 'Is it the same as turning off my monitor?',
-        answer: 'No. The monitor stays on and your computer keeps running; the display just shows a black screen. On OLED it looks off because the pixels are dark, while an LCD still lights its backlight.',
+        answer: 'No. The monitor stays on and your computer keeps running; the monitor just becomes a black display. On OLED it looks off because the pixels are dark, while an LCD still lights its backlight.',
       },
       {
         question: 'Can I set a black home screen or lock screen on my phone?',
@@ -31,7 +31,7 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'How do I make a black video?',
-        answer: 'Download a 1080p or 4K black screen PNG and place it in your video editor’s timeline, then stretch it to the length you need.',
+        answer: 'Download a 1080p or 4K black PNG and place it in your video editor’s timeline, then stretch it to the length you need.',
       },
       {
         question: 'Is black or white better for cleaning a monitor?',
@@ -39,11 +39,11 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'How do I download a black image?',
-        answer: 'Press Download under the preview and pick 1080p, 2K, 4K, Phone (1080×2400) or a custom size up to 8K. You get a pure black screen PNG you can use as a wallpaper, lock screen or a black frame in a video edit.',
+        answer: 'Press Download under the preview and pick 1080p, 2K, 4K, Phone (1080×2400) or a custom size up to 8K. You get a pure black PNG you can use as a wallpaper, lock screen or a black frame in a video edit.',
       },
       {
         question: 'How do I make my screen black on Windows, Mac or a phone?',
-        answer: 'Open this page and double-tap the preview or press F. The whole display turns black and stays awake until you press Esc or double-click. Nothing on the computer or phone is changed.',
+        answer: 'Open this page and double-tap the preview or press F to make your screen go black. The whole display turns black and stays awake until you press Esc or double-click. Nothing on the computer or phone is changed.',
       },
     ],
   },

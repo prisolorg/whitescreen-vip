@@ -245,19 +245,19 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Can I Use It on the Same Laptop as My Call?',
         answer:
-          'It works best on a second screen, tablet or phone placed behind your webcam, so the call stays visible. On a single laptop, fullscreen Zoom lighting would cover your call window.',
+          'It works best on a second screen, tablet or phone placed behind your webcam, so the call stays visible. On a single laptop, a fullscreen Zoom lighting screen would cover your call window.',
       },
       {
         question: 'What Is the Best Color Temperature for Video Calls?',
-        answer: 'Neutral (4500 K) suits most rooms. Choose Daylight (6500 K) to match window light, or Warm (3000 K) for a softer evening look.',
+        answer: 'For the best lighting for Zoom calls, Neutral (4500 K) suits most rooms. Choose Daylight (6500 K) to match window light, or Warm (3000 K) for a softer evening look.',
       },
       {
         question: 'Does It Work With Teams and Google Meet?',
-        answer: 'Yes. The light comes from your screen, not from the call app, so Zoom lighting works with any video call, recording or livestream.',
+        answer: 'Yes. The webcam lighting comes from your screen, not from the call app, so a Zoom lighting background on a second screen works with any video call, recording or livestream.',
       },
       {
         question: 'Will It Make My Glasses Glare?',
-        answer: 'A very bright screen close to your face can reflect in glasses. Lower the brightness, switch to Frame mode, or raise the screen a little above eye level.',
+        answer: 'A very bright video call light close to your face can reflect in glasses. Lower the brightness, switch to Frame mode, or raise the screen a little above eye level.',
       },
       {
         question: 'Is It Free?',

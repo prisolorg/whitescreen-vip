@@ -687,11 +687,11 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Can I Change the Message?',
-        answer: 'Yes. Open More and type your own headline of up to 24 characters, such as YOUR PC IS MINE. You can also hide the “just kidding” note there.',
+        answer: 'Yes. Open More and type your own headline of up to 24 characters, such as YOU HAVE BEEN HACKED for a classic you have been hacked screen. You can also hide the “just kidding” note there.',
       },
       {
         question: 'How Can I Tell a Prank From a Real Hack?',
-        answer: 'A prank page is one you or a friend opened, and it never asks for money or a phone call. A pop-up that appeared by itself and asks you to call, pay or install something is a scam: close the browser and do not respond.',
+        answer: 'A you have been hacked prank is one you or a friend opened, and it never asks for money or a phone call. A pop-up that appeared by itself and asks you to call, pay or install something is a scam: close the browser and do not respond.',
       },
     ],
   },

@@ -44,7 +44,7 @@ export const HOMEPAGE_FAQS = [
 
 export function HomeSections() {
   const howToUseSteps = [
-    { step: 1, title: 'Go Full Screen', description: 'Double-tap the screen or press F to open the white screen in full screen. On a phone, tap the fullscreen icon.' },
+    { step: 1, title: 'Go Full Screen', description: 'Double-tap the screen or press F to go full screen. On a phone, tap the fullscreen icon.' },
     { step: 2, title: 'Set Brightness and Warmth', description: 'Use the Brightness slider and pick Cool, Neutral or Warm.' },
     { step: 3, title: 'Keep It On', description: 'Turn on Keep screen awake so the display does not sleep.' },
     { step: 4, title: 'Exit', description: 'Press Esc or double-tap again.' },

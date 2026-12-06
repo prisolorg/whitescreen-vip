@@ -306,13 +306,13 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'hacked-screen': {
     answer:
-      'The hacked screen simulator shows a fake "your system has been hacked" warning with glitch text, scrolling logs, a progress bar and a countdown. It is a harmless prank: nothing is accessed or changed, and when the countdown ends a message reveals it was a joke.',
+      'The hacked screen prank shows a fake "your system has been hacked" warning with glitch text, scrolling logs, a progress bar and a countdown. It is a harmless prank: nothing is accessed or changed, and when the countdown ends a message reveals it was a joke.',
     features: ['Red alert and green terminal styles', 'Custom headline, logs and countdown', 'Optional siren sound', 'Ends with a clear "just kidding" message'],
     benefits: ['Harmless prank that looks dramatic', 'Prop for films, streams and escape rooms', 'Runs entirely in your browser'],
   },
   'zoom-lighting': {
     answer:
-      'Zoom lighting turns your screen into a soft light source for video calls. Pick a color temperature from warm (about 2700 K) to daylight (6500 K), set the brightness and either fill the screen or use a light frame around your call window on Zoom, Google Meet or Microsoft Teams.',
+      'This screen light turns your display into a soft light source for video calls. Pick a color temperature from warm (about 2700 K) to daylight (6500 K), set the brightness and either fill the screen or use a light frame around your call window on Zoom, Google Meet or Microsoft Teams.',
     features: ['Color temperature slider in Kelvin with presets', 'Full screen or frame mode around your call', 'Brightness and custom color controls', 'Works on a second monitor or tablet'],
     benefits: ['Brighter, more even face lighting without buying a light', 'Warm light that flatters skin tones', 'Free and instant'],
     sources: [WIKI('Color_temperature', 'Color temperature')],
