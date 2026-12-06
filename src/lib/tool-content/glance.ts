@@ -47,7 +47,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'red-screen': {
     answer:
       'A red screen fills your display with pure red (#FF0000), lighting only the red subpixels. It makes a dim red night light that keeps your eyes adjusted to the dark, a bold backdrop for photos and parties, and a quick check for stuck green or blue subpixels.',
-    features: ['Pure #FF0000 with only red subpixels lit', 'Brightness down to 10% for a dim red night light', 'Keep screen awake for an all-night red light', 'Red PNG download in common screen sizes'],
+    features: ['Pure #FF0000 with only red subpixels lit', 'Brightness down to 10% for a dim red night light', 'Keep screen awake for an all-night red glow', 'Red PNG download in common screen sizes'],
     benefits: ['A red light that keeps night vision intact', 'Finds stuck green or blue subpixels in seconds', 'Instant bright red backdrop for photos and videos'],
     sources: [RGB],
   },
@@ -212,7 +212,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'screen-refresh-rate-test': {
     answer:
-      'A refresh rate test measures how many times per second your screen redraws the picture, shown in hertz (Hz). It times your browser’s frames to report 60, 75, 120, 144, 165 or 240 Hz, so you can confirm a high-refresh monitor is really running at its rated speed.',
+      'A screen refresh rate test measures how many times per second your screen redraws the picture, shown in hertz (Hz). It times your browser’s frames to report 60, 75, 120, 144, 165 or 240 Hz, so you can confirm a high-refresh monitor is really running at its rated speed.',
     features: [
       'Live Hz measurement with the nearest standard rate',
       'Average, minimum and maximum frame timing',

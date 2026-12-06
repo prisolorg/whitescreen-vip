@@ -53,7 +53,7 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     faqs: [
       {
         question: 'Can I Use It on My iPhone or Android Phone?',
-        answer: 'Yes. Open the red screen in your phone’s browser, tap the fullscreen icon and turn on Keep screen awake. Lower the Brightness slider for a dim night light.',
+        answer: 'Yes. Open this red screen online in your phone’s browser, tap the fullscreen icon to turn your screen red, then turn on Keep screen awake. Lower the Brightness slider for a dim night light.',
       },
       {
         question: 'Why Does It Look Orange?',
@@ -69,7 +69,7 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'Is It a Good Night Light?',
-        answer: 'Yes. A dim red screen disturbs dark-adapted vision less than white or blue light, which is why astronomers and pilots use red at night. Lower the brightness and turn on Keep screen awake.',
+        answer: 'Yes. A dim red display disturbs dark-adapted vision less than white or blue light, which is why astronomers and pilots use red at night. Lower the brightness and turn on Keep screen awake.',
       },
     ],
   },
@@ -175,7 +175,7 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
     faqs: [
       {
         question: 'Is Orange Light Better Than White at Night?',
-        answer: 'Yes, at low brightness. An orange screen has no blue channel, and blue is the part of white light most linked to staying alert.',
+        answer: 'Yes, at low brightness. Turn your screen orange at night and there is no blue channel, and blue is the part of white light most linked to staying alert.',
       },
       {
         question: 'Why Does It Look Red on My Display?',
@@ -183,7 +183,7 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'Can I Use It as a Photo Light?',
-        answer: 'Yes, for close-up subjects. A tablet or monitor showing an orange screen at full brightness gives a soft, warm light; move it closer for more light rather than raising the brightness further.',
+        answer: 'Yes, for close-up subjects. A tablet or monitor showing a full orange screen at 100% brightness gives a soft, warm light; move it closer for more light rather than raising the brightness further.',
       },
       {
         question: 'How Do I Get an Amber Shade?',
@@ -205,7 +205,7 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'Can It Stay On for 10 Hours?',
-        answer: 'Yes. Turn on Keep screen awake and the pink screen stays on as long as the page is open, in browsers that support it. Plug in your laptop or phone for long sessions.',
+        answer: 'Yes. Turn on Keep screen awake and the pink screen online stays on as long as the page is open, in browsers that support it. Plug in your laptop or phone for long sessions.',
       },
       {
         question: 'Why Does It Look Purple?',
@@ -213,7 +213,7 @@ export const COLOR_GUIDES: Record<string, ColorGuide> = {
       },
       {
         question: 'How Do I Get Light or Baby Pink?',
-        answer: 'Use the light pink background page, which shows soft pink (#FFB6C1) in fullscreen and as a PNG. This pink screen is hot pink and only gets darker with the Brightness slider.',
+        answer: 'Use the light pink background page, which shows soft pink (#FFB6C1) in fullscreen and as a PNG. This full pink screen is hot pink and only gets darker with the Brightness slider.',
       },
       {
         question: 'Why Is My Monitor Showing a Pink Tint?',

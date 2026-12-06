@@ -418,20 +418,20 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'How Accurate Is It?',
         answer:
-          'Very close for most screens. The refresh rate test times hundreds of frames and rounds to the nearest common rate. Busy tabs, battery saving or a slow computer can make it read lower, so close other apps and press Measure again.',
+          'Very close for most screens, so it answers “how many Hz is my monitor” reliably. The hz checker times hundreds of frames and rounds to the nearest common rate. Busy tabs, battery saving or a slow computer can make it read lower, so close other apps and press Measure again.',
       },
       {
         question: 'Why Does My 144 Hz Monitor Show 60 Hz?',
         answer:
-          'The display is probably set to 60 Hz. Choose the higher rate in your display settings and use a cable and port that support it, such as DisplayPort or a high-speed HDMI cable.',
+          'The monitor refresh rate is probably set to 60 Hz. Choose the higher rate in your display settings and use a cable and port that support it, such as DisplayPort or a high-speed HDMI cable.',
       },
       {
         question: 'Does It Work on Phones?',
-        answer: 'Yes. Open it in your phone’s browser. Turn off power-saving mode first, because it often limits the screen to 60 Hz.',
+        answer: 'Yes. Open it in your phone’s browser. Turn off power-saving mode first, because it often limits the screen to a lower rate.',
       },
       {
         question: 'Why Does the Reading Jump Around?',
-        answer: 'Many phones and some monitors change their refresh rate on the fly, dropping when nothing moves to save power. The Seen range shows the lowest and highest rates; scroll or move the mouse, then press Measure again.',
+        answer: 'Many phones and some monitors change their Hz on the fly, dropping when nothing moves to save power. The Seen range shows the lowest and highest rates; scroll or move the mouse, then press Measure again.',
       },
       {
         question: 'Does the Cable Matter?',
