@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 import { ScreenTool } from "@/components/screen-tool/screen-tool";
 import { ScreenStudio } from "@/components/screen-studio/screen-studio";
 import { usesStudioLayout } from "@/lib/studio-layout";
-import { TryNextGallery } from "@/components/try-next-gallery";
+import { HomeSidePanels, TryNextGallery } from "@/components/try-next-gallery";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { InlineAd, ToolWithAds } from "@/components/tool-ads";
 import { COLOR_HUB_NAMES } from "@/lib/hubs";
@@ -52,6 +52,8 @@ export function Hero({ colorId = "white", title, intro }: HeroProps) {
         )}
         {usesStudioLayout(colorId) ? (
           <>
+            {/* 728×90 above the tool on tablets and desktops (phones keep the tool first). */}
+            <InlineAd className="mx-auto hidden md:flex" />
             <ScreenStudio
               key={colorId}
               initialColorId={colorId}
@@ -61,19 +63,8 @@ export function Hero({ colorId = "white", title, intro }: HeroProps) {
               grown
               attached
               swatches={false}
-              belowTool={
-                // Same as the tool pages: the related screens under the tool, beside the ad.
-                <TryNextGallery
-                  currentSlug={`${colorId}-screen`}
-                  className="mt-3"
-                  defaultTab="colors"
-                  video
-                  toolLayout
-                />
-              }
+              side={<HomeSidePanels currentSlug={`${colorId}-screen`} />}
             />
-            {/* First ad on desktop and tablet, after the gallery; phones get theirs after the first content section. */}
-            <InlineAd className="mt-6 hidden md:flex" />
           </>
         ) : (
           <>

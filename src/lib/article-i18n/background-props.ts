@@ -18,6 +18,7 @@ export function backgroundToolProps(slug: string, lang: LanguageCode) {
     // Same category first, then others, so there is always a full row of next steps.
     more: [...others.filter((b) => b.category === item.category), ...others.filter((b) => b.category !== item.category)].slice(0, 6).map(({ slug, title, cssBackground }) => ({ slug, title, cssBackground })),
     categories: categoryList(text),
+    total: others.length + 1,
     text: text.tool,
   }
 }

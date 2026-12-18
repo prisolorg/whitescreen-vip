@@ -1,7 +1,7 @@
 import { HomeTool } from '@/components/home/home-tool'
 import { ScreenStudio } from '@/components/screen-studio/screen-studio'
 import { InlineAd } from '@/components/tool-ads'
-import { TryNextGallery } from '@/components/try-next-gallery'
+import { HomeSidePanels, TryNextGallery } from '@/components/try-next-gallery'
 import { useTranslation } from '@/lib/i18n'
 import { usesStudioLayout } from '@/lib/studio-layout'
 
@@ -11,7 +11,9 @@ export function HomePage() {
   if (usesStudioLayout('white')) {
     return (
       <section aria-labelledby="screen-heading" data-wide-page data-compact-header className="mx-auto flex max-w-[1316px] flex-col gap-3 px-3 pb-8 sm:px-6">
-        {/* Trial: no colour row; the related screens sit under the tool beside the ad, as on tool pages. */}
+        {/* 728×90 above the tool on tablets and desktops (phones keep the tool first). */}
+        <InlineAd className="mx-auto hidden md:flex" />
+        {/* No colour row, side ad or gallery: the Colors and More checks cards sit in the right column. */}
         <ScreenStudio
           initialColorId="white"
           title={t('homeTitle', 'White Screen')}
@@ -20,10 +22,8 @@ export function HomePage() {
           grown
           attached
           swatches={false}
-          belowTool={<TryNextGallery currentSlug="white-screen" className="mt-3" defaultTab="colors" video toolLayout />}
+          side={<HomeSidePanels currentSlug="white-screen" />}
         />
-        {/* First ad on desktop and tablet, after the gallery; phones get theirs after the first content section. */}
-        <InlineAd className="mt-6 hidden md:flex" />
       </section>
     )
   }

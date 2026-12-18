@@ -3,8 +3,9 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react'
 import { signalToolUsed, useSignalOnFullscreenExit } from '@/lib/ratings'
 import Link from 'next/link'
-import { Download, X, Check, ChevronDown, ChevronRight, Copy, Maximize } from 'lucide-react'
-import { InlineAd, RailAd, ToolWithAds } from '@/components/tool-ads'
+import { Download, X, Check, ChevronDown, ChevronRight, Copy, Maximize, Image as ImageIcon } from 'lucide-react'
+import { InlineAd, ToolWithAds } from '@/components/tool-ads'
+import { SideCard } from '@/components/try-next-gallery'
 import { ToolRatingPrompt } from '@/components/tool-rating'
 import { STUDIO_BACKGROUND_PAGES } from '@/lib/studio-layout'
 import { tx } from '@/lib/tx'
@@ -17,7 +18,7 @@ import { cn } from '@/lib/utils'
 import type { BackgroundToolProps } from '@/lib/article-i18n/background-props'
 
 /** The interactive part of a background page: preview, downloads and next links. The article below it is static (BackgroundBody). */
-export function BackgroundDetailPage({ item, more, categories, text }: BackgroundToolProps) {
+export function BackgroundDetailPage({ item, more, categories, total, text }: BackgroundToolProps) {
   const { t, language } = useTranslation()
   const [isFullscreen, setIsFullscreen] = useState(false)
   useSignalOnFullscreenExit(isFullscreen)
@@ -260,6 +261,36 @@ export function BackgroundDetailPage({ item, more, categories, text }: Backgroun
         </section>
   )
 
+  // Studio layout: the related backgrounds as a card beside the tool (same as the tool pages' side card).
+  const sideCard = (
+    <SideCard
+      icon={ImageIcon}
+      title={text.moreBackgrounds}
+      className="lg:h-full"
+      bodyClassName="min-h-0 flex-1"
+      action={
+        <Link href="/backgrounds" className="flex items-center gap-0.5 rounded-lg border px-2.5 py-1 text-xs font-semibold text-muted-foreground transition-colors hover:text-foreground">
+          {t('allCount', 'All')} {total}
+          <ChevronRight className="size-3.5" aria-hidden="true" />
+        </Link>
+      }
+    >
+      <ul className="grid grid-cols-3 gap-2 lg:h-full lg:grid-cols-2 lg:grid-rows-3">
+        {more.map((bg) => (
+          <li key={bg.slug} className="min-h-0">
+            <Link
+              href={`/backgrounds/${bg.slug}`}
+              className="group flex h-full flex-col gap-1 rounded-xl border bg-background p-1 transition-all hover:-translate-y-0.5 hover:border-foreground/25 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 motion-reduce:hover:translate-y-0"
+            >
+              <span aria-hidden="true" className="aspect-[2/1] w-full rounded-lg ring-1 ring-inset ring-black/10 lg:aspect-auto lg:min-h-0 lg:flex-1" style={{ background: bg.cssBackground }} />
+              <span className="line-clamp-2 shrink-0 px-1 pb-0.5 text-center text-xs font-medium leading-tight">{bg.title}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </SideCard>
+  )
+
   return (
     <div className={cn('bg-background', !studio && 'pt-3 sm:pt-4')}>
       {/* Same layout as the screen pages: breadcrumbs, the preview with its title, a control dock,
@@ -283,7 +314,9 @@ export function BackgroundDetailPage({ item, more, categories, text }: Backgroun
         </nav>
         )}
 
-        <StudioFrame studio={studio} title={item.title} related={relatedSection}>
+        {/* Studio layout: 728×90 above the tool on tablets and desktops (phones keep the tool first). */}
+        {studio && <InlineAd className="mx-auto hidden md:flex" />}
+        <StudioFrame studio={studio} title={item.title} side={sideCard}>
         <div className="relative">
           <div
             ref={screenRef}
@@ -433,8 +466,6 @@ export function BackgroundDetailPage({ item, more, categories, text }: Backgroun
         </StudioFrame>
 
         {!studio && relatedSection}
-        {/* Studio layout: the first ad on desktop and tablet comes after the related backgrounds. */}
-        {studio && <InlineAd className="mt-4 hidden md:flex" />}
       </div>
 
     </div>
@@ -443,21 +474,23 @@ export function BackgroundDetailPage({ item, more, categories, text }: Backgroun
 
 /** Studio layout: same as the tool pages: centred title, the stage with its controls joined under it, the related
  *  backgrounds below, and the 300×600 ad beside it on desktop. Classic: the old ad column. */
-function StudioFrame({ studio, title, related, children }: { studio: boolean; title: string; related?: React.ReactNode; children: React.ReactNode }) {
+function StudioFrame({ studio, title, side, children }: { studio: boolean; title: string; side?: React.ReactNode; children: React.ReactNode }) {
   if (!studio) return <ToolWithAds>{children}</ToolWithAds>
+  // Same as the tool pages: the title in its own row, then the tool (about 60%) and the side card exactly as tall as it.
   return (
-    <div className={cn('grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_300px]', STUDIO_BAND, 'pt-2.5 sm:pt-3')}>
-      <div className="flex min-w-0 flex-col gap-2">
-        <header className="flex flex-col items-center text-center">
-          <h1 id="screen-heading" className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl">
-            {title}
-          </h1>
-        </header>
-        <div className="flex flex-col">{children}</div>
-        <ToolRatingPrompt />
-        {related}
+    <div className={cn('grid gap-x-6 gap-y-2 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]', STUDIO_BAND, 'pt-2.5 sm:pt-3')}>
+      <header className="flex flex-col items-center text-center lg:col-start-1 lg:row-start-1">
+        <h1 id="screen-heading" className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl">
+          {title}
+        </h1>
+      </header>
+      <div className="flex min-w-0 flex-col lg:col-start-1 lg:row-start-2">{children}</div>
+      <div className="mt-4 lg:relative lg:col-start-2 lg:row-start-2 lg:mt-0">
+        <div className="lg:absolute lg:inset-0">{side}</div>
       </div>
-      <RailAd />
+      <div className="lg:col-start-1 lg:row-start-3">
+        <ToolRatingPrompt />
+      </div>
     </div>
   )
 }

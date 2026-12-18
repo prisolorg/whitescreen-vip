@@ -68,6 +68,7 @@ export function ScreenStudio({
   attached = false,
   swatches = true,
   belowTool,
+  side,
 }: {
   initialColorId?: string
   title: string
@@ -82,6 +83,8 @@ export function ScreenStudio({
   swatches?: boolean
   /** Rail layout: content under the tool in the left column, beside the ad (e.g. the related screens). */
   belowTool?: ReactNode
+  /** Rail layout: content for the right column instead of the 300×600 ad (homepage: a compact color list). */
+  side?: ReactNode
 }) {
   // Same width for the preview, controls card and rating row (full literal classes so Tailwind keeps them).
   const boxWidth = rail ? (grown ? 'max-w-[min(100%,calc(59vh*16/9))]' : 'max-w-[min(100%,calc(56vh*16/9))]') : focus ? 'max-w-[min(1024px,calc(58vh*16/9))]' : 'max-w-[min(854px,calc(52vh*16/9))]'
@@ -959,7 +962,7 @@ export function ScreenStudio({
         </div>
       )}
       <div className="flex items-center gap-x-4 @max-[699px]:gap-x-3 @max-[519px]:gap-x-2 @max-[339px]:gap-x-1.5">
-        <label className="flex min-w-0 flex-1 items-center gap-2.5 text-sm font-semibold @max-[519px]:gap-1.5">
+        <label className="flex min-w-0 flex-1 items-center gap-2.5 text-sm font-semibold @max-[519px]:gap-1.5 @min-[520px]:min-w-32">
           <Sun className="size-4 shrink-0 @max-[519px]:hidden" aria-hidden="true" />
           <span className="sr-only">{tx('Brightness')}</span>
           <input type="range" min={10} max={100} value={brightness} onChange={(e) => setBrightness(Number(e.target.value))} className="min-w-0 flex-1 cursor-pointer accent-blue-600" />
@@ -1026,10 +1029,14 @@ export function ScreenStudio({
         <button
           type="button"
           onClick={() => void enterFullscreen()}
-          className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-xl bg-foreground px-4 text-sm font-semibold whitespace-nowrap text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 @max-[519px]:hidden"
+          className={cn(
+            'inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-xl bg-foreground px-4 text-sm font-semibold whitespace-nowrap text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 @max-[519px]:hidden @max-[759px]:px-3',
+            // Homepage: the screen's own corner button is the only fullscreen control.
+            side && 'hidden',
+          )}
         >
           <Maximize className="size-4" aria-hidden="true" />
-          <span>{t('fullscreen', 'Fullscreen')}</span>
+          <span className="@max-[759px]:sr-only">{t('fullscreen', 'Fullscreen')}</span>
         </button>
       </div>
 
@@ -1042,12 +1049,40 @@ export function ScreenStudio({
     </section>
   )
 
+  // Homepage: the title in its own row, then the tool card and the side cards in one row, so the side column is
+  // exactly as tall as the tool card (it fills that height and never stretches the row). Phones: one column.
+  if (side && attached) {
+    return (
+      <div className={cn('flex flex-col gap-3', band.replace('flex flex-col gap-3 ', ''), 'pt-2.5 sm:pt-3')}>
+        <div className="mx-auto grid w-full gap-x-6 gap-y-2 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+          {!isFullscreen && (
+            <header className="flex flex-col items-center text-center lg:col-start-1 lg:row-start-1">
+              <h1 id="screen-heading" className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl">{title}</h1>
+            </header>
+          )}
+          <div className={cn('flex min-w-0 flex-col lg:col-start-1 lg:row-start-2', !isFullscreen && 'mx-auto w-full max-w-[min(100%,calc(53vh*16/9))]')}>
+            {screen}
+            {!isFullscreen && controlsPanel}
+          </div>
+          {!isFullscreen && belowTool && <div className="min-w-0 lg:col-start-1 lg:row-start-3">{belowTool}</div>}
+          {!isFullscreen && (
+            <div className="mt-4 lg:relative lg:col-start-2 lg:row-start-2 lg:mt-0">
+              <div className="lg:absolute lg:inset-0">{side}</div>
+            </div>
+          )}
+        </div>
+        <RatingRow className="w-full" />
+        <ToolRatingPrompt />
+      </div>
+    )
+  }
+
   return (
     <div className={cn('flex flex-col gap-3', band.replace('flex flex-col gap-3 ', ''), attached && 'pt-2.5 sm:pt-3')}>
       {/* Desktop: the tool on the left (title, screen, color row, control bar) with a sticky 300×600 ad beside it.
           Up to 1200px wide, narrower on short screens so the control bar stays above the fold (e.g. 1366×768).
           Tablets and phones: the tool alone, full width. */}
-      <div className={cn('mx-auto grid w-full items-start lg:grid-cols-[minmax(0,1fr)_300px]', attached ? 'gap-6' : 'gap-4 lg:max-w-[min(1200px,calc((100vh-290px)*16/9+320px))] lg:gap-5')}>
+      <div className={cn('mx-auto grid w-full items-start ', side ? 'lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]' : 'lg:grid-cols-[minmax(0,1fr)_300px]', attached ? 'gap-6' : 'gap-4 lg:max-w-[min(1200px,calc((100vh-290px)*16/9+320px))] lg:gap-5')}>
         <div className="flex min-w-0 flex-col gap-3">
           {attached ? (
             // Same as the tool pages: the title centred above, then the screen with its controls joined
@@ -1070,7 +1105,7 @@ export function ScreenStudio({
           {!isFullscreen && !attached && controlsPanel}
           {!isFullscreen && belowTool}
         </div>
-        {!isFullscreen && <RailAd />}
+        {!isFullscreen && (side ?? <RailAd />)}
       </div>
       <RatingRow className="w-full" />
       <ToolRatingPrompt />

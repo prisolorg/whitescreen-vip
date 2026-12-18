@@ -8,6 +8,7 @@ import { getCategory, type ToolCategoryId } from '@/lib/tool-categories'
 import { getLocalizedCategory, getLocalizedTool } from '@/lib/localized-tools'
 import { useTranslation } from '@/lib/i18n'
 import { byKeywordVolume, linkLabelEn } from '@/lib/link-priority'
+import { ChevronRight, Drama, LayoutGrid, Lightbulb, ListChecks, MonitorPlay, Sparkles, Timer } from 'lucide-react'
 import { LiveThumb, hasLiveThumb } from './live-thumb'
 
 /** Gallery tabs: solid colors get their own tab, split out of the screen-tests category. */
@@ -298,5 +299,150 @@ export function TryNextGallery({
         </>
       )}
     </nav>
+  )
+}
+
+/** Homepage side card: a header row (icon box, title, optional action on the right) over its body. */
+export function SideCard({ icon: Icon, title, action, className, bodyClassName, children }: { icon: typeof LayoutGrid; title: string; action?: React.ReactNode; className?: string; bodyClassName?: string; children: React.ReactNode }) {
+  const id = useId()
+  return (
+    <nav aria-labelledby={id} className={cn('flex flex-col overflow-hidden rounded-2xl border bg-card shadow-sm', className)}>
+      <div className="flex items-center gap-2.5 border-b px-3.5 py-1.5">
+        <span aria-hidden="true" className="flex size-7 items-center justify-center rounded-lg border bg-background text-primary">
+          <Icon className="size-4" />
+        </span>
+        <p id={id} className="text-[15px] font-semibold tracking-tight">{title}</p>
+        {action && <div className="ml-auto">{action}</div>}
+      </div>
+      <div className={cn('p-3', bodyClassName)}>{children}</div>
+    </nav>
+  )
+}
+
+/**
+ * Homepage right column (about 40% beside the tool on desktop, under it on smaller screens):
+ * a Colors card (the current screen marked, the other color screens linked) and a More checks card
+ * (the top screen tests, with a link to all tools).
+ */
+/** Side card per tool page kind: its gallery tab, card title, hub link and icon. */
+const SIDE_CARDS = {
+  pranks: { tab: 'fake-screens', title: ['prankScreens', 'Prank screens'], href: '/prank-screens', icon: Drama },
+  tests: { tab: 'screen-tests', title: ['screenTests', 'Screen tests'], href: '/screen-tests', icon: ListChecks },
+  // Small categories fill their six tiles from a related category (after the page's own related tools).
+  'light-sound': { tab: 'light-sound', fill: 'utilities', title: ['lightSound', 'Light & sound'], href: '/light-and-sound', icon: Lightbulb },
+  screensavers: { tab: 'screensavers', fill: 'effects', title: ['screensaversTab', 'Screensavers'], href: '/screensavers', icon: MonitorPlay },
+  utilities: { tab: 'utilities', fill: 'light-sound', title: ['onlineTimers', 'Online timers'], href: '/online-timers', icon: Timer },
+  effects: { tab: 'effects', fill: 'screensavers', title: ['visualEffects', 'Visual effects'], href: '/visual-effects', icon: Sparkles },
+} as const satisfies Record<string, { tab: GalleryTabId; fill?: GalleryTabId; title: readonly [string, string]; href: string; icon: typeof LayoutGrid }>
+export type SideVariant = 'checks' | keyof typeof SIDE_CARDS
+
+export function HomeSidePanels({ currentSlug, className, variant = 'checks' }: { currentSlug: string; className?: string; variant?: SideVariant }) {
+  const { t, language } = useTranslation()
+  // Same order on every color page; the current color is marked in place.
+  const colors = useMemo(() => byKeywordVolume(TOOLS.filter((tool) => tabOf(tool) === 'colors')), [])
+  // Bottom card: the top screen tests, or on prank pages the other prank screens with Broken Screen first.
+  const checks = useMemo(() => {
+    if (variant === 'checks') return tilesFor('screen-tests', currentSlug).slice(0, 6)
+    // Most relevant first: this page's related pranks (Broken Screen leading when it is one of them),
+    // then the most searched pranks to fill six.
+    // Screen test pages do the same with the other screen tests.
+    const tab: GalleryTabId = SIDE_CARDS[variant].tab
+    const related = (TOOLS.find((tool) => tool.slug === currentSlug)?.related ?? []).filter((slug) => slug !== currentSlug)
+    if (variant === 'pranks') related.sort((a, b) => Number(b === 'broken-screen') - Number(a === 'broken-screen'))
+    const others = byKeywordVolume(TOOLS.filter((tool) => tabOf(tool) === tab && tool.slug !== currentSlug && !related.includes(tool.slug)))
+    const picked = related.map((slug) => TOOLS.find((tool) => tool.slug === slug)).filter((tool): tool is Tool => !!tool && tabOf(tool) === tab)
+    const list = [...picked, ...others]
+    const fill = 'fill' in SIDE_CARDS[variant] ? (SIDE_CARDS[variant] as { fill: GalleryTabId }).fill : null
+    if (list.length < 6 && fill) {
+      const crossRelated = related.map((slug) => TOOLS.find((tool) => tool.slug === slug)).filter((tool): tool is Tool => !!tool && tabOf(tool) !== 'colors' && !list.includes(tool))
+      const fillers = byKeywordVolume(TOOLS.filter((tool) => tabOf(tool) === fill && tool.slug !== currentSlug && !crossRelated.includes(tool)))
+      list.push(...crossRelated, ...fillers)
+    }
+    return list.slice(0, 6)
+  }, [currentSlug, variant])
+  const card = variant === 'checks' ? null : SIDE_CARDS[variant]
+  const tabCount = useMemo(() => (card ? TOOLS.filter((tool) => tabOf(tool) === card.tab).length : TOOLS.length), [card])
+  const nameOf = (tool: Tool) => (language === 'en' ? linkLabelEn(tool.slug, tool.name) : getLocalizedTool(tool, language).name)
+  // Color tiles show the color word; " Screen" stays in the link text for screen readers (visually hidden).
+  const colorName = (tool: Tool) => {
+    const name = nameOf(tool)
+    const match = name.match(/^(.*)( Screen)$/)
+    return match ? <>{match[1]}<span className="sr-only">{match[2]}</span></> : name
+  }
+  // Thumbnail labels drop "Fake " and " Prank" on screen; the full name stays in the link text (visually hidden).
+  const shortName = (tool: Tool) => {
+    const match = nameOf(tool).match(/^(Fake )?(.*?)( Prank)?$/)
+    if (!match || (!match[1] && !match[3])) return nameOf(tool)
+    return <>{match[1] && <span className="sr-only">{match[1]}</span>}{match[2]}{match[3] && <span className="sr-only">{match[3]}</span>}</>
+  }
+  const swatch = 'block h-6 w-full shrink-0 lg:h-auto lg:min-h-6 lg:flex-1 rounded-md ring-1 ring-inset ring-black/10 transition-all'
+  const label = 'mt-1 block truncate text-center text-xs text-muted-foreground'
+
+  return (
+    <div className={cn('flex flex-col gap-3 lg:h-full', className)}>
+      {variant === 'checks' && (
+      // Color screens: the Colors card alone, filling the column (taller swatches on desktop).
+      <SideCard icon={LayoutGrid} title={t('colorsTab', 'Colors')} className="lg:min-h-0 lg:flex-1" bodyClassName="min-h-0 flex-1">
+        <ul className="grid grid-cols-4 gap-x-2.5 gap-y-2 lg:h-full lg:grid-rows-3 lg:gap-y-3">
+          {colors.map((tool) => tool.slug === currentSlug ? (
+            <li key={tool.slug} aria-current="page" className="flex min-h-0 flex-col">
+              <span className={cn(swatch, 'ring-2 ring-primary ring-offset-2 ring-offset-card')} style={{ background: tool.swatch }} />
+              <span className={cn(label, 'font-semibold text-primary')}>{colorName(tool)}</span>
+            </li>
+          ) : (
+            <li key={tool.slug} className="min-h-0">
+              <Link href={toolPath(tool.slug)} className="group flex h-full flex-col rounded-md focus-visible:outline-2 focus-visible:outline-offset-2">
+                <span className={cn(swatch, 'group-hover:ring-2 group-hover:ring-foreground/30')} style={{ background: tool.swatch }} />
+                <span className={cn(label, 'group-hover:text-foreground')}>{colorName(tool)}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </SideCard>
+      )}
+
+      {card && (
+      <SideCard
+        icon={card.icon}
+        title={card ? t(card.title[0], card.title[1]) : t('moreChecks', 'More checks')}
+        className="lg:min-h-0 lg:flex-1"
+        bodyClassName="min-h-0 flex-1"
+        action={
+          <Link
+            href={card?.href ?? '/tools'}
+            className="flex items-center gap-0.5 rounded-lg border px-2.5 py-1 text-xs font-semibold text-muted-foreground transition-colors hover:text-foreground"
+          >
+            {t('allCount', 'All')} {tabCount}
+            <ChevronRight className="size-3.5" aria-hidden="true" />
+          </Link>
+        }
+      >
+        <ul
+          className={cn(
+            'grid grid-cols-3 gap-2 lg:h-full',
+            // Prank pages: the card has the whole column, so six bigger tiles in 2 columns (four on short screens).
+            variant !== 'checks' ? 'lg:grid-cols-2 lg:grid-rows-3' : 'lg:grid-rows-2 lg:[@media(max-height:860px)]:grid-rows-1',
+          )}
+        >
+          {checks.map((tool, index) => (
+            <li key={tool.slug} className={cn('min-h-0', variant === 'checks' && index >= 3 && 'lg:[@media(max-height:860px)]:hidden')}>
+              <Link
+                href={toolPath(tool.slug)}
+                className="group flex h-full flex-col gap-1 rounded-xl border bg-background p-1 transition-all hover:-translate-y-0.5 hover:border-foreground/25 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 motion-reduce:hover:translate-y-0"
+              >
+                <ToolThumb tool={tool} className="aspect-[2/1] w-full rounded-lg lg:aspect-auto lg:min-h-0 lg:flex-1" />
+                {variant !== 'checks' ? (
+                  // Prank and test tiles: the full name, never cut off (wraps to two lines when needed).
+                  <span className="line-clamp-2 shrink-0 px-1 pb-0.5 text-center text-xs font-medium leading-tight">{nameOf(tool)}</span>
+                ) : (
+                  <span className="shrink-0 truncate px-0.5 text-center text-[11px] font-medium">{shortName(tool)}</span>
+                )}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </SideCard>
+      )}
+    </div>
   )
 }

@@ -2,10 +2,10 @@ import type { ReactNode } from 'react'
 import { Breadcrumbs } from '@/components/breadcrumbs'
 import { STUDIO_BAND, StageHeadingContext } from '@/components/screen-stage/stage-parts'
 import { ToolRatingPrompt } from '@/components/tool-rating'
-import { TryNextGallery } from '@/components/try-next-gallery'
+import { HomeSidePanels, TryNextGallery, type SideVariant } from '@/components/try-next-gallery'
 import { STUDIO_TOOL_PAGES } from '@/lib/studio-layout'
 import { cn } from '@/lib/utils'
-import { RailAd, ToolWithAds } from '@/components/tool-ads'
+import { InlineAd, RailAd, ToolWithAds } from '@/components/tool-ads'
 import { getTool, toolPath } from '@/lib/tools'
 import { getCategory } from '@/lib/tool-categories'
 import { getToolContent } from '@/lib/tool-content'
@@ -40,6 +40,42 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
 
   // English pages can lead with a broader keyword than the tool name (see TOOL_H1_EN).
   const heading = toolH1(slug, language, localizedTool.name)
+
+  // Every tool category gets the side card layout; their card lists the most relevant tools of the same kind.
+  const sideVariant: SideVariant | null =
+    tool.category === 'fake-screens' ? 'pranks'
+      : tool.category === 'screen-tests' && !tool.swatch ? 'tests'
+        : tool.category === 'screen-tests' ? null
+          : tool.category
+  if (STUDIO_TOOL_PAGES && sideVariant) {
+    // Prank screens: same as the colour screens: the 728×90 above, the tool on the left (about 60%) and the
+    // Prank screens card (most relevant pranks) on the right, exactly as tall as the tool. No Try next gallery or side ad.
+    return (
+      <section aria-labelledby="screen-heading" className="pb-2">
+        <div data-wide-page="" data-compact-header="" className="mx-auto flex max-w-[1316px] flex-col gap-3 px-3 sm:px-6">
+          <InlineAd className="mx-auto hidden md:flex" />
+          <div className={cn('grid gap-x-6 gap-y-2 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]', STUDIO_BAND, 'pt-2.5 sm:pt-3')}>
+            <header className="flex flex-col items-center gap-1 text-center lg:col-start-1 lg:row-start-1">
+              <h1 id="screen-heading" className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl">
+                {heading}
+              </h1>
+            </header>
+            <div className="flex min-w-0 flex-col gap-2 lg:col-start-1 lg:row-start-2">
+              <StageHeadingContext.Provider value={{ title: heading, studio: true, attached: true }}>{children}</StageHeadingContext.Provider>
+            </div>
+            <div className="mt-4 lg:relative lg:col-start-2 lg:row-start-2 lg:mt-0">
+              <div className="lg:absolute lg:inset-0">
+                <HomeSidePanels currentSlug={slug} variant={sideVariant} />
+              </div>
+            </div>
+            <div className="lg:col-start-1 lg:row-start-3">
+              <ToolRatingPrompt />
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
 
   if (STUDIO_TOOL_PAGES) {
     // Studio layout: same as the colour screens: title on top, the tool sized so its controls stay above

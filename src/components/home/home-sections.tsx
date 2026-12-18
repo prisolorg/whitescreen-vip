@@ -18,12 +18,12 @@ export const HOMEPAGE_FAQS = [
   {
     question: 'Does it work on phones and tablets?',
     answer:
-      'Yes. Open the tool in any modern mobile browser on a phone or tablet. Available fullscreen behavior depends on your device and browser.',
+      'Yes. Open the tool in any modern mobile browser on a phone or tablet. Rotate to landscape for a wider light, and swipe or tap Exit to leave fullscreen. Available fullscreen behavior depends on your device and browser.',
   },
   {
-    question: 'Can it detect dead pixels?',
+    question: 'Does a white screen drain battery?',
     answer:
-      'A white background can reveal dark pixels, while black and primary-color backgrounds can help expose other visible pixel defects. This is a visual check, not a complete hardware diagnosis.',
+      'On OLED and AMOLED screens, full white uses the most power because every pixel is lit, so lower the Brightness slider for long sessions. On LCD screens the backlight draws about the same power for any color, so your device brightness matters more than the color.',
   },
   {
     question: 'Why does my screen keep turning off?',
@@ -34,6 +34,11 @@ export const HOMEPAGE_FAQS = [
     question: 'Is a bright screen safe for OLED displays?',
     answer:
       "Avoid leaving a bright static image on an OLED display for extended periods. Follow the manufacturer's recommendations for brightness and screen use. No browser feature can guarantee that burn-in will be prevented.",
+  },
+    {
+    question: 'Live screen or downloaded image: which do I need?',
+    answer:
+      'Use the live screen to check or light your actual display. Download the image when you need a file for a wallpaper, a video timeline or offline use. Both start as #FFFFFF, and the download keeps the brightness and warmth you picked.',
   },
   {
     question: 'Is WhiteScreen.vip free to use?',
@@ -64,7 +69,7 @@ export function HomeSections() {
     {
       title: 'White Looks Yellow or Gray',
       description:
-        "Check Night Light, Night Shift, True Tone, color filters, HDR, and your monitor's color settings. These settings can change how white appears.",
+        "A tint or power-saving setting is changing the white. Switch off the modes in the brightness table's last column, then check HDR and your monitor's color mode.",
       linkHref: '/screen-color-test',
       linkLabel: 'Test screen colors →',
     },
