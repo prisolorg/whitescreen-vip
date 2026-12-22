@@ -53,7 +53,7 @@ export const es: ToolTranslations = {
     },
     steps: [
       'Limpia primero la pantalla para no confundir el polvo con un píxel defectuoso.',
-      'Pulsa F para pantalla completa y usa las flechas, haz clic o activa el cambio automático para pasar de color.',
+      'Pulsa Iniciar prueba o F para pantalla completa y usa las flechas, haz clic o activa el cambio automático para pasar de color.',
       'Revisa con calma todo el panel en cada color. Una lupa o el zoom de la cámara del móvil ayudan.',
       'Los puntos oscuros sobre colores claros indican píxeles muertos; los puntos brillantes o de color sobre negro indican píxeles atascados o calientes.',
     ],

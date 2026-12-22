@@ -25,6 +25,16 @@ export function FrameRateGuideEs() {
         </p>
       </Section>
 
+      <Section wide id="modes-heading" title={"Cuatro pruebas de FPS"}>
+        <p className={p}>{"Elige la prueba arriba en los ajustes: Carriles, Comparar, Texto o Saltos. Carriles es la predeterminada; las otras tres convierten la página en una comparación de FPS que ajustas tú."}</p>
+        <ul className={ul}>
+          <li>{"Comparar: dos paneles grandes. En «Arriba» y «Abajo» elige 15, 24, 30, 60, 120 o 144 FPS, o Máx., por ejemplo 30 vs 60 FPS o 60 vs 120 FPS."}</li>
+          <li>{"Texto: los mismos dos paneles con una frase en movimiento. Los tirones se notan antes en el texto que en las formas."}</li>
+          <li>{"Saltos: una cuadrícula de 30 cuadros; se enciende uno por fotograma y «Fotogramas perdidos» cuenta en directo."}</li>
+        </ul>
+        <p className={p}>{"Para la prueba de saltos de fotogramas, fotografía la pantalla con obturación lenta (unos 1/10 s). Cada cuadro de la serie debe verse igual de brillante; un hueco indica un fotograma saltado."}</p>
+      </Section>
+
       <Section wide id="results-heading" title="Resultados de la prueba de FPS: cómo se ve cada tasa">
         <Table
           caption="Tasas de fotogramas habituales"

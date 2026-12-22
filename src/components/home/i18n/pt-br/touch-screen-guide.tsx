@@ -16,10 +16,10 @@ export function TouchScreenGuidePtBr() {
           rows={[
             ['Grade de zonas mortas', 'Pontos que ignoram o toque', 'Deslize o dedo sobre todos os quadrados até Coberto mostrar 100%; os quadrados que continuam escuros são zonas mortas'],
             ['Desenhar', 'Rastreamento suave e sem falhas', 'Desenhe linhas lentas pela tela; interrupções ou saltos mostram áreas fracas'],
-            ['Multitoque', 'Quantos dedos ela reconhece', 'Encoste vários dedos; Toques e Máx. mostram a contagem'],
+            ['Multitoque', 'Quantos dedos ela reconhece', 'Encoste vários dedos; Toques e Toques máx. mostram a contagem'],
           ]}
         />
-        <p className={p}>Toque em Limpar para recomeçar e pressione F ou toque em Tela cheia para o teste de touch cobrir também as bordas da tela.</p>
+        <p className={p}>Toque em Limpar para recomeçar e pressione F ou toque em Iniciar teste para o teste de touch cobrir também as bordas da tela.</p>
       </Section>
 
       <Section wide id="ghost-heading" title="Teste de Tela Touch para toque fantasma e multitoque">

@@ -136,7 +136,7 @@ export const nl: ToolTranslations = {
       features: ['Vijf banen op 15, 24, 30, 60 FPS en maximaal', 'Instelbare snelheid om beweging te overdrijven of te verzachten', 'Toont je gemeten maximale verversing', 'Pauze en volledig scherm'],
       benefits: ['Zie wat een snelle monitor toevoegt', 'Leg FPS uit aan leerlingen of kijkers', 'Werkt in elke moderne browser'],
     },
-    steps: ['Kijk naar elke baan; ze bewegen allemaal even snel.', 'Verhoog de snelheid om haperingen beter te zien.', 'Vergelijk op een snel scherm de baan van 60 FPS met de maximale baan.', 'Druk op F of tik twee keer voor volledig scherm, en Esc om te stoppen.'],
+    steps: ['Kies een test: Banen, Vergelijken, Tekst of Overslaan.', 'Kijk naar elke baan; ze bewegen allemaal even snel.', 'Verhoog de snelheid om haperingen beter te zien.', 'Vergelijk op een snel scherm de baan van 60 FPS met de maximale baan.', 'Tik op “Test starten”, druk op F of tik twee keer voor volledig scherm, en Esc om te stoppen.'],
     useCases: [
       { title: 'Game-instellingen', description: 'Bepaal of meer FPS minder grafische details waard is.' },
       { title: 'Videoproductie', description: 'Zie waarom film 24 FPS gebruikt en sport 50 of 60.' },

@@ -17,7 +17,7 @@ export function MonitorGhostingGuideIt() {
           <li>Cambia l’impostazione overdrive del monitor e ripeti il test per confrontare.</li>
         </ol>
         <p className={p}>
-          Nel test ghosting monitor, la griglia di riferimento verticale (in «Altro») ti aiuta a valutare quanto è lunga una scia. Ogni corsia
+          Nel test ghosting monitor, la griglia di riferimento verticale (nelle impostazioni) ti aiuta a valutare quanto è lunga una scia. Ogni corsia
           usa uno sfondo diverso perché il ghosting è spesso peggiore sul scuro o sul grigio medio.
         </p>
       </Section>

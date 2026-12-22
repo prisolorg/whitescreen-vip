@@ -17,12 +17,22 @@ export function FrameRateGuideIt() {
         <ul className={ul}>
           <li>Corsie a 15, 24, 30 e 60 FPS, ognuna che si muove solo sui propri fotogrammi, come un video a quella frequenza.</li>
           <li>Una corsia max che si muove a ogni fotogramma mostrato dal display, con l’etichetta dei tuoi FPS reali.</li>
-          <li>«Il tuo schermo:» indica gli FPS più alti che schermo e browser riescono a mostrare, misurati in tempo reale.</li>
+          <li>«Il tuo schermo» indica gli FPS più alti che schermo e browser riescono a mostrare, misurati in tempo reale.</li>
         </ul>
         <p className={p}>
           Usa «Velocità» (da 120 a 1.800 px/s) per rendere il movimento più veloce, premi «Pausa» per fermarlo e tocca due volte per lo schermo
           intero. Fai questo test FPS online in qualsiasi browser, senza installare nulla.
         </p>
+      </Section>
+
+      <Section wide id="modes-heading" title={"Quattro test FPS"}>
+        <p className={p}>{"Scegli il test in alto nelle impostazioni: Corsie, Confronta, Testo o Salti. Corsie è quello predefinito; gli altri tre trasformano la pagina in un confronto FPS che imposti tu."}</p>
+        <ul className={ul}>
+          <li>{"Confronta: due grandi pannelli. In «Sopra» e «Sotto» scegli 15, 24, 30, 60, 120 o 144 FPS, oppure Max, per esempio 30 vs 60 FPS o 60 vs 120 FPS."}</li>
+          <li>{"Testo: gli stessi due pannelli con una frase che scorre. Gli scatti si notano prima sul testo che sulle forme."}</li>
+          <li>{"Salti: una griglia di 30 quadrati; se ne accende uno per frame e «Frame persi» conta in tempo reale."}</li>
+        </ul>
+        <p className={p}>{"Per il test dei frame saltati, fotografa lo schermo con un tempo lento (circa 1/10 s). Ogni quadrato della serie deve essere ugualmente luminoso; un vuoto indica un frame saltato."}</p>
       </Section>
 
       <Section wide id="results-heading" title="Risultati del test FPS: come appare ogni frame rate">

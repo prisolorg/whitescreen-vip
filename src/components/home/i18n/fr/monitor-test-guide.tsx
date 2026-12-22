@@ -32,7 +32,7 @@ export function MonitorTestGuideFr() {
       <Section wide id="how-heading" title="Comment lancer la mire de test pour moniteur en ligne">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Réglez l&apos;écran sur sa résolution native et le zoom du navigateur sur 100 %.</li>
-          <li>Touchez deux fois la mire pour passer en plein écran, sans rien d&apos;autre à l&apos;écran.</li>
+          <li>Touchez « Lancer le test » ou deux fois la mire pour passer en plein écran, sans rien d&apos;autre à l&apos;écran.</li>
           <li>Touchez l&apos;écran, utilisez les flèches ou choisissez une mire par son nom. « Défilement automatique » les fait défiler pour vous.</li>
           <li>Regardez chaque mire de face, puis de côté, pour repérer les variations d&apos;angle de vision.</li>
         </ol>

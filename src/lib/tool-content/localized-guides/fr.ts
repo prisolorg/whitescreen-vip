@@ -467,6 +467,11 @@ export const fr: LanguageGuides = {
       Guide: FrameRateGuideFr,
       faqs: [
         {
+          question: 'Comment vérifier si mon écran saute des images ?',
+          answer:
+            'Passez le test sur « Sauts » et prenez une photo avec une pose d’environ 1/10 s. Un carré s’allume par image, donc la photo doit montrer une série sans trou ; chaque trou est une image que votre écran a sautée.',
+        },
+        {
           question: 'Pourquoi le test de FPS affiche-t-il 60 sur mon moniteur 144 Hz ?',
           answer:
             'Le moniteur est probablement réglé sur 60 Hz, le câble ne supporte pas plus, ou le PC portable économise l’énergie. Vérifiez vos paramètres d’affichage et relancez le test de FPS.',

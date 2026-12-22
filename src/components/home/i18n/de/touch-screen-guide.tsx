@@ -16,11 +16,11 @@ export function TouchScreenGuideDe() {
           rows={[
             ['Raster für tote Zonen', 'Stellen, die nicht auf Berührung reagieren', 'Wisch über jedes Feld, bis „Abgedeckt“ 100 % zeigt; Felder, die dunkel bleiben, sind tote Zonen'],
             ['Zeichnen', 'Flüssige, lückenlose Erfassung', 'Zieh langsam Linien über den Bildschirm; Unterbrechungen oder Sprünge zeigen schwache Bereiche'],
-            ['Multitouch', 'Wie viele Finger er erkennt', 'Leg mehrere Finger auf; „Berührungen“ und „Max.“ zeigen die Zahl'],
+            ['Multitouch', 'Wie viele Finger er erkennt', 'Leg mehrere Finger auf; „Berührungen“ und „Max. Berührungen“ zeigen die Zahl'],
           ]}
         />
         <p className={p}>
-          Drück „Löschen“, um neu anzufangen, und drück F oder tippe auf „Vollbild“, damit der Touchscreen-Test auch die Ränder des Bildschirms
+          Drück „Löschen“, um neu anzufangen, und drück F oder tippe auf „Test starten“, damit der Touchscreen-Test auch die Ränder des Bildschirms
           abdeckt.
         </p>
       </Section>

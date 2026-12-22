@@ -127,7 +127,8 @@ export function Segmented<T extends string>({ label, value, options, onChange }:
           className={cn(
             'gap-0.5 rounded-lg bg-foreground/[0.07] p-0.5',
             wide ? cn('grid', columns) : 'flex shrink-0',
-            tightOnPhone && 'max-sm:grid max-sm:grid-flow-col max-sm:auto-cols-fr [&>button]:max-sm:px-1.5',
+            // Phones: each choice as wide as its name, sharing the row, and wrapping when long names (German, say) still don't fit.
+            tightOnPhone && 'max-sm:flex-wrap [&>button]:max-sm:flex-auto [&>button]:max-sm:px-1.5',
           )}
         >
           {options.map((option) => (

@@ -67,7 +67,8 @@ export function ToolStage({
   const studio = Boolean(heading?.studio)
   const attached = Boolean(heading?.attached)
   // Sidebar layout: the controls go in a settings card beside the stage (screen tests keep their own bar).
-  const sidebar = Boolean(heading?.sidebar) && !test
+  // Screen tests too: their card holds every option, basic and advanced, and ends in Start test.
+  const sidebar = Boolean(heading?.sidebar)
   // Every tool page uses the compact layout (fixed stage size, one row of controls, extras in More).
   const compact = compactProp ?? studio
   const titleBand = Boolean(reserveHeadingSpace && heading && !studio)
@@ -371,8 +372,11 @@ export function ToolStage({
             className="flex flex-col gap-3 overflow-hidden rounded-[20px] border border-foreground/10 bg-card p-3.5 text-card-foreground shadow-sm lg:absolute lg:inset-0"
           >
             {controls && (
-              <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto">
-                <PanelContext.Provider value={true}>{controls}</PanelContext.Provider>
+              <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto [&>*]:shrink-0">
+                <PanelContext.Provider value={true}>
+                  {controls}
+                  {test && testOptions}
+                </PanelContext.Provider>
               </div>
             )}
             <button
@@ -380,8 +384,8 @@ export function ToolStage({
               onClick={toggle}
               className="mt-auto inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-blue-600 text-[15px] font-semibold tracking-[-0.01em] text-white transition-[background-color,transform] duration-200 hover:bg-blue-700 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
             >
-              <Maximize className="size-[18px]" aria-hidden="true" />
-              {tx('Go fullscreen')}
+              {test ? <Play className="size-[18px]" aria-hidden="true" /> : <Maximize className="size-[18px]" aria-hidden="true" />}
+              {test ? t('startTest', 'Start test') : tx('Go fullscreen')}
             </button>
           </section>
         </div>

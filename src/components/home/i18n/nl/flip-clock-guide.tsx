@@ -29,8 +29,8 @@ export function FlipClockGuideNl() {
           rows={[
             ['Thema', 'Donker voor een strakke zwarte klok, Licht voor een heldere, luchtige look'],
             ['24-uursnotatie', 'Wissel tussen 24-uurstijd en 12-uurstijd met AM/PM'],
-            ['Seconden tonen', 'Een digitale klapklok met seconden, of alleen uren en minuten (onder Meer)'],
-            ['Datum tonen', 'Zet de weekdag en datum onder de klok (onder Meer)'],
+            ['Seconden tonen', 'Een digitale klapklok met seconden, of alleen uren en minuten'],
+            ['Datum tonen', 'Zet de weekdag en datum onder de klok'],
           ]}
         />
         <p className={p}>Verberg de seconden en de datum voor de meest minimalistische, aesthetic flipklok-look.</p>

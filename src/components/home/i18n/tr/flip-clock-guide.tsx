@@ -29,8 +29,8 @@ export function FlipClockGuideTr() {
           rows={[
             ['Tema', 'Temiz siyah bir saat için Koyu, parlak ve ferah bir görünüm için Açık'],
             ['24 saat biçimi', '24 saatlik gösterim ile ÖÖ/ÖS’li 12 saatlik gösterim arasında geçiş yapar'],
-            ['Saniyeyi göster', 'Saniyeli dijital yaprak saat ya da yalnızca saat ve dakika (Daha fazla altında)'],
-            ['Tarihi göster', 'Saatin altına haftanın gününü ve tarihi ekler (Daha fazla altında)'],
+            ['Saniyeyi göster', 'Saniyeli dijital yaprak saat ya da yalnızca saat ve dakika'],
+            ['Tarihi göster', 'Saatin altına haftanın gününü ve tarihi ekler'],
           ]}
         />
         <p className={p}>En sade, estetik flip clock görünümü için saniyeyi ve tarihi gizleyin.</p>

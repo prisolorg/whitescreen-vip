@@ -11,11 +11,11 @@ export function CountdownTimerGuideFr() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Minuteur plein écran : mode d'emploi">
         <ul className={ul}>
-          <li>Choisissez une durée dans le menu « Minuteur » : 1, 5, 10, 15, 25, 45 ou 60 minutes.</li>
+          <li>Touchez une durée sous « Minuteur » : 1, 5, 10, 15, 25, 45 ou 60 minutes.</li>
           <li>Besoin d&apos;une autre durée ? Cliquez ou touchez les heures, minutes ou secondes à l&apos;écran et saisissez n&apos;importe quelle durée, jusqu&apos;à 99 heures.</li>
           <li>Appuyez sur « Démarrer », ou sur Espace au clavier, et le compte à rebours commence.</li>
           <li>Mettez en pause et reprenez là où vous en étiez, ou appuyez sur R pour réinitialiser.</li>
-          <li>Quand le temps est écoulé, l&apos;écran clignote en rouge et un carillon retentit. Coupez le carillon dans « Plus ».</li>
+          <li>Quand le temps est écoulé, l&apos;écran clignote en rouge et un carillon retentit. Coupez le carillon avec l’interrupteur « Alerte sonore ».</li>
         </ul>
         <p className={p}>
           Appuyez sur F ou touchez « Plein écran » pour un compte à rebours géant, lisible depuis l&apos;autre bout de la pièce.
@@ -25,7 +25,7 @@ export function CountdownTimerGuideFr() {
       <Section wide id="date-heading" title="Minuteur jusqu'à une date : jours, heures, minutes">
         <p className={p}>
           Vous comptez les jours avant un anniversaire, un mariage, des vacances, un examen ou un lancement ? Choisissez{' '}
-          <strong className="text-foreground">Compte à rebours jusqu’à une date</strong> dans le menu « Minuteur », sélectionnez la date et
+          <strong className="text-foreground">Compte à rebours jusqu’à une date</strong> sous « Minuteur », sélectionnez la date et
           l&apos;heure dans le calendrier, donnez un nom à l&apos;événement si vous voulez, puis appuyez sur « Démarrer ». Le compte à rebours
           affiche les jours, heures, minutes et secondes restants, et le carillon retentit au moment venu.
         </p>

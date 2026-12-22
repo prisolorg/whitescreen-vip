@@ -17,7 +17,7 @@ export function DvdScreensaverGuideFr() {
         </p>
         <ul className={ul}>
           <li>Touchez deux fois l&apos;écran ou appuyez sur F pour le lancer en plein écran.</li>
-          <li>Ouvrez « Plus » pour changer la vitesse et la taille du logo.</li>
+          <li>Changez la vitesse et la taille du logo dans les réglages.</li>
           <li>Les compteurs enregistrent chaque rebond et chaque coin touché pile.</li>
           <li>Utilisez « Pause » pour figer le logo, puis « Reprendre » pour continuer.</li>
         </ul>

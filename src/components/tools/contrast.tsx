@@ -1,10 +1,12 @@
 'use client'
 
 import { tx } from '@/lib/tx'
-import { useEffect, useId, useState } from 'react'
-import { ArrowLeftRight, Check, Wand2, X } from 'lucide-react'
+import { useContext, useEffect, useId, useState } from 'react'
+import { ArrowLeftRight, Check, ChevronDown, Link2, Wand2, X } from 'lucide-react'
 import { ToolStage } from '@/components/tool-kit/tool-stage'
-import { ActionButton, ControlRow } from '@/components/tool-kit/controls'
+import { ActionButton, ControlRow, PANEL_GROUP, PANEL_ROW, PanelContext, Slider } from '@/components/tool-kit/controls'
+import { CompactSelect } from '@/components/tool-kit/compact'
+import { useStageHeading } from '@/components/screen-stage/stage-parts'
 import { cn } from '@/lib/utils'
 
 /* ---------------- Color math (WCAG 2 relative luminance and contrast ratio) ---------------- */
@@ -71,11 +73,89 @@ export function suggestColor(text: string, background: string, target: number) {
 
 /* ---------------- Controls ---------------- */
 
-function HexField({ label, value, onChange }: { label: string; value: string; onChange: (hex: string) => void }) {
+function HexField({
+  label,
+  value,
+  onChange,
+  open,
+  onToggle,
+}: {
+  label: string
+  value: string
+  onChange: (hex: string) => void
+  open?: boolean
+  onToggle?: () => void
+}) {
   const id = useId()
   const [draft, setDraft] = useState(value)
   useEffect(() => setDraft(value), [value])
   const isValid = normalizeHex(draft) !== null
+  const panel = useContext(PanelContext)
+  const textInput = (
+    <input
+      id={id}
+      type="text"
+      inputMode="text"
+      spellCheck={false}
+      maxLength={7}
+      value={draft}
+      aria-invalid={!isValid}
+      aria-label={panel ? `${tx(label)}: ${tx('hex code')}` : undefined}
+      onChange={(event) => {
+        setDraft(event.target.value)
+        // Apply full 6-digit codes while typing; a 3-digit code could still be the start of a 6-digit one.
+        const typed = event.target.value.trim().replace(/^#/, '')
+        const hex = typed.length === 6 ? normalizeHex(typed) : null
+        if (hex) onChange(hex)
+      }}
+      onBlur={() => {
+        // Short codes (#333) apply when leaving the field; anything invalid reverts.
+        const hex = normalizeHex(draft)
+        if (hex && hex !== value) onChange(hex)
+        else setDraft(value)
+      }}
+      onKeyDown={(event) => {
+        if (event.key === 'Enter') event.currentTarget.blur()
+      }}
+      className={panel ? 'w-[4.75rem] bg-transparent font-mono text-[13px] uppercase outline-none' : 'w-[4.5rem] bg-transparent font-mono text-sm uppercase outline-none pointer-coarse:h-11'}
+    />
+  )
+  // Sidebar settings card: the label opens a Lightness slider under the row; on the right, a round swatch and the hex code.
+  if (panel) {
+    const [h, s, l] = toHsl(value)
+    return (
+      <>
+        <div className={PANEL_ROW}>
+          <button type="button" onClick={onToggle} aria-expanded={open} className="-my-1 inline-flex items-center gap-1.5 py-1 text-left">
+            {tx(label)}
+            <ChevronDown aria-hidden="true" className={cn('size-3.5 opacity-50 transition-transform', open && 'rotate-180')} />
+          </button>
+          <div className={cn('-my-1 flex h-8 items-center gap-2 rounded-lg bg-foreground/[0.07] pl-1.5 pr-2', open && 'ring-1 ring-primary/60', !isValid && 'ring-1 ring-destructive')}>
+            <span className="relative size-5 shrink-0 overflow-hidden rounded-full ring-1 ring-inset ring-foreground/25" style={{ background: value }}>
+              <input
+                type="color"
+                aria-label={`${tx(label)}: ${tx('color picker')}`}
+                value={value}
+                onChange={(event) => onChange(event.target.value)}
+                className="absolute inset-0 size-full cursor-pointer opacity-0"
+              />
+            </span>
+            {textInput}
+          </div>
+        </div>
+        {open && (
+          <Slider
+            label="Lightness"
+            value={Math.round(l)}
+            min={0}
+            max={100}
+            onChange={(next) => onChange(fromHsl(h, s, next))}
+            format={(v) => `${v}%`}
+          />
+        )}
+      </>
+    )
+  }
   return (
     <div className="flex items-center gap-2">
       <label htmlFor={id} className="tb-field-label whitespace-nowrap text-sm font-semibold">
@@ -89,129 +169,210 @@ function HexField({ label, value, onChange }: { label: string; value: string; on
           onChange={(event) => onChange(event.target.value)}
           className="size-7 cursor-pointer rounded-md border-0 bg-transparent p-0 pointer-coarse:size-11"
         />
-        <input
-          id={id}
-          type="text"
-          inputMode="text"
-          spellCheck={false}
-          maxLength={7}
-          value={draft}
-          aria-invalid={!isValid}
-          onChange={(event) => {
-            setDraft(event.target.value)
-            // Apply full 6-digit codes while typing; a 3-digit code could still be the start of a 6-digit one.
-            const typed = event.target.value.trim().replace(/^#/, '')
-            const hex = typed.length === 6 ? normalizeHex(typed) : null
-            if (hex) onChange(hex)
-          }}
-          onBlur={() => {
-            // Short codes (#333) apply when leaving the field; anything invalid reverts.
-            const hex = normalizeHex(draft)
-            if (hex && hex !== value) onChange(hex)
-            else setDraft(value)
-          }}
-          onKeyDown={(event) => {
-            if (event.key === 'Enter') event.currentTarget.blur()
-          }}
-          className="w-[4.5rem] bg-transparent font-mono text-sm uppercase outline-none pointer-coarse:h-11"
-        />
+        {textInput}
       </div>
     </div>
   )
 }
 
-function Verdict({ label, need, ratio }: { label: string; need: number; ratio: number }) {
+function Badge({ need, ratio }: { need: number | null; ratio: number }) {
+  if (need === null) return <span className="text-neutral-400">—</span>
   const pass = ratio >= need
   return (
-    <li className="flex items-center justify-between gap-1.5 py-0.5 sm:gap-2 sm:py-1">
-      <span className="min-w-0 truncate">
-        {tx(label)} <span className="text-neutral-500 max-sm:hidden">({need}:1)</span>
-      </span>
-      <span
-        className={cn(
-          'inline-flex shrink-0 items-center gap-1 rounded-full px-1.5 py-px text-[11px] font-bold sm:px-2 sm:py-0.5 sm:text-xs',
-          pass ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800',
-        )}
-      >
-        {pass ? <Check aria-hidden="true" className="size-3.5" /> : <X aria-hidden="true" className="size-3.5" />}
-        <span className="max-sm:sr-only">{pass ? tx('Pass') : tx('Fail')}</span>
-      </span>
-    </li>
+    <span
+      className={cn(
+        'inline-flex items-center gap-1 rounded-full px-1.5 py-px text-[11px] font-bold sm:px-2 sm:py-0.5 sm:text-xs',
+        pass ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800',
+      )}
+    >
+      {pass ? <Check aria-hidden="true" className="size-3.5" /> : <X aria-hidden="true" className="size-3.5" />}
+      <span className="max-sm:sr-only">{pass ? tx('Pass') : tx('Fail')}</span>
+    </span>
   )
+}
+
+/* ---------------- Color vision simulation (applied to the preview only; the ratio always uses the real colors) ---------------- */
+
+type Vision = 'none' | 'protanopia' | 'deuteranopia' | 'tritanopia' | 'achromatopsia'
+const VISION_OPTIONS: { value: Vision; label: string }[] = [
+  { value: 'none', label: 'Normal' },
+  { value: 'protanopia', label: 'Red-blind' },
+  { value: 'deuteranopia', label: 'Green-blind' },
+  { value: 'tritanopia', label: 'Blue-blind' },
+  { value: 'achromatopsia', label: 'No color' },
+]
+const VISION_MATRIX: Record<Exclude<Vision, 'none'>, string> = {
+  protanopia: '0.567 0.433 0 0 0 0.558 0.442 0 0 0 0 0.242 0.758 0 0 0 0 0 1 0',
+  deuteranopia: '0.625 0.375 0 0 0 0.7 0.3 0 0 0 0 0.3 0.7 0 0 0 0 0 1 0',
+  tritanopia: '0.95 0.05 0 0 0 0 0.433 0.567 0 0 0 0.475 0.525 0 0 0 0 0 1 0',
+  achromatopsia: '0.299 0.587 0.114 0 0 0.299 0.587 0.114 0 0 0.299 0.587 0.114 0 0 0 0 0 1 0',
 }
 
 /* ---------------- Contrast Checker ---------------- */
 
 export function ContrastChecker() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
+  const filterId = useId().replace(/:/g, '')
   const [text, setText] = useState('#767676')
   const [background, setBackground] = useState('#ffffff')
+  const [openField, setOpenField] = useState<'text' | 'background' | null>(null)
+  const [moreOpen, setMoreOpen] = useState(false)
+  const [vision, setVision] = useState<Vision>('none')
+  const [copied, setCopied] = useState(false)
   const ratio = contrastRatio(text, background)
   const target = ratio < 4.5 ? 4.5 : ratio < 7 ? 7 : null
   const suggestion = target ? suggestColor(text, background, target) : null
+
+  // A shared link (?text=1a73e8&bg=ffffff) opens with those colors.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const sharedText = normalizeHex(params.get('text') ?? '')
+    const sharedBg = normalizeHex(params.get('bg') ?? '')
+    if (sharedText) setText(sharedText)
+    if (sharedBg) setBackground(sharedBg)
+  }, [])
+
+  const copyLink = () => {
+    const url = `${window.location.origin}${window.location.pathname}?text=${text.slice(1)}&bg=${background.slice(1)}`
+    void navigator.clipboard?.writeText(url).then(() => {
+      setCopied(true)
+      window.setTimeout(() => setCopied(false), 1800)
+    })
+  }
+  const swap = () => {
+    setText(background)
+    setBackground(text)
+  }
+  const swapButton = (
+    <ActionButton onClick={swap}>
+      <ArrowLeftRight aria-hidden="true" />
+      {tx('Swap')}
+    </ActionButton>
+  )
 
   return (
     <ToolStage
       label="Color contrast checker"
       tone={luminance(background) > 0.18 ? 'light' : 'dark'}
       badge=""
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       style={{ background }}
       controls={
-        <ControlRow>
-          <HexField label="Text" value={text} onChange={setText} />
-          <HexField label="Background" value={background} onChange={setBackground} />
-          <ActionButton
-            onClick={() => {
-              setText(background)
-              setBackground(text)
-            }}
-          >
-            <ArrowLeftRight aria-hidden="true" />
-            {tx('Swap')}
-          </ActionButton>
-        </ControlRow>
+        sidebar ? (
+          // Settings card (sidebar layout): the two colors and Swap; Lightness opens from a color's label, extras sit under More options.
+          <>
+            <ControlRow>
+              <HexField label="Text" value={text} onChange={setText} open={openField === 'text'} onToggle={() => setOpenField((f) => (f === 'text' ? null : 'text'))} />
+              <HexField
+                label="Background"
+                value={background}
+                onChange={setBackground}
+                open={openField === 'background'}
+                onToggle={() => setOpenField((f) => (f === 'background' ? null : 'background'))}
+              />
+              {swapButton}
+            </ControlRow>
+            {/* Extras group keeps its own height, so the closed row doesn't stretch to fill the card. */}
+            <div className={cn(PANEL_GROUP, 'grow-0')}>
+              <button type="button" onClick={() => setMoreOpen((o) => !o)} aria-expanded={moreOpen} className={cn(PANEL_ROW, 'text-muted-foreground hover:text-foreground')}>
+                {tx('More options')}
+                <ChevronDown aria-hidden="true" className={cn('size-4 transition-transform', moreOpen && 'rotate-180')} />
+              </button>
+              {moreOpen && <CompactSelect label="Vision" value={vision} options={VISION_OPTIONS} onChange={setVision} />}
+              {moreOpen && (
+                <ActionButton onClick={copyLink}>
+                  {copied ? <Check aria-hidden="true" /> : <Link2 aria-hidden="true" />}
+                  {copied ? tx('Copied') : tx('Copy link')}
+                </ActionButton>
+              )}
+            </div>
+          </>
+        ) : (
+          <ControlRow>
+            <HexField label="Text" value={text} onChange={setText} />
+            <HexField label="Background" value={background} onChange={setBackground} />
+            {swapButton}
+          </ControlRow>
+        )
       }
     >
+      <svg aria-hidden="true" className="absolute size-0">
+        {vision !== 'none' && (
+          <filter id={filterId} colorInterpolationFilters="linearRGB">
+            <feColorMatrix type="matrix" values={VISION_MATRIX[vision]} />
+          </filter>
+        )}
+      </svg>
       <div className="flex size-full flex-col items-stretch justify-center gap-2 px-3 py-2 sm:flex-row sm:items-center sm:gap-6 sm:px-8 sm:pb-3">
-        {/* Live preview in the chosen colors. On phones it shrinks to one row so the results fit the stage. */}
-        <div className="flex min-w-0 items-center gap-3 sm:block sm:flex-1 sm:space-y-3" style={{ color: text }}>
-          <div className="min-w-0 flex-1 sm:flex-none">
-            <p className="text-lg font-bold leading-tight sm:text-3xl">{tx('Large text sample')}</p>
-            <p className="text-xs leading-snug sm:text-base sm:leading-relaxed">
-              <span className="sm:hidden">{tx('Normal body text sample.')}</span>
-              <span className="max-sm:hidden">
-                {tx('Normal body text, the size most of a page is set in. It needs the highest contrast to stay readable.')}
-              </span>
-            </p>
+        {/* A small web page in the chosen colors. On phones it shrinks to a headline and buttons so the results fit the stage. */}
+        <div
+          className="flex min-w-0 items-center gap-3 rounded-lg border border-dashed px-2.5 py-2 sm:flex-1 sm:flex-col sm:items-stretch sm:gap-2 sm:p-4"
+          style={{ color: text, background, borderColor: `${text}55`, filter: vision !== 'none' ? `url(#${filterId})` : undefined }}
+        >
+          <div className="flex items-center justify-between text-[11px] font-semibold max-sm:hidden">
+            <span>{tx('Your site')}</span>
+            <span className="font-normal">{tx('Home')} · {tx('Pricing')} · {tx('Blog')}</span>
           </div>
-          <span
-            className="inline-flex shrink-0 items-center rounded-md border-2 px-2.5 py-0.5 text-xs font-semibold sm:px-3 sm:py-1 sm:text-sm"
-            style={{ borderColor: text }}
-          >
-            {tx('Button')}
-          </span>
+          <div className="min-w-0 flex-1 sm:flex-none">
+          <p className="text-base font-bold leading-tight sm:mt-2 sm:text-3xl">{tx('Large text sample')}</p>
+          <p className="text-xs leading-snug sm:mt-2 sm:text-base sm:leading-relaxed">
+            <span className="sm:hidden">{tx('Normal body text sample.')}</span>
+            <span className="max-sm:hidden">
+              {tx('Normal body text, the size most of a page is set in. It needs the highest contrast to stay readable.')}{' '}
+              <u>{tx('A text link')}</u>
+            </span>
+          </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap items-center gap-2 sm:mt-1">
+            <span className="rounded-md px-2.5 py-0.5 text-xs font-semibold sm:px-3 sm:py-1 sm:text-sm" style={{ background: text, color: background }}>
+              {tx('Button')}
+            </span>
+            <span className="rounded-md border-2 px-2.5 py-0.5 text-xs font-semibold max-sm:hidden sm:px-3 sm:py-1 sm:text-sm" style={{ borderColor: text }}>
+              {tx('Outline')}
+            </span>
+            <span className="w-24 rounded-md border px-2 py-0.5 text-xs opacity-90 max-sm:hidden sm:py-1 sm:text-sm" style={{ borderColor: text }}>
+              {tx('Input')}
+            </span>
+          </div>
         </div>
 
         {/* Results, on a fixed card so they stay readable whatever the colors. */}
-        <div className="w-full shrink-0 rounded-xl bg-white p-2.5 text-xs text-neutral-900 shadow-lg ring-1 ring-black/10 sm:max-w-xs sm:p-4 sm:text-sm">
-          <div className="flex items-baseline justify-between gap-2 sm:block">
+        <div className="w-full shrink-0 rounded-xl bg-white px-2.5 py-2 text-xs text-neutral-900 shadow-lg ring-1 ring-black/10 sm:max-w-[17rem] sm:p-4 sm:text-sm">
+          <div className="flex items-baseline justify-between gap-2">
             <p className="text-[11px] font-medium uppercase tracking-wider text-neutral-500 sm:text-xs">{tx('Contrast ratio')}</p>
-            <p className="font-mono text-2xl font-bold tabular-nums sm:text-4xl" aria-live="polite">
+            <p className="font-mono text-xl font-bold tabular-nums sm:text-3xl" aria-live="polite">
               {formatRatio(ratio)}
             </p>
           </div>
-          <ul className="mt-1 grid grid-cols-2 gap-x-3 sm:block sm:divide-y sm:divide-neutral-100">
-            <Verdict label="Normal text AA" need={4.5} ratio={ratio} />
-            <Verdict label="Normal text AAA" need={7} ratio={ratio} />
-            <Verdict label="Large text AA" need={3} ratio={ratio} />
-            <Verdict label="Large text AAA" need={4.5} ratio={ratio} />
-            <Verdict label="UI components" need={3} ratio={ratio} />
-          </ul>
+          <table className="mt-1 w-full text-left sm:mt-2">
+            <thead>
+              <tr className="text-[11px] text-neutral-500 sm:text-xs">
+                <th className="py-0.5 font-medium"><span className="sr-only">{tx('Level')}</span></th>
+                <th className="py-0.5 font-medium">AA</th>
+                <th className="py-0.5 font-medium">AAA</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-neutral-100">
+              {(
+                [
+                  ['Normal text', 4.5, 7],
+                  ['Large text', 3, 4.5],
+                  ['UI components', 3, null],
+                ] as const
+              ).map(([label, aa, aaa]) => (
+                <tr key={label}>
+                  <td className="pr-2 sm:py-1">{tx(label)}</td>
+                  <td className="sm:py-1"><Badge need={aa} ratio={ratio} /></td>
+                  <td className="sm:py-1"><Badge need={aaa} ratio={ratio} /></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
           {suggestion && (
             <button
               type="button"
               onClick={() => setText(suggestion)}
-              className="mt-2 inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-neutral-200 px-2 py-1.5 text-xs font-semibold hover:bg-neutral-50"
+              className="mt-1.5 inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-neutral-200 px-2 py-1 text-xs max-sm:w-[calc(100%-2.5rem)] sm:mt-2 sm:py-1.5 font-semibold hover:bg-neutral-50"
             >
               <Wand2 aria-hidden="true" className="size-3.5" />
               <span className="inline-block size-3 rounded-sm ring-1 ring-black/15" style={{ background: suggestion }} />

@@ -32,7 +32,7 @@ export function MonitorTestGuideIt() {
       <Section wide id="how-heading" title="Come fare il test calibrazione monitor online">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Imposta lo schermo alla risoluzione nativa e lo zoom del browser al 100%.</li>
-          <li>Tocca due volte il test per lo schermo intero, così sullo schermo non c’è altro.</li>
+          <li>Tocca «Avvia test» o tocca due volte il test per lo schermo intero, così sullo schermo non c’è altro.</li>
           <li>Tocca lo schermo, usa i tasti freccia o scegli una schermata per nome. «Scorrimento automatico» le fa scorrere per te.</li>
           <li>Guarda ogni schermata di fronte, poi di lato, per notare variazioni dovute all’angolo di visione.</li>
         </ol>

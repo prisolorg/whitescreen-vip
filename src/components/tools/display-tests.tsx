@@ -5,9 +5,10 @@ import { useEffect, useRef, useState } from 'react'
 import { Pause, Play, RotateCcw } from 'lucide-react'
 import { ToolStage } from '@/components/tool-kit/tool-stage'
 import { CompactSelect } from '@/components/tool-kit/compact'
-import { ActionButton, ControlRow, Segmented, Slider, Toggle } from '@/components/tool-kit/controls'
+import { ActionButton, ControlRow, PANEL_ROW, Segmented, Slider, Toggle } from '@/components/tool-kit/controls'
+import { cn } from '@/lib/utils'
 import { useAnimationFrame, useCanvasSize, usePrefersReducedMotion } from '@/components/tool-kit/hooks'
-import { StageArrows } from '@/components/screen-stage/stage-parts'
+import { StageArrows, useStageHeading } from '@/components/screen-stage/stage-parts'
 
 /** Median frame time over recent frames, which is how the display's refresh rate shows up in a browser. */
 function useFrameTimes(size = 120) {
@@ -44,6 +45,7 @@ const CELL = 44
 type TouchMode = 'draw' | 'grid' | 'points'
 
 export function TouchScreenTest() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const { canvasRef, width, height, dpr } = useCanvasSize(2)
   const [mode, setMode] = useState<TouchMode>('grid')
   const [lineWidth, setLineWidth] = useState(6)
@@ -186,11 +188,13 @@ export function TouchScreenTest() {
     <ToolStage
       label="Touch screen test"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       className="bg-[#0b0f14]"
       test
-      testOptions={mode === 'draw' && <Slider label="Line width" value={lineWidth} min={2} max={30} onChange={setLineWidth} format={(v) => `${v}px`} />}
+      // Sidebar card: Mode, Line width (Draw only) and Clear in one group; the live counters stay on the stage.
+      testOptions={!sidebar && mode === 'draw' && <Slider label="Line width" value={lineWidth} min={2} max={30} onChange={setLineWidth} format={(v) => `${v}px`} />}
       controls={
+        <>
         <ControlRow>
           <Segmented
             label="Mode"
@@ -202,11 +206,33 @@ export function TouchScreenTest() {
               { value: 'points', label: 'Multi-touch' },
             ]}
           />
+          {sidebar && mode === 'draw' && <Slider label="Line width" value={lineWidth} min={2} max={30} onChange={setLineWidth} format={(v) => `${v}px`} />}
           <ActionButton onClick={reset}>
             <RotateCcw aria-hidden="true" />
             {tx('Clear')}
           </ActionButton>
         </ControlRow>
+        {sidebar && (
+          // Live counters beside the stage on desktop; phones keep them on the stage, where the finger is.
+          <div className="max-lg:hidden">
+            <ControlRow>
+              {(
+                [
+                  ['Touches', String(active)],
+                  ['Max touches', String(maxTouches)],
+                  ...(mode === 'grid' ? [['Covered', `${Math.round(coverage * 100)}%`]] : []),
+                  ['Touch points supported', supported === null ? '…' : String(supported)],
+                ] as [string, string][]
+              ).map(([label, value]) => (
+                <div key={label} className={PANEL_ROW}>
+                  <span>{tx(label)}</span>
+                  <span className="font-mono text-[13px] tabular-nums text-muted-foreground">{value}</span>
+                </div>
+              ))}
+            </ControlRow>
+          </div>
+        )}
+        </>
       }
     >
       <div className="relative size-full">
@@ -219,11 +245,11 @@ export function TouchScreenTest() {
           onPointerUp={onUp}
           onPointerCancel={onUp}
         />
-        <div className="pointer-events-none absolute left-3 top-2 flex flex-wrap gap-1.5 font-mono text-[11px] text-white/85 sm:text-xs">
+        <div className={cn('pointer-events-none absolute left-3 top-2 flex flex-wrap gap-1.5 font-mono text-[11px] text-white/85 sm:text-xs', sidebar && 'lg:hidden')}>
           <span className="rounded-full bg-black/55 px-2.5 py-1">{tx('Touches')}{' '}{active}</span>
-          <span className="rounded-full bg-black/55 px-2.5 py-1">{tx('Max')}{' '}{maxTouches}</span>
+          <span className="rounded-full bg-black/55 px-2.5 py-1">{tx('Max touches')}{' '}{maxTouches}</span>
           {mode === 'grid' && <span className="rounded-full bg-black/55 px-2.5 py-1">{tx('Covered')}{' '}{Math.round(coverage * 100)}%</span>}
-          {supported !== null && <span className="rounded-full bg-black/55 px-2.5 py-1">{tx('Device supports')}{' '}{supported || 'no'} touch points</span>}
+          {supported !== null && <span className="rounded-full bg-black/55 px-2.5 py-1">{tx('Touch points supported')}{' '}{supported}</span>}
         </div>
       </div>
     </ToolStage>
@@ -233,6 +259,7 @@ export function TouchScreenTest() {
 /* ---------------- Refresh rate test ---------------- */
 
 export function RefreshRateTest() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const { canvasRef, width, height, dpr } = useCanvasSize(2)
   const frames = useFrameTimes(240)
   const [reading, setReading] = useState<ReturnType<ReturnType<typeof useFrameTimes>['stats']>>(null)
@@ -302,16 +329,44 @@ export function RefreshRateTest() {
     <ToolStage
       label="Refresh rate test"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       className="bg-[#0a0a0a]"
       test
       testOptions={
+        sidebar ? (
+          <p className="px-1 text-[12.5px] leading-snug text-muted-foreground">
+            {tx('Browsers draw once per refresh, so frame timing shows your refresh rate. For a high-refresh reading, plug in a laptop, close heavy tabs and keep this window on the screen you are testing.')}
+          </p>
+        ) : (
         <p className="basis-full text-center text-xs text-muted-foreground">
           {tx('Browsers draw once per refresh, so frame timing shows your refresh rate. For a high-refresh reading, plug in a laptop, close heavy tabs and keep this window on the screen you are testing.')}
         </p>
+        )
       }
       controls={
+        sidebar ? (
+          // Settings card (sidebar layout): the live readings, then Measure again; the tip sits under the card's rows.
+          <ControlRow>
+            {(
+              [
+                ['Likely display', reading ? `${nearestRate(reading.hz)} Hz` : '…'],
+                ['Frame time', reading ? `${reading.median.toFixed(2)} ms` : '…'],
+                ['Late frames', reading ? `${Math.round(reading.late * 100)}%` : '…'],
+                ['Range seen', range ? `${range.low}–${range.high} Hz` : '…'],
+              ] as const
+            ).map(([label, value]) => (
+              <div key={label} className={PANEL_ROW}>
+                <span>{tx(label)}</span>
+                <span className="font-mono text-[13px] tabular-nums text-muted-foreground">{value}</span>
+              </div>
+            ))}
+            <ActionButton onClick={restart}>
+              <RotateCcw aria-hidden="true" />
+              {tx('Measure again')}
+            </ActionButton>
+          </ControlRow>
+        ) : (
         <>
           <ControlRow>
             <ActionButton onClick={restart}>
@@ -323,6 +378,7 @@ export function RefreshRateTest() {
             </p>
           </ControlRow>
         </>
+        )
       }
     >
       <div className="relative size-full">
@@ -332,7 +388,9 @@ export function RefreshRateTest() {
             {hz ? `${hz} Hz` : '…'}
           </p>
           <p className="mt-2 px-3 text-xs text-white/70 sm:text-sm">
-            {reading
+            {reading && sidebar
+              ? tx('Moving block and frame-time graph below; red bars are late frames.')
+              : reading
               ? tx('≈ {hz} Hz display · {ms} ms per frame · {late}% late frames').replace('{hz}', String(nearestRate(reading.hz))).replace('{ms}', reading.median.toFixed(2)).replace('{late}', String(Math.round(reading.late * 100)))
               : tx('Measuring your display…')}
           </p>
@@ -362,6 +420,7 @@ function drawTarget(ctx: CanvasRenderingContext2D, x: number, y: number, size: n
 }
 
 export function MonitorGhostingTest() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const { canvasRef, width, height, dpr } = useCanvasSize(2)
   const [speed, setSpeed] = useState(960)
   const [isPaused, setIsPaused] = useState(false)
@@ -395,14 +454,16 @@ export function MonitorGhostingTest() {
     <ToolStage
       label="Monitor ghosting test"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       className="bg-[#1f1f1f]"
       test
-      testOptions={<Toggle label="Reference grid" checked={grid} onChange={setGrid} />}
+      // Sidebar card: one group (Speed, Reference grid, Pause), so the grid switch sits with the other settings.
+      testOptions={sidebar ? undefined : <Toggle label="Reference grid" checked={grid} onChange={setGrid} />}
       controls={
         <ControlRow>
           <Slider label="Speed" value={speed} min={240} max={2400} step={120} onChange={setSpeed} format={(v) => `${v} px/s`} />
+          {sidebar && <Toggle label="Reference grid" checked={grid} onChange={setGrid} />}
           <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
             {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
             {isPaused ? tx('Resume') : tx('Pause')}
@@ -421,68 +482,181 @@ export function MonitorGhostingTest() {
 /* ---------------- Frame rate test ---------------- */
 
 const FPS_LANES = [15, 24, 30, 60, 0] as const // 0 = every display refresh
+const LANE_COLORS = ['#f87171', '#fb923c', '#facc15', '#4ade80', '#38bdf8']
+
+type FpsMode = 'lanes' | 'compare' | 'text' | 'skip'
+const FPS_CHOICES = ['15', '24', '30', '60', '120', '144', '0'] as const
+type FpsChoice = (typeof FPS_CHOICES)[number]
+const SKIP_CELLS = 30
 
 export function FrameRateTest() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const { canvasRef, width, height, dpr } = useCanvasSize(2)
+  const [mode, setMode] = useState<FpsMode>('lanes')
   const [speed, setSpeed] = useState(600)
   const [isPaused, setIsPaused] = useState(false)
+  const [top, setTop] = useState<FpsChoice>('30')
+  const [bottom, setBottom] = useState<FpsChoice>('60')
   const frames = useFrameTimes(120)
   const [displayHz, setDisplayHz] = useState<number | null>(null)
+  const [dropped, setDropped] = useState(0)
   const clock = useRef(0)
   const sinceUpdate = useRef(0)
+  const frameIndex = useRef(0)
+  const droppedRef = useRef(0)
+  const sample = tx('Smooth motion makes moving text easy to read.')
+
+  // A new test starts its dropped-frame count from zero.
+  useEffect(() => {
+    droppedRef.current = 0
+    setDropped(0)
+  }, [mode])
+
+  const fpsLabel = (fps: number) => (fps ? `${fps} FPS` : `${displayHz ?? '…'} FPS (max)`)
 
   useAnimationFrame((delta) => {
     frames.push(delta)
+    const s = frames.stats()
+    if (s && !isPaused && mode === 'skip' && delta > s.median * 1.5) droppedRef.current += Math.max(1, Math.round(delta / s.median) - 1)
     sinceUpdate.current += delta
     if (sinceUpdate.current > 500) {
       sinceUpdate.current = 0
-      const s = frames.stats()
       if (s) setDisplayHz(Math.round(s.hz))
+      setDropped(droppedRef.current)
     }
     if (isPaused) return
     clock.current += delta / 1000
+    frameIndex.current += 1
     const ctx = canvasRef.current?.getContext('2d')
     if (!ctx || !width) return
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
     ctx.fillStyle = '#0b0b0f'
     ctx.fillRect(0, 0, width, height)
-    const laneH = height / FPS_LANES.length
-    const size = Math.min(36, laneH * 0.5)
-    const travel = width + size
-    FPS_LANES.forEach((fps, i) => {
+
+    if (mode === 'skip') {
+      // One square lights per frame. A slow-shutter photo shows every square lit; gaps are skipped frames.
+      const gap = 4
+      const cols = 10
+      const rows = SKIP_CELLS / cols
+      const cell = Math.min((width - 40 - gap * (cols - 1)) / cols, (height - 60 - gap * (rows - 1)) / rows)
+      const gridW = cols * cell + (cols - 1) * gap
+      const x0 = (width - gridW) / 2
+      const y0 = (height - (rows * cell + (rows - 1) * gap)) / 2 + 10
+      const lit = frameIndex.current % SKIP_CELLS
+      for (let i = 0; i < SKIP_CELLS; i++) {
+        ctx.fillStyle = i === lit ? '#ffffff' : '#1c1c24'
+        ctx.fillRect(x0 + (i % cols) * (cell + gap), y0 + Math.floor(i / cols) * (cell + gap), cell, cell)
+      }
+      ctx.fillStyle = 'rgba(255,255,255,0.8)'
+      ctx.font = '600 12px ui-monospace, monospace'
+      ctx.fillText(`${fpsLabel(0)} · ${tx('Frame')} ${frameIndex.current}`, 10, 18)
+      return
+    }
+
+    const lanes: number[] = mode === 'lanes' ? [...FPS_LANES] : [Number(top), Number(bottom)]
+    const laneH = height / lanes.length
+    lanes.forEach((fps, i) => {
       const y = i * laneH
       ctx.fillStyle = i % 2 ? '#111118' : '#0b0b0f'
       ctx.fillRect(0, y, width, laneH)
       // Each lane only moves on its own frame ticks, like a video at that frame rate.
       const t = fps ? Math.floor(clock.current * fps) / fps : clock.current
-      const x = ((t * speed) % travel) - size
-      ctx.fillStyle = ['#f87171', '#fb923c', '#facc15', '#4ade80', '#38bdf8'][i]
-      ctx.beginPath()
-      ctx.roundRect(x, y + (laneH - size) / 2, size, size, size * 0.25)
-      ctx.fill()
+      const color = mode === 'lanes' ? LANE_COLORS[i] : i ? '#4ade80' : '#fb923c'
+      if (mode === 'text') {
+        const fontSize = Math.min(44, laneH * 0.3)
+        ctx.font = `700 ${fontSize}px ui-sans-serif, system-ui, sans-serif`
+        const textW = ctx.measureText(sample).width
+        const travel = width + textW
+        const x = width - ((t * speed) % travel)
+        ctx.fillStyle = '#f4f4f5'
+        ctx.fillText(sample, x, y + laneH / 2 + fontSize * 0.35)
+      } else {
+        const size = mode === 'lanes' ? Math.min(36, laneH * 0.5) : Math.min(72, laneH * 0.45)
+        const travel = width + size
+        const x = ((t * speed) % travel) - size
+        ctx.fillStyle = color
+        ctx.beginPath()
+        ctx.roundRect(x, y + (laneH - size) / 2, size, size, size * 0.25)
+        ctx.fill()
+      }
       ctx.fillStyle = 'rgba(255,255,255,0.8)'
       ctx.font = '600 12px ui-monospace, monospace'
-      ctx.fillText(fps ? `${fps} FPS` : `${displayHz ?? '…'} FPS (max)`, 10, y + 18)
+      ctx.fillText(fpsLabel(fps), 10, y + 18)
     })
   })
+
+  const modeControl = (
+    <Segmented
+      label="Test"
+      value={mode}
+      onChange={setMode}
+      options={[
+        { value: 'lanes', label: 'Lanes' },
+        { value: 'compare', label: 'Compare' },
+        { value: 'text', label: 'Text' },
+        { value: 'skip', label: 'Skipping' },
+      ]}
+    />
+  )
+  const fpsOptions = FPS_CHOICES.map((value) => ({ value, label: value === '0' ? 'Max' : `${value} FPS` }))
+  const pairControls = (mode === 'compare' || mode === 'text') && (
+    <>
+      <CompactSelect label="Top" value={top} options={fpsOptions} onChange={setTop} />
+      <CompactSelect label="Bottom" value={bottom} options={fpsOptions} onChange={setBottom} />
+    </>
+  )
+  const speedControl = mode !== 'skip' && (
+    <Slider label="Speed" value={speed} min={120} max={1800} step={60} onChange={setSpeed} format={(v) => `${v} px/s`} />
+  )
+  const pauseControl = (
+    <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
+      {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+      {isPaused ? tx('Resume') : tx('Pause')}
+    </ActionButton>
+  )
+  const readout = mode === 'skip' ? `${dropped}` : displayHz ? `${displayHz} FPS` : tx('measuring…')
 
   return (
     <ToolStage
       label="Frame rate test"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       className="bg-[#0b0b0f]"
       test
       controls={
+        sidebar ? (
+          // Settings card (sidebar layout): the test, its live reading, then its options.
+          <>
+            <ControlRow>
+              {modeControl}
+              <div className={PANEL_ROW} aria-live="polite">
+                <span>{mode === 'skip' ? tx('Dropped frames') : tx('Your display:').replace(/\s*:\s*$/, '')}</span>
+                <span className="font-mono text-[13px] text-muted-foreground">{readout}</span>
+              </div>
+            </ControlRow>
+            <ControlRow>
+              {pairControls}
+              {speedControl}
+              {pauseControl}
+            </ControlRow>
+            {mode === 'skip' && (
+              <p className="px-1 text-[12.5px] leading-snug text-muted-foreground">
+                {tx('One square lights per frame. Photograph the screen at a slow shutter (about 1/10 s): every square should be lit in turn. A gap means a skipped frame.')}
+              </p>
+            )}
+          </>
+        ) : (
         <ControlRow>
-          <Slider label="Speed" value={speed} min={120} max={1800} step={60} onChange={setSpeed} format={(v) => `${v} px/s`} />
-          <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
-            {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
-            {isPaused ? tx('Resume') : tx('Pause')}
-          </ActionButton>
-          <p className="pb-2 font-mono text-xs text-muted-foreground">{tx('Your display:')}{' '}{displayHz ? `${displayHz} FPS` : tx('measuring…')}</p>
+          {modeControl}
+          {pairControls}
+          {speedControl}
+          {pauseControl}
+          <p className="pb-2 font-mono text-xs text-muted-foreground">
+            {mode === 'skip' ? `${tx('Dropped frames')}: ${dropped}` : `${tx('Your display:')} ${displayHz ? `${displayHz} FPS` : tx('measuring…')}`}
+          </p>
         </ControlRow>
+        )
       }
     >
       {/* Lanes stop above the double-tap hint so it never covers the bottom lane. */}
@@ -508,6 +682,7 @@ const BURN_FIELDS = [
 type FixMode = 'sweep' | 'colors' | 'noise'
 
 export function ScreenBurnInTest() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [mode, setMode] = useState<'check' | 'fix'>('check')
   const [field, setField] = useState(0)
   const [autoCycle, setAutoCycle] = useState(false)
@@ -588,7 +763,10 @@ export function ScreenBurnInTest() {
       style={{ background: mode === 'check' ? current.color : '#000' }}
       test
       testOptions={
-        mode === 'check' ? (
+        sidebar ? (
+          // Sidebar card: every setting sits in the group above; only the flashing warning stays here.
+          mode === 'fix' && fixMode !== 'sweep' && <p className="px-1 text-[12.5px] leading-snug text-muted-foreground">{tx('Photosensitivity warning: this pattern flashes. Use White sweep if flashing bothers you.')}</p>
+        ) : mode === 'check' ? (
           <Toggle label="Auto-cycle (4 s)" checked={autoCycle} onChange={setAutoCycle} />
         ) : (
           <>
@@ -630,9 +808,25 @@ export function ScreenBurnInTest() {
                   onChange={(value) => setField(Number(value))}
                   options={BURN_FIELDS.map((f, i) => ({ value: String(i), label: f.label }))}
                 />
+                {sidebar && <Toggle label="Auto-cycle (4 s)" checked={autoCycle} onChange={setAutoCycle} />}
               </>
             ) : (
               <>
+                {sidebar && (
+                  <>
+                    <Segmented
+                      label="Fixer pattern"
+                      value={fixMode}
+                      onChange={setFixMode}
+                      options={[
+                        { value: 'sweep', label: 'White sweep' },
+                        { value: 'colors', label: 'Color cycle' },
+                        { value: 'noise', label: 'Color noise' },
+                      ]}
+                    />
+                    <Slider label="Run for" value={minutes} min={1} max={60} onChange={setMinutes} format={(v) => `${v} min`} />
+                  </>
+                )}
                 <ActionButton variant="primary" onClick={() => setFixEndsAt(fixing ? null : Date.now() + minutes * 60_000)}>
                   {fixing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
                   {fixing ? tx('Stop') : tx('Start fixer')}

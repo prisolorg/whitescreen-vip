@@ -17,7 +17,7 @@ export function MonitorGhostingGuideTr() {
           <li>Monitörünüzün overdrive ayarını değiştirin ve karşılaştırmak için gölgelenme testini yeniden çalıştırın.</li>
         </ol>
         <p className={p}>
-          Monitör gölgelenme testinde dikey referans ızgara (Daha fazla altında) bir izin ne kadar uzun olduğunu değerlendirmenize yardım eder. Her
+          Monitör gölgelenme testinde dikey referans ızgara (ayarlarda) bir izin ne kadar uzun olduğunu değerlendirmenize yardım eder. Her
           şerit farklı bir arka plan kullanır, çünkü gölgelenme (ghosting) çoğu zaman koyu veya orta gri üzerinde daha kötüdür.
         </p>
       </Section>

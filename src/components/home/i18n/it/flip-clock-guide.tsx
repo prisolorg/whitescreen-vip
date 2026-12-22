@@ -29,8 +29,8 @@ export function FlipClockGuideIt() {
           rows={[
             ['Tema', '«Scuro» per un orologio nero e pulito, «Chiaro» per un aspetto luminoso e arioso'],
             ['Formato 24 ore', 'Passa dall’ora in formato 24 ore a quella in formato 12 ore con AM/PM'],
-            ['Mostra secondi', 'Un orologio a palette digitale con i secondi, oppure solo ore e minuti (in «Altro»)'],
-            ['Mostra data', 'Aggiunge il giorno della settimana e la data sotto l’orologio (in «Altro»)'],
+            ['Mostra secondi', 'Un orologio a palette digitale con i secondi, oppure solo ore e minuti'],
+            ['Mostra data', 'Aggiunge il giorno della settimana e la data sotto l’orologio'],
           ]}
         />
         <p className={p}>Nascondi secondi e data per il look di flip clock più minimal ed estetico.</p>

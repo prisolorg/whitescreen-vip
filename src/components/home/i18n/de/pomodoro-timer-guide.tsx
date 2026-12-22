@@ -46,7 +46,7 @@ export function PomodoroTimerGuideDe() {
       </Section>
 
       <Section wide id="settings-heading" title="Pomodoro-Timer-Einstellungen: 25/5, 50/10 und eigene">
-        <p className={p}>Öffne „Mehr“, um die Fokuslänge, beide Pausen und die Zahl der Sitzungen vor der langen Pause festzulegen.</p>
+        <p className={p}>Wähle in den Einstellungen einen Zyklus: 25 / 5, 50 / 10 oder 15 / 3. Oder tippe auf „Eigene“ und lege mit den Tasten − und + die Fokuslänge, beide Pausen und die Zahl der Sitzungen vor der langen Pause fest.</p>
         <Table
           caption="Beliebte Einstellungen für den Pomodoro-Timer"
           head={['Variante', 'Fokus', 'Kurze Pause', 'Lange Pause', 'Gut für']}

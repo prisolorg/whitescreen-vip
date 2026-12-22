@@ -8,7 +8,7 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * "test before the return window closes" ×2. Singular "dead pixel" is capped near 1% (H1 counts twice), so the body
  * prefers dead pixels, faulty pixel and black dot.
  * Facts match the tool (PatternCycler): 9 colors (black, white, red, green, blue, cyan, magenta, yellow, gray);
- * click / tap or arrow keys to step; swatch buttons; Auto-cycle (Space) with an Interval of 1–10 s, default 3 s.
+ * click / tap or arrow keys to step; color tiles in the settings card; Start test opens fullscreen; Auto-cycle (Space) with an Interval of 1–10 s, default 3 s.
  */
 const check = 'mt-2 space-y-1 text-sm leading-relaxed text-muted-foreground sm:text-[15px]'
 
@@ -34,7 +34,7 @@ export function DeadPixelGuide() {
       <Section wide id="how-heading" title="Quick Scan">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Wipe the screen so dust isn&apos;t mistaken for a faulty pixel.</li>
-          <li>Go fullscreen with a double-tap or the F key, so every pixel is included.</li>
+          <li>Press Start test, double-tap or press F to go fullscreen, so every pixel is included.</li>
           <li>Step through the 9 colors: black, white, red, green, blue, cyan, magenta, yellow and gray.</li>
           <li>Scan each color slowly from edge to edge, corners included.</li>
         </ol>
@@ -49,7 +49,7 @@ export function DeadPixelGuide() {
           head={['To do this', 'Use']}
           rows={[
             ['Next or previous color', 'Click or tap the screen, the arrow keys, or the arrow buttons'],
-            ['Jump to one color', 'The color buttons under the preview'],
+            ['Jump to one color', 'The color tiles in the settings'],
             ['Change color automatically', 'Auto-cycle, or press Space'],
             ['Set how fast it changes', 'Interval, from 1 to 10 seconds (default 3)'],
             ['Exit fullscreen', 'Esc'],

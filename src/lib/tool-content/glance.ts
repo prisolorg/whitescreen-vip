@@ -240,9 +240,9 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'frame-rate-test': {
     answer:
-      'An FPS test (frame rate test) shows the same motion at different frames per second (FPS) side by side: 15, 24, 30, 60 and your screen’s maximum. It makes the difference between choppy and smooth motion visible and shows why 24 FPS films and 60 FPS games feel so different.',
+      'An FPS test (frame rate test) shows the same motion at different frames per second (FPS) side by side: 15, 24, 30, 60 and your screen’s maximum. It makes the difference between choppy and smooth motion visible and shows why 24 FPS films and 60 FPS games feel so different. Switch to Compare to compare any two frame rates, such as 30 vs 60 FPS.',
     features: [
-      'Five lanes at 15, 24, 30, 60 FPS and max',
+      'Four tests: lanes, two-rate compare, scrolling text and frame skipping',
       'Speed from 120 to 1,800 px/s to exaggerate or soften motion',
       'Shows your measured maximum refresh rate',
       'Pause and fullscreen controls',

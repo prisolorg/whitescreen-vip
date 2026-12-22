@@ -16,11 +16,11 @@ export function TouchScreenGuideFr() {
           rows={[
             ['Grille des zones mortes', 'Les zones qui ignorent vos touchers', 'Balayez chaque case jusqu’à ce que « Couvert » indique 100 % ; les cases qui restent sombres sont des zones mortes'],
             ['Dessiner', 'Un suivi fluide et sans trou', 'Tracez des lignes lentes sur l’écran ; les coupures ou les sauts révèlent les zones faibles'],
-            ['Multitouch', 'Le nombre de doigts détectés', 'Posez plusieurs doigts ; « Contacts » et « Max. » affichent le nombre'],
+            ['Multitouch', 'Le nombre de doigts détectés', 'Posez plusieurs doigts ; « Contacts » et « Contacts max. » affichent le nombre'],
           ]}
         />
         <p className={p}>
-          Appuyez sur « Effacer » pour recommencer, et appuyez sur F ou touchez « Plein écran » pour que le test d&apos;écran tactile couvre
+          Appuyez sur « Effacer » pour recommencer, et appuyez sur F ou touchez « Lancer le test » pour que le test d&apos;écran tactile couvre
           aussi les bords de l&apos;écran.
         </p>
       </Section>

@@ -12,7 +12,7 @@ export function DeadPixelGuideId() {
       <Section wide id="how-heading" title="Tes Piksel Mati: Cara Cek Layar Anda">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Bersihkan layar agar debu tidak dikira piksel mati.</li>
-          <li>Ketuk dua kali atau tekan F untuk layar penuh, agar setiap piksel ikut dites.</li>
+          <li>Ketuk Mulai tes, ketuk dua kali, atau tekan F untuk layar penuh, agar setiap piksel ikut dites.</li>
           <li>Ketuk layar atau gunakan tombol panah untuk berganti di antara 9 warna: hitam, putih, merah, hijau, biru, sian, magenta, kuning, dan abu-abu.</li>
           <li>Amati setiap warna dengan teliti dari tepi ke tepi. Atau tekan Siklus otomatis untuk berganti warna setiap beberapa detik.</li>
         </ol>

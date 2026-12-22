@@ -31,7 +31,7 @@ export function MonitorTestGuideId() {
       <Section wide id="how-heading" title="Cara Menjalankan Uji Monitor Lengkap Online">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Atur layar ke resolusi bawaannya dan zoom browser ke 100%.</li>
-          <li>Ketuk dua kali tes layar untuk layar penuh, agar tidak ada hal lain di layar.</li>
+          <li>Ketuk Mulai tes atau ketuk dua kali tes layar untuk layar penuh, agar tidak ada hal lain di layar.</li>
           <li>Ketuk layar, gunakan tombol panah, atau pilih pola berdasarkan namanya. Siklus otomatis menggantinya untuk Anda.</li>
           <li>Lihat setiap pola dari depan, lalu dari samping, untuk melihat pergeseran sudut pandang.</li>
         </ol>

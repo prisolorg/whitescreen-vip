@@ -25,6 +25,16 @@ export function FrameRateGuideFr() {
         </p>
       </Section>
 
+      <Section wide id="modes-heading" title={"Quatre tests FPS"}>
+        <p className={p}>{"Choisissez le test en haut des réglages : Couloirs, Comparer, Texte ou Sauts. Couloirs est le test par défaut ; les trois autres font de la page une comparaison de FPS que vous réglez vous-même."}</p>
+        <ul className={ul}>
+          <li>{"Comparer : deux grands panneaux. Dans « Haut » et « Bas », choisissez 15, 24, 30, 60, 120 ou 144 FPS, ou Max, par exemple 30 vs 60 FPS ou 60 vs 120 FPS."}</li>
+          <li>{"Texte : les deux mêmes panneaux avec une phrase qui défile. Les saccades se voient plus tôt sur du texte que sur des formes."}</li>
+          <li>{"Sauts : une grille de 30 carrés ; un carré s’allume par image et « Images perdues » compte en direct."}</li>
+        </ul>
+        <p className={p}>{"Pour le test de sauts d’images, photographiez l’écran en pose lente (environ 1/10 s). Chaque carré de la série doit être aussi lumineux ; un trou signale une image sautée."}</p>
+      </Section>
+
       <Section wide id="results-heading" title="Résultats du test de FPS : à quoi ressemble chaque fréquence">
         <Table
           caption="Fréquences d'images courantes"

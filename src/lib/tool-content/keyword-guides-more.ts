@@ -594,7 +594,12 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Can the Human Eye See More Than 60 FPS?',
-        answer: 'Yes. Most people notice smoother motion at 120 FPS and beyond. Compare the 60 FPS lane with the max lane on a high refresh rate screen.',
+        answer: 'Yes. Most people notice smoother motion at 120 FPS and beyond. On a high refresh rate screen, switch to Compare and set it to 60 vs 120 FPS.',
+      },
+      {
+        question: 'How Do I Check My Monitor for Skipped Frames?',
+        answer:
+          'Switch the test to Skipping and take a photo at about 1/10 second. One square lights per frame, so the frame skipping test should show an unbroken run of lit squares; any gap is a frame your screen missed.',
       },
       {
         question: 'Does It Work on Phones?',

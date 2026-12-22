@@ -15,11 +15,11 @@ export function CountdownTimerGuide() {
       {/* Cluster: countdown timer / timer countdown / countdown clock / count down timer (~316K) */}
       <Section wide id="how-heading" title="Countdown Timer: How to Use It">
         <ul className={ul}>
-          <li>Pick a length from the Timer menu: 1, 5, 10, 15, 25, 45 or 60 minutes.</li>
+          <li>Tap a length under Timer: 1, 5, 10, 15, 25, 45 or 60 minutes.</li>
           <li>Need another length? Click or tap the hours, minutes or seconds on the screen and type any time, up to 99 hours.</li>
           <li>Press Start, or Space on a keyboard, and the countdown clock begins.</li>
           <li>Pause and pick up where you left off, or press R to reset.</li>
-          <li>When time is up, the screen flashes red and a chime plays. Turn the chime off under More.</li>
+          <li>When time is up, the screen flashes red and a chime plays. Turn the chime off with the Chime Alert switch.</li>
         </ul>
         <p className={p}>
           Press F or tap Fullscreen for a huge count down timer you can read from across the room.
@@ -29,8 +29,8 @@ export function CountdownTimerGuide() {
       {/* Cluster: countdown to date / countdown days / day countdown / countdown calendar (~41K) */}
       <Section wide id="date-heading" title="Countdown to a Date: Days, Hours, Minutes">
         <p className={p}>
-          Counting the days to a birthday, wedding, holiday, exam or launch? Choose <strong className="text-foreground">Count down to a date</strong> in the Timer
-          menu, pick the date and time from the calendar, give the event a name if you like, and press Start. The day countdown shows
+          Counting the days to a birthday, wedding, holiday, exam or launch? Choose <strong className="text-foreground">Count down to a date</strong> under Timer,
+          pick the date and time from the calendar, give the event a name if you like, and press Start. The day countdown shows
           the days, hours, minutes and seconds left, and the chime plays when the moment arrives.
         </p>
         <ul className={ul}>

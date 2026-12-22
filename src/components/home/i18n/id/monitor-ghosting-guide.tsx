@@ -16,7 +16,7 @@ export function MonitorGhostingGuideId() {
           <li>Ubah pengaturan overdrive monitor dan jalankan tes ghosting lagi untuk membandingkan.</li>
         </ol>
         <p className={p}>
-          Dalam tes ghosting monitor, Grid acuan vertikal (di menu Lainnya) membantu Anda menilai panjang jejak. Setiap jalur memakai latar
+          Dalam tes ghosting monitor, Grid acuan vertikal (di pengaturan) membantu Anda menilai panjang jejak. Setiap jalur memakai latar
           berbeda karena ghosting sering lebih parah pada warna gelap atau abu-abu sedang.
         </p>
       </Section>

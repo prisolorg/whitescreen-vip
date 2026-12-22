@@ -17,7 +17,7 @@ export function DvdScreensaverGuideEs() {
         </p>
         <ul className={ul}>
           <li>Toca dos veces la pantalla o pulsa F para verlo a pantalla completa.</li>
-          <li>Abre Más para cambiar la velocidad y el tamaño del logo.</li>
+          <li>Cambia la velocidad y el tamaño del logo en los ajustes.</li>
           <li>Los contadores registran cada rebote y cada golpe exacto en la esquina.</li>
           <li>Usa Pausa para congelar el logo y Reanudar para que siga rebotando.</li>
         </ul>

@@ -29,8 +29,8 @@ export function FlipClockGuideDe() {
           rows={[
             ['Design', '„Dunkel“ für eine schlichte schwarze Uhr, „Hell“ für einen hellen, luftigen Look'],
             ['24-Stunden-Format', 'Wechselt zwischen 24-Stunden-Anzeige und 12-Stunden-Anzeige mit AM/PM'],
-            ['Sekunden anzeigen', 'Eine digitale Klappuhr mit Sekunden oder nur Stunden und Minuten (unter „Mehr“)'],
-            ['Datum anzeigen', 'Zeigt Wochentag und Datum unter der Uhr (unter „Mehr“)'],
+            ['Sekunden anzeigen', 'Eine digitale Klappuhr mit Sekunden oder nur Stunden und Minuten'],
+            ['Datum anzeigen', 'Zeigt Wochentag und Datum unter der Uhr'],
           ]}
         />
         <p className={p}>Blende Sekunden und Datum aus, dann bekommst du den minimalistischsten, ästhetischsten Flip-Clock-Look.</p>

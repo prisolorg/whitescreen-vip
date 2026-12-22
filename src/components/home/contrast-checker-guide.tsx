@@ -7,7 +7,7 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * checker / ratio (~12K) → accessibility and ADA color checks (~8.5K) → contrast in design, text and finding colors (~1.7K).
  * Brand names and whole-website accessibility checkers (a different tool) are left out.
  * Facts match ContrastChecker: Text and Background fields with a color picker and hex input (6-digit codes apply as you type,
- * 3-digit codes on Enter or leaving the field, invalid codes revert); defaults #767676 on #FFFFFF; Swap; ratio rounded down
+ * 3-digit codes on Enter or leaving the field, invalid codes revert); defaults #767676 on #FFFFFF; Swap; Lightness slider opens from a color's label; More options: Vision (preview only) and Copy link (?text=&bg=); ratio rounded down
  * to two decimals; five verdicts (Normal AA 4.5, Normal AAA 7, Large AA 3, Large AAA 4.5, UI components 3); a suggestion
  * targets AA below 4.5:1 and AAA below 7:1, keeps hue and saturation and changes only the text color's lightness.
  */
@@ -19,8 +19,9 @@ export function ContrastCheckerGuide() {
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Pick a Text color with the swatch, or type or paste a hex code such as #1A73E8.</li>
           <li>Set the Background color the same way.</li>
-          <li>Read the ratio and the five pass or fail badges, while the preview shows large text, body text and a button in your colors.</li>
-          <li>If a level fails, press the suggested color button, or Swap to flip the two colors.</li>
+          <li>Read the ratio and the AA and AAA badges, while the preview shows a small web page (headline, body text, a link, buttons and an input) in your colors.</li>
+          <li>If a level fails, press the suggested color button, or tap Text or Background to fine-tune it with a Lightness slider. Swap flips the two colors.</li>
+          <li>Under More options, Vision previews your colors as people with color blindness see them, and Copy link saves the pair in a link you can share.</li>
         </ol>
         <p className={p}>
           The color contrast checker opens with #767676 on white, the lightest gray that still passes AA for normal text on a white page.

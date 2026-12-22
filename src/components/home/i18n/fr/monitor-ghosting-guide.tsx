@@ -17,7 +17,7 @@ export function MonitorGhostingGuideFr() {
           <li>Changez le réglage d&apos;overdrive de votre moniteur et relancez le test pour comparer.</li>
         </ol>
         <p className={p}>
-          Dans le test de ghosting d&apos;écran, la grille de référence verticale (dans « Plus ») aide à juger la longueur d&apos;une traînée.
+          Dans le test de ghosting d&apos;écran, la grille de référence verticale (dans les réglages) aide à juger la longueur d&apos;une traînée.
           Chaque bande a un fond différent, car le ghosting est souvent pire sur le sombre ou le gris moyen.
         </p>
       </Section>

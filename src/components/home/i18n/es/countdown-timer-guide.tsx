@@ -11,11 +11,11 @@ export function CountdownTimerGuideEs() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Temporizador de cuenta atrás: cómo usarlo">
         <ul className={ul}>
-          <li>Elige una duración en el menú Temporizador: 1, 5, 10, 15, 25, 45 o 60 minutos.</li>
+          <li>Toca una duración en Temporizador: 1, 5, 10, 15, 25, 45 o 60 minutos.</li>
           <li>¿Necesitas otra duración? Haz clic o toca las horas, los minutos o los segundos en la pantalla y escribe cualquier tiempo, hasta 99 horas.</li>
           <li>Pulsa Iniciar, o la barra espaciadora en un teclado, y empieza la cuenta atrás.</li>
           <li>Pausa y sigue donde lo dejaste, o pulsa R para reiniciar.</li>
-          <li>Cuando se acaba el tiempo, la pantalla parpadea en rojo y suena un aviso. Desactiva el sonido en Más.</li>
+          <li>Cuando se acaba el tiempo, la pantalla parpadea en rojo y suena un aviso. Desactiva el sonido con el interruptor Aviso sonoro.</li>
         </ul>
         <p className={p}>Pulsa F o toca Pantalla completa para un temporizador enorme que se lee desde el otro lado de la sala.</p>
       </Section>
@@ -23,7 +23,7 @@ export function CountdownTimerGuideEs() {
       <Section wide id="date-heading" title="Temporizador de cuenta atrás para una fecha: días, horas y minutos">
         <p className={p}>
           ¿Cuentas los días que faltan para un cumpleaños, una boda, unas vacaciones, un examen o un lanzamiento? Elige{' '}
-          <strong className="text-foreground">Cuenta regresiva hasta una fecha</strong> en el menú Temporizador, escoge la fecha y la hora en
+          <strong className="text-foreground">Cuenta regresiva hasta una fecha</strong> en Temporizador, escoge la fecha y la hora en
           el calendario, ponle un nombre al evento si quieres y pulsa Iniciar. La cuenta atrás muestra los días, horas, minutos y segundos que
           faltan, y el aviso suena cuando llega el momento.
         </p>

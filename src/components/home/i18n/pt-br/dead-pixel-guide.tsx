@@ -12,7 +12,7 @@ export function DeadPixelGuidePtBr() {
       <Section wide id="how-heading" title="Teste de Dead Pixel: como verificar sua tela">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Limpe a tela para não confundir poeira com um pixel.</li>
-          <li>Toque duas vezes ou pressione F para abrir em tela cheia, para que todos os pixels sejam testados.</li>
+          <li>Toque em Iniciar teste, toque duas vezes ou pressione F para abrir em tela cheia, para que todos os pixels sejam testados.</li>
           <li>Toque na tela ou use as setas para passar por 9 cores: preto, branco, vermelho, verde, azul, ciano, magenta, amarelo e cinza.</li>
           <li>Observe cada cor com atenção, de ponta a ponta. Ou toque em Ciclo automático para trocar de cor a cada poucos segundos.</li>
         </ol>

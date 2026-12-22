@@ -17,7 +17,7 @@ export function MonitorGhostingGuidePtBr() {
           <li>Mude a configuração de overdrive do monitor e faça o teste de novo para comparar.</li>
         </ol>
         <p className={p}>
-          No teste de ghosting do monitor, a Grade de referência vertical (em Mais) ajuda a avaliar o tamanho de um rastro. Cada faixa usa um
+          No teste de ghosting do monitor, a Grade de referência vertical (nas configurações) ajuda a avaliar o tamanho de um rastro. Cada faixa usa um
           fundo diferente porque o ghosting costuma ser pior no escuro ou no cinza médio.
         </p>
       </Section>

@@ -32,7 +32,7 @@ export function MonitorTestGuideTr() {
       <Section wide id="how-heading" title="Online Monitör Testi Nasıl Yapılır?">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Ekranı yerel çözünürlüğüne, tarayıcı yakınlaştırmasını %100’e ayarlayın.</li>
-          <li>Ekranda başka bir şey kalmaması için tam ekran amacıyla teste iki kez dokunun.</li>
+          <li>Ekranda başka bir şey kalmaması için tam ekran amacıyla Testi başlat’a dokunun veya teste iki kez dokunun.</li>
           <li>Ekrana dokunun, ok tuşlarını kullanın veya adıyla bir desen seçin. Otomatik döngü desenler arasında sizin için geçiş yapar.</li>
           <li>Görüş açısı kaymalarını fark etmek için her desene önce tam karşıdan, sonra yandan bakın.</li>
         </ol>

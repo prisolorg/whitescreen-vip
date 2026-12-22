@@ -46,7 +46,7 @@ export function PomodoroTimerGuideId() {
       </Section>
 
       <Section wide id="settings-heading" title="Pengaturan Timer Pomodoro: 25/5, 50/10, dan Kustom">
-        <p className={p}>Buka Lainnya untuk mengatur durasi Fokus, kedua jeda, dan Sesi sebelum jeda panjang.</p>
+        <p className={p}>Pilih siklus di pengaturan: 25 / 5, 50 / 10, atau 15 / 3. Atau ketuk Kustom dan gunakan tombol − dan + untuk mengatur durasi Fokus, kedua jeda, dan Sesi sebelum jeda panjang.</p>
         <Table
           caption="Pengaturan timer Pomodoro yang populer"
           head={['Pengaturan', 'Fokus', 'Jeda singkat', 'Jeda panjang', 'Cocok untuk']}

@@ -16,11 +16,11 @@ export function TouchScreenGuideTr() {
           rows={[
             ['Ölü bölge ızgarası', 'Dokunuşunuza tepki vermeyen noktalar', 'Kaplanan %100 olana kadar her karenin üzerinden kaydırın; karanlık kalan kareler ölü bölgelerdir'],
             ['Çiz', 'Akıcı, boşluksuz takip', 'Ekranda yavaş çizgiler çizin; kopmalar veya sıçramalar zayıf alanları gösterir'],
-            ['Çoklu dokunma', 'Kaç parmağı algıladığı', 'Birkaç parmağınızı koyun; Dokunuşlar ve Maks. sayıyı gösterir'],
+            ['Çoklu dokunma', 'Kaç parmağı algıladığı', 'Birkaç parmağınızı koyun; Dokunuşlar ve En çok dokunma sayıyı gösterir'],
           ]}
         />
         <p className={p}>
-          Baştan başlamak için Temizle’ye basın; dokunmatik ekran testinin ekranın kenarlarını da kapsaması için F tuşuna basın veya Tam Ekran’a dokunun.
+          Baştan başlamak için Temizle’ye basın; dokunmatik ekran testinin ekranın kenarlarını da kapsaması için F tuşuna basın veya Testi başlat’a dokunun.
         </p>
       </Section>
 

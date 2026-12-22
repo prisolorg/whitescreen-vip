@@ -7,7 +7,8 @@ import { Download } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { SCREEN_COLORS, normalizeHex } from '@/lib/screen-colors'
 import { ToolStage } from '@/components/tool-kit/tool-stage'
-import { ActionButton, ControlRow, Segmented, Slider } from '@/components/tool-kit/controls'
+import { ActionButton, ControlRow, PANEL_ROW, Segmented, Slider } from '@/components/tool-kit/controls'
+import { useStageHeading } from '@/components/screen-stage/stage-parts'
 
 const RESOLUTIONS = [
   { label: 'HD 1280×720', width: 1280, height: 720 },
@@ -213,6 +214,7 @@ function readDisplayInfo() {
 }
 
 export function ResolutionTest() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const raw = useSyncExternalStore(subscribeResize, readDisplayInfo, () => '')
   const [info, setInfo] = useState<Record<string, string> | null>(null)
   useEffect(() => setInfo(raw ? JSON.parse(raw) : null), [raw])
@@ -232,13 +234,26 @@ export function ResolutionTest() {
     <ToolStage
       label="Screen resolution test"
       tone="light"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       className="bg-neutral-100"
       test
       testOptions={
-        <p className="basis-full text-center text-xs text-muted-foreground">
+        <p className={sidebar ? 'px-1 text-[12.5px] leading-snug text-muted-foreground' : 'basis-full text-center text-xs text-muted-foreground'}>
           {tx('Values update live as you resize or rotate. The checkerboard square should look like even gray at 100% zoom; visible stripes or moiré mean the image is being scaled.')}
         </p>
+      }
+      controls={
+        sidebar ? (
+          // Sidebar card: every reading as a row; the stage keeps the headline resolution and the checkerboard.
+          <ControlRow>
+            {rows.map(([label, key]) => (
+              <div key={key} className={PANEL_ROW}>
+                <span>{tx(label)}</span>
+                <span className="font-mono text-[13px] tabular-nums text-muted-foreground">{info?.[key] ?? '—'}</span>
+              </div>
+            ))}
+          </ControlRow>
+        ) : undefined
       }
     >
       <div className="flex size-full flex-col items-center justify-center gap-3 px-3 pb-3 text-neutral-900 sm:gap-4">
@@ -254,6 +269,7 @@ export function ResolutionTest() {
             <p className="font-mono text-3xl font-bold tabular-nums leading-tight sm:text-5xl">{info?.screen ?? '—'}</p>
           </div>
         </div>
+        {!sidebar && (
         <dl className="grid w-full max-w-2xl grid-cols-3 gap-1.5 sm:gap-2">
           {rows.map(([label, key]) => (
             <div key={key} className="min-w-0 rounded-lg bg-white px-2 py-1.5 shadow-sm ring-1 ring-black/5 sm:px-3 sm:py-2">
@@ -262,6 +278,7 @@ export function ResolutionTest() {
             </div>
           ))}
         </dl>
+        )}
       </div>
     </ToolStage>
   )

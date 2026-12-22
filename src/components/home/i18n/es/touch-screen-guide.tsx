@@ -16,11 +16,11 @@ export function TouchScreenGuideEs() {
           rows={[
             ['Cuadrícula de zonas muertas', 'Zonas que no responden al tacto', 'Desliza el dedo por cada casilla hasta que Cubierto marque 100 %; las casillas que siguen oscuras son zonas muertas'],
             ['Dibujar', 'Seguimiento fluido y sin cortes', 'Dibuja líneas lentas por la pantalla; los cortes o saltos indican zonas débiles'],
-            ['Multitáctil', 'Cuántos dedos detecta', 'Apoya varios dedos; Toques y Máx. muestran el número'],
+            ['Multitáctil', 'Cuántos dedos detecta', 'Apoya varios dedos; Toques y Toques máximos muestran el número'],
           ]}
         />
         <p className={p}>
-          Pulsa Borrar para empezar de nuevo, y pulsa F o toca Pantalla completa para que la prueba de pantalla táctil cubra también los bordes.
+          Pulsa Borrar para empezar de nuevo, y pulsa F o toca Iniciar prueba para que la prueba de pantalla táctil cubra también los bordes.
         </p>
       </Section>
 

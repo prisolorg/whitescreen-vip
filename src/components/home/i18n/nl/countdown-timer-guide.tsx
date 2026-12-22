@@ -11,11 +11,11 @@ export function CountdownTimerGuideNl() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Aftelklok op volledig scherm: zo gebruik je hem">
         <ul className={ul}>
-          <li>Kies een duur in het menu Timer: 1, 5, 10, 15, 25, 45 of 60 minuten.</li>
+          <li>Tik een duur aan onder Timer: 1, 5, 10, 15, 25, 45 of 60 minuten.</li>
           <li>Andere duur nodig? Klik of tik op de uren, minuten of seconden op het scherm en typ elke tijd, tot 99 uur.</li>
           <li>Druk op Start, of op de spatiebalk van een toetsenbord, en de aftelklok begint.</li>
           <li>Pauzeer en ga verder waar je was, of druk op R om te resetten.</li>
-          <li>Als de tijd om is, knippert het scherm rood en klinkt een geluidssignaal. Zet het geluid uit onder Meer.</li>
+          <li>Als de tijd om is, knippert het scherm rood en klinkt een geluidssignaal. Zet het geluid uit met de schakelaar Geluidssignaal.</li>
         </ul>
         <p className={p}>Druk op F of tik op Volledig scherm voor een enorme afteltimer die je van de andere kant van de kamer kunt lezen.</p>
       </Section>
@@ -23,7 +23,7 @@ export function CountdownTimerGuideNl() {
       <Section wide id="date-heading" title="Aftelklok tot een datum: dagen, uren, minuten">
         <p className={p}>
           Tel je de dagen af tot een verjaardag, bruiloft, vakantie, examen of lancering? Kies{' '}
-          <strong className="text-foreground">Aftellen tot een datum</strong> in het menu Timer, kies de datum en tijd in de kalender, geef het
+          <strong className="text-foreground">Aftellen tot een datum</strong> onder Timer, kies de datum en tijd in de kalender, geef het
           evenement eventueel een naam en druk op Start. Het aftellen toont de resterende dagen, uren, minuten en seconden, en het
           geluidssignaal klinkt als het moment daar is.
         </p>

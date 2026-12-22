@@ -17,7 +17,7 @@ export function MonitorGhostingGuideNl() {
           <li>Verander de overdrive-instelling van je monitor en doe de ghosting test opnieuw om te vergelijken.</li>
         </ol>
         <p className={p}>
-          In de monitor ghosting test helpt het verticale Referentieraster (onder Meer) je om te beoordelen hoe lang een spoor is. Elke baan heeft
+          In de monitor ghosting test helpt het verticale Referentieraster (in de instellingen) je om te beoordelen hoe lang een spoor is. Elke baan heeft
           een andere achtergrond, omdat ghosting vaak erger is op donker of middengrijs.
         </p>
       </Section>

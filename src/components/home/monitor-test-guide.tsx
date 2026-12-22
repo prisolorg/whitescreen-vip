@@ -35,8 +35,8 @@ export function MonitorTestGuide() {
       <Section wide id="how-heading" title="How to Run a Screen Test Online">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Set the display to its native resolution and the browser zoom to 100%.</li>
-          <li>Double-tap the screen test for fullscreen, so nothing else is on screen.</li>
-          <li>Tap the screen, use the arrow keys or pick a pattern by name. Auto-cycle steps through them for you.</li>
+          <li>Press Start test or double-tap the screen test for fullscreen, so nothing else is on screen.</li>
+          <li>Tap the screen, use the arrow keys or pick a pattern by name in the settings. Auto-cycle steps through them for you, every 1 to 10 seconds.</li>
           <li>View each pattern head-on, then from the side, to spot viewing-angle shifts.</li>
         </ol>
         <p className={p}>

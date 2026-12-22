@@ -12,7 +12,7 @@ export function DeadPixelGuideNl() {
       <Section wide id="how-heading" title="Dode pixel test: zo controleer je je scherm">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Maak het scherm schoon, zodat je stof niet voor een pixel aanziet.</li>
-          <li>Dubbeltik of druk op F voor volledig scherm, zodat elke pixel wordt getest.</li>
+          <li>Tik op Test starten, dubbeltik of druk op F voor volledig scherm, zodat elke pixel wordt getest.</li>
           <li>Tik op het scherm of gebruik de pijltjestoetsen om 9 kleuren te doorlopen: zwart, wit, rood, groen, blauw, cyaan, magenta, geel en grijs.</li>
           <li>Bekijk elke kleur goed, van rand tot rand. Of druk op Automatisch wisselen om elke paar seconden van kleur te veranderen.</li>
         </ol>

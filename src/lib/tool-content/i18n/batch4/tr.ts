@@ -136,7 +136,7 @@ export const tr: ToolTranslations = {
       features: ['15, 24, 30, 60 FPS ve en yüksek değerde beş şerit', 'Hareketi abartmak veya yumuşatmak için ayarlanabilir hız', 'Ölçülen en yüksek yenileme hızını gösterir', 'Duraklatma ve tam ekran'],
       benefits: ['Yüksek yenileme hızlı monitörün farkını görün', 'FPS’yi öğrencilere veya izleyicilere anlatın', 'Her modern tarayıcıda çalışır'],
     },
-    steps: ['Her şeridi izleyin; hepsi aynı hızda hareket eder.', 'Takılmaları daha iyi görmek için hızı artırın.', 'Yüksek yenileme hızlı bir ekranda 60 FPS şeridini en yüksek şeritle karşılaştırın.', 'Tam ekran için F’ye basın veya iki kez dokunun, çıkmak için Esc’ye basın.'],
+    steps: ['Bir test seçin: Şeritler, Karşılaştır, Metin veya Atlama.', 'Her şeridi izleyin; hepsi aynı hızda hareket eder.', 'Takılmaları daha iyi görmek için hızı artırın.', 'Yüksek yenileme hızlı bir ekranda 60 FPS şeridini en yüksek şeritle karşılaştırın.', 'Tam ekran için “Testi başlat”a dokunun, F’ye basın veya iki kez dokunun, çıkmak için Esc’ye basın.'],
     useCases: [
       { title: 'Oyun ayarları', description: 'Daha yüksek FPS’nin daha düşük grafik ayarlarına değip değmediğine karar verin.' },
       { title: 'Video prodüksiyonu', description: 'Filmlerin neden 24 FPS, sporun neden 50 veya 60 kullandığını görün.' },

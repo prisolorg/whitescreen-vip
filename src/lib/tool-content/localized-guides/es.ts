@@ -443,6 +443,11 @@ export const es: LanguageGuides = {
       Guide: FrameRateGuideEs,
       faqs: [
         {
+          question: '¿Cómo compruebo si mi monitor salta fotogramas?',
+          answer:
+            'Cambia la prueba a «Saltos» y haz una foto con unos 1/10 s de exposición. Se enciende un cuadro por fotograma, así que la foto debe mostrar una serie sin huecos; cada hueco es un fotograma que tu pantalla se saltó.',
+        },
+        {
           question: '¿Por qué la prueba de FPS marca 60 en mi monitor de 144 Hz?',
           answer:
             'Probablemente el monitor está configurado a 60 Hz, el cable no admite más o el portátil está ahorrando energía. Revisa los ajustes de pantalla y vuelve a hacer la prueba de FPS.',

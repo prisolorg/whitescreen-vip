@@ -16,11 +16,11 @@ export function TouchScreenGuideNl() {
           rows={[
             ['Raster voor dode zones', 'Plekken die niet op aanraking reageren', 'Veeg over elk vakje tot Bedekt 100% aangeeft; vakjes die donker blijven zijn dode zones'],
             ['Tekenen', 'Vloeiende registratie zonder gaten', 'Teken langzame lijnen over het scherm; onderbrekingen of sprongen tonen zwakke plekken'],
-            ['Multitouch', 'Hoeveel vingers hij herkent', 'Zet meerdere vingers neer; Aanrakingen en Max. tonen het aantal'],
+            ['Multitouch', 'Hoeveel vingers hij herkent', 'Zet meerdere vingers neer; Aanrakingen en Max. aanrakingen tonen het aantal'],
           ]}
         />
         <p className={p}>
-          Druk op Wissen om opnieuw te beginnen, en druk op F of tik op Volledig scherm, zodat de touchscreentest ook de randen van het scherm
+          Druk op Wissen om opnieuw te beginnen, en druk op F of tik op Test starten, zodat de touchscreentest ook de randen van het scherm
           meeneemt.
         </p>
       </Section>

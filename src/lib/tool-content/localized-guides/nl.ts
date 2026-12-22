@@ -451,6 +451,11 @@ export const nl: LanguageGuides = {
       Guide: FrameRateGuideNl,
       faqs: [
         {
+          question: 'Hoe controleer ik mijn monitor op overgeslagen frames?',
+          answer:
+            'Zet de test op “Overslaan” en maak een foto met ongeveer 1/10 s sluitertijd. Per frame licht één vakje op, dus de foto hoort een reeks zonder gaten te tonen; elk gat is een frame dat je scherm oversloeg.',
+        },
+        {
           question: 'Waarom toont de framerate test 60 op mijn 144Hz-monitor?',
           answer:
             'De monitor staat waarschijnlijk op 60 Hz, de kabel kan niet meer aan of de laptop bespaart energie. Controleer je beeldscherminstellingen en doe de framerate test opnieuw.',

@@ -107,7 +107,7 @@ export function FakeUpdateScreen({ os: initialOs = 'win10' }: { os?: UpdateOS })
       badge="Simulation"
       controls={
         sidebar ? (
-          // Settings card (sidebar layout): the update (time, start, pause, restart), then the BSOD twist on its own.
+          // Settings card (sidebar layout): the update (time, start, pause, restart) and the BSOD twist, in one group so it fits.
           <>
             <ControlRow>
               {isWindows(initialOs) && (
@@ -130,8 +130,6 @@ export function FakeUpdateScreen({ os: initialOs = 'win10' }: { os?: UpdateOS })
                   {tx('Restart')}
                 </ActionButton>
               )}
-            </ControlRow>
-            <ControlRow>
               <ActionButton className="text-red-600 dark:text-red-400" onClick={() => setIsBsod((b) => !b)}>
                 <AlertTriangle aria-hidden="true" />
                 {isBsod ? tx('Restore Update') : tx('Trigger BSOD Prank')}

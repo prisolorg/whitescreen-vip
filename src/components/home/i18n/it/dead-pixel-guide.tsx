@@ -12,7 +12,7 @@ export function DeadPixelGuideIt() {
       <Section wide id="how-heading" title="Test pixel bruciati: come controllare lo schermo">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Pulisci lo schermo, così non scambi la polvere per un pixel.</li>
-          <li>Tocca due volte o premi F per lo schermo intero, così il test pixel bruciati controlla ogni pixel.</li>
+          <li>Tocca «Avvia test», tocca due volte o premi F per lo schermo intero, così il test pixel bruciati controlla ogni pixel.</li>
           <li>Tocca lo schermo o usa i tasti freccia per scorrere 9 colori: nero, bianco, rosso, verde, blu, ciano, magenta, giallo e grigio.</li>
           <li>Guarda bene ogni colore, da bordo a bordo. Oppure premi «Scorrimento automatico» per cambiare colore ogni pochi secondi.</li>
         </ol>

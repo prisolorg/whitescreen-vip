@@ -12,7 +12,7 @@ export function DeadPixelGuideFr() {
       <Section wide id="how-heading" title="Test de pixels morts : comment vérifier votre écran">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Nettoyez l&apos;écran pour ne pas confondre la poussière avec un pixel.</li>
-          <li>Touchez deux fois ou appuyez sur F pour le plein écran, afin que chaque pixel soit testé.</li>
+          <li>Touchez « Lancer le test », touchez deux fois ou appuyez sur F pour le plein écran, afin que chaque pixel soit testé.</li>
           <li>Touchez l&apos;écran ou utilisez les flèches pour parcourir 9 couleurs : noir, blanc, rouge, vert, bleu, cyan, magenta, jaune et gris.</li>
           <li>Examinez chaque couleur de près, d&apos;un bord à l&apos;autre. Ou appuyez sur « Défilement automatique » pour changer de couleur toutes les quelques secondes.</li>
         </ol>

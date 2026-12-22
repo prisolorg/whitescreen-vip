@@ -46,7 +46,7 @@ export function PomodoroTimerGuideIt() {
       </Section>
 
       <Section wide id="settings-heading" title="Impostazioni del timer Pomodoro: 25/5, 50/10 e personalizzate">
-        <p className={p}>Apri «Altro» per impostare la durata della concentrazione, le due pause e quante sessioni precedono la pausa lunga.</p>
+        <p className={p}>Scegli un ciclo nelle impostazioni: 25 / 5, 50 / 10 o 15 / 3. Oppure tocca «Personalizzato» e usa i pulsanti − e + per impostare la durata della concentrazione, le due pause e quante sessioni precedono la pausa lunga.</p>
         <Table
           caption="Impostazioni più usate del timer Pomodoro"
           head={['Configurazione', 'Concentrazione', 'Pausa breve', 'Pausa lunga', 'Ideale per']}

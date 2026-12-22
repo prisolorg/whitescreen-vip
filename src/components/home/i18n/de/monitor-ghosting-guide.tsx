@@ -17,7 +17,7 @@ export function MonitorGhostingGuideDe() {
           <li>Ändere die Overdrive-Einstellung deines Monitors und mach den Ghosting-Test noch einmal zum Vergleich.</li>
         </ol>
         <p className={p}>
-          Im Monitor-Ghosting-Test hilft dir das senkrechte Referenzraster (unter „Mehr“), die Länge einer Schliere einzuschätzen. Jede Bahn hat
+          Im Monitor-Ghosting-Test hilft dir das senkrechte Referenzraster (in den Einstellungen), die Länge einer Schliere einzuschätzen. Jede Bahn hat
           einen anderen Hintergrund, weil Ghosting auf Dunkel oder Mittelgrau oft stärker ist.
         </p>
       </Section>

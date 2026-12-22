@@ -11,18 +11,18 @@ export function CountdownTimerGuideDe() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Vollbild-Countdown: So benutzt du ihn">
         <ul className={ul}>
-          <li>Wähle im Menü „Timer“ eine Länge: 1, 5, 10, 15, 25, 45 oder 60 Minuten.</li>
+          <li>Tippe unter „Timer“ auf eine Länge: 1, 5, 10, 15, 25, 45 oder 60 Minuten.</li>
           <li>Brauchst du eine andere Länge? Klicke oder tippe auf Stunden, Minuten oder Sekunden auf dem Bildschirm und gib eine beliebige Zeit ein, bis zu 99 Stunden.</li>
           <li>Drück „Start“ oder die Leertaste, und die Countdown-Uhr läuft los.</li>
           <li>Pausiere und mach dort weiter, wo du aufgehört hast, oder drück R zum Zurücksetzen.</li>
-          <li>Ist die Zeit um, blinkt der Bildschirm rot und ein Signalton spielt. Den Ton schaltest du unter „Mehr“ aus.</li>
+          <li>Ist die Zeit um, blinkt der Bildschirm rot und ein Signalton spielt. Den Ton schaltest du mit dem Schalter „Signalton“ aus.</li>
         </ul>
         <p className={p}>Drück F oder tippe auf „Vollbild“ für einen riesigen Countdown-Timer, den du quer durch den Raum lesen kannst.</p>
       </Section>
 
       <Section wide id="date-heading" title="Vollbild-Countdown bis zu einem Datum: Tage, Stunden, Minuten">
         <p className={p}>
-          Zählst du die Tage bis zu einem Geburtstag, einer Hochzeit, dem Urlaub, einer Prüfung oder einem Launch? Wähle im Menü „Timer“{' '}
+          Zählst du die Tage bis zu einem Geburtstag, einer Hochzeit, dem Urlaub, einer Prüfung oder einem Launch? Wähle unter „Timer“{' '}
           <strong className="text-foreground">Countdown bis zu einem Datum</strong>, such Datum und Uhrzeit im Kalender aus, gib dem Ereignis
           wenn du willst einen Namen und drück „Start“. Der Tage-Countdown zeigt die verbleibenden Tage, Stunden, Minuten und Sekunden, und der
           Signalton spielt, wenn der Moment da ist.

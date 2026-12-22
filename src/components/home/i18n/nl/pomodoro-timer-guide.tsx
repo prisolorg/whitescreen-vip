@@ -46,7 +46,7 @@ export function PomodoroTimerGuideNl() {
       </Section>
 
       <Section wide id="settings-heading" title="Instellingen van de Pomodoro timer: 25/5, 50/10 en eigen">
-        <p className={p}>Open Meer om de focusduur, beide pauzes en het aantal Sessies voor de lange pauze in te stellen.</p>
+        <p className={p}>Kies in de instellingen een cyclus: 25 / 5, 50 / 10 of 15 / 3. Of tik op Eigen en stel met de knoppen − en + de focusduur, beide pauzes en het aantal Sessies voor de lange pauze in.</p>
         <Table
           caption="Populaire instellingen voor de Pomodoro timer"
           head={['Opzet', 'Focus', 'Korte pauze', 'Lange pauze', 'Goed voor']}

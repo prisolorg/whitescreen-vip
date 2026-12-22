@@ -33,7 +33,7 @@ export function MonitorTestGuideEs() {
       <Section wide id="how-heading" title="Cómo hacer la prueba de monitor online">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Pon la pantalla en su resolución nativa y el zoom del navegador al 100 %.</li>
-          <li>Toca dos veces la prueba para verla a pantalla completa, sin nada más en pantalla.</li>
+          <li>Toca Iniciar prueba o toca dos veces la prueba para verla a pantalla completa, sin nada más en pantalla.</li>
           <li>Toca la pantalla, usa las flechas o elige un patrón por su nombre. Cambio automático los recorre por ti.</li>
           <li>Mira cada patrón de frente y luego de lado, para detectar cambios según el ángulo de visión.</li>
         </ol>

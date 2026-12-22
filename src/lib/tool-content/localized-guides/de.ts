@@ -451,6 +451,11 @@ export const de: LanguageGuides = {
       Guide: FrameRateGuideDe,
       faqs: [
         {
+          question: 'Wie prüfe ich meinen Monitor auf übersprungene Frames?',
+          answer:
+            'Stell den Test auf „Aussetzer“ und fotografiere das Raster mit etwa 1/10 s Belichtung. Pro Frame leuchtet ein Quadrat, also sollte das Foto eine lückenlose Reihe zeigen; jede Lücke ist ein Frame, den dein Bildschirm ausgelassen hat.',
+        },
+        {
           question: 'Warum zeigt der FPS-Test auf meinem 144-Hz-Monitor 60?',
           answer:
             'Der Monitor ist wahrscheinlich auf 60 Hz eingestellt, das Kabel schafft nicht mehr, oder der Laptop spart Strom. Prüf deine Anzeigeeinstellungen und mach den Bildrate-Test noch einmal.',

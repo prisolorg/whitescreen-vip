@@ -16,12 +16,22 @@ export function FrameRateGuideId() {
         <ul className={ul}>
           <li>Jalur 15, 24, 30, dan 60 FPS, masing-masing hanya bergerak pada frame-nya sendiri, seperti video pada frame rate tersebut.</li>
           <li>Jalur maks. yang bergerak di setiap frame yang ditampilkan layar Anda, diberi label FPS Anda yang sebenarnya.</li>
-          <li>&ldquo;Layar Anda:&rdquo; menunjukkan FPS tertinggi yang bisa ditampilkan layar dan browser Anda, diukur secara langsung.</li>
+          <li>&ldquo;Layar Anda&rdquo; menunjukkan FPS tertinggi yang bisa ditampilkan layar dan browser Anda, diukur secara langsung.</li>
         </ul>
         <p className={p}>
           Gunakan Kecepatan (120 sampai 1.800 px/dtk) untuk mempercepat gerakan, tekan Jeda untuk menghentikannya, dan ketuk dua kali untuk
           layar penuh. Jalankan tes FPS online ini di browser apa pun, tanpa memasang apa pun.
         </p>
+      </Section>
+
+      <Section wide id="modes-heading" title={"Empat tes FPS"}>
+        <p className={p}>{"Pilih tes di bagian atas pengaturan: Jalur, Bandingkan, Teks, atau Lompatan. Jalur adalah bawaan; tiga lainnya mengubah halaman menjadi perbandingan FPS yang Anda atur sendiri."}</p>
+        <ul className={ul}>
+          <li>{"Bandingkan: dua panel besar. Di “Atas” dan “Bawah”, pilih 15, 24, 30, 60, 120, atau 144 FPS, atau Maks., misalnya 30 vs 60 FPS atau 60 vs 120 FPS."}</li>
+          <li>{"Teks: dua panel yang sama dengan kalimat bergerak. Patah-patah lebih cepat terlihat pada teks daripada pada bentuk."}</li>
+          <li>{"Lompatan: kisi 30 kotak; satu kotak menyala per frame dan “Frame hilang” menghitung secara langsung."}</li>
+        </ul>
+        <p className={p}>{"Untuk tes frame skipping, foto layar dengan rana lambat (sekitar 1/10 dtk). Setiap kotak dalam deretan harus sama terang; celah berarti ada frame yang terlewat."}</p>
       </Section>
 
       <Section wide id="results-heading" title="Hasil Tes Frame Rate: Seperti Apa Setiap Frame Rate">

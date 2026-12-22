@@ -11,11 +11,11 @@ export function CountdownTimerGuideId() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Penghitung Waktu Mundur: Cara Memakainya">
         <ul className={ul}>
-          <li>Pilih durasi dari menu Pengatur waktu: 1, 5, 10, 15, 25, 45, atau 60 menit.</li>
+          <li>Ketuk durasi di bagian Pengatur waktu: 1, 5, 10, 15, 25, 45, atau 60 menit.</li>
           <li>Butuh durasi lain? Klik atau ketuk jam, menit, atau detik di layar dan ketik waktu apa pun, hingga 99 jam.</li>
           <li>Tekan Mulai, atau Spasi di keyboard, dan jam hitung mundur mulai berjalan.</li>
           <li>Jeda lalu lanjutkan dari titik terakhir, atau tekan R untuk mengatur ulang.</li>
-          <li>Saat waktu habis, layar berkedip merah dan bunyi terdengar. Matikan bunyi di menu Lainnya.</li>
+          <li>Saat waktu habis, layar berkedip merah dan bunyi terdengar. Matikan bunyi dengan sakelar Bunyi peringatan.</li>
         </ul>
         <p className={p}>Tekan F atau ketuk Layar Penuh untuk timer hitung mundur besar yang terbaca dari seberang ruangan.</p>
       </Section>
@@ -23,7 +23,7 @@ export function CountdownTimerGuideId() {
       <Section wide id="date-heading" title="Penghitung Waktu Mundur ke Tanggal: Hari, Jam, Menit">
         <p className={p}>
           Menghitung hari menuju ulang tahun, pernikahan, liburan, ujian, atau peluncuran? Pilih{' '}
-          <strong className="text-foreground">Hitung mundur ke tanggal</strong> di menu Pengatur waktu, pilih tanggal dan waktu dari kalender,
+          <strong className="text-foreground">Hitung mundur ke tanggal</strong> di bagian Pengatur waktu, pilih tanggal dan waktu dari kalender,
           beri nama acara jika mau, lalu tekan Mulai. Hitung mundur hari menampilkan sisa hari, jam, menit, dan detik, dan bunyi terdengar saat
           waktunya tiba.
         </p>

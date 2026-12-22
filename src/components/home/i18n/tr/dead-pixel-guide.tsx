@@ -12,7 +12,7 @@ export function DeadPixelGuideTr() {
       <Section wide id="how-heading" title="Ölü Piksel Testi: Ekranınızı Nasıl Kontrol Edersiniz?">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Tozun piksel sanılmaması için ekranı temizleyin.</li>
-          <li>Her pikselin test edilmesi için iki kez dokunun veya tam ekran için F tuşuna basın.</li>
+          <li>Her pikselin test edilmesi için Testi başlat’a dokunun, iki kez dokunun veya tam ekran için F tuşuna basın.</li>
           <li>9 renk arasında geçiş yapmak için ekrana dokunun veya ok tuşlarını kullanın: siyah, beyaz, kırmızı, yeşil, mavi, camgöbeği, macenta, sarı ve gri.</li>
           <li>Her rengi kenardan kenara dikkatle inceleyin. Ya da rengi birkaç saniyede bir değiştirmek için Otomatik döngü’ye basın.</li>
         </ol>

@@ -136,7 +136,7 @@ export const id: ToolTranslations = {
       features: ['Lima jalur di 15, 24, 30, 60 FPS dan maksimum', 'Kecepatan bisa diatur untuk mempertegas atau melembutkan gerak', 'Menampilkan refresh rate maksimum terukur', 'Jeda dan layar penuh'],
       benefits: ['Lihat manfaat monitor refresh tinggi', 'Jelaskan FPS ke murid atau penonton', 'Berjalan di browser modern apa pun'],
     },
-    steps: ['Amati setiap jalur; semuanya bergerak dengan kecepatan sama.', 'Naikkan kecepatan agar patah-patah lebih terlihat.', 'Bandingkan jalur 60 FPS dengan jalur maksimum di layar refresh tinggi.', 'Tekan F atau ketuk dua kali untuk layar penuh, dan Esc untuk keluar.'],
+    steps: ['Pilih tes: Jalur, Bandingkan, Teks, atau Lompatan.', 'Amati setiap jalur; semuanya bergerak dengan kecepatan sama.', 'Naikkan kecepatan agar patah-patah lebih terlihat.', 'Bandingkan jalur 60 FPS dengan jalur maksimum di layar refresh tinggi.', 'Ketuk “Mulai tes”, tekan F, atau ketuk dua kali untuk layar penuh, dan Esc untuk keluar.'],
     useCases: [
       { title: 'Pengaturan game', description: 'Putuskan apakah FPS lebih tinggi sepadan dengan grafis lebih rendah.' },
       { title: 'Produksi video', description: 'Pahami kenapa film memakai 24 FPS dan olahraga 50 atau 60.' },

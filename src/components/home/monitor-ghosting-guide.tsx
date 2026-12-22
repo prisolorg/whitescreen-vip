@@ -19,7 +19,7 @@ export function MonitorGhostingGuide() {
           <li>Change your monitor&apos;s overdrive setting and run the ghost test again to compare.</li>
         </ol>
         <p className={p}>
-          In the monitor ghosting test, the vertical reference grid (in More) helps you judge how long a trail is. Each lane uses a different background because ghosting
+          In the monitor ghosting test, the vertical reference grid (in the settings) helps you judge how long a trail is. Each lane uses a different background because ghosting
           is often worse on dark or mid gray.
         </p>
       </Section>

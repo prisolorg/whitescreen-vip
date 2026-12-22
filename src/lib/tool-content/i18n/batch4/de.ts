@@ -136,7 +136,7 @@ export const de: ToolTranslations = {
       features: ['Fünf Bahnen mit 15, 24, 30, 60 FPS und Maximum', 'Einstellbares Tempo, um Bewegung zu übertreiben oder abzumildern', 'Zeigt deine gemessene maximale Bildrate', 'Pause und Vollbild'],
       benefits: ['Sehen, was ein High-Refresh-Monitor bringt', 'FPS für Schüler oder Zuschauer erklären', 'Läuft in jedem modernen Browser'],
     },
-    steps: ['Beobachte jede Bahn; alle bewegen sich gleich schnell.', 'Erhöhe das Tempo, um Ruckeln besser zu sehen.', 'Vergleiche auf einem High-Refresh-Display die 60-FPS-Bahn mit der Maximum-Bahn.', 'Drücke F oder tippe doppelt für Vollbild, Esc beendet es.'],
+    steps: ['Wähle einen Test: Bahnen, Vergleich, Text oder Aussetzer.', 'Beobachte jede Bahn; alle bewegen sich gleich schnell.', 'Erhöhe das Tempo, um Ruckeln besser zu sehen.', 'Vergleiche auf einem High-Refresh-Display die 60-FPS-Bahn mit der Maximum-Bahn.', 'Tippe auf „Test starten“, drücke F oder tippe doppelt für Vollbild, Esc beendet es.'],
     useCases: [
       { title: 'Spieleinstellungen', description: 'Entscheide, ob mehr FPS weniger Grafikdetails wert sind.' },
       { title: 'Videoproduktion', description: 'Sieh, warum Filme 24 FPS und Sport 50 oder 60 nutzen.' },

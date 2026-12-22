@@ -5,9 +5,10 @@ import { useEffect, useRef, useState, useCallback } from 'react'
 import { Play, Pause, RotateCcw, Flag, Copy, Check, Volume2, VolumeX, SkipForward, CalendarDays } from 'lucide-react'
 import { ToolStage } from '@/components/tool-kit/tool-stage'
 import { CompactSelect, MoreMenu } from '@/components/tool-kit/compact'
-import { ControlRow, ActionButton, Slider, Toggle } from '@/components/tool-kit/controls'
+import { ControlRow, ActionButton, PANEL_ROW, Slider, Toggle } from '@/components/tool-kit/controls'
 import { playTone, unlockAudio } from '@/components/tool-kit/audio'
 import { isTypingTarget } from '@/components/tool-kit/use-fullscreen'
+import { useStageHeading } from '@/components/screen-stage/stage-parts'
 import { cn } from '@/lib/utils'
 
 /* ---------------- Countdown Timer ---------------- */
@@ -133,7 +134,27 @@ function DigitField({
   )
 }
 
+/** Sidebar card: the main action pair (Start/Pause beside Reset) as real buttons, not panel rows. */
+function MainActions({ primary, secondary }: { primary: { label: string; icon: React.ReactNode; onClick: () => void; disabled?: boolean }; secondary?: { label: string; icon: React.ReactNode; onClick: () => void; disabled?: boolean } }) {
+  const base = 'inline-flex h-11 items-center justify-center gap-2 rounded-xl text-[15px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-40 [&_svg]:size-4'
+  return (
+    <div className="flex gap-2">
+      <button type="button" onClick={primary.onClick} disabled={primary.disabled} className={cn(base, 'flex-1 bg-foreground text-background hover:bg-foreground/85')}>
+        {primary.icon}
+        {primary.label}
+      </button>
+      {secondary && (
+        <button type="button" onClick={secondary.onClick} disabled={secondary.disabled} className={cn(base, 'px-4 ring-1 ring-inset ring-foreground/15 hover:bg-foreground/[0.05]')}>
+          {secondary.icon}
+          {secondary.label}
+        </button>
+      )}
+    </div>
+  )
+}
+
 export function CountdownTimer() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [mode, setMode] = useState<CountdownMode>('timer')
   const [totalSeconds, setTotalSeconds] = useState(300)
   const [timeLeft, setTimeLeft] = useState(300)
@@ -384,6 +405,53 @@ export function CountdownTimer() {
         isFinished ? 'bg-red-950/80 animate-pulse text-white' : 'bg-neutral-950 text-white',
       )}
       controls={
+        sidebar ? (
+          <>
+            <ControlRow>
+              {/* One-tap presets, then Custom (type any time on the stage) and a date countdown across the last row. */}
+              <fieldset className={cn(PANEL_ROW, 'flex-col items-stretch justify-start gap-2')}>
+                <legend className="float-left w-full">{tx('Timer')}</legend>
+                <div className="grid grid-cols-4 gap-1">
+                  {[
+                    ...PRESETS.map((p) => ({ value: String(p.seconds), label: p.label.replace(' (Pomodoro)', '') })),
+                    { value: 'custom', label: tx('Custom') },
+                    { value: 'date', label: tx('Count down to a date'), wide: true },
+                  ].map((option) => (
+                    <button
+                      key={option.value}
+                      type="button"
+                      aria-pressed={selectValue === option.value}
+                      onClick={() => handleSelect(option.value)}
+                      className={cn(
+                        'h-8 min-w-0 truncate rounded-lg px-1.5 text-[13px] tabular-nums ring-1 ring-inset transition-colors focus-visible:outline-2 focus-visible:outline-offset-1',
+                        'wide' in option && 'col-span-4',
+                        selectValue === option.value ? 'bg-background font-semibold shadow-sm ring-foreground/25' : 'ring-foreground/10 text-foreground/75 hover:bg-foreground/[0.05] hover:text-foreground',
+                      )}
+                    >
+                      {option.label}
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+            </ControlRow>
+            {mode === 'date' && (isRunning || isFinished) ? (
+              <MainActions primary={{ label: tx('Change date'), icon: <CalendarDays aria-hidden="true" />, onClick: handlePause }} />
+            ) : (
+              <MainActions
+                primary={{
+                  label: isRunning ? tx('Pause') : tx('Start'),
+                  icon: isRunning ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />,
+                  onClick: isRunning ? handlePause : handleStart,
+                  disabled: mode === 'date' ? !dateIsValid : !isRunning && timeLeft <= 0,
+                }}
+                secondary={mode === 'timer' ? { label: tx('Reset'), icon: <RotateCcw aria-hidden="true" />, onClick: handleReset } : undefined}
+              />
+            )}
+            <ControlRow>
+              <Toggle label="Chime Alert" checked={hasSound} onChange={setHasSound} />
+            </ControlRow>
+          </>
+        ) : (
         <>
           <CompactSelect
             label="Timer"
@@ -421,6 +489,7 @@ export function CountdownTimer() {
             <Toggle label="Chime Alert" checked={hasSound} onChange={setHasSound} />
           </MoreMenu>
         </>
+        )
       }
     >
       <div className="@container relative flex size-full flex-col items-center justify-center p-4 select-none sm:p-6">
@@ -534,6 +603,7 @@ function formatStopwatch(ms: number) {
 }
 
 export function Stopwatch() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [isRunning, setIsRunning] = useState(false)
   const [elapsedMs, setElapsedMs] = useState(0)
   const [laps, setLaps] = useState<Lap[]>([])
@@ -626,6 +696,53 @@ export function Stopwatch() {
       tone="dark"
       className="bg-neutral-950 text-white"
       controls={
+        sidebar ? (
+          <>
+            <MainActions
+              primary={{
+                label: isRunning ? tx('Pause') : tx('Start'),
+                icon: isRunning ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />,
+                onClick: isRunning ? handlePause : handleStart,
+              }}
+              secondary={{ label: tx('Lap'), icon: <Flag aria-hidden="true" />, onClick: handleLap, disabled: !isRunning && elapsedMs === 0 }}
+            />
+            {/* Desktop: the lap table lives in the card; phones keep it on the stage, above the card. */}
+            <div className="max-lg:hidden">
+              <ControlRow>
+                <div className={cn(PANEL_ROW, 'flex-col items-stretch justify-start gap-1.5')}>
+                  <div className="grid grid-cols-3 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+                    <span>{tx('Lap')}</span>
+                    <span className="text-right">{tx('Split')}</span>
+                    <span className="text-right">{tx('Total')}</span>
+                  </div>
+                  {laps.length === 0 ? (
+                    <p className="py-3 text-center text-[12.5px] text-muted-foreground">{tx('Press Lap or L to record split times.')}</p>
+                  ) : (
+                    <div className="max-h-[132px] overflow-y-auto font-mono text-[13px] tabular-nums">
+                      {laps.map((lap) => (
+                        <div key={lap.id} className="grid grid-cols-3 py-1">
+                          <span className="text-muted-foreground">{lap.id}</span>
+                          <span className="text-right font-medium">{formatStopwatch(lap.splitMs)}</span>
+                          <span className="text-right text-muted-foreground">{formatStopwatch(lap.totalMs)}</span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </ControlRow>
+            </div>
+            <ControlRow>
+              <ActionButton onClick={handleReset} disabled={isRunning || elapsedMs === 0}>
+                <RotateCcw aria-hidden="true" />
+                {tx('Reset')}
+              </ActionButton>
+              <ActionButton onClick={copyLaps} disabled={laps.length === 0}>
+                {copied ? <Check aria-hidden="true" className="text-green-500" /> : <Copy aria-hidden="true" />}
+                {copied ? tx('Copied') : tx('Copy Laps')}
+              </ActionButton>
+            </ControlRow>
+          </>
+        ) : (
         <>
           <ControlRow>
             <>
@@ -654,6 +771,7 @@ export function Stopwatch() {
             )}
           </ControlRow>
         </>
+        )
       }
     >
       <div className="flex size-full flex-col items-center justify-center p-6 select-none">
@@ -663,7 +781,7 @@ export function Stopwatch() {
 
         {/* Laps List */}
         {laps.length > 0 && (
-          <div className="mt-6 max-h-40 w-full max-w-md overflow-y-auto rounded-xl border border-white/10 bg-black/40 p-2 text-sm font-mono backdrop-blur">
+          <div className={cn('mt-6 max-h-40 w-full max-w-md overflow-y-auto rounded-xl border border-white/10 bg-black/40 p-2 text-sm font-mono backdrop-blur', sidebar && 'lg:hidden')}>
             <div className="grid grid-cols-3 px-3 py-1 font-semibold text-xs uppercase text-muted-foreground border-b border-white/10">
               <span>{tx('Lap')}</span>
               <span className="text-right">{tx('Split')}</span>
@@ -696,7 +814,38 @@ const PHASES: Record<PomodoroPhase, { label: string; background: string; ring: s
   long: { label: 'Long break', background: 'linear-gradient(160deg, #1d4ed8 0%, #1e3a8a 100%)', ring: '#bfdbfe' },
 }
 
+/** Sidebar card: a compact −/+ number cell, so four lengths fit in one group instead of four slider rows. */
+function StepperCell({ label, value, min, max, step = 1, unit, onChange }: { label: string; value: number; min: number; max: number; step?: number; unit?: string; onChange: (value: number) => void }) {
+  const btn = 'grid size-7 place-items-center rounded-md text-base leading-none ring-1 ring-inset ring-foreground/12 transition-colors hover:bg-foreground/[0.06] disabled:opacity-30'
+  return (
+    <div className="flex min-w-0 flex-col gap-1">
+      <span className="line-clamp-2 text-[12px] leading-tight text-muted-foreground">{tx(label)}</span>
+      <div className="flex items-center justify-between gap-1">
+        <button type="button" className={btn} aria-label={`${tx(label)} −`} disabled={value <= min} onClick={() => onChange(Math.max(min, value - step))}>
+          −
+        </button>
+        <span className="font-mono text-[13px] tabular-nums">
+          {value}
+          {unit && <span className="text-muted-foreground"> {unit}</span>}
+        </span>
+        <button type="button" className={btn} aria-label={`${tx(label)} +`} disabled={value >= max} onClick={() => onChange(Math.min(max, value + step))}>
+          +
+        </button>
+      </div>
+    </div>
+  )
+}
+
+/** One-tap cycles, the same three setups the guide's table recommends. */
+const POMODORO_PRESETS = [
+  { id: 'classic', label: '25 / 5', name: 'Classic', focus: 25, short: 5, long: 15, rounds: 4 },
+  { id: 'deep', label: '50 / 10', name: 'Deep work', focus: 50, short: 10, long: 25, rounds: 3 },
+  { id: 'bursts', label: '15 / 3', name: 'Short bursts', focus: 15, short: 3, long: 15, rounds: 4 },
+] as const
+
 export function PomodoroTimer() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
+  const [customOpen, setCustomOpen] = useState(false)
   const [minutes, setMinutes] = useState<Record<PomodoroPhase, number>>({ focus: 25, short: 5, long: 15 })
   const [rounds, setRounds] = useState(4)
   const [phase, setPhase] = useState<PomodoroPhase>('focus')
@@ -796,9 +945,103 @@ export function PomodoroTimer() {
     <ToolStage
       label="Pomodoro timer"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       style={{ background: look.background }}
       controls={
+        sidebar ? (
+          <>
+            <MainActions
+              primary={{
+                label: isRunning ? tx('Pause') : timeLeft < total ? tx('Resume') : tx('Start'),
+                icon: isRunning ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />,
+                onClick: toggle,
+              }}
+              secondary={{ label: tx('Skip'), icon: <SkipForward aria-hidden="true" />, onClick: advance }}
+            />
+            <ControlRow>
+              <fieldset className={cn(PANEL_ROW, 'flex-col items-stretch justify-start gap-2')}>
+                <legend className="float-left w-full">{tx('Cycle')}</legend>
+                <div className="grid grid-cols-[repeat(3,minmax(0,1fr))_auto] gap-1">
+                  {POMODORO_PRESETS.map((preset) => {
+                    const active = !customOpen && minutes.focus === preset.focus && minutes.short === preset.short && minutes.long === preset.long && rounds === preset.rounds
+                    return (
+                      <button
+                        key={preset.id}
+                        type="button"
+                        aria-pressed={active}
+                        title={tx(preset.name)}
+                        onClick={() => {
+                          setCustomOpen(false)
+                          setMinutes({ focus: preset.focus, short: preset.short, long: preset.long })
+                          setRounds(preset.rounds)
+                          if (!isRunning) {
+                            setCompleted(0)
+                            setPhase('focus')
+                            setTimeLeft(preset.focus * 60)
+                          }
+                        }}
+                        className={cn(
+                          'h-8 min-w-0 truncate rounded-lg px-1 text-[13px] tabular-nums ring-1 ring-inset transition-colors focus-visible:outline-2 focus-visible:outline-offset-1',
+                          active ? 'bg-background font-semibold shadow-sm ring-foreground/25' : 'text-foreground/75 ring-foreground/10 hover:bg-foreground/[0.05] hover:text-foreground',
+                        )}
+                      >
+                        {preset.label}
+                      </button>
+                    )
+                  })}
+                  {(() => {
+                    const matches = POMODORO_PRESETS.some((p) => minutes.focus === p.focus && minutes.short === p.short && minutes.long === p.long && rounds === p.rounds)
+                    const active = customOpen || !matches
+                    return (
+                      <button
+                        type="button"
+                        aria-pressed={active}
+                        aria-expanded={active}
+                        onClick={() => setCustomOpen(true)}
+                        className={cn(
+                          'h-8 min-w-0 truncate rounded-lg px-2.5 text-[13px] ring-1 ring-inset transition-colors focus-visible:outline-2 focus-visible:outline-offset-1',
+                          active ? 'bg-background font-semibold shadow-sm ring-foreground/25' : 'text-foreground/75 ring-foreground/10 hover:bg-foreground/[0.05] hover:text-foreground',
+                        )}
+                      >
+                        {tx('Custom')}
+                      </button>
+                    )
+                  })()}
+                </div>
+                <p className={cn('text-[12px] leading-snug text-muted-foreground', customOpen && 'hidden')}>
+                  {tx('Focus {f} min · break {s} min · long break {l} min after {n}')
+                    .replace('{f}', String(minutes.focus))
+                    .replace('{s}', String(minutes.short))
+                    .replace('{l}', String(minutes.long))
+                    .replace('{n}', String(rounds))}
+                </p>
+              </fieldset>
+            </ControlRow>
+            {(customOpen || !POMODORO_PRESETS.some((p) => minutes.focus === p.focus && minutes.short === p.short && minutes.long === p.long && rounds === p.rounds)) && (
+            <ControlRow>
+              <div className={cn(PANEL_ROW, 'grid grid-cols-2 items-end gap-x-4 gap-y-1.5')}>
+                <StepperCell label="Focus" value={minutes.focus} min={5} max={90} step={5} unit="min" onChange={(v) => setLength('focus', v)} />
+                <StepperCell label="Short break" value={minutes.short} min={1} max={20} unit="min" onChange={(v) => setLength('short', v)} />
+                <StepperCell label="Long break" value={minutes.long} min={5} max={45} step={5} unit="min" onChange={(v) => setLength('long', v)} />
+                <StepperCell label="Sessions before long break" value={rounds} min={2} max={8} onChange={setRounds} />
+              </div>
+            </ControlRow>
+            )}
+            <ControlRow>
+              <Toggle label="Auto-start next" checked={autoStart} onChange={setAutoStart} />
+              <Toggle label="Chime Alert" checked={hasSound} onChange={setHasSound} />
+              <ActionButton
+                onClick={() => {
+                  setCompleted(0)
+                  goTo('focus', false)
+                }}
+              >
+                <RotateCcw aria-hidden="true" />
+                {tx('Reset')}
+              </ActionButton>
+            </ControlRow>
+          </>
+        ) : (
         <>
           <ControlRow>
             <ActionButton variant="primary" onClick={toggle}>
@@ -831,6 +1074,7 @@ export function PomodoroTimer() {
             </MoreMenu>
           </ControlRow>
         </>
+        )
       }
     >
       <div className="flex size-full flex-col items-center justify-center gap-3 text-white sm:gap-5" style={{ containerType: 'size' }}>

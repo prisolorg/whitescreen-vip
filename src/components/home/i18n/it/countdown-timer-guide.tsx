@@ -11,11 +11,11 @@ export function CountdownTimerGuideIt() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Timer conto alla rovescia: come si usa">
         <ul className={ul}>
-          <li>Scegli una durata dal menu «Timer»: 1, 5, 10, 15, 25, 45 o 60 minuti.</li>
+          <li>Tocca una durata sotto «Timer»: 1, 5, 10, 15, 25, 45 o 60 minuti.</li>
           <li>Ti serve un’altra durata? Fai clic o tocca ore, minuti o secondi sullo schermo e scrivi qualsiasi tempo, fino a 99 ore.</li>
           <li>Premi «Avvia», o la barra spaziatrice sulla tastiera, e il conto alla rovescia parte.</li>
           <li>Metti in pausa e riprendi da dove eri rimasto, oppure premi R per azzerare.</li>
-          <li>Quando il tempo scade, lo schermo lampeggia di rosso e suona un segnale. Disattiva il suono in «Altro».</li>
+          <li>Quando il tempo scade, lo schermo lampeggia di rosso e suona un segnale. Disattiva il suono con l’interruttore «Avviso sonoro».</li>
         </ul>
         <p className={p}>Premi F o tocca «Schermo intero» per un timer conto alla rovescia enorme, leggibile dall’altra parte della stanza.</p>
       </Section>
@@ -23,7 +23,7 @@ export function CountdownTimerGuideIt() {
       <Section wide id="date-heading" title="Timer conto alla rovescia fino a una data: giorni, ore, minuti">
         <p className={p}>
           Conti i giorni che mancano a un compleanno, un matrimonio, le vacanze, un esame o un lancio? Scegli{' '}
-          <strong className="text-foreground">Conto alla rovescia fino a una data</strong> nel menu «Timer», scegli data e ora dal
+          <strong className="text-foreground">Conto alla rovescia fino a una data</strong> sotto «Timer», scegli data e ora dal
           calendario, dai un nome all’evento se vuoi e premi «Avvia». Il conto alla rovescia mostra i giorni, le ore, i minuti e i secondi
           che mancano, e il segnale suona quando arriva il momento.
         </p>

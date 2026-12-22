@@ -157,6 +157,7 @@ export function MonitorTest() {
     <PatternCycler
       label="Monitor test patterns"
       patterns={MONITOR_PATTERNS}
+      autoCycle={{ defaultSeconds: 3, min: 1, max: 10 }}
       note="Use native resolution and 100% browser zoom. In the gamma pattern, the center block should blend with the stripes from a distance."
     />
   )
@@ -200,6 +201,7 @@ export function ColorTest() {
     <PatternCycler
       label="Screen color test"
       patterns={COLOR_PATTERNS}
+      autoCycle={{ defaultSeconds: 3, min: 1, max: 10 }}
       note="Ramps should transition smoothly with no visible steps, and the brightest end should not clip."
     />
   )

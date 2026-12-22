@@ -12,7 +12,7 @@ export function DeadPixelGuideEs() {
       <Section wide id="how-heading" title="Prueba de píxeles muertos: cómo revisar tu pantalla">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Limpia la pantalla para no confundir el polvo con un píxel.</li>
-          <li>Toca dos veces o pulsa F para la pantalla completa, así se prueba cada píxel.</li>
+          <li>Toca Iniciar prueba, toca dos veces o pulsa F para la pantalla completa, así se prueba cada píxel.</li>
           <li>Toca la pantalla o usa las flechas para pasar por 9 colores: negro, blanco, rojo, verde, azul, cian, magenta, amarillo y gris.</li>
           <li>Mira cada color con atención, de borde a borde. O pulsa Cambio automático para cambiar de color cada pocos segundos.</li>
         </ol>

@@ -16,7 +16,7 @@ export function DvdScreensaverGuideId() {
         </p>
         <ul className={ul}>
           <li>Ketuk layar dua kali atau tekan F untuk menjalankannya dalam layar penuh.</li>
-          <li>Buka Lainnya untuk mengubah Kecepatan dan Ukuran logo.</li>
+          <li>Ubah Kecepatan dan Ukuran logo di pengaturan.</li>
           <li>Penghitung mencatat setiap pantulan dan setiap kali logo tepat kena sudut.</li>
           <li>Gunakan Jeda untuk menghentikan logo, lalu Lanjutkan untuk meneruskannya.</li>
         </ul>

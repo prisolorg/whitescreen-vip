@@ -8,7 +8,7 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * quotes / motivational posters ×2; line phrases "turn a tablet into a quote display" and "keep a positive quote on
  * screen" ×2; high-volume variants mentioned once each.
  * Facts match MotivationalQuoteScreensaver: 30 short quotes from classic authors and proverbs; starts on a random quote;
- * every 12 s by default (Seconds per quote 5–60 under More); Shuffle on by default (Next picks at random, Previous steps
+ * every 12 s by default (Seconds per quote 5–60); Shuffle on by default (Next picks at random, Previous steps
  * back in list order); Pause / Resume; Show Clock puts the time in the bottom-right corner; backgrounds Night (navy to
  * indigo), Sunrise (orange, pink, purple), Forest (deep green), Paper (cream, dark text), Black; arrow keys and Space;
  * on-screen arrows hide in fullscreen; double-click or F for fullscreen. No wake lock on this tool.
@@ -51,9 +51,9 @@ export function MotivationalQuotesGuide() {
           rows={[
             ['Background', 'Night, Sunrise, Forest, Paper or Black'],
             ['Pause / Resume (or Space)', 'Holds the current quote on screen'],
-            ['Seconds per quote (More)', '5 to 60 seconds, 12 by default'],
-            ['Shuffle (More)', 'On by default for a random next quote; off to go through the list in order'],
-            ['Show Clock (More)', 'Adds the time in the bottom-right corner'],
+            ['Seconds per quote', '5 to 60 seconds, 12 by default'],
+            ['Shuffle', 'On by default for a random next quote; off to go through the list in order'],
+            ['Show Clock', 'Adds the time in the bottom-right corner'],
             ['Arrow keys or on-screen arrows', 'Next or previous quote'],
           ]}
         />

@@ -225,6 +225,11 @@ export const id: LanguageGuides = {
     'frame-rate-test': {
       Guide: FrameRateGuideId,
       faqs: [
+        {
+          question: 'Bagaimana cara memeriksa frame yang terlewat di monitor saya?',
+          answer:
+            'Ubah tes ke “Lompatan” dan ambil foto dengan eksposur sekitar 1/10 dtk. Satu kotak menyala per frame, jadi foto harus menunjukkan deretan tanpa celah; setiap celah adalah frame yang dilewati layar Anda.',
+        },
         { question: 'Mengapa tes FPS menunjukkan 60 di monitor 144 Hz saya?', answer: 'Monitor kemungkinan diatur ke 60 Hz, kabel tidak mendukung lebih, atau laptop sedang menghemat daya. Cek pengaturan tampilan dan jalankan tes FPS lagi.' },
         { question: 'Bisakah mata manusia melihat lebih dari 60 FPS?', answer: 'Bisa. Kebanyakan orang merasakan gerakan yang lebih mulus pada 120 FPS ke atas. Bandingkan jalur 60 FPS dengan jalur maks. di layar dengan refresh rate tinggi.' },
         { question: 'Apakah tes FPS berfungsi di HP?', answer: 'Ya. Buka di browser HP dan ketuk dua kali untuk layar penuh. HP dengan layar 90 atau 120 Hz menampilkan jalur maks. yang lebih mulus.' },

@@ -17,7 +17,7 @@ export function DvdScreensaverGuideIt() {
         </p>
         <ul className={ul}>
           <li>Tocca due volte lo schermo o premi F per vederlo a schermo intero.</li>
-          <li>Apri «Altro» per cambiare la velocità e la dimensione del logo.</li>
+          <li>Cambia la velocità e la dimensione del logo nelle impostazioni.</li>
           <li>I contatori registrano ogni rimbalzo e ogni colpo esatto nell’angolo.</li>
           <li>Con «Pausa» fermi il logo che rimbalza, con «Riprendi» riparte.</li>
         </ul>

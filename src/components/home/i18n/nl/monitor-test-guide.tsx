@@ -32,7 +32,7 @@ export function MonitorTestGuideNl() {
       <Section wide id="how-heading" title="Zo doe je een monitortest online">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Zet het scherm op de native resolutie en de zoom van de browser op 100%.</li>
-          <li>Dubbeltik op de monitortest voor volledig scherm, zodat er niets anders in beeld is.</li>
+          <li>Tik op Test starten of dubbeltik op de monitortest voor volledig scherm, zodat er niets anders in beeld is.</li>
           <li>Tik op het scherm, gebruik de pijltjestoetsen of kies een patroon op naam. Automatisch wisselen doorloopt ze voor je.</li>
           <li>Bekijk elk patroon recht van voren en daarna van opzij, om verschuivingen in kijkhoek te zien.</li>
         </ol>

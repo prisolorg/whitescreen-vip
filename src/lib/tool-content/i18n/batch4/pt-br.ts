@@ -136,7 +136,7 @@ export const ptBr: ToolTranslations = {
       features: ['Cinco faixas a 15, 24, 30, 60 FPS e máximo', 'Velocidade ajustável para exagerar ou suavizar', 'Mostra sua taxa máxima medida', 'Pausa e tela cheia'],
       benefits: ['Veja o que um monitor de alta taxa acrescenta', 'Explique FPS para alunos ou público', 'Roda em qualquer navegador moderno'],
     },
-    steps: ['Observe cada faixa; todas andam na mesma velocidade.', 'Aumente a velocidade para ver melhor os engasgos.', 'Compare a faixa de 60 FPS com a máxima em uma tela de alta taxa.', 'Aperte F ou toque duas vezes para tela cheia, e Esc para sair.'],
+    steps: ['Escolha um teste: Faixas, Comparar, Texto ou Saltos.', 'Observe cada faixa; todas andam na mesma velocidade.', 'Aumente a velocidade para ver melhor os engasgos.', 'Compare a faixa de 60 FPS com a máxima em uma tela de alta taxa.', 'Toque em “Iniciar teste”, aperte F ou toque duas vezes para tela cheia, e Esc para sair.'],
     useCases: [
       { title: 'Configurações de jogos', description: 'Decida se vale trocar gráficos por mais FPS.' },
       { title: 'Produção de vídeo', description: 'Entenda por que o cinema usa 24 FPS e o esporte 50 ou 60.' },

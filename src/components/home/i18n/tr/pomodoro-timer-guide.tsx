@@ -46,7 +46,7 @@ export function PomodoroTimerGuideTr() {
       </Section>
 
       <Section wide id="settings-heading" title="Pomodoro Zamanlayıcı Ayarları: 25/5, 50/10 ve Özel">
-        <p className={p}>Odak süresini, iki molayı ve uzun moladan önce kaç oturum olacağını ayarlamak için Daha fazla menüsünü açın.</p>
+        <p className={p}>Odak süresini, iki molayı ve uzun moladan önce kaç oturum olacağını Özel’e dokunup − ve + düğmeleriyle belirleyin; ya da ayarlardan hazır bir döngü seçin: 25 / 5, 50 / 10 veya 15 / 3.</p>
         <Table
           caption="Popüler Pomodoro zamanlayıcı ayarları"
           head={['Düzen', 'Odak', 'Kısa mola', 'Uzun mola', 'Uygun olduğu iş']}

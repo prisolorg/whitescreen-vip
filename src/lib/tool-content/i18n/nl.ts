@@ -49,7 +49,7 @@ export const nl: ToolTranslations = {
     },
     steps: [
       'Maak eerst je scherm schoon, zodat je stof niet aanziet voor een defecte pixel.',
-      'Druk op F voor volledig scherm en gebruik de pijltjestoetsen, klik of zet automatisch wisselen aan.',
+      'Druk op Test starten of F voor volledig scherm en gebruik de pijltjestoetsen, klik of zet automatisch wisselen aan.',
       'Bekijk op elke kleur rustig het hele paneel. Een vergrootglas of de camerazoom van je telefoon helpt.',
       'Donkere stipjes op lichte kleuren wijzen op dode pixels; lichte of gekleurde stipjes op zwart op vastzittende of hete pixels.',
     ],

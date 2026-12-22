@@ -12,7 +12,7 @@ export function DeadPixelGuideDe() {
       <Section wide id="how-heading" title="Pixelfehlertest: So prüfst du deinen Bildschirm">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Reinige den Bildschirm, damit du Staub nicht für einen Pixelfehler hältst.</li>
-          <li>Tippe doppelt oder drücke F für den Vollbildmodus, damit der Pixelfehlertest jedes Pixel erfasst.</li>
+          <li>Tippe auf „Test starten“, tippe doppelt oder drücke F für den Vollbildmodus, damit der Pixelfehlertest jedes Pixel erfasst.</li>
           <li>Tippe auf den Bildschirm oder nutze die Pfeiltasten, um 9 Farben durchzugehen: Schwarz, Weiß, Rot, Grün, Blau, Cyan, Magenta, Gelb und Grau.</li>
           <li>Sieh dir jede Farbe von Rand zu Rand genau an. Oder starte den automatischen Wechsel, der die Farbe alle paar Sekunden ändert.</li>
         </ol>

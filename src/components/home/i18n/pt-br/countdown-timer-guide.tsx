@@ -11,11 +11,11 @@ export function CountdownTimerGuidePtBr() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Temporizador de Contagem Regressiva: como usar">
         <ul className={ul}>
-          <li>Escolha uma duração no menu Timer: 1, 5, 10, 15, 25, 45 ou 60 minutos.</li>
+          <li>Toque em uma duração em Timer: 1, 5, 10, 15, 25, 45 ou 60 minutos.</li>
           <li>Precisa de outra duração? Clique ou toque nas horas, minutos ou segundos na tela e digite qualquer tempo, até 99 horas.</li>
           <li>Toque em Iniciar, ou aperte a barra de espaço no teclado, e a contagem regressiva começa.</li>
           <li>Pause e continue de onde parou, ou pressione R para reiniciar.</li>
-          <li>Quando o tempo acaba, a tela pisca em vermelho e toca um alerta sonoro. Desligue o som em Mais.</li>
+          <li>Quando o tempo acaba, a tela pisca em vermelho e toca um alerta sonoro. Desligue o som com a chave Alerta sonoro.</li>
         </ul>
         <p className={p}>Pressione F ou toque em Tela cheia para um timer enorme que dá para ler do outro lado da sala.</p>
       </Section>
@@ -23,7 +23,7 @@ export function CountdownTimerGuidePtBr() {
       <Section wide id="date-heading" title="Temporizador de Contagem Regressiva para uma data: dias, horas e minutos">
         <p className={p}>
           Contando os dias para um aniversário, casamento, feriado, prova ou lançamento? Escolha{' '}
-          <strong className="text-foreground">Contagem regressiva até uma data</strong> no menu Timer, selecione a data e a hora no
+          <strong className="text-foreground">Contagem regressiva até uma data</strong> em Timer, selecione a data e a hora no
           calendário, dê um nome ao evento se quiser e toque em Iniciar. A contagem mostra os dias, horas, minutos e segundos que faltam, e o
           alerta sonoro toca quando o momento chega.
         </p>

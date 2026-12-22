@@ -15,11 +15,11 @@ export function TouchScreenGuideId() {
           rows={[
             ['Grid zona mati', 'Titik yang tidak merespons sentuhan', 'Usap setiap kotak sampai Tercakup menunjukkan 100%; kotak yang tetap gelap adalah zona mati'],
             ['Gambar', 'Pelacakan yang mulus tanpa celah', 'Gambar garis perlahan melintasi layar; garis putus atau melompat menunjukkan area yang lemah'],
-            ['Multi-sentuh', 'Berapa banyak jari yang terbaca', 'Letakkan beberapa jari; Sentuhan dan Maks. menunjukkan jumlahnya'],
+            ['Multi-sentuh', 'Berapa banyak jari yang terbaca', 'Letakkan beberapa jari; Sentuhan dan Sentuhan maks. menunjukkan jumlahnya'],
           ]}
         />
         <p className={p}>
-          Tekan Hapus untuk mulai dari awal, dan tekan F atau ketuk Layar Penuh agar tes layar sentuh juga mencakup tepi layar.
+          Tekan Hapus untuk mulai dari awal, dan tekan F atau ketuk Mulai tes agar tes layar sentuh juga mencakup tepi layar.
         </p>
       </Section>
 

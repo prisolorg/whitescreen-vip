@@ -44,7 +44,7 @@ export function PomodoroTimerGuidePtBr() {
       </Section>
 
       <Section wide id="settings-heading" title="Configurações do Timer Pomodoro: 25/5, 50/10 e personalizado">
-        <p className={p}>Abra Mais para definir a duração do foco, das duas pausas e quantas sessões vêm antes da pausa longa.</p>
+        <p className={p}>Escolha um ciclo nas configurações: 25 / 5, 50 / 10 ou 15 / 3. Ou toque em Personalizado e use os botões − e + para definir a duração do foco, das duas pausas e quantas sessões vêm antes da pausa longa.</p>
         <Table
           caption="Configurações populares do timer Pomodoro"
           head={['Configuração', 'Foco', 'Pausa curta', 'Pausa longa', 'Bom para']}

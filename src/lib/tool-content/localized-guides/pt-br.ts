@@ -461,6 +461,11 @@ export const ptbr: LanguageGuides = {
       Guide: FrameRateGuidePtBr,
       faqs: [
         {
+          question: 'Como verifico se meu monitor pula quadros?',
+          answer:
+            'Mude o teste para “Saltos” e tire uma foto com cerca de 1/10 s de exposição. Um quadrado acende por quadro, então a foto deve mostrar uma sequência sem falhas; cada falha é um quadro que sua tela pulou.',
+        },
+        {
           question: 'Por que o teste de FPS mostra 60 no meu monitor de 144 Hz?',
           answer:
             'Provavelmente o monitor está configurado em 60 Hz, o cabo não suporta mais ou o notebook está economizando energia. Confira as configurações de tela e faça o teste de FPS de novo.',

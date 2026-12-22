@@ -441,6 +441,11 @@ export const it: LanguageGuides = {
       Guide: FrameRateGuideIt,
       faqs: [
         {
+          question: 'Come controllo se il mio monitor salta dei frame?',
+          answer:
+            'Passa il test su «Salti» e scatta una foto con circa 1/10 s di esposizione. Si accende un quadrato per frame, quindi la foto deve mostrare una serie senza vuoti; ogni vuoto è un frame che lo schermo ha saltato.',
+        },
+        {
           question: 'Perché il test FPS mostra 60 sul mio monitor da 144 Hz?',
           answer:
             'Probabilmente il monitor è impostato a 60 Hz, il cavo non supporta di più o il portatile sta risparmiando energia. Controlla le impostazioni dello schermo e ripeti il test FPS.',

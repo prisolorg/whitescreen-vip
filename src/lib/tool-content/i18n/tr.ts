@@ -49,7 +49,7 @@ export const tr: ToolTranslations = {
     },
     steps: [
       'Tozu kusurlu pikselle karıştırmamak için önce ekranı temizleyin.',
-      'Tam ekran için F tuşuna basın; renkleri ok tuşları, tıklama veya otomatik geçişle değiştirin.',
+      'Tam ekran için Testi başlat’a veya F tuşuna basın; renkleri ok tuşları, tıklama veya otomatik geçişle değiştirin.',
       'Her renkte paneli dikkatle inceleyin. Büyüteç veya telefon kamerasının yakınlaştırması işe yarar.',
       'Açık renklerde koyu noktalar ölü pikseli; siyah üzerinde parlak veya renkli noktalar takılı ya da sıcak pikseli gösterir.',
     ],

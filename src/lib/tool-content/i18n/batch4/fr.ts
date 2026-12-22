@@ -136,7 +136,7 @@ export const fr: ToolTranslations = {
       features: ['Cinq couloirs à 15, 24, 30, 60 FPS et maximum', 'Vitesse réglable pour accentuer ou adoucir', 'Affiche votre fréquence maximale mesurée', 'Pause et plein écran'],
       benefits: ['Voyez ce qu’apporte un écran haute fréquence', 'Expliquez les FPS à des élèves ou spectateurs', 'Fonctionne dans tout navigateur récent'],
     },
-    steps: ['Regardez chaque couloir ; ils avancent tous à la même vitesse.', 'Augmentez la vitesse pour mieux voir les saccades.', 'Comparez le couloir 60 FPS au couloir maximum sur un écran haute fréquence.', 'Appuyez sur F ou touchez deux fois pour le plein écran, et Échap pour quitter.'],
+    steps: ['Choisissez un test : Couloirs, Comparer, Texte ou Sauts.', 'Regardez chaque couloir ; ils avancent tous à la même vitesse.', 'Augmentez la vitesse pour mieux voir les saccades.', 'Comparez le couloir 60 FPS au couloir maximum sur un écran haute fréquence.', 'Touchez « Lancer le test », appuyez sur F ou touchez deux fois pour le plein écran, et Échap pour quitter.'],
     useCases: [
       { title: 'Réglages de jeu', description: 'Décidez si plus de FPS vaut moins de détails graphiques.' },
       { title: 'Production vidéo', description: 'Comprenez pourquoi le cinéma utilise 24 FPS et le sport 50 ou 60.' },

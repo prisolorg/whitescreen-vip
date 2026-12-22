@@ -16,7 +16,7 @@ export function DvdScreensaverGuideTr() {
         </p>
         <ul className={ul}>
           <li>Tam ekranda çalıştırmak için ekrana iki kez dokunun veya F tuşuna basın.</li>
-          <li>Hızı ve logo boyutunu değiştirmek için Daha fazla menüsünü açın.</li>
+          <li>Hızı ve logo boyutunu ayarlardan değiştirin.</li>
           <li>Sayaçlar her sekmeyi ve her tam köşe isabetini sayar.</li>
           <li>Seken logoyu dondurmak için Duraklat’a, devam ettirmek için Devam et’e basın.</li>
         </ul>

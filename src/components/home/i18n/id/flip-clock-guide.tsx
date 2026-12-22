@@ -27,8 +27,8 @@ export function FlipClockGuideId() {
           rows={[
             ['Tema', 'Gelap untuk jam hitam yang bersih, Terang untuk tampilan cerah dan lapang'],
             ['Format 24 jam', 'Beralih antara format 24 jam dan 12 jam dengan AM/PM'],
-            ['Tampilkan detik', 'Jam flip digital dengan detik, atau hanya jam dan menit (di menu Lainnya)'],
-            ['Tampilkan tanggal', 'Menambahkan hari dan tanggal di bawah jam (di menu Lainnya)'],
+            ['Tampilkan detik', 'Jam flip digital dengan detik, atau hanya jam dan menit'],
+            ['Tampilkan tanggal', 'Menambahkan hari dan tanggal di bawah jam'],
           ]}
         />
         <p className={p}>Sembunyikan detik dan tanggal untuk tampilan jam flip yang paling minimalis dan estetik.</p>

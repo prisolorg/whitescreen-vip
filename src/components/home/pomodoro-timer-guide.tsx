@@ -6,8 +6,8 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * Keyword plan: main keyword in the glance answer and one FAQ answer; partials pomodoro technique / pomodoro method /
  * pomodoro clock ×2; semantic 25 minute timer / tomato timer / study timer ×2; line phrases "study in 25 minute blocks"
  * and "beat procrastination one session at a time" ×2; high-volume variants mentioned once. Brand names are left out.
- * Facts match PomodoroTimer: phases Focus / Short break / Long break (25 / 5 / 15 by default); More: Auto-start next (on),
- * Chime on/off, Focus 5–90 min (step 5), Short break 1–20 min, Long break 5–45 min (step 5), Sessions before long break 2–8;
+ * Facts match PomodoroTimer: phases Focus / Short break / Long break (25 / 5 / 15 by default); settings: Auto-start next (on),
+ * Chime Alert switch, Focus 5–90 min (step 5), Short break 1–20 min, Long break 5–45 min (step 5), Sessions before long break 2–8;
  * time left shows in the tab title while running; Space to start or pause, F for fullscreen.
  */
 type Seg = ['f' | 's' | 'l', number]
@@ -90,7 +90,7 @@ export function PomodoroTimerGuide() {
       </Section>
 
       <Section wide id="settings-heading" title="Cycle Settings">
-        <p className={p}>Open More to set the focus length, both breaks and how many sessions come before a long break.</p>
+        <p className={p}>Pick a cycle in the settings: 25 / 5, 50 / 10 or 15 / 3, matching the setups below. Or tap Custom and use the − and + buttons to set the focus length, both breaks and how many sessions come before a long break.</p>
         <Table
           caption="Popular focus and break setups"
           head={['Setup', 'Focus', 'Short break', 'Long break', 'Good for']}
@@ -108,7 +108,7 @@ export function PomodoroTimerGuide() {
           <li>Turn the chime off for silent sessions in a library or office.</li>
         </ul>
         <p className={p}>
-          The pomodoro 50 10 split suits work that takes a while to warm up, such as writing or coding: set Focus to 50 and you have a
+          The pomodoro 50 10 split suits work that takes a while to warm up, such as writing or coding: pick 50 / 10 and you have a
           50 minute timer with a built-in 10-minute rest. Short 15/3 bursts are the opposite, ideal for tasks you keep putting off.
         </p>
       </Section>

@@ -29,8 +29,8 @@ export function FlipClockGuideFr() {
           rows={[
             ['Thème', 'Sombre pour une horloge noire épurée, Clair pour un look lumineux et aéré'],
             ['Format 24 heures', 'Passe de l’affichage 24 heures à l’affichage 12 heures avec AM/PM'],
-            ['Afficher les secondes', 'Une horloge flip numérique avec les secondes, ou seulement les heures et les minutes (dans « Plus »)'],
-            ['Afficher la date', 'Ajoute le jour de la semaine et la date sous l’horloge (dans « Plus »)'],
+            ['Afficher les secondes', 'Une horloge flip numérique avec les secondes, ou seulement les heures et les minutes'],
+            ['Afficher la date', 'Ajoute le jour de la semaine et la date sous l’horloge'],
           ]}
         />
         <p className={p}>Masquez les secondes et la date pour le look d&apos;horloge flip le plus minimaliste et esthétique.</p>

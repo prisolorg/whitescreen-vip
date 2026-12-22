@@ -11,18 +11,18 @@ export function CountdownTimerGuideTr() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="how-heading" title="Geri Sayım Sayacı Nasıl Kullanılır?">
         <ul className={ul}>
-          <li>Zamanlayıcı menüsünden bir süre seçin: 1, 5, 10, 15, 25, 45 veya 60 dakika.</li>
+          <li>Zamanlayıcı altında bir süreye dokunun: 1, 5, 10, 15, 25, 45 veya 60 dakika.</li>
           <li>Başka bir süre mi lazım? Ekrandaki saate, dakikaya veya saniyeye tıklayın ya da dokunun ve 99 saate kadar istediğiniz süreyi yazın.</li>
           <li>Başlat’a veya klavyede boşluk tuşuna basın, geri sayım başlar.</li>
           <li>Duraklatıp kaldığınız yerden devam edin veya sıfırlamak için R tuşuna basın.</li>
-          <li>Süre dolduğunda ekran kırmızı yanıp söner ve bir uyarı sesi çalar. Sesi Daha fazla altından kapatabilirsiniz.</li>
+          <li>Süre dolduğunda ekran kırmızı yanıp söner ve bir uyarı sesi çalar. Sesi Sesli uyarı anahtarıyla kapatabilirsiniz.</li>
         </ul>
         <p className={p}>Odanın öbür ucundan okunabilen dev bir geri sayım sayacı için F tuşuna basın veya Tam Ekran’a dokunun.</p>
       </Section>
 
       <Section wide id="date-heading" title="Tarihe Geri Sayım Sayacı: Gün, Saat, Dakika">
         <p className={p}>
-          Bir doğum gününe, düğüne, tatile, sınava veya lansmana kalan günleri mi sayıyorsunuz? Zamanlayıcı menüsünden{' '}
+          Bir doğum gününe, düğüne, tatile, sınava veya lansmana kalan günleri mi sayıyorsunuz? Zamanlayıcı altından{' '}
           <strong className="text-foreground">Bir tarihe geri sayım</strong>’ı seçin, takvimden tarih ve saati belirleyin, isterseniz etkinliğe
           bir ad verin ve Başlat’a basın. Gün sayacı kalan günleri, saatleri, dakikaları ve saniyeleri gösterir; o an geldiğinde uyarı sesi çalar.
         </p>

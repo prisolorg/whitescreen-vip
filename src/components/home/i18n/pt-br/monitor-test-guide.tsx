@@ -32,7 +32,7 @@ export function MonitorTestGuidePtBr() {
       <Section wide id="how-heading" title="Como fazer o Teste de Monitor online">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Coloque a tela na resolução nativa e o zoom do navegador em 100%.</li>
-          <li>Toque duas vezes no teste para abrir em tela cheia, sem mais nada na tela.</li>
+          <li>Toque em Iniciar teste ou toque duas vezes no teste para abrir em tela cheia, sem mais nada na tela.</li>
           <li>Toque na tela, use as setas ou escolha um padrão pelo nome. O Ciclo automático passa por eles para você.</li>
           <li>Veja cada padrão de frente e depois de lado, para notar mudanças no ângulo de visão.</li>
         </ol>

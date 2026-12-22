@@ -4,7 +4,7 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 /**
  * Prueba de Ghosting del Monitor (español). Búsquedas en español: test de ghosting / ghosting monitor →
  * qué significan las estelas → cómo quitar el ghosting (overdrive) → portátil, TV y otras pantallas.
- * Los ajustes se llaman como en la interfaz española: Velocidad, Pausa, Más, Cuadrícula de referencia.
+ * Los ajustes se llaman como en la interfaz española: Velocidad, Pausa, Cuadrícula de referencia.
  */
 export function MonitorGhostingGuideEs() {
   return (
@@ -17,7 +17,7 @@ export function MonitorGhostingGuideEs() {
           <li>Cambia el ajuste de overdrive del monitor y vuelve a hacer la prueba de ghosting para comparar.</li>
         </ol>
         <p className={p}>
-          En la prueba de ghosting del monitor, la cuadrícula de referencia vertical (en Más) te ayuda a juzgar lo larga que es una estela. Cada
+          En la prueba de ghosting del monitor, la cuadrícula de referencia vertical (en los ajustes) te ayuda a juzgar lo larga que es una estela. Cada
           franja usa un fondo distinto porque el ghosting suele ser peor sobre oscuro o gris medio.
         </p>
       </Section>

@@ -11,9 +11,34 @@ import {
   Segmented,
   Toggle,
   ActionButton,
+  PANEL_ROW,
 } from '@/components/tool-kit/controls'
 import { useCanvasSize, useAnimationFrame, useNow, usePrefersReducedMotion } from '@/components/tool-kit/hooks'
-import { StageArrows } from '@/components/screen-stage/stage-parts'
+import { StageArrows, useStageHeading } from '@/components/screen-stage/stage-parts'
+import { cn } from '@/lib/utils'
+
+/** Sidebar layout: Pause sits on the stage, bottom left, mirroring the fullscreen button, so the card holds only settings. */
+function StagePause({ paused, onToggle, tone = 'dark' }: { paused: boolean; onToggle: () => void; tone?: 'dark' | 'light' }) {
+  return (
+    <button
+      type="button"
+      onClick={(event) => {
+        event.stopPropagation()
+        onToggle()
+      }}
+      onDoubleClick={(event) => event.stopPropagation()}
+      aria-pressed={paused}
+      aria-label={paused ? tx('Resume') : tx('Pause')}
+      title={paused ? tx('Resume') : tx('Pause')}
+      className={cn(
+        'absolute bottom-3 left-3 z-30 inline-flex size-9 items-center justify-center rounded-full ring-1 backdrop-blur transition-colors focus-visible:outline-2 focus-visible:outline-offset-2',
+        tone === 'dark' ? 'bg-black/45 text-white ring-white/20 hover:bg-black/60' : 'bg-white/70 text-neutral-900 ring-black/10 hover:bg-white/90',
+      )}
+    >
+      {paused ? <Play className="size-4" aria-hidden="true" /> : <Pause className="size-4" aria-hidden="true" />}
+    </button>
+  )
+}
 
 /* ---------------- Matrix Digital Rain ---------------- */
 
@@ -31,6 +56,7 @@ const MATRIX_COLORS = {
 } as const
 
 export function MatrixScreensaver() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const { canvasRef, width, height, dpr } = useCanvasSize()
   const reducedMotion = usePrefersReducedMotion()
   const [speed, setSpeed] = useState(6)
@@ -111,10 +137,12 @@ export function MatrixScreensaver() {
               onChange={setColor}
               options={(Object.keys(MATRIX_COLORS) as (keyof typeof MATRIX_COLORS)[]).map((key) => ({ value: key, label: MATRIX_COLORS[key].label }))}
             />
-            <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
-              {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
-              {isPaused ? tx('Resume') : tx('Pause')}
-            </ActionButton>
+            {!sidebar && (
+              <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
+                {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+                {isPaused ? tx('Resume') : tx('Pause')}
+              </ActionButton>
+            )}
             <MoreMenu>
             <Segmented
               label="Characters"
@@ -134,9 +162,14 @@ export function MatrixScreensaver() {
         </>
       }
     >
-      <div className="absolute inset-0">
-        <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 size-full bg-black" />
-      </div>
+      {({ isFullscreen }) => (
+        <>
+          <div className="absolute inset-0">
+            <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 size-full bg-black" />
+          </div>
+          {sidebar && !isFullscreen && <StagePause paused={isPaused} onToggle={() => setIsPaused((p) => !p)} />}
+        </>
+      )}
     </ToolStage>
   )
 }
@@ -243,6 +276,7 @@ function FlipCard({ value, label, palette, corner }: { value: string; label: str
 }
 
 export function FlipClockScreensaver() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const now = useNow(250)
   const [is24Hour, setIs24Hour] = useState(true)
   const [showSeconds, setShowSeconds] = useState(true)
@@ -266,7 +300,7 @@ export function FlipClockScreensaver() {
     <ToolStage
       label="Flip clock screensaver"
       tone={theme}
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       className={theme === 'dark' ? 'bg-neutral-950' : 'bg-neutral-200'}
       controls={
@@ -345,6 +379,7 @@ function drawDvdLogo(ctx: CanvasRenderingContext2D, x: number, y: number, w: num
 }
 
 export function DvdScreensaver() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const { canvasRef, width, height, dpr } = useCanvasSize()
   const reducedMotion = usePrefersReducedMotion()
   const [speed, setSpeed] = useState(5)
@@ -422,10 +457,28 @@ export function DvdScreensaver() {
     <ToolStage
       label="DVD screensaver"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       className="bg-black"
       controls={
+        sidebar ? (
+          <>
+            <ControlRow>
+              <div className={PANEL_ROW}>
+                <span>{tx('Bounces')}</span>
+                <span className="font-mono text-[13px] tabular-nums text-muted-foreground">{bounces}</span>
+              </div>
+              <div className={PANEL_ROW}>
+                <span>{tx('Corner hits')}</span>
+                <span className="font-mono text-[13px] font-semibold tabular-nums text-primary">{corners}</span>
+              </div>
+            </ControlRow>
+            <ControlRow>
+              <Slider label="Speed" value={speed} min={1} max={10} onChange={setSpeed} />
+              <Slider label="Logo Size" value={logoSize} min={1} max={10} onChange={setLogoSize} />
+            </ControlRow>
+          </>
+        ) : (
         <ControlRow>
           <div className="flex items-center gap-4 font-mono text-xs text-muted-foreground">
             <span>
@@ -444,16 +497,22 @@ export function DvdScreensaver() {
             <Slider label="Logo Size" value={logoSize} min={1} max={10} onChange={setLogoSize} />
           </MoreMenu>
         </ControlRow>
+        )
       }
     >
-      {/* The logo bounces inside this box, below the page title (the whole screen in fullscreen). */}
-      <div className="relative size-full">
-        <canvas ref={canvasRef} className="absolute inset-0 size-full bg-black" />
-      </div>
-      {flash && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-12 z-10 text-center text-2xl font-black uppercase tracking-widest text-white drop-shadow sm:text-4xl">
-          {tx('Corner hit!')}
-        </div>
+      {({ isFullscreen }) => (
+        <>
+          {/* The logo bounces inside this box, below the page title (the whole screen in fullscreen). */}
+          <div className="relative size-full">
+            <canvas ref={canvasRef} className="absolute inset-0 size-full bg-black" />
+          </div>
+          {flash && (
+            <div className="pointer-events-none absolute inset-x-0 bottom-12 z-10 text-center text-2xl font-black uppercase tracking-widest text-white drop-shadow sm:text-4xl">
+              {tx('Corner hit!')}
+            </div>
+          )}
+          {sidebar && !isFullscreen && <StagePause paused={isPaused} onToggle={() => setIsPaused((p) => !p)} />}
+        </>
       )}
     </ToolStage>
   )
@@ -506,6 +565,7 @@ const QUOTE_THEMES = {
 type QuoteTheme = keyof typeof QUOTE_THEMES
 
 export function MotivationalQuoteScreensaver() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [index, setIndex] = useState(0)
   const [seconds, setSeconds] = useState(12)
   const [theme, setTheme] = useState<QuoteTheme>('night')
@@ -557,7 +617,7 @@ export function MotivationalQuoteScreensaver() {
     <ToolStage
       label="Motivational quote screensaver"
       tone={palette.tone}
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       style={{ background: palette.background }}
       controls={
@@ -568,10 +628,12 @@ export function MotivationalQuoteScreensaver() {
             onChange={setTheme}
             options={(Object.keys(QUOTE_THEMES) as QuoteTheme[]).map((key) => ({ value: key, label: QUOTE_THEMES[key].label }))}
           />
-          <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
-            {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
-            {isPaused ? tx('Resume') : tx('Pause')}
-          </ActionButton>
+          {!sidebar && (
+            <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
+              {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+              {isPaused ? tx('Resume') : tx('Pause')}
+            </ActionButton>
+          )}
           <MoreMenu>
             <Slider label="Seconds per quote" value={seconds} min={5} max={60} onChange={setSeconds} />
             <Toggle label="Shuffle" checked={shuffle} onChange={setShuffle} />
@@ -604,6 +666,7 @@ export function MotivationalQuoteScreensaver() {
             prev={{ label: 'Previous quote', onSelect: () => go(-1) }}
             next={{ label: 'Next quote', onSelect: () => go(1) }}
           />
+          {sidebar && !isFullscreen && <StagePause paused={isPaused} tone={palette.tone} onToggle={() => setIsPaused((p) => !p)} />}
         </div>
       )}
     </ToolStage>

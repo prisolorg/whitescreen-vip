@@ -444,6 +444,11 @@ export const tr: LanguageGuides = {
       Guide: FrameRateGuideTr,
       faqs: [
         {
+          question: 'Monitörümün kare atlayıp atlamadığını nasıl kontrol ederim?',
+          answer:
+            'Testi “Atlama”ya alın ve yaklaşık 1/10 sn pozlamayla fotoğraf çekin. Her karede bir kare yandığı için fotoğrafta boşluksuz bir dizi görünmelidir; her boşluk, ekranınızın atladığı bir karedir.',
+        },
+        {
           question: 'Kare hızı testi 144 Hz monitörümde neden 60 gösteriyor?',
           answer:
             'Monitör muhtemelen 60 Hz’e ayarlıdır, kablo daha fazlasını taşıyamıyordur veya laptop güç tasarrufu yapıyordur. Ekran ayarlarınızı kontrol edin ve FPS testini yeniden yapın.',

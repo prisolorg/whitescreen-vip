@@ -49,7 +49,7 @@ export const ptBr: ToolTranslations = {
     },
     steps: [
       'Limpe a tela primeiro para não confundir poeira com pixel defeituoso.',
-      'Aperte F para tela cheia e use as setas, clique na tela ou ative a troca automática para mudar de cor.',
+      'Aperte Iniciar teste ou F para tela cheia e use as setas, clique na tela ou ative a troca automática para mudar de cor.',
       'Observe todo o painel com calma em cada cor. Uma lupa ou o zoom da câmera do celular ajudam.',
       'Pontos escuros em cores claras indicam pixels mortos; pontos claros ou coloridos no preto indicam pixels presos ou quentes.',
     ],

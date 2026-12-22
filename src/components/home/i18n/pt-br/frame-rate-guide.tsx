@@ -25,6 +25,16 @@ export function FrameRateGuidePtBr() {
         </p>
       </Section>
 
+      <Section wide id="modes-heading" title={"Quatro testes de FPS"}>
+        <p className={p}>{"Escolha o teste no topo das configurações: Faixas, Comparar, Texto ou Saltos. Faixas é o padrão; os outros três transformam a página numa comparação de FPS que você mesmo ajusta."}</p>
+        <ul className={ul}>
+          <li>{"Comparar: dois painéis grandes. Em “Em cima” e “Embaixo”, escolha 15, 24, 30, 60, 120 ou 144 FPS, ou Máx., por exemplo 30 vs 60 FPS ou 60 vs 120 FPS."}</li>
+          <li>{"Texto: os mesmos dois painéis com uma frase rolando. Engasgos aparecem antes no texto do que em formas."}</li>
+          <li>{"Saltos: uma grade de 30 quadrados; um acende por quadro e “Quadros perdidos” conta ao vivo."}</li>
+        </ul>
+        <p className={p}>{"Para o teste de quadros pulados, fotografe a tela com obturador lento (cerca de 1/10 s). Cada quadrado da sequência deve ter o mesmo brilho; uma falha indica um quadro pulado."}</p>
+      </Section>
+
       <Section wide id="results-heading" title="Resultados do Teste de FPS: como cada taxa de quadros fica">
         <Table
           caption="Taxas de quadros comuns"

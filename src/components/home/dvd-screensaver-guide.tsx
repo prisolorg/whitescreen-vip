@@ -23,9 +23,9 @@ export function DvdScreensaverGuide() {
         <h3 className={h3}>Speed, Logo Size and Pause Controls</h3>
         <ul className={ul}>
           <li>Double-tap the screen or press F to run it fullscreen.</li>
-          <li>Open More to set Speed and Logo Size, each on a scale from 1 to 10.</li>
-          <li>Use Pause to freeze the logo mid-flight and Resume to carry on.</li>
-          <li>The counters under the screen track every bounce and every exact corner hit.</li>
+          <li>Set Speed and Logo Size in the settings, each on a scale from 1 to 10.</li>
+          <li>Use the Pause button in the corner of the screen to freeze the logo mid-flight, and press it again to carry on.</li>
+          <li>The Bounces and Corner hits counters track every bounce and every exact corner hit.</li>
         </ul>
       </Section>
 

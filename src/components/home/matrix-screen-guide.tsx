@@ -36,7 +36,7 @@ export function MatrixScreenGuide() {
         </p>
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Pick a color: Green, Blue, Red or Gold.</li>
-          <li>Open More for the character set, speed, density and size.</li>
+          <li>Set the character set, speed, density and size in the settings.</li>
           <li>Double-click the preview or press F to go fullscreen. Press Esc to exit.</li>
         </ol>
         <p className={p}>
@@ -58,10 +58,10 @@ export function MatrixScreenGuide() {
           head={['Setting', 'Choices', 'Default']}
           rows={[
             ['Color', 'Green, Blue, Red, Gold', 'Green (#00FF41), the classic look'],
-            ['Characters (More)', 'Katakana, Binary or Alphanumeric', 'Katakana, mixed with digits and symbols'],
-            ['Speed (More)', '1 to 10', '6'],
-            ['Density (More)', '1 (sparse) to 5 (dense)', '4'],
-            ['Character size (More)', '12 to 32 px', '18 px'],
+            ['Characters', 'Katakana, Binary or Alphanumeric', 'Katakana, mixed with digits and symbols'],
+            ['Speed', '1 to 10', '6'],
+            ['Density', '1 (sparse) to 5 (dense)', '4'],
+            ['Character size', '12 to 32 px', '18 px'],
           ]}
         />
         <ul className={ul}>
@@ -124,7 +124,7 @@ export function MatrixScreenGuide() {
 
       <Section wide id="background-heading" title="Still Wallpaper">
         <p className={p}>
-          There&apos;s no download, but a still matrix wallpaper takes three steps: go fullscreen, press Pause when the columns look right,
+          There&apos;s no download, but a still matrix wallpaper takes three steps: press the Pause button in the corner when the columns look right, go fullscreen,
           then take a screenshot. On a 4K display the capture is already full resolution, so you get a matrix wallpaper 4k image with no
           upscaling.
         </p>

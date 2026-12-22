@@ -23,6 +23,16 @@ export function FrameRateGuideTr() {
         </p>
       </Section>
 
+      <Section wide id="modes-heading" title={"Dört FPS testi"}>
+        <p className={p}>{"Testi ayarların en üstünden seçin: Şeritler, Karşılaştır, Metin veya Atlama. Şeritler varsayılandır; diğer üçü sayfayı kendi ayarladığınız bir FPS karşılaştırmasına çevirir."}</p>
+        <ul className={ul}>
+          <li>{"Karşılaştır: iki büyük panel. “Üst” ve “Alt” için 15, 24, 30, 60, 120 veya 144 FPS ya da Maks. seçin; örneğin 30 vs 60 FPS veya 60 vs 120 FPS."}</li>
+          <li>{"Metin: aynı iki panelde kayan bir cümle. Takılmalar metinde şekillerden daha erken fark edilir."}</li>
+          <li>{"Atlama: 30 karelik bir ızgara; her karede biri yanar ve “Kaybolan kareler” canlı sayar."}</li>
+        </ul>
+        <p className={p}>{"Kare atlama testi için ekranı yavaş enstantaneyle (yaklaşık 1/10 sn) fotoğraflayın. Dizideki her kare aynı parlaklıkta olmalıdır; boşluk, atlanan bir kare demektir."}</p>
+      </Section>
+
       <Section wide id="results-heading" title="Kare Hızı Testi Sonuçları: Her FPS Nasıl Görünür?">
         <Table
           caption="Yaygın kare hızları"

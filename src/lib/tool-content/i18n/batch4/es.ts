@@ -136,7 +136,7 @@ export const es: ToolTranslations = {
       features: ['Cinco carriles a 15, 24, 30, 60 FPS y máximo', 'Velocidad ajustable para exagerar o suavizar', 'Muestra tu frecuencia máxima medida', 'Pausa y pantalla completa'],
       benefits: ['Ve lo que aporta un monitor de alta frecuencia', 'Explica los FPS a alumnos o espectadores', 'Funciona en cualquier navegador moderno'],
     },
-    steps: ['Mira cada carril; todos se mueven a la misma velocidad.', 'Sube la velocidad para ver mejor los tirones.', 'Compara el carril de 60 FPS con el máximo en una pantalla de alta frecuencia.', 'Pulsa F o toca dos veces para pantalla completa, y Esc para salir.'],
+    steps: ['Elige una prueba: Carriles, Comparar, Texto o Saltos.', 'Mira cada carril; todos se mueven a la misma velocidad.', 'Sube la velocidad para ver mejor los tirones.', 'Compara el carril de 60 FPS con el máximo en una pantalla de alta frecuencia.', 'Toca «Iniciar prueba», pulsa F o toca dos veces para pantalla completa, y Esc para salir.'],
     useCases: [
       { title: 'Ajustes de juegos', description: 'Decide si compensa más FPS a cambio de menos gráficos.' },
       { title: 'Producción de vídeo', description: 'Entiende por qué el cine usa 24 FPS y el deporte 50 o 60.' },

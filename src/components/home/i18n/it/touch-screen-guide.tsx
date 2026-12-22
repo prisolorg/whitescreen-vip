@@ -16,11 +16,11 @@ export function TouchScreenGuideIt() {
           rows={[
             ['Griglia zone morte', 'Punti che ignorano il tocco', 'Scorri su ogni quadrato finché «Coperto» arriva al 100%; i quadrati che restano scuri sono zone morte'],
             ['Disegna', 'Tracciamento fluido e senza interruzioni', 'Traccia linee lente sullo schermo; interruzioni o salti indicano zone deboli'],
-            ['Multitouch', 'Quante dita rileva', 'Appoggia più dita; «Tocchi» e «Max» mostrano il numero'],
+            ['Multitouch', 'Quante dita rileva', 'Appoggia più dita; «Tocchi» e «Tocchi max» mostrano il numero'],
           ]}
         />
         <p className={p}>
-          Premi «Cancella» per ricominciare e premi F o tocca «Schermo intero», così il test touch screen copre anche i bordi dello schermo.
+          Premi «Cancella» per ricominciare e premi F o tocca «Avvia test», così il test touch screen copre anche i bordi dello schermo.
         </p>
       </Section>
 

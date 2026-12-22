@@ -48,7 +48,7 @@ export function PomodoroTimerGuideFr() {
 
       <Section wide id="settings-heading" title="Réglages du minuteur Pomodoro : 25/5, 50/10 et personnalisé">
         <p className={p}>
-          Ouvrez « Plus » pour régler la durée de concentration, les deux pauses et le nombre de sessions avant la pause longue.
+          Choisissez un cycle dans les réglages : 25 / 5, 50 / 10 ou 15 / 3. Ou touchez « Personnalisé » et utilisez les boutons − et + pour régler la durée de concentration, les deux pauses et le nombre de sessions avant la pause longue.
         </p>
         <Table
           caption="Réglages populaires du minuteur Pomodoro"

@@ -49,7 +49,7 @@ export const it: ToolTranslations = {
     },
     steps: [
       'Pulisci prima lo schermo, così la polvere non sembra un pixel difettoso.',
-      'Premi F per lo schermo intero, poi usa le frecce, fai clic o attiva il cambio automatico dei colori.',
+      'Premi «Avvia test» o F per lo schermo intero, poi usa le frecce, fai clic o attiva il cambio automatico dei colori.',
       'Osserva con calma tutto il pannello su ogni colore. Una lente o lo zoom della fotocamera aiutano.',
       'Puntini scuri sui colori chiari indicano pixel morti; puntini chiari o colorati sul nero indicano pixel bloccati o caldi.',
     ],

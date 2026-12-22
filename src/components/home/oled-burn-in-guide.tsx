@@ -7,7 +7,7 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * semantic oled pixel refresh / oled image retention / ghost image ×2; line phrases "check a used OLED before buying" and
  * "spot faded logos on solid colors" ×2. "burn in" is capped near 1% (H1 counts twice), so the body says pixel wear,
  * worn pixels and the shapes instead. Facts match the tool: Mid gray, Dark gray, Red, Green, Blue, White; click or arrow
- * keys to switch; Auto-cycle in fullscreen, 2–30 seconds (5 by default).
+ * keys to switch; Auto-cycle in the settings card, 2–30 seconds (5 by default).
  */
 export function OledBurnInGuide() {
   return (
@@ -46,7 +46,7 @@ export function OledBurnInGuide() {
           <li>Press Start test to open the colors in fullscreen.</li>
           <li>Start on Mid gray, the clearest color for a burn in test, then try Dark gray.</li>
           <li>Click the screen or use the arrow keys to switch to Red, Green, Blue and White. Different subpixels wear at different rates, so a shape can show on one color only.</li>
-          <li>For a hands-free check, turn on Auto-cycle in fullscreen and set the interval from 2 to 30 seconds (5 by default).</li>
+          <li>For a hands-free check, turn on Auto-cycle in the settings and set the interval from 2 to 30 seconds (5 by default).</li>
         </ol>
         <h3 className={h3}>Color Clues</h3>
         <Table

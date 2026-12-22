@@ -49,7 +49,7 @@ export const de: ToolTranslations = {
     },
     steps: [
       'Reinige zuerst den Bildschirm, damit du Staub nicht für einen Pixelfehler hältst.',
-      'Drücke F für Vollbild und wechsle die Farben mit den Pfeiltasten, per Klick oder automatisch.',
+      'Drücke „Test starten“ oder F für Vollbild und wechsle die Farben mit den Pfeiltasten, per Klick oder automatisch.',
       'Prüfe auf jeder Farbe in Ruhe die ganze Fläche. Eine Lupe oder der Kamerazoom des Handys hilft.',
       'Dunkle Punkte auf hellen Farben deuten auf tote Pixel hin, helle oder farbige Punkte auf Schwarz auf hängende oder heiße Pixel.',
     ],

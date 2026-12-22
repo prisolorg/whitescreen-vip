@@ -49,7 +49,7 @@ export const fr: ToolTranslations = {
     },
     steps: [
       'Nettoyez d’abord l’écran pour ne pas confondre la poussière avec un pixel défectueux.',
-      'Appuyez sur F pour le plein écran, puis utilisez les flèches, cliquez ou activez le défilement automatique.',
+      'Appuyez sur « Lancer le test » ou F pour le plein écran, puis utilisez les flèches, cliquez ou activez le défilement automatique.',
       'Examinez toute la dalle sur chaque couleur. Une loupe ou le zoom de l’appareil photo aide.',
       'Des points sombres sur les couleurs claires signalent des pixels morts ; des points clairs ou colorés sur le noir, des pixels bloqués ou chauds.',
     ],

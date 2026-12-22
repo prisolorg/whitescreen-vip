@@ -49,8 +49,8 @@ export function FlipClockGuide() {
           rows={[
             ['Theme', 'Dark', 'Dark gray cards on near-black, or white cards on light gray'],
             ['24-Hour Format', 'On', 'Off shows 12-hour time, with AM or PM in the corner of the hours card'],
-            ['Show Seconds (More)', 'On', 'Adds the third card that flips every second'],
-            ['Show Date (More)', 'On', 'Weekday, month and day under the cards, in your device’s language'],
+            ['Show Seconds', 'On', 'Adds the third card that flips every second'],
+            ['Show Date', 'On', 'Weekday, month and day under the cards, in your device’s language'],
           ]}
         />
         <p className={p}>

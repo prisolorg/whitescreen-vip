@@ -17,7 +17,7 @@ export function DvdScreensaverGuideDe() {
         </p>
         <ul className={ul}>
           <li>Tippe doppelt auf den Bildschirm oder drücke F für den Vollbildmodus.</li>
-          <li>Öffne „Mehr“, um Tempo und Logogröße zu ändern.</li>
+          <li>Tempo und Logogröße stellst du in den Einstellungen ein.</li>
           <li>Die Zähler erfassen jeden Abpraller und jeden exakten Ecktreffer.</li>
           <li>Mit „Pause“ hältst du das springende Logo an, mit „Fortsetzen“ geht es weiter.</li>
         </ul>

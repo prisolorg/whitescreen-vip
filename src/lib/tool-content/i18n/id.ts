@@ -49,7 +49,7 @@ export const id: ToolTranslations = {
     },
     steps: [
       'Bersihkan layar dulu agar debu tidak dikira piksel rusak.',
-      'Tekan F untuk layar penuh, lalu gunakan tombol panah, klik layar, atau aktifkan ganti otomatis.',
+      'Tekan Mulai tes atau F untuk layar penuh, lalu gunakan tombol panah, klik layar, atau aktifkan ganti otomatis.',
       'Amati seluruh panel dengan teliti di setiap warna. Kaca pembesar atau zoom kamera ponsel membantu.',
       'Titik gelap pada warna terang menandakan piksel mati; titik terang atau berwarna pada hitam menandakan piksel macet atau panas.',
     ],

@@ -29,8 +29,8 @@ export function FlipClockGuideEs() {
           rows={[
             ['Tema', 'Oscuro para un reloj negro y limpio, Claro para un aspecto luminoso y ligero'],
             ['Formato de 24 horas', 'Cambia entre el formato de 24 horas y el de 12 horas con AM/PM'],
-            ['Mostrar segundos', 'Un reloj flip digital con segundos, o solo horas y minutos (en Más)'],
-            ['Mostrar fecha', 'Añade el día de la semana y la fecha debajo del reloj (en Más)'],
+            ['Mostrar segundos', 'Un reloj flip digital con segundos, o solo horas y minutos'],
+            ['Mostrar fecha', 'Añade el día de la semana y la fecha debajo del reloj'],
           ]}
         />
         <p className={p}>Oculta los segundos y la fecha para el aspecto de reloj flip más minimalista y estético.</p>

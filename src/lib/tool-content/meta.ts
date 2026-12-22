@@ -89,8 +89,8 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'See ghosting, smearing and overdrive artifacts on your monitor with moving targets at adjustable speeds. Tune overdrive settings. Free test.',
   ],
   'frame-rate-test': [
-    'FPS Test – Compare 15, 24, 30 & 60 FPS Side by Side (Free)',
-    'Free online FPS test: watch the same motion at 15, 24, 30, 60 FPS and your screen’s max frame rate side by side. No download needed.',
+    'FPS Test – 30 vs 60 FPS, Frame Skipping & More (Free)',
+    'FPS test online: compare 30 vs 60 FPS or any two frame rates, read scrolling text, and run a frame skipping test. Free, no download.',
   ],
   'screen-color-test': [
     'Screen Color Test – Check RGB, Ramps & Saturation (Free)',

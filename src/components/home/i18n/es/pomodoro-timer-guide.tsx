@@ -46,7 +46,7 @@ export function PomodoroTimerGuideEs() {
       </Section>
 
       <Section wide id="settings-heading" title="Ajustes del temporizador Pomodoro: 25/5, 50/10 y personalizado">
-        <p className={p}>Abre Más para fijar la duración de la concentración, de los dos descansos y cuántas sesiones van antes de un descanso largo.</p>
+        <p className={p}>Elige un ciclo en los ajustes: 25 / 5, 50 / 10 o 15 / 3. O toca Personalizado y usa los botones − y + para fijar la duración de la concentración, de los dos descansos y cuántas sesiones van antes de un descanso largo.</p>
         <Table
           caption="Ajustes populares del temporizador Pomodoro"
           head={['Configuración', 'Concentración', 'Descanso corto', 'Descanso largo', 'Ideal para']}

@@ -17,12 +17,22 @@ export function FrameRateGuideDe() {
         <ul className={ul}>
           <li>Bahnen mit 15, 24, 30 und 60 FPS, die sich nur in ihren eigenen Frames bewegen, wie ein Video mit dieser Rate.</li>
           <li>Eine Max-Bahn, die sich in jedem Frame bewegt, den dein Display zeigt, beschriftet mit deinen echten FPS.</li>
-          <li>„Dein Display:“ zeigt die höchsten FPS, die dein Bildschirm und Browser darstellen können, live gemessen.</li>
+          <li>„Dein Display“ zeigt die höchsten FPS, die dein Bildschirm und Browser darstellen können, live gemessen.</li>
         </ul>
         <p className={p}>
           Mit „Tempo“ (120 bis 1.800 px/s) machst du die Bewegung schneller, mit „Pause“ hältst du sie an, und doppeltes Tippen schaltet auf Vollbild.
           Der FPS-Test läuft online in jedem Browser, ohne Installation.
         </p>
+      </Section>
+
+      <Section wide id="modes-heading" title={"Vier FPS-Tests"}>
+        <p className={p}>{"Oben in den Einstellungen wählst du den Test: Bahnen, Vergleich, Text oder Aussetzer. Bahnen ist der Standard; die anderen drei machen die Seite zu einem FPS-Vergleich, den du selbst einstellst."}</p>
+        <ul className={ul}>
+          <li>{"Vergleich: zwei große Felder. Wähle bei „Oben“ und „Unten“ 15, 24, 30, 60, 120 oder 144 FPS oder Max, zum Beispiel 30 vs. 60 FPS oder 60 vs. 120 FPS."}</li>
+          <li>{"Text: dieselben zwei Felder mit einem laufenden Satz. Ruckeln fällt bei Text früher auf als bei Formen."}</li>
+          <li>{"Aussetzer: ein Raster aus 30 Quadraten, pro Frame leuchtet eines, und „Verlorene Frames“ zählt live mit."}</li>
+        </ul>
+        <p className={p}>{"Für den Aussetzer-Test fotografierst du den Bildschirm mit langer Belichtung (etwa 1/10 s). Jedes Quadrat der Reihe sollte gleich hell sein; eine Lücke bedeutet einen übersprungenen Frame."}</p>
       </Section>
 
       <Section wide id="results-heading" title="Ergebnisse im Bildrate-Test: So sieht jede Bildrate aus">

@@ -18,11 +18,11 @@ export function TouchScreenGuide() {
           rows={[
             ['Dead zone grid', 'Spots that ignore your touch', 'Swipe over every square until Covered reads 100%; squares that stay dark are dead zones'],
             ['Draw', 'Smooth, gap-free tracking', 'Draw slow lines across the screen; breaks or jumps show weak areas'],
-            ['Multi-touch', 'How many fingers it reads', 'Put several fingers down; Touches and Max show the count'],
+            ['Multi-touch', 'How many fingers it reads', 'Put several fingers down; Touches and Max touches show the count'],
           ]}
         />
         <p className={p}>
-          Press Clear to start over, and press F or tap Fullscreen so the touchscreen test covers the edges of the screen too.
+          Press Clear to start over, and press F or tap Start test so the touchscreen test covers the edges of the screen too.
         </p>
       </Section>
 

@@ -118,7 +118,7 @@ export const screenTestContent: Record<string, ToolContent> = {
       'Step through full-screen black, white, red, green, blue and more to inspect your display for dead, stuck or hot pixels. Look closely at each color — this is a visual check, and no software can detect pixels for you.',
     steps: [
       'Clean your screen first so dust is not mistaken for a bad pixel.',
-      'Press F for fullscreen, then use the arrow keys, click the screen, or enable auto-cycle to move through colors.',
+      'Press Start test or F for fullscreen, then use the arrow keys, click the screen, or turn on Auto-cycle to move through colors.',
       'Look carefully across the whole panel on each color. A magnifying glass or phone camera zoom helps.',
       'Dark dots on bright colors suggest dead pixels; bright or colored dots on black suggest stuck or hot pixels.',
     ],
@@ -187,7 +187,7 @@ export const screenTestContent: Record<string, ToolContent> = {
       'A complete set of display test patterns in one place: gradients for banding, grids for geometry, a gamma check, fine lines for sharpness, checkerboards and color bars.',
     steps: [
       'Set your monitor to its native resolution and disable browser zoom (Ctrl/Cmd + 0).',
-      'Press F for fullscreen, then use the pattern buttons or arrow keys to switch patterns.',
+      'Press Start test or F for fullscreen, then pick a pattern in the settings, use the arrow keys or turn on Auto-cycle.',
       'Check gradients for banding, grids for straight lines, and fine patterns for sharpness and moiré.',
       'Adjust your monitor’s brightness, contrast and sharpness settings while viewing each pattern.',
     ],
@@ -425,8 +425,8 @@ export const screenTestContent: Record<string, ToolContent> = {
     steps: [
       'Open the page and wait a second or two for the reading to settle.',
       'Read the Hz value and the nearest standard rate.',
-      'If it shows 60 Hz on a high-refresh monitor, check your display settings and cable, then test again.',
-      'Press F or double-tap the screen to go fullscreen, and Esc to exit.',
+      'If it shows 60 Hz on a high-refresh monitor, check your display settings and cable, then press Measure again.',
+      'Tap Start test, press F or double-tap the screen to go fullscreen, and Esc to exit.',
     ],
     useCases: [
       { title: 'New monitor check', description: 'Confirm a 144 Hz or 240 Hz monitor is really running at that rate.' },
@@ -484,12 +484,13 @@ export const screenTestContent: Record<string, ToolContent> = {
   'frame-rate-test': {
     title: 'Frame Rate Test – Compare 15, 24, 30 & 60 FPS',
     intro:
-      'See the difference frame rate makes. Five lanes move the same object at the same speed, but update it at 15, 24, 30 and 60 frames per second, and at your display\'s full rate. Lower frame rates look steppier, and the top lane shows the smoothest motion your screen can show. Raise the speed to make the difference obvious. Measure your screen\'s rate with the [Refresh Rate Test](/screen-refresh-rate-test/).',
+      'See the difference frame rate makes. Five lanes move the same object at the same speed, but update it at 15, 24, 30 and 60 frames per second, and at your display\'s full rate. Lower frame rates look steppier, and the bottom lane shows the smoothest motion your screen can show. Raise the speed to make the difference obvious. Measure your screen\'s rate with the [Refresh Rate Test](/screen-refresh-rate-test/).',
     steps: [
+      'Pick a test: Lanes, Compare, Text or Skipping.',
       'Watch each lane; they all move at the same speed.',
       'Raise the speed to make stuttering easier to see.',
       'Compare the 60 FPS lane with the max lane on a high-refresh display.',
-      'Press F or double-tap the screen to go fullscreen, and Esc to exit.',
+      'Tap Start test, press F or double-tap the screen to go fullscreen, and Esc to exit.',
     ],
     useCases: [
       { title: 'Gaming settings', description: 'Decide whether higher frame rates are worth lower graphics settings.' },

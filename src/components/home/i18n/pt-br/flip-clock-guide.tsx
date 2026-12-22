@@ -29,8 +29,8 @@ export function FlipClockGuidePtBr() {
           rows={[
             ['Tema', 'Escuro para um relógio preto e limpo, Claro para um visual leve e iluminado'],
             ['Formato 24 horas', 'Alterna entre o formato 24 horas e o formato 12 horas com AM/PM'],
-            ['Mostrar segundos', 'Um relógio flip digital com segundos, ou só horas e minutos (em Mais)'],
-            ['Mostrar data', 'Adiciona o dia da semana e a data abaixo do relógio (em Mais)'],
+            ['Mostrar segundos', 'Um relógio flip digital com segundos, ou só horas e minutos'],
+            ['Mostrar data', 'Adiciona o dia da semana e a data abaixo do relógio'],
           ]}
         />
         <p className={p}>Esconda os segundos e a data para o visual de relógio flip mais minimalista e aesthetic.</p>

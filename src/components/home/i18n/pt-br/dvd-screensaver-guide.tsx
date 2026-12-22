@@ -16,7 +16,7 @@ export function DvdScreensaverGuidePtBr() {
         </p>
         <ul className={ul}>
           <li>Toque duas vezes na tela ou pressione F para abrir em tela cheia.</li>
-          <li>Abra Mais para mudar a velocidade e o tamanho do logo.</li>
+          <li>Mude a velocidade e o tamanho do logo nas configurações.</li>
           <li>Os contadores registram cada quique e cada batida exata no canto.</li>
           <li>Use Pausar para congelar o logo e Continuar para seguir.</li>
         </ul>

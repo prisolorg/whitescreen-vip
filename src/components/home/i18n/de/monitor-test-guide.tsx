@@ -32,7 +32,7 @@ export function MonitorTestGuideDe() {
       <Section wide id="how-heading" title="So machst du den Monitortest online">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Stell das Display auf seine native Auflösung und den Browser-Zoom auf 100 %.</li>
-          <li>Tippe doppelt auf den Monitortest für Vollbild, damit nichts anderes auf dem Bildschirm ist.</li>
+          <li>Tippe auf „Test starten“ oder doppelt auf den Monitortest für Vollbild, damit nichts anderes auf dem Bildschirm ist.</li>
           <li>Tippe auf den Bildschirm, nutze die Pfeiltasten oder wähle ein Muster nach Namen. „Automatischer Wechsel“ geht sie für dich durch.</li>
           <li>Sieh dir jedes Muster frontal und dann von der Seite an, um Veränderungen beim Blickwinkel zu erkennen.</li>
         </ol>

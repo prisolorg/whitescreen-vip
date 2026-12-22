@@ -17,12 +17,22 @@ export function FrameRateGuideNl() {
         <ul className={ul}>
           <li>Banen voor 15, 24, 30 en 60 FPS, die elk alleen op hun eigen frames bewegen, zoals een video met die framerate.</li>
           <li>Een max-baan die beweegt op elk frame dat je scherm toont, met je echte FPS erbij.</li>
-          <li>“Jouw scherm:” geeft de hoogste FPS die je scherm en browser kunnen tonen, live gemeten.</li>
+          <li>“Jouw scherm” geeft de hoogste FPS die je scherm en browser kunnen tonen, live gemeten.</li>
         </ul>
         <p className={p}>
           Gebruik Snelheid (120 tot 1.800 px/s) om de beweging sneller te maken, druk op Pauze om hem stil te zetten en dubbeltik voor
           volledig scherm. Doe deze FPS-test online in elke browser, zonder iets te installeren.
         </p>
+      </Section>
+
+      <Section wide id="modes-heading" title={"Vier FPS-tests"}>
+        <p className={p}>{"Kies de test bovenaan de instellingen: Banen, Vergelijken, Tekst of Overslaan. Banen is de standaard; de andere drie maken van de pagina een FPS-vergelijking die je zelf instelt."}</p>
+        <ul className={ul}>
+          <li>{"Vergelijken: twee grote panelen. Kies bij “Boven” en “Onder” 15, 24, 30, 60, 120 of 144 FPS, of Max, bijvoorbeeld 30 vs 60 FPS of 60 vs 120 FPS."}</li>
+          <li>{"Tekst: dezelfde twee panelen met een bewegende zin. Haperingen zie je eerder in tekst dan in vormen."}</li>
+          <li>{"Overslaan: een raster van 30 vakjes; per frame licht er één op en “Gemiste frames” telt live mee."}</li>
+        </ul>
+        <p className={p}>{"Voor de frame-skipping-test fotografeer je het scherm met een lange sluitertijd (ongeveer 1/10 s). Elk vakje in de reeks hoort even fel te zijn; een gat betekent een overgeslagen frame."}</p>
       </Section>
 
       <Section wide id="results-heading" title="Uitkomsten van de framerate test: zo ziet elke FPS eruit">

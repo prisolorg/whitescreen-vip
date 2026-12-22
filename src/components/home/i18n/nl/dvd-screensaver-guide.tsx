@@ -17,7 +17,7 @@ export function DvdScreensaverGuideNl() {
         </p>
         <ul className={ul}>
           <li>Dubbeltik op het scherm of druk op F om hem op volledig scherm te draaien.</li>
-          <li>Open Meer om de Snelheid en de Logogrootte aan te passen.</li>
+          <li>Pas de Snelheid en de Logogrootte aan in de instellingen.</li>
           <li>De tellers houden elke botsing en elke exacte hoektreffer bij.</li>
           <li>Met Pauze zet je het stuiterende logo stil en met Hervatten gaat het verder.</li>
         </ul>
