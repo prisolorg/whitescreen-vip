@@ -76,8 +76,144 @@ export { isEnglishOnlyPath }
 export function pageLocales(cleanPath: string): LanguageCode[] {
   if (isEnglishOnlyPath(cleanPath)) return ['en']
   const slug = cleanPath.slice(1)
-  if (TOOLS.some((tool) => tool.slug === slug && !tool.swatch)) return SUPPORTED_LOCALES.filter((lang) => hasToolTranslation(slug, lang))
-  return [...SUPPORTED_LOCALES]
+  const locales = TOOLS.some((tool) => tool.slug === slug && !tool.swatch)
+    ? SUPPORTED_LOCALES.filter((lang) => hasToolTranslation(slug, lang))
+    : [...SUPPORTED_LOCALES]
+  return locales.filter((lang) => !NO_DEMAND_PATHS[lang]?.has(cleanPath))
+}
+
+/**
+ * Pages with no search demand in a language (Keywords Everywhere, Dec 2026): that language's copy is
+ * noindexed and left out of the sitemap and hreflang, like an untranslated page.
+ */
+const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
+  // sarı/sari ekran, camgöbeği/turkuaz/cyan ekran, macenta/eflatun/magenta ekran: 0 searches in Turkey.
+  // Prank screens: sahte windows 10 / 11 / mac / android / chrome os / ubuntu güncelleme, sahte mavi ekran, windows xp açılış,
+  // sahte zoom / teams / google meet / slack huddle: 0 searches; windows xp güncelleme, sahte radar: ~10/month, too little to index.
+  // Kept: kirik ekran ~18,100, sinyal yok ~1,900, hacker ekranı ~880 (hacker-typer, hacked-screen).
+  tr: new Set([
+    '/yellow-screen',
+    '/cyan-screen',
+    '/magenta-screen',
+    '/fake-windows-update-screen',
+    '/fake-windows-11-update',
+    '/fake-blue-screen-of-death',
+    '/fake-mac-update',
+    '/fake-android-update',
+    '/fake-windows-xp-update',
+    '/fake-windows-xp-boot',
+    '/fake-chrome-os-update',
+    '/fake-ubuntu-update',
+    '/fake-zoom-meeting',
+    '/fake-teams-meeting',
+    '/fake-google-meet',
+    '/fake-slack-huddle',
+    '/fake-radar-screen',
+  ]),
+  // pantalla cian / cyan / color cian: 0 searches worldwide; pantalla magenta: ~70/month, too little to index.
+  // Prank screens: actualización falsa mac/android/chrome os/ubuntu, instalación/arranque falso windows xp,
+  // actualización falsa windows 11, reunión falsa de teams / teams falso, slack huddle falso: 0 searches;
+  // google meet falso: ~10/month, too little to index.
+  es: new Set([
+    '/cyan-screen',
+    '/magenta-screen',
+    '/fake-windows-11-update',
+    '/fake-mac-update',
+    '/fake-android-update',
+    '/fake-windows-xp-update',
+    '/fake-windows-xp-boot',
+    '/fake-chrome-os-update',
+    '/fake-ubuntu-update',
+    '/fake-zoom-meeting', // zoom falso: ~50/month, too little to index
+    '/fake-teams-meeting',
+    '/fake-google-meet',
+    '/fake-slack-huddle',
+  ]),
+  // schermo/schermata ciano, schermo magenta: 0 searches in Italy.
+  // Prank screens: finto/falso aggiornamento mac, android, chrome os, ubuntu; finta riunione zoom, teams; finto google meet;
+  // finto slack huddle: 0 searches in Italy (Italians search these in English, which the English pages serve).
+  it: new Set([
+    '/cyan-screen',
+    '/magenta-screen',
+    '/fake-mac-update',
+    '/fake-android-update',
+    '/fake-chrome-os-update',
+    '/fake-ubuntu-update',
+    '/fake-zoom-meeting',
+    '/fake-teams-meeting',
+    '/fake-google-meet',
+    '/fake-slack-huddle',
+  ]),
+  // paars/paarse scherm, cyaan scherm/achtergrond, magenta scherm/achtergrond: 0 searches in the Netherlands and Belgium;
+  // geel scherm: ~70/month, too little to index.
+  // Prank screens: nep zoom vergadering/meeting, nep (windows / windows 11 / mac) update, windows update grap,
+  // nep blauw scherm, blauw scherm grap, gehackt scherm, nep hack scherm, hacker scherm: 0 searches in Dutch
+  // (Dutch users search these pranks in English, which the English pages serve).
+  nl: new Set([
+    '/yellow-screen',
+    '/purple-screen',
+    '/cyan-screen',
+    '/magenta-screen',
+    '/fake-zoom-meeting',
+    '/fake-windows-update-screen',
+    '/fake-windows-11-update',
+    '/fake-blue-screen-of-death',
+    '/fake-mac-update',
+    '/hacked-screen',
+  ]),
+  // grüner bildschirm / bildschirm grün, gelber bildschirm / bildschirm gelb, oranger/orangener bildschirm (bildschirm orange ~20/month),
+  // cyan bildschirm / bildschirm cyan, magenta bildschirm / bildschirm magenta: 0 searches in Germany.
+  // Prank screens: fake chrome os / chromebook update, fake slack huddle, windows xp update fake: 0 searches in Germany;
+  // fake ubuntu update: ~20/month, too little to index. fake android update (~170, android update fake 0) and
+  // windows xp boot (~480, mostly the real boot screen; windows xp startbildschirm ~40): owner chose noindex.
+  de: new Set([
+    '/green-screen', '/yellow-screen', '/orange-screen', '/cyan-screen', '/magenta-screen',
+    '/fake-chrome-os-update', '/fake-slack-huddle', '/fake-windows-xp-update', '/fake-ubuntu-update',
+    '/fake-android-update', '/fake-windows-xp-boot',
+  ]),
+  // écran cyan, écran turquoise, écran magenta, écran fuchsia: 0 searches in France
+  // (fond cyan ~170, fond magenta ~90 are background-image searches, not full-screen colour).
+  // Prank screens, any French-language searches = indexed. 0 searches in France: fausse mise à jour mac, faux écran mise à jour (mac),
+  // faux écran / appel / réunion zoom, faux google meet, fausse mise à jour chrome os / chromebook / ubuntu / windows xp, faux huddle slack.
+  // Indexed: simulation hacker 90,500, écran bleu de la mort 6,600 (spiky, usually ~200), faux écran cassé 590, pas de signal 480,
+  // fausse mise à jour windows 11 210 / windows 10 40, démarrage windows xp 140, écran radar 140, fausse réunion teams 10, fausse mise à jour android 10.
+  fr: new Set([
+    '/cyan-screen',
+    '/magenta-screen',
+    '/fake-mac-update',
+    '/fake-zoom-meeting',
+    '/fake-google-meet',
+    '/fake-chrome-os-update',
+    '/fake-ubuntu-update',
+    '/fake-slack-huddle',
+  ]),
+  // tela ciano, tela magenta: 0 searches in Brazil (every other "tela <cor>" has 3,600+/month).
+  // Prank screens: noindexed by the owner's decision, except hacker typer (450,000/month) and broken screen (tela quebrada 18,100). Most Portuguese terms have 0 searches in Brazil, and
+  // Brazilians search these pranks by their English names. Terms that do have volume, if this is revisited:
+  // tela de hacker 3,600, tela azul da morte 880, radar falso 390, tela sem sinal 140.
+  'pt-br': new Set([
+    '/cyan-screen', '/magenta-screen',
+    '/no-signal-screen', '/hacked-screen',
+    '/fake-windows-update-screen', '/fake-windows-11-update', '/fake-windows-xp-update', '/fake-windows-xp-boot',
+    '/fake-blue-screen-of-death', '/fake-mac-update', '/fake-android-update', '/fake-chrome-os-update', '/fake-ubuntu-update',
+    '/fake-zoom-meeting', '/fake-teams-meeting', '/fake-google-meet', '/fake-slack-huddle', '/fake-radar-screen',
+  ]),
+  // layar oranye/orange, layar merah muda/pink, layar ungu, layar sian/cyan, layar magenta: 0 searches in Indonesia
+  // (background orange/pink/ungu have volume, but those are background-image searches, not full-screen colour).
+  // Prank screens: Indonesians search the English names (hacker typer, broken screen, fake windows update…), so only pages
+  // with no demand in either language are dropped: fake windows xp update ~20, fake chrome os/chromebook update 0–90,
+  // fake ubuntu update ~20, fake slack huddle 0.
+  id: new Set([
+    '/orange-screen',
+    '/pink-screen',
+    '/purple-screen',
+    '/cyan-screen',
+    '/magenta-screen',
+    '/fake-windows-xp-update',
+    '/fake-chrome-os-update',
+    '/fake-ubuntu-update',
+    '/fake-slack-huddle',
+  ]),
 }
 
 function translator(language: LanguageCode) {

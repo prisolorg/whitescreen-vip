@@ -8,7 +8,7 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * Facts match FakeCallScreen (appType="zoom"): black gallery view; top bar with a green shield, a "Recording…" badge, the
  * meeting title (hidden on phones) and View; tiles show names when cameras are off, red mute icons and a green speaker
  * border; bottom bar with Mute, Start Video, Participants (6), Chat, Share Screen, Record, Reactions and a red End.
- * Meeting Title up to 40 characters; Enable Camera Preview; no audio, no timer.
+ * settings card: Meeting Title up to 40 characters, Your camera, Mic muted, Show recording; no audio, no timer.
  */
 export function FakeZoomMeetingGuide() {
   return (
@@ -33,18 +33,18 @@ export function FakeZoomMeetingGuide() {
 
       <Section wide id="setup-heading" title="Three Steps to a Convincing Call">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Open More and type a meeting title of up to 40 characters.</li>
-          <li>Press F or click Fullscreen so the fake Zoom meeting fills the screen and the cursor hides.</li>
+          <li>Type a meeting title of up to 40 characters in the settings, and switch off Show recording if you want a quieter look.</li>
+          <li>Press F or Go fullscreen so the fake Zoom meeting fills the screen and the cursor hides.</li>
           <li>Press Esc when you&apos;re finished.</li>
         </ol>
         <h3 className={h3}>Putting Your Camera in the &quot;You&quot; Tile</h3>
         <p className={p}>
-          Turn on Enable Camera Preview and your live camera replaces the &quot;You&quot; label. Your browser asks for permission first. The
+          Turn on Your camera and your live camera replaces the &quot;You&quot; label. Your browser asks for permission first. The
           video stays on your device, is never recorded or uploaded, and the microphone is never used.
         </p>
         <h3 className={h3}>Buttons That Work</h3>
         <ul className={ul}>
-          <li>Mute and Unmute add or remove the red mic icon on your tile.</li>
+          <li>Mute and Unmute (or Mic muted in the settings) add or remove the red mic icon on your tile.</li>
           <li>Start Video and Stop Video switch your camera preview on and off.</li>
           <li>Reactions puts a raised hand next to your name.</li>
         </ul>

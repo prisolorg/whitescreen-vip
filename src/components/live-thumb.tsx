@@ -340,7 +340,7 @@ function scene(slug: string, hacked: string): ReactNode {
           </span>
         </span>
       )
-    case 'fake-windows-10-update':
+    case 'fake-windows-update-screen':
       return (
         <span className="lt-c" style={{ background: '#0078D7' }}>
           <Dots />

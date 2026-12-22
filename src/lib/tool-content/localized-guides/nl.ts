@@ -102,7 +102,7 @@ export const nl: LanguageGuides = {
         {
           question: 'Gebruikt het nep Zoom-vergaderscherm mijn camera?',
           answer:
-            'Alleen als je Cameravoorbeeld inschakelen aanzet. Je beeld verschijnt in je eigen tegel en verlaat je apparaat nooit; er wordt niets opgenomen of geüpload. De microfoon wordt nooit gebruikt.',
+            'Alleen als je Je camera aanzet in de instellingen. Je beeld verschijnt in je eigen tegel en verlaat je apparaat nooit; er wordt niets opgenomen of geüpload. De microfoon wordt nooit gebruikt.',
         },
         {
           question: 'Heeft de nep Zoom-vergadering geluid?',
@@ -110,7 +110,7 @@ export const nl: LanguageGuides = {
         },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuideNl,
       faqs: [
         {
@@ -118,11 +118,15 @@ export const nl: LanguageGuides = {
           answer: 'Nee. Het is alleen een pagina in je browser. Er wordt niets geïnstalleerd of gewijzigd, en met Esc of door het tabblad te sluiten stop je het.',
         },
         {
-          question: 'Kan ik de nep Windows 10 update laten vastlopen?',
-          answer: 'Ja. Druk op Pauze en het percentage blijft staan waar het is. Open Meer om te wijzigen hoe snel het oploopt.',
+          question: 'Kan ik de nep Windows update laten vastlopen?',
+          answer: 'Ja. Druk op Pauze en het percentage blijft staan waar het is. Of kies een lange duur, tot 120 minuten, zodat het nauwelijks beweegt.',
         },
         {
-          question: 'Werkt de nep Windows 10 update op een Mac of Chromebook?',
+          question: 'Welke Windows-versies zitten erin?',
+          answer: 'Vijf: Windows 11, Windows 10, Windows 7, XP-installatie en XP opstarten. Wissel ze onder Windows-versie in de instellingenkaart.',
+        },
+        {
+          question: 'Werkt de nep Windows update op een Mac of Chromebook?',
           answer: 'Ja. Hij draait in elke moderne browser, dus je kunt een nep Windows update ook op een Mac, Chromebook of tablet laten zien.',
         },
       ],
@@ -154,11 +158,11 @@ export const nl: LanguageGuides = {
         },
         {
           question: 'Waarom is het blue screen of death nu zwart?',
-          answer: 'Nieuwere versies van Windows 11 tonen het crashscherm in zwart in plaats van blauw. Kies Zwart (nieuw) in het menu Stijl voor die look.',
+          answer: 'Nieuwere versies van Windows 11 tonen het crashscherm in zwart in plaats van blauw. Kies Zwart (nieuw) bij Stijl voor die look.',
         },
         {
           question: 'Kan ik de stopcode op het blue screen of death wijzigen?',
-          answer: 'Ja. Open Meer en kies een stopcode, zoals CRITICAL_PROCESS_DIED of MEMORY_MANAGEMENT. Hij wordt meteen op het scherm bijgewerkt.',
+          answer: 'Ja. Kies een stopcode in de instellingen, zoals CRITICAL_PROCESS_DIED of MEMORY_MANAGEMENT. Hij wordt meteen op het scherm bijgewerkt.',
         },
       ],
     },
@@ -173,7 +177,7 @@ export const nl: LanguageGuides = {
         {
           question: 'Kan ik de nep Mac update uren laten duren?',
           answer:
-            'Zet de Updateduur onder Meer op 120 minuten. Als de balk vol is, start het scherm opnieuw en begint de update weer, dus hij kan zo lang draaien als je wilt.',
+            'Zet de Updateduur in de instellingen op 120 minuten. Als de balk vol is, start het scherm opnieuw en begint de update weer, dus hij kan zo lang draaien als je wilt.',
         },
       ],
     },
@@ -508,12 +512,12 @@ export const nl: LanguageGuides = {
         },
         {
           question: 'Kan ik de tekst GEEN SIGNAAL wijzigen?',
-          answer: 'Ja. Open Meer om je eigen Melding (tot 24 tekens) en Ingangsnaam te typen, zoals HDMI 2 of AV.',
+          answer: 'Ja. Typ in de instellingen je eigen Melding (tot 24 tekens) en Ingangsnaam, zoals HDMI 2 of AV.',
         },
         {
           question: 'Wat is de piep bij tv-kleurbalken?',
           answer:
-            'Een constante testtoon van 1 kHz die omroepen bij kleurbalken uitzonden om de geluidsniveaus af te stemmen. Zet hem aan met de knop voor de toon van 1 kHz.',
+            'Een constante testtoon van 1 kHz die omroepen bij kleurbalken uitzonden om de geluidsniveaus af te stemmen. Zet hem aan met de schakelaar Toon van 1 kHz in de instellingen.',
         },
       ],
     },
@@ -832,7 +836,7 @@ export const nl: LanguageGuides = {
     'dvd-screensaver': 'Wat is de DVD screensaver?',
     'broken-screen': 'Wat is het gebroken scherm effect?',
     'fake-zoom-meeting': 'Wat is een nep Zoom-vergaderscherm?',
-    'fake-windows-10-update': 'Wat is een nep Windows 10 update?',
+    'fake-windows-update-screen': 'Wat is een nep Windows update?',
     'fake-windows-11-update': 'Wat is een nep Windows 11 update?',
     'fake-blue-screen-of-death': 'Wat is een nep blue screen of death?',
     'fake-mac-update': 'Wat is een nep Mac update?',

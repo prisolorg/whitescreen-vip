@@ -118,7 +118,7 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   ],
   'broken-screen': [
     'Broken Screen Prank – Realistic Cracked Glass (Free)',
-    'Fool friends with a realistic cracked screen in fullscreen: glass cracks, LCD ink damage and a crack sound. Tap to add cracks. Free prank.',
+    'Fool friends with a realistic cracked screen in fullscreen: shattered glass, a missing piece and a crack sound. Tap to add cracks. Free prank.',
   ],
   'hacker-typer': [
     'Hacker Typer – Type Like a Movie Hacker (Free Prank)',
@@ -180,9 +180,9 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
     'Online Stopwatch – Fullscreen Stopwatch With Laps (Free)',
     'Start a big fullscreen online stopwatch with lap times to the hundredth of a second. Use it for workouts, races and classes. Free, no app.',
   ],
-  'fake-windows-10-update': [
-    'Fake Windows Update Screen – Windows 10 Update Prank (Free)',
-    'Fake Windows update screen in fullscreen: "Working on updates", a climbing percentage and a BSOD twist for a harmless prank. Free.',
+  'fake-windows-update-screen': [
+    'Fake Windows Update Screen – Windows 11, 10, 7 & XP (Free)',
+    'Fake Windows update screen for Windows 11, 10, 7 or XP: set the update time and starting percentage, go fullscreen, add a BSOD twist. Free.',
   ],
   'fake-windows-11-update': [
     'Fake Windows 11 Update Screen – Realistic Prank (Free)',

@@ -9,8 +9,8 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * test card, tv test screen, tv off air screen. Line phrases: "show color bars on any TV", "make a TV look disconnected". "no signal" and "color bars" stay under 1% in total.
  * Facts match NoSignalScreen: Style Color bars (SMPTE-style, 67/8/25 rows; top bars at 75% intensity) / Bouncing (black
  * screen, bordered box drifting off the edges; still when reduced motion is on) / Blue input (#0A2FB8); 1 kHz tone, quiet
- * and off by default; More: Message (default NO SIGNAL, up to 24 characters) and Input name (default HDMI 1, up to 16).
- * F or the Fullscreen button for fullscreen (no double-click on this tool).
+ * and off by default; settings card: Message (default NO SIGNAL, up to 24 characters) and Input name (default HDMI 1, up to 16).
+ * F or Go fullscreen for fullscreen (no double-click on this tool).
  */
 export function NoSignalGuide() {
   return (
@@ -28,13 +28,13 @@ export function NoSignalGuide() {
         />
         <h3 className={h3}>Message Editor</h3>
         <p className={p}>
-          Open More to replace the default text with your own (up to 24 characters) and set the input line under it (up to 16), such as
+          In the settings, replace the default text with your own (up to 24 characters) and set the input line under it (up to 16), such as
           HDMI 2, AV or Component. The no signal screen starts on HDMI 1, and setting it to HDMI 2 is an easy way to make a TV look disconnected from the console. Short words in capitals read best from across a room and match the look most TVs use.
         </p>
         <h3 className={h3}>Test Tone</h3>
         <p className={p}>
-          Press 1 kHz tone for the steady beep broadcasters played over test patterns. It starts quiet and stays off until you turn it on; set the loudness with the TV or laptop volume.
-          Then press F or Fullscreen so the picture fills a TV, monitor or laptop, and Esc to exit.
+          Turn on 1 kHz tone for the steady beep broadcasters played over test patterns. It starts quiet and stays off until you turn it on; set the loudness with the TV or laptop volume.
+          Then press F or Go fullscreen so the picture fills a TV, monitor or laptop, and Esc to exit.
         </p>
       </Section>
 
@@ -82,14 +82,14 @@ export function NoSignalGuide() {
         </ul>
         <p className={p}>
           More screen pranks: the <Link href="/hacked-screen" className={link}>hacked screen prank</Link> and the{' '}
-          <Link href="/fake-windows-10-update" className={link}>fake Windows update screen</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>fake Windows update screen</Link>.
         </p>
       </Section>
 
       {/* Cluster: input names (HDMI / AV / Component / DisplayPort / VGA) + no signal tv screen vs monitor no signal */}
       <Section wide id="inputs-heading" title="Input Names">
         <Table
-          caption="Input names you can type under More"
+          caption="Input names you can type in the settings"
           head={['Input', 'What it is', 'Good for']}
           rows={[
             ['HDMI 1, HDMI 2', 'The digital port most TVs, consoles and laptops use', 'The most believable HDMI no signal look'],
@@ -99,7 +99,7 @@ export function NoSignalGuide() {
             ['VGA', 'The blue 15-pin plug on older PCs and projectors', 'Classroom or old-office scenes'],
           ]}
         />
-        <p className={p}>Type any of these into the input line under More. It holds up to 16 characters, so CH 03 or USB-C fits too.</p>
+        <p className={p}>Type any of these into the Input name box in the settings. It holds up to 16 characters, so CH 03 or USB-C fits too.</p>
         <h3 className={h3}>TV vs Monitor</h3>
         <p className={p}>
           A TV usually fills the display with a blue or black background and the input name, which is what the Blue input

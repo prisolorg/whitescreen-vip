@@ -17,7 +17,7 @@ export function FakeMacUpdateGuideFr() {
         </p>
         <ul className={ul}>
           <li>Choisissez un écran noir ou blanc selon le Mac.</li>
-          <li>Ouvrez « Plus » pour régler la durée de la mise à jour (5 à 120 minutes) et le point de départ de la barre.</li>
+          <li>Dans les réglages, choisissez la durée de la mise à jour (5 à 120 minutes) et le point de départ de la barre.</li>
           <li>Désactivez « Temps restant » pour une barre qui ne trahit rien.</li>
         </ul>
       </Section>
@@ -37,7 +37,7 @@ export function FakeMacUpdateGuideFr() {
           un iPhone dans Safari. Touchez « Plein écran » et il remplit l&apos;écran.
         </p>
         <p className={p}>
-          Vous piégez un autre ordinateur ? Utilisez la <Link href="/fake-windows-10-update" className={link}>fausse mise à jour Windows 10</Link>,
+          Vous piégez un autre ordinateur ? Utilisez la <Link href="/fake-windows-update-screen" className={link}>fausse mise à jour Windows 10</Link>,
           la <Link href="/fake-chrome-os-update" className={link}>fausse mise à jour Chrome OS</Link> pour les Chromebooks ou la{' '}
           <Link href="/fake-ubuntu-update" className={link}>fausse mise à jour Ubuntu</Link>. Pour les téléphones, essayez l&apos;
           <Link href="/broken-screen" className={link}>effet écran cassé</Link>.

@@ -4,11 +4,14 @@ import { tx } from '@/lib/tx'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Download, Pause, Play, RotateCcw, Volume2, VolumeX } from 'lucide-react'
 import { ToolStage } from '@/components/tool-kit/tool-stage'
+import { useStageHeading } from '@/components/screen-stage/stage-parts'
 import { CompactSelect, MoreMenu } from '@/components/tool-kit/compact'
 import { ActionButton, ColorInput, ControlRow, Segmented, Slider, TextInput, Toggle } from '@/components/tool-kit/controls'
 import { useAnimationFrame, useCanvasSize, usePrefersReducedMotion } from '@/components/tool-kit/hooks'
 import { isTypingTarget } from '@/components/tool-kit/use-fullscreen'
 import { downloadCanvas } from '@/components/tool-kit/download'
+import { drawBlackSpot } from '@/lib/black-spot'
+import { drawGlassBreak, type GlassLook } from '@/lib/glass-break'
 import { kelvinToRgb } from '@/lib/color-temperature'
 
 function SoundButton({ isPlaying, onToggle, label = 'Sound' }: { isPlaying: boolean; onToggle: () => void; label?: string }) {
@@ -26,6 +29,7 @@ const SMPTE_TOP = ['#C0C0C0', '#C0C000', '#00C0C0', '#00C000', '#C000C0', '#C000
 const SMPTE_MID = ['#0000C0', '#131313', '#C000C0', '#131313', '#00C0C0', '#131313', '#C0C0C0']
 
 export function NoSignalScreen() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [style, setStyle] = useState<'bars' | 'bounce' | 'blue'>('bars')
   const [message, setMessage] = useState(() => tx('NO SIGNAL'))
   const [input, setInput] = useState('HDMI 1')
@@ -80,6 +84,27 @@ export function NoSignalScreen() {
       label="No signal screen"
       style={{ background: style === 'blue' ? '#0A2FB8' : '#000' }}
       controls={
+        sidebar ? (
+          <>
+            <ControlRow>
+              <Segmented
+                label="Style"
+                value={style}
+                onChange={setStyle}
+                options={[
+                  { value: 'bars', label: 'Color bars' },
+                  { value: 'bounce', label: 'Bouncing' },
+                  { value: 'blue', label: 'Blue input' },
+                ]}
+              />
+              <TextInput label="Message" value={message} placeholder="NO SIGNAL" onChange={setMessage} maxLength={24} />
+              <TextInput label="Input name" value={input} placeholder="HDMI 1" onChange={setInput} maxLength={16} />
+            </ControlRow>
+            <ControlRow>
+              <Toggle label="1 kHz tone" checked={isToneOn} onChange={toggleTone} />
+            </ControlRow>
+          </>
+        ) : (
         <>
           <ControlRow>
             <Segmented
@@ -99,6 +124,7 @@ export function NoSignalScreen() {
             </MoreMenu>
           </ControlRow>
         </>
+        )
       }
     >
       {style === 'bars' && (
@@ -148,7 +174,7 @@ export function NoSignalScreen() {
 
 type Pt = { x: number; y: number }
 type Impact = { x: number; y: number; seed: number; size: number }
-type CrackStyle = 'spider' | 'corner' | 'shattered' | 'hairline' | 'lcd' | 'lines'
+type CrackStyle = 'realistic' | 'hole' | 'drop' | 'tempered' | 'spot' | 'hairline'
 type BrokenBackground = 'wallpaper' | 'lock' | 'black' | 'white'
 type Random = () => number
 
@@ -216,125 +242,6 @@ function strokeCrack(ctx: CanvasRenderingContext2D, points: Pt[], weight: number
   ctx.restore()
 }
 
-/** One impact point: a crushed centre, radial cracks with branches, rings of short cracks and loose shards. */
-function drawImpact(ctx: CanvasRenderingContext2D, impact: Impact, width: number, height: number, onLight: boolean) {
-  const random = seededRandom(impact.seed)
-  const cx = impact.x * width
-  const cy = impact.y * height
-  const scale = Math.max(0.55, Math.min(width, height) / 720) * impact.size
-  const base = 11 * scale
-  const reach = Math.hypot(width, height)
-  const rayCount = 16 + Math.floor(random() * 12)
-
-  const rays: Pt[][] = []
-  for (let r = 0; r < rayCount; r++) {
-    let angle = (r / rayCount) * Math.PI * 2 + (random() - 0.5) * 0.4
-    const isLong = random() < 0.5
-    const vertices = isLong ? 30 : 5 + Math.floor(random() * 8)
-    const points: Pt[] = [{ x: cx, y: cy }]
-    let x = cx
-    let y = cy
-    let step = base * (0.6 + random() * 0.5)
-    for (let v = 0; v < vertices; v++) {
-      angle += (random() - 0.5) * 0.22
-      x += Math.cos(angle) * step
-      y += Math.sin(angle) * step
-      points.push({ x, y })
-      step *= 1.16 + random() * 0.14
-      if (Math.hypot(x - cx, y - cy) > reach) break
-    }
-    rays.push(points)
-  }
-
-  // Loose shards between rays and rings, only near the impact: some catch light, some sit in shadow.
-  const shardReach = Math.min(width, height) * 0.22
-  for (let r = 0; r < rays.length; r++) {
-    const a = rays[r]
-    const b = rays[(r + 1) % rays.length]
-    for (let k = 1; k < 10; k++) {
-      if (!a[k + 1] || !b[k + 1] || random() > 0.3 || Math.hypot(a[k + 1].x - cx, a[k + 1].y - cy) > shardReach) continue
-      ctx.beginPath()
-      ctx.moveTo(a[k].x, a[k].y)
-      ctx.lineTo(a[k + 1].x, a[k + 1].y)
-      ctx.lineTo(b[k + 1].x, b[k + 1].y)
-      ctx.lineTo(b[k].x, b[k].y)
-      ctx.closePath()
-      const light = random() < 0.65
-      ctx.fillStyle = light !== onLight ? `rgba(255,255,255,${0.02 + random() * 0.09})` : `rgba(0,0,0,${0.05 + random() * 0.12})`
-      ctx.fill()
-    }
-  }
-
-  // Rings: short bowed cracks joining neighbouring rays, dense near the centre.
-  for (let k = 1; k < 16; k++) {
-    const chance = Math.max(0.06, 1 - k * 0.07)
-    for (let r = 0; r < rays.length; r++) {
-      const a = rays[r][k]
-      const b = rays[(r + 1) % rays.length][k]
-      if (!a || !b || random() > chance) continue
-      const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }
-      const bow = 0.86 + random() * 0.22
-      strokeCrack(ctx, jagged([a, { x: cx + (mid.x - cx) * bow, y: cy + (mid.y - cy) * bow }, b], random, 0.05), Math.max(0.5, 0.85 * scale - k * 0.04), random, onLight)
-    }
-  }
-
-  // Radial cracks and branches.
-  for (const ray of rays) {
-    strokeCrack(ctx, jagged(ray, random), Math.max(0.65, 1.2 * scale), random, onLight)
-    for (let v = 2; v < ray.length - 1; v++) {
-      if (random() > 0.24) continue
-      const from = ray[v]
-      let angle = Math.atan2(ray[v + 1].y - from.y, ray[v + 1].x - from.x) + (random() < 0.5 ? -1 : 1) * (0.35 + random() * 0.5)
-      let step = Math.hypot(ray[v + 1].x - from.x, ray[v + 1].y - from.y) * 0.55
-      const branch: Pt[] = [from]
-      let { x, y } = from
-      for (let s = 0; s < 2 + Math.floor(random() * 4); s++) {
-        angle += (random() - 0.5) * 0.45
-        x += Math.cos(angle) * step
-        y += Math.sin(angle) * step
-        branch.push({ x, y })
-        step *= 1.1
-      }
-      strokeCrack(ctx, jagged(branch, random), Math.max(0.45, 0.75 * scale), random, onLight)
-    }
-  }
-
-  // Crushed centre: powdered glass, tiny fractures and a few missing chips.
-  const crush = base * 2.4
-  const glow = ctx.createRadialGradient(cx, cy, 0, cx, cy, crush)
-  const dust = onLight ? '60,60,66' : '255,255,255'
-  glow.addColorStop(0, `rgba(${dust},0.7)`)
-  glow.addColorStop(0.4, `rgba(${dust},0.25)`)
-  glow.addColorStop(1, `rgba(${dust},0)`)
-  ctx.fillStyle = glow
-  ctx.beginPath()
-  ctx.arc(cx, cy, crush, 0, Math.PI * 2)
-  ctx.fill()
-  for (let i = 0; i < 90; i++) {
-    const angle = random() * Math.PI * 2
-    const dist = Math.pow(random(), 1.5) * crush * 1.2
-    const x = cx + Math.cos(angle) * dist
-    const y = cy + Math.sin(angle) * dist
-    const len = (2 + random() * 8) * scale
-    const turn = random() * Math.PI
-    strokeCrack(ctx, [{ x, y }, { x: x + Math.cos(turn) * len, y: y + Math.sin(turn) * len }], 0.55, random, onLight)
-  }
-  for (let i = 0; i < 6; i++) {
-    const angle = random() * Math.PI * 2
-    const dist = random() * crush * 0.6
-    const x = cx + Math.cos(angle) * dist
-    const y = cy + Math.sin(angle) * dist
-    const size = (1.5 + random() * 3) * scale
-    ctx.fillStyle = onLight ? 'rgba(30,30,34,0.8)' : 'rgba(0,0,0,0.75)'
-    ctx.beginPath()
-    ctx.moveTo(x, y - size)
-    ctx.lineTo(x + size, y + size * 0.6)
-    ctx.lineTo(x - size * 0.8, y + size * 0.4)
-    ctx.closePath()
-    ctx.fill()
-  }
-}
-
 /** A long hairline crack running in from an edge, wandering and splitting as it goes. */
 function drawHairline(ctx: CanvasRenderingContext2D, random: Random, width: number, height: number, onLight: boolean) {
   const edge = Math.floor(random() * 4)
@@ -364,55 +271,6 @@ function drawHairline(ctx: CanvasRenderingContext2D, random: Random, width: numb
     }
   }
   strokeCrack(ctx, jagged(points, random, 0.05), 1, random, onLight)
-}
-
-/** Liquid crystal leaking from the damaged panel: irregular dark ink, a faint tinted edge and a few drips. */
-function drawInk(ctx: CanvasRenderingContext2D, random: Random, x: number, y: number, size: number) {
-  for (let i = 0; i < 10; i++) {
-    const bx = x + (random() - 0.5) * size * 1.5
-    const by = y + (random() - 0.5) * size * 1.1
-    const radius = size * (0.22 + random() * 0.45)
-    const rim = ctx.createRadialGradient(bx, by, radius * 0.7, bx, by, radius * 1.15)
-    rim.addColorStop(0, 'rgba(0,0,0,0)')
-    rim.addColorStop(0.5, `rgba(${random() < 0.5 ? '110,50,220' : '20,150,220'},0.09)`)
-    rim.addColorStop(1, 'rgba(0,0,0,0)')
-    ctx.fillStyle = rim
-    ctx.beginPath()
-    ctx.arc(bx, by, radius * 1.15, 0, Math.PI * 2)
-    ctx.fill()
-    const ink = ctx.createRadialGradient(bx, by, 0, bx, by, radius)
-    ink.addColorStop(0, 'rgba(0,0,0,0.97)')
-    ink.addColorStop(0.75, 'rgba(0,0,0,0.88)')
-    ink.addColorStop(1, 'rgba(0,0,0,0)')
-    ctx.fillStyle = ink
-    ctx.beginPath()
-    ctx.ellipse(bx, by, radius, radius * (0.55 + random() * 0.6), random() * Math.PI, 0, Math.PI * 2)
-    ctx.fill()
-  }
-  // Drips: the leak runs down the panel in thin, fading streaks.
-  for (let i = 0; i < 3 + Math.floor(random() * 3); i++) {
-    const dx = x + (random() - 0.5) * size * 1.2
-    const top = y + size * (0.1 + random() * 0.3)
-    const length = size * (0.6 + random() * 1.6)
-    const drip = ctx.createLinearGradient(0, top, 0, top + length)
-    drip.addColorStop(0, 'rgba(0,0,0,0.9)')
-    drip.addColorStop(1, 'rgba(0,0,0,0)')
-    ctx.fillStyle = drip
-    ctx.fillRect(dx, top, size * (0.02 + random() * 0.05), length)
-  }
-}
-
-/** Dead rows and columns: thin colored lines and wider bands, the way a cracked panel loses its drivers. */
-function drawDeadLines(ctx: CanvasRenderingContext2D, random: Random, width: number, height: number, count: number, around?: number) {
-  const colors = ['#ff00ff', '#00ff66', '#00e5ff', '#ffffff', '#ff2d55', '#000000', '#ffee00']
-  for (let i = 0; i < count; i++) {
-    const x = around === undefined ? random() * width : around + (random() - 0.5) * width * 0.35
-    const wide = random() < 0.18
-    ctx.globalAlpha = 0.65 + random() * 0.35
-    ctx.fillStyle = colors[Math.floor(random() * colors.length)]
-    ctx.fillRect(Math.round(x), 0, wide ? 4 + Math.floor(random() * 10) : 1 + Math.floor(random() * 2), height)
-  }
-  ctx.globalAlpha = 1
 }
 
 function drawBrokenBackground(ctx: CanvasRenderingContext2D, background: BrokenBackground, width: number, height: number) {
@@ -453,45 +311,51 @@ function drawBrokenBackground(ctx: CanvasRenderingContext2D, background: BrokenB
 }
 
 /** The whole broken screen for a style: deterministic for a seed, so redraws and downloads match. */
+const glassLook = (background: BrokenBackground) => ({ dark: background === 'white', shadow: background === 'wallpaper' || background === 'lock' })
+
+/** The breaks added by clicking the screen. */
+function drawExtraImpacts(ctx: CanvasRenderingContext2D, impacts: Impact[], width: number, height: number, style: CrackStyle, background: BrokenBackground, gone?: Path2D) {
+  ctx.save()
+  if (gone) {
+    // There is no glass left to crack where a piece is missing.
+    const rest = new Path2D()
+    rest.rect(0, 0, width, height)
+    rest.addPath(gone)
+    ctx.clip(rest, 'evenodd')
+  }
+  for (const extra of impacts)
+    if (style === 'spot') drawBlackSpot(ctx, extra, width, height, { full: false })
+    else drawGlassBreak(ctx, extra, width, height, { ...glassLook(background), full: false })
+  ctx.restore()
+}
+
 function drawBrokenScene(
   ctx: CanvasRenderingContext2D,
   width: number,
   height: number,
   options: { style: CrackStyle; seed: number; background: BrokenBackground; impacts: Impact[]; withBackground: boolean },
-) {
+): Path2D | undefined {
   const { style, seed, background, impacts, withBackground } = options
   const onLight = background === 'white'
   const random = seededRandom(seed)
   if (withBackground) drawBrokenBackground(ctx, background, width, height)
-  const impact = (x: number, y: number, size: number) => drawImpact(ctx, { x, y, size, seed: Math.floor(random() * 2_000_000) + 1 }, width, height, onLight)
+  if (withBackground && style === 'spot' && background === 'black') {
+    // A spot cannot show on a dead-black screen, so this one is on and showing black, with the backlight leaking through.
+    ctx.fillStyle = '#17191d'
+    ctx.fillRect(0, 0, width, height)
+  }
+  const glass = (x: number, y: number, look: GlassLook) =>
+    drawGlassBreak(ctx, { x, y, size: 1, seed: Math.floor(random() * 2_000_000) + 1 }, width, height, { ...glassLook(background), look })
 
-  if (style === 'spider') impact(0.42 + random() * 0.18, 0.4 + random() * 0.2, 1.25)
-  if (style === 'corner') {
-    const right = random() < 0.5
-    const bottom = random() < 0.6
-    impact(right ? 0.9 + random() * 0.07 : 0.03 + random() * 0.07, bottom ? 0.88 + random() * 0.08 : 0.04 + random() * 0.08, 1.7)
-  }
-  if (style === 'shattered') {
-    for (let i = 0; i < 3; i++) impact(0.15 + random() * 0.7, 0.15 + random() * 0.7, 0.8 + random() * 0.45)
-    for (let i = 0; i < 3; i++) drawHairline(ctx, random, width, height, onLight)
-  }
+  let gone: Path2D | undefined
+  if (style === 'realistic') glass(0.4 + random() * 0.2, 0.42 + random() * 0.18, 'impact')
+  if (style === 'hole') gone = glass(0.36 + random() * 0.28, 0.42 + random() * 0.16, 'hole')
+  if (style === 'drop') glass(random() < 0.5 ? 0.94 + random() * 0.03 : 0.03 + random() * 0.03, random() < 0.65 ? 0.91 + random() * 0.05 : 0.05 + random() * 0.04, 'drop')
+  if (style === 'tempered') glass(0.35 + random() * 0.3, 0.38 + random() * 0.24, 'tempered')
+  if (style === 'spot') drawBlackSpot(ctx, { x: 0.24 + random() * 0.52, y: 0.28 + random() * 0.44, size: 1, seed: Math.floor(random() * 2_000_000) + 1 }, width, height)
   if (style === 'hairline') for (let i = 0; i < 3 + Math.floor(random() * 3); i++) drawHairline(ctx, random, width, height, onLight)
-  if (style === 'lcd') {
-    const x = 0.3 + random() * 0.4
-    const y = 0.3 + random() * 0.4
-    drawInk(ctx, random, x * width, y * height, Math.min(width, height) * 0.22)
-    drawDeadLines(ctx, random, width, height, 3 + Math.floor(random() * 3), x * width)
-    impact(x, y, 1.1)
-  }
-  if (style === 'lines') {
-    // Lines bunch up around where the panel was hit, with a dead patch in the corner.
-    const hit = width * (0.2 + random() * 0.6)
-    drawDeadLines(ctx, random, width, height, 10 + Math.floor(random() * 8), hit)
-    drawDeadLines(ctx, random, width, height, 4 + Math.floor(random() * 4))
-    drawInk(ctx, random, width * (0.82 + random() * 0.12), height * (0.82 + random() * 0.12), Math.min(width, height) * 0.16)
-    drawHairline(ctx, random, width, height, onLight)
-  }
-  for (const extra of impacts) drawImpact(ctx, extra, width, height, onLight)
+  drawExtraImpacts(ctx, impacts, width, height, style, background, gone)
+  return gone
 }
 
 function LockScreenClock() {
@@ -513,21 +377,48 @@ function LockScreenClock() {
   )
 }
 
+const CRACK_STYLES: { value: CrackStyle; label: string }[] = [
+  { value: 'realistic', label: 'Realistic glass' },
+  { value: 'hole', label: 'Missing piece' },
+  { value: 'drop', label: 'Phone drop' },
+  { value: 'tempered', label: 'Tempered glass' },
+  { value: 'spot', label: 'Black spot' },
+  { value: 'hairline', label: 'Hairline' },
+]
+const BROKEN_BACKGROUNDS: { value: BrokenBackground; label: string }[] = [
+  { value: 'wallpaper', label: 'Wallpaper' },
+  { value: 'lock', label: 'Lock screen' },
+  { value: 'black', label: 'Screen off' },
+  { value: 'white', label: 'White' },
+]
+
 export function BrokenScreen() {
-  const [style, setStyle] = useState<CrackStyle>('spider')
+  // Prank pages with the sidebar layout show every option as a row of the Settings card.
+  const sidebar = Boolean(useStageHeading()?.sidebar)
+  const [style, setStyle] = useState<CrackStyle>('realistic')
   const [background, setBackground] = useState<BrokenBackground>('black')
   const [seed, setSeed] = useState(48271)
   const [impacts, setImpacts] = useState<Impact[]>([])
   const [withSound, setWithSound] = useState(true)
   const { canvasRef, width, height, dpr } = useCanvasSize(2)
+  const drawn = useRef<{ scene: string; impacts: Impact[]; gone?: Path2D }>({ scene: '', impacts: [] })
 
   useEffect(() => {
     const canvas = canvasRef.current
     const ctx = canvas?.getContext('2d')
     if (!canvas || !ctx || !width) return
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-    ctx.clearRect(0, 0, width, height)
-    drawBrokenScene(ctx, width, height, { style, seed, background, impacts, withBackground: true })
+    // A click only adds a break: draw that one on top instead of redrawing the whole scene.
+    const scene = [style, seed, background, width, height, dpr].join()
+    const last = drawn.current
+    const added = last.scene === scene && impacts.length > last.impacts.length && last.impacts.every((item, i) => item === impacts[i])
+    let gone = last.gone
+    if (added) drawExtraImpacts(ctx, impacts.slice(last.impacts.length), width, height, style, background, last.gone)
+    else {
+      ctx.clearRect(0, 0, width, height)
+      gone = drawBrokenScene(ctx, width, height, { style, seed, background, impacts, withBackground: true })
+    }
+    drawn.current = { scene, impacts, gone }
   }, [style, seed, background, impacts, width, height, dpr, canvasRef])
 
   const addImpact = (event: React.MouseEvent<HTMLDivElement>) => {
@@ -543,6 +434,13 @@ export function BrokenScreen() {
       },
     ])
     if (withSound) playCrackSound()
+  }
+
+  const pickStyle = (value: CrackStyle) => {
+    setStyle(value)
+    setImpacts([])
+    // A black spot needs a lit picture behind it.
+    if (value === 'spot' && background === 'black') setBackground('wallpaper')
   }
 
   const newCrack = () => {
@@ -581,22 +479,36 @@ export function BrokenScreen() {
       badge="Simulation"
       compact
       controls={
+        sidebar ? (
+          <>
+            <ControlRow>
+              <CompactSelect
+              label="Crack style"
+              value={style}
+              onChange={pickStyle}
+              options={CRACK_STYLES}
+            />
+              <Segmented label="Background" value={background} onChange={setBackground} options={BROKEN_BACKGROUNDS} />
+              <Toggle label="Crack sound" checked={withSound} onChange={setWithSound} />
+            </ControlRow>
+            <ControlRow>
+              <ActionButton onClick={newCrack}>
+                <RotateCcw aria-hidden="true" />
+                {tx('New crack')}
+              </ActionButton>
+              <ActionButton onClick={download}>
+                <Download aria-hidden="true" />
+                {tx('Download PNG')}
+              </ActionButton>
+            </ControlRow>
+          </>
+        ) : (
         <>
           <CompactSelect
             label="Crack style"
             value={style}
-            onChange={(value) => {
-              setStyle(value)
-              setImpacts([])
-            }}
-            options={[
-              { value: 'spider', label: 'Spider web' },
-              { value: 'corner', label: 'Corner hit' },
-              { value: 'shattered', label: 'Shattered' },
-              { value: 'hairline', label: 'Hairline' },
-              { value: 'lcd', label: 'Bleeding LCD' },
-              { value: 'lines', label: 'Dead lines' },
-            ]}
+            onChange={pickStyle}
+            options={CRACK_STYLES}
           />
           <ActionButton onClick={newCrack}>
             <RotateCcw aria-hidden="true" />
@@ -621,6 +533,7 @@ export function BrokenScreen() {
             </ActionButton>
           </MoreMenu>
         </>
+        )
       }
     >
       <div className="absolute inset-0 cursor-crosshair">
@@ -702,7 +615,10 @@ void decrypt_payload(const uint8_t *in, uint8_t *out, size_t len) {
 
 `
 
+const TERMINAL_COLORS = ['#22c55e', '#f59e0b', '#22d3ee', '#ffffff']
+
 export function HackerTyper() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [length, setLength] = useState(0)
   const [speed, setSpeed] = useState(4)
   const [color, setColor] = useState('#22c55e')
@@ -718,7 +634,13 @@ export function HackerTyper() {
 
   useEffect(() => {
     const handleKey = (event: KeyboardEvent) => {
-      if (isTypingTarget(event.target) || !stageActive.current) return
+      const target = event.target as HTMLElement | null
+      // Typing starts straight away: no click on the terminal needed, unless a text field or menu has the keyboard.
+      if (isTypingTarget(target) && !target?.matches?.('input[type="range"], input[type="checkbox"]')) return
+      if (!stageActive.current) {
+        if (event.metaKey || event.ctrlKey || event.altKey || !/^[a-z0-9]$/i.test(event.key) || document.querySelector('[role="dialog"]')) return
+        scrollRef.current?.focus({ preventScroll: true })
+      }
       if (event.key === 'Escape') {
         setPopup(null)
         return
@@ -744,7 +666,7 @@ export function HackerTyper() {
       }
       if (event.metaKey || event.ctrlKey) return
       counts.current = { alt: 0, caps: 0 }
-      if (event.key.length === 1 || event.key === 'Enter' || event.key === 'Backspace' || event.key === 'Tab') {
+      if (event.key.length === 1 || event.key === 'Enter' || event.key === 'Backspace' || (event.key === 'Tab' && !event.shiftKey)) {
         event.preventDefault()
         setPopup(null)
         setLength((value) => value + speed)
@@ -759,6 +681,22 @@ export function HackerTyper() {
     if (element) element.scrollTop = element.scrollHeight
   }, [typed])
 
+  // Fullscreen starts from a button, which keeps the keyboard: hand it to the terminal.
+  useEffect(() => {
+    const takeKeys = () => {
+      if (document.fullscreenElement) scrollRef.current?.focus({ preventScroll: true })
+    }
+    document.addEventListener('fullscreenchange', takeKeys)
+    return () => document.removeEventListener('fullscreenchange', takeKeys)
+  }, [])
+
+  const clear = () => {
+    setLength(0)
+    setPopup(null)
+    scrollRef.current?.focus({ preventScroll: true })
+  }
+  const hint = 'text-xs font-medium text-foreground/60 [@media(hover:none)]:hidden'
+
   return (
     <ToolStage
       label="Hacker typer terminal"
@@ -766,12 +704,35 @@ export function HackerTyper() {
       disableShortcut
       onStageClick={() => {
         stageActive.current = true
+        setPopup(null)
         setLength((value) => value + speed * 3)
       }}
       controls={
+        sidebar ? (
+          <>
+            <ControlRow>
+              <Slider label="Characters per key" value={speed} min={1} max={12} onChange={setSpeed} />
+              <ColorInput label="Text color" value={color} onChange={setColor} presets={TERMINAL_COLORS} />
+            </ControlRow>
+            <ControlRow>
+              <ActionButton onClick={() => setPopup('granted')}>
+                <span className={hint}>Alt ×3</span>
+                {tx('Access granted')}
+              </ActionButton>
+              <ActionButton onClick={() => setPopup('denied')}>
+                <span className={hint}>Caps Lock ×3</span>
+                {tx('Access denied')}
+              </ActionButton>
+              <ActionButton onClick={clear}>
+                <RotateCcw aria-hidden="true" />
+                {tx('Clear')}
+              </ActionButton>
+            </ControlRow>
+          </>
+        ) : (
         <>
           <ControlRow>
-            <ActionButton onClick={() => setLength(0)}>
+            <ActionButton onClick={clear}>
               <RotateCcw aria-hidden="true" />
               {tx('Clear')}
             </ActionButton>
@@ -784,6 +745,7 @@ export function HackerTyper() {
             </MoreMenu>
           </ControlRow>
         </>
+        )
       }
     >
       <div
@@ -806,8 +768,8 @@ export function HackerTyper() {
             role="status"
             className={
               popup === 'granted'
-                ? 'border-2 border-green-500 bg-green-950/90 px-10 py-6 font-mono text-2xl font-bold tracking-widest text-green-400 sm:text-4xl'
-                : 'border-2 border-red-500 bg-red-950/90 px-10 py-6 font-mono text-2xl font-bold tracking-widest text-red-400 sm:text-4xl'
+                ? 'border-2 border-green-500 bg-green-950/90 mx-5 px-5 py-4 text-center font-mono text-lg font-bold tracking-widest sm:px-10 sm:py-6 text-green-400 sm:text-4xl'
+                : 'border-2 border-red-500 bg-red-950/90 mx-5 px-5 py-4 text-center font-mono text-lg font-bold tracking-widest sm:px-10 sm:py-6 text-red-400 sm:text-4xl'
             }
           >
             {popup === 'granted' ? tx('ACCESS GRANTED') : tx('ACCESS DENIED')}
@@ -844,6 +806,7 @@ function fakeLogLine(random: () => number) {
 }
 
 export function HackedScreen() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [style, setStyle] = useState<'red' | 'green'>('red')
   const [headline, setHeadline] = useState(() => tx('SYSTEM HACKED'))
   const [siren, setSiren] = useState(false)
@@ -903,31 +866,61 @@ export function HackedScreen() {
 
   const step = HACK_STEPS[Math.floor((progress / 100) * HACK_STEPS.length) % HACK_STEPS.length]
 
+  const restart = () => {
+    setLines([])
+    setProgress(0)
+    setCountdown(59)
+  }
+
+  const styleControl = (
+    <Segmented
+      label="Style"
+      value={style}
+      onChange={setStyle}
+      options={[
+        { value: 'red', label: 'Red alert' },
+        { value: 'green', label: 'Green terminal' },
+      ]}
+    />
+  )
+  const headlineControl = <TextInput label="Headline" value={headline} placeholder="SYSTEM HACKED" onChange={setHeadline} maxLength={24} />
+  const noteControl = <Toggle label="Show “just kidding” note" checked={showNote} onChange={setShowNote} />
+  const sirenControl = <Toggle label="Siren sound" checked={siren} onChange={setSiren} />
+
   return (
     <ToolStage
       label="Hacked screen simulation"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       badge="Simulation"
       className="bg-black"
       controls={
-        <ControlRow>
-          <Segmented
-            label="Style"
-            value={style}
-            onChange={setStyle}
-            options={[
-              { value: 'red', label: 'Red alert' },
-              { value: 'green', label: 'Green terminal' },
-            ]}
-          />
-          <Toggle label="Siren sound" checked={siren} onChange={setSiren} />
-          <MoreMenu>
-            <TextInput label="Headline" value={headline} onChange={setHeadline} maxLength={24} />
-            <Toggle label="Show “just kidding” note" checked={showNote} onChange={setShowNote} />
-          </MoreMenu>
-        </ControlRow>
+        sidebar ? (
+          <>
+            <ControlRow>
+              {styleControl}
+              {headlineControl}
+            </ControlRow>
+            <ControlRow>
+              {sirenControl}
+              {noteControl}
+              <ActionButton onClick={restart}>
+                <RotateCcw aria-hidden="true" />
+                {tx('Restart')}
+              </ActionButton>
+            </ControlRow>
+          </>
+        ) : (
+          <ControlRow>
+            {styleControl}
+            {sirenControl}
+            <MoreMenu>
+              {headlineControl}
+              {noteControl}
+            </MoreMenu>
+          </ControlRow>
+        )
       }
     >
       <div className="relative size-full overflow-hidden font-mono" style={{ color: accent }}>
@@ -947,9 +940,9 @@ export function HackedScreen() {
           }}
         />
         <div className="relative flex size-full flex-col items-center justify-center gap-3 px-4 pb-10 text-center sm:gap-4">
-          <p className="hack-blink text-xs font-bold tracking-[0.3em] sm:text-sm">{tx('⚠ WARNING ⚠ SECURITY BREACH DETECTED ⚠')}</p>
+          <p className="hack-blink text-[10px] font-bold tracking-[0.08em] sm:text-sm sm:tracking-[0.3em]">{tx('⚠ WARNING ⚠ SECURITY BREACH DETECTED ⚠')}</p>
           <p
-            className="hack-glitch text-4xl font-black uppercase leading-none tracking-tight text-white sm:text-6xl md:text-7xl"
+            className="hack-glitch text-[1.75rem] font-black uppercase leading-none tracking-tight text-white sm:text-6xl md:text-7xl"
             style={{ textShadow: `0 0 24px ${accent}` }}
           >
             {headline || tx('SYSTEM HACKED')}

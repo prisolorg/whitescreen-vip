@@ -10,7 +10,7 @@ export function FakeBsodGuidePtBr() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="styles-heading" title="Tela Azul da Morte Falsa: Windows 10, 11 e clássica">
-        <p className={p}>Escolha um estilo de BSOD falso no menu Estilo, abaixo da prévia. Cada um corresponde a uma tela azul real do Windows:</p>
+        <p className={p}>Escolha um estilo de BSOD falso em Estilo, nos ajustes. Cada um corresponde a uma tela azul real do Windows:</p>
         <Table
           caption="Estilos da tela azul da morte falsa"
           head={['Estilo', 'O que mostra']}
@@ -29,7 +29,7 @@ export function FakeBsodGuidePtBr() {
           informações sobre o erro e, em seguida, reiniciaremos para você.&quot; Abaixo, um contador sobe até 100% e um código de parada
           dá nome ao erro.
         </p>
-        <p className={p}>Abra Mais para escolher um destes códigos de parada reais:</p>
+        <p className={p}>Escolha nos ajustes um destes códigos de parada reais:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED e SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL e PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -48,7 +48,7 @@ export function FakeBsodGuidePtBr() {
         </ul>
         <h3 className={h3}>Comece com uma atualização falsa</h3>
         <p className={p}>
-          Para uma reação maior, abra primeiro a <Link href="/fake-windows-10-update" className={link}>atualização falsa Windows 10</Link>{' '}
+          Para uma reação maior, abra primeiro a <Link href="/fake-windows-update-screen" className={link}>atualização falsa Windows 10</Link>{' '}
           e toque em Ativar pegadinha de BSOD para a atualização &quot;travar&quot; em uma tela de erro do Windows. No celular ou tablet, o{' '}
           <Link href="/broken-screen" className={link}>efeito tela quebrada</Link> funciona melhor.
         </p>

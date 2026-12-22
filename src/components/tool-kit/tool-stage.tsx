@@ -5,9 +5,9 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties, type Reac
 import { Maximize, Play, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { isTypingTarget, useFullscreen } from './use-fullscreen'
-import { InRowContext } from './controls'
+import { InRowContext, PanelContext } from './controls'
 import { useTranslation } from '@/lib/i18n'
-import { STAGE_SIZE, TOOL_FIT_WIDTH, TOOL_STAGE, TOOL_PAGE_STAGE, StageDock, StageTitle, useStageHeading } from '@/components/screen-stage/stage-parts'
+import { SIDEBAR_STAGE, STAGE_SIZE, TOOL_FIT_WIDTH, TOOL_STAGE, TOOL_PAGE_STAGE, StageDock, StageTitle, useStageHeading } from '@/components/screen-stage/stage-parts'
 
 const HINT_DURATION_MS = 2500
 
@@ -66,11 +66,15 @@ export function ToolStage({
   // Studio layout: the title sits above the stage (drawn by the page), so no title band or overlay here.
   const studio = Boolean(heading?.studio)
   const attached = Boolean(heading?.attached)
+  // Sidebar layout: the controls go in a settings card beside the stage (screen tests keep their own bar).
+  const sidebar = Boolean(heading?.sidebar) && !test
   // Every tool page uses the compact layout (fixed stage size, one row of controls, extras in More).
   const compact = compactProp ?? studio
   const titleBand = Boolean(reserveHeadingSpace && heading && !studio)
   // Tools with their own toolbars (meeting screens): in the studio layout keep the stage clear of our overlays.
   const clearStage = studio && Boolean(reserveHeadingSpace)
+  // Sidebar layout with the tool's own bars (meeting screens): the card has Go fullscreen, so the corner button would only cover their buttons.
+  const ownBars = sidebar && Boolean(reserveHeadingSpace)
   const { ref, isFullscreen, isFallback, enter, exit, toggle } = useFullscreen()
   // One row of controls on every screen: when the row would wrap, tighten it step by step (data-tight, styles in
   // index.css): Fullscreen as an icon, then icon-only buttons, smaller gaps, and on phones no Fullscreen button and option
@@ -244,8 +248,7 @@ export function ToolStage({
     clickTimerRef.current = window.setTimeout(() => onStageClick?.(event), 250)
   }
 
-  return (
-    <div>
+  const stage = (
       <div className="relative">
         <div
           ref={ref}
@@ -259,8 +262,8 @@ export function ToolStage({
           className={cn(
             'relative isolate overflow-hidden',
             doubleClickFullscreen && 'touch-manipulation select-none',
-            isFullscreen ? 'h-full w-full' : studio ? (compact ? TOOL_PAGE_STAGE : TOOL_STAGE) : STAGE_SIZE,
-            attached && compact && !isFullscreen && 'rounded-b-none border-b-0 shadow-none',
+            isFullscreen ? 'h-full w-full' : sidebar ? SIDEBAR_STAGE : studio ? (compact ? TOOL_PAGE_STAGE : TOOL_STAGE) : STAGE_SIZE,
+            attached && compact && !sidebar && !isFullscreen && 'rounded-b-none border-b-0 shadow-none',
             isFallback && 'fixed inset-0 z-[100] h-dvh max-h-none rounded-none border-0',
             isFullscreen && !isHintVisible && 'cursor-none',
             className,
@@ -272,12 +275,14 @@ export function ToolStage({
             {typeof children === 'function' ? children({ isFullscreen, exit: exitStage }) : children}
           </div>
 
-          {badge && !(clearStage && !isFullscreen) && (
+          {badge && (sidebar || !(clearStage && !isFullscreen)) && (
             <span
               className={cn(
                 'pointer-events-none absolute z-20 rounded px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wider ring-1 opacity-70',
                 // With a reserved title band the badge sits in it, clear of the tool's own controls.
-                titleBand && !isFullscreen ? 'right-3 top-12' : 'bottom-2 left-2',
+                (titleBand || ownBars) && !isFullscreen ? 'right-3 top-12' : 'bottom-2 left-2',
+                // Meeting screens on phones: no free corner, so the badge would sit on a tile.
+                ownBars && !isFullscreen && 'max-sm:hidden',
                 chipClass,
               )}
             >
@@ -322,6 +327,7 @@ export function ToolStage({
               'absolute right-3 z-30 flex items-center gap-2 transition-opacity duration-300',
               isFullscreen ? 'top-3' : 'bottom-3',
               isFullscreen && !isHintVisible && 'pointer-events-none opacity-0',
+              ownBars && !isFullscreen && 'hidden',
             )}
           >
             {isFullscreen && (
@@ -351,6 +357,40 @@ export function ToolStage({
           <StageTitle title={tx(heading.title)} intro={reserveHeadingSpace ? undefined : heading.intro} tone={tone} scrim={!reserveHeadingSpace} compact={reserveHeadingSpace} />
         )}
       </div>
+  )
+
+  if (sidebar)
+    // Sidebar layout (prank pages, see ToolPage): the stage on the left and a Settings-style card on the right,
+    // exactly as tall as the stage, with every option as a row and Go fullscreen at the bottom.
+    return (
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-6">
+        <div className="min-w-0">{stage}</div>
+        <div className="min-w-0 lg:relative">
+          <section
+            aria-label={tx('Settings')}
+            className="flex flex-col gap-3 overflow-hidden rounded-[20px] border border-foreground/10 bg-card p-3.5 text-card-foreground shadow-sm lg:absolute lg:inset-0"
+          >
+            {controls && (
+              <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto">
+                <PanelContext.Provider value={true}>{controls}</PanelContext.Provider>
+              </div>
+            )}
+            <button
+              type="button"
+              onClick={toggle}
+              className="mt-auto inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-blue-600 text-[15px] font-semibold tracking-[-0.01em] text-white transition-[background-color,transform] duration-200 hover:bg-blue-700 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            >
+              <Maximize className="size-[18px]" aria-hidden="true" />
+              {tx('Go fullscreen')}
+            </button>
+          </section>
+        </div>
+      </div>
+    )
+
+  return (
+    <div>
+      {stage}
 
       {compact && studio ? (
         // Compact: one row, same width as the stage; Fullscreen is the main action, at the end.

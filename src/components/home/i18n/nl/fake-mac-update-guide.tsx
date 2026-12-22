@@ -17,7 +17,7 @@ export function FakeMacUpdateGuideNl() {
         </p>
         <ul className={ul}>
           <li>Kies een zwart of wit scherm dat bij de Mac past.</li>
-          <li>Open Meer om in te stellen hoe lang de update duurt (5 tot 120 minuten) en waar de balk begint.</li>
+          <li>Stel in de instellingen in hoe lang de update duurt (5 tot 120 minuten) en waar de balk begint.</li>
           <li>Zet Resterende tijd uit voor een balk die niets verraadt.</li>
         </ul>
       </Section>
@@ -37,7 +37,7 @@ export function FakeMacUpdateGuideNl() {
           Volledig scherm en het vult het hele scherm.
         </p>
         <p className={p}>
-          Wil je een andere computer foppen? Gebruik de <Link href="/fake-windows-10-update" className={link}>nep Windows 10 update</Link>,
+          Wil je een andere computer foppen? Gebruik de <Link href="/fake-windows-update-screen" className={link}>nep Windows 10 update</Link>,
           de <Link href="/fake-chrome-os-update" className={link}>nep Chrome OS update</Link> voor Chromebooks of de{' '}
           <Link href="/fake-ubuntu-update" className={link}>nep Ubuntu update</Link>. Voor telefoons probeer je het{' '}
           <Link href="/broken-screen" className={link}>gebroken scherm effect</Link>.

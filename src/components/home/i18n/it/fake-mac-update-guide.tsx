@@ -17,7 +17,7 @@ export function FakeMacUpdateGuideIt() {
         </p>
         <ul className={ul}>
           <li>Scegli uno schermo nero o bianco, come quello del Mac.</li>
-          <li>Apri «Altro» per impostare quanto dura l’aggiornamento (da 5 a 120 minuti) e da dove parte la barra.</li>
+          <li>Nelle impostazioni scegli quanto dura l’aggiornamento (da 5 a 120 minuti) e da dove parte la barra.</li>
           <li>Disattiva «Tempo rimanente» per una barra che non rivela nulla.</li>
         </ul>
       </Section>
@@ -37,7 +37,7 @@ export function FakeMacUpdateGuideIt() {
           su un iPhone in Safari. Tocca «Schermo intero» e riempie lo schermo.
         </p>
         <p className={p}>
-          Vuoi fare lo scherzo su un altro computer? Usa l’<Link href="/fake-windows-10-update" className={link}>aggiornamento falso Windows 10</Link>,
+          Vuoi fare lo scherzo su un altro computer? Usa l’<Link href="/fake-windows-update-screen" className={link}>aggiornamento falso Windows 10</Link>,
           l’<Link href="/fake-chrome-os-update" className={link}>aggiornamento falso Chrome OS</Link> per i Chromebook o l’
           <Link href="/fake-ubuntu-update" className={link}>aggiornamento falso Ubuntu</Link>. Per i telefoni, prova l’
           <Link href="/broken-screen" className={link}>effetto schermo rotto</Link>.

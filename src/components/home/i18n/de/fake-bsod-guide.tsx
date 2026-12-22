@@ -10,7 +10,7 @@ export function FakeBsodGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="styles-heading" title="Fake Bluescreen: Windows 10, 11 und klassisch">
-        <p className={p}>Wähle unter der Vorschau im Menü „Stil“ einen Stil für den Fake Bluescreen. Jeder entspricht einem echten Windows-Bluescreen:</p>
+        <p className={p}>Wähle in den Einstellungen unter „Stil“ einen Look für den Fake Bluescreen. Jeder entspricht einem echten Windows-Bluescreen:</p>
         <Table
           caption="Stile des Fake Bluescreens"
           head={['Stil', 'Was er zeigt']}
@@ -28,7 +28,7 @@ export function FakeBsodGuideDe() {
           Der moderne Windows-Fehlerbildschirm sagt: „Auf Ihrem PC ist ein Problem aufgetreten. Er muss neu gestartet werden. Wir sammeln nur
           einige Fehlerinformationen und starten dann für Sie neu.“ Darunter steigt ein Zähler auf 100 %, und ein Stoppcode nennt den Fehler.
         </p>
-        <p className={p}>Öffne „Mehr“, um einen dieser echten Stoppcodes auszuwählen:</p>
+        <p className={p}>Wähle in den Einstellungen einen dieser echten Stoppcodes:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED und SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL und PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -47,7 +47,7 @@ export function FakeBsodGuideDe() {
         </ul>
         <h3 className={h3}>Fang mit einem falschen Update an</h3>
         <p className={p}>
-          Für eine größere Reaktion öffnest du zuerst die <Link href="/fake-windows-10-update" className={link}>Windows 10 Update Simulation</Link>{' '}
+          Für eine größere Reaktion öffnest du zuerst die <Link href="/fake-windows-update-screen" className={link}>Windows 10 Update Simulation</Link>{' '}
           und tippst dann auf „BSOD-Streich auslösen“, damit das Update in einen Windows-Absturzbildschirm „abstürzt“. Auf Handy oder Tablet
           funktioniert der <Link href="/broken-screen" className={link}>Displayschaden-Effekt</Link> besser.
         </p>

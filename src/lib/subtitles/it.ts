@@ -59,7 +59,7 @@ export const it: LocalizedSubtitles = {
     stopwatch: 'Premi la barra spaziatrice per avviare e L per registrare un giro.',
 
     // Schermi finti
-    'fake-windows-10-update': 'Passa a schermo intero con un finto aggiornamento di Windows 10 per ingannare un amico.',
+    'fake-windows-update-screen': 'Scegli Windows 11, 10, 7 o XP e passa a schermo intero per ingannare un amico.',
     'fake-windows-11-update': 'Mostra a schermo intero la schermata scura di aggiornamento di Windows 11 per uno scherzo.',
     'fake-blue-screen-of-death': 'Passa a schermo intero con una finta schermata di crash, poi svela lo scherzo.',
     'fake-mac-update': 'Mostra a schermo intero un finto aggiornamento macOS con una sottile barra di avanzamento.',

@@ -9,21 +9,21 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 export function BrokenScreenGuidePtBr() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="styles-heading" title="Estilos do Efeito Tela Quebrada: trincada, estilhaçada e LCD danificado">
+      <Section wide id="styles-heading" title="Estilos do Efeito Tela Quebrada: trincada, estilhaçada ou com um pedaço faltando">
         <p className={p}>
-          Escolha um tipo de rachadura abaixo da prévia e toque ou clique em qualquer ponto para trincar o vidro ali. Cada toque adiciona
+          Escolha um tipo de rachadura nos ajustes e toque ou clique em qualquer ponto para trincar o vidro ali. Cada toque adiciona
           mais uma rachadura, então a tela trincada se espalha como um vidro de verdade.
         </p>
         <Table
           caption="Estilos do efeito tela quebrada e como eles ficam"
           head={['Estilo', 'Parece']}
           rows={[
-            ['Teia de aranha', 'A clássica tela trincada: rachaduras longas saindo de um único impacto'],
-            ['Batida no canto', 'Um celular que caiu de quina'],
-            ['Estilhaçada', 'Uma tela estilhaçada, com vidro esmigalhado por toda parte'],
+            ['Vidro realista', 'Estilhaçado por completo: todo o vidro em cacos ao redor de um impacto, com pó de vidro'],
+            ['Pedaço faltando', 'Uma tela trincada sem um pedaço do vidro, com rachaduras em volta do buraco'],
+            ['Queda do celular', 'Um celular que caiu de quina, com rachaduras longas atravessando a tela'],
+            ['Vidro temperado', 'Uma tela estilhaçada em centenas de pedacinhos de vidro'],
+            ['Mancha preta', 'Uma mancha preta com borda violeta e alguns pixels mortos, para notebook e celular; aparece melhor em um fundo claro'],
             ['Trinca fina', 'Uma rachadura fina e realista, fácil de não notar de primeira'],
-            ['LCD vazando', 'Manchas pretas e coloridas, como tinta, de um painel danificado'],
-            ['Linhas mortas', 'Linhas verticais brilhantes, como uma tela rachada perdendo colunas'],
           ]}
         />
       </Section>
@@ -31,7 +31,7 @@ export function BrokenScreenGuidePtBr() {
       <Section wide id="computer-heading" title="Efeito Tela Quebrada no computador, notebook ou Chromebook">
         <ul className={ul}>
           <li>Para simular uma tela de computador quebrada, abra esta página no notebook, PC, Chromebook ou smart TV que você quer usar na pegadinha.</li>
-          <li>Escolha Tela desligada ou Papel de parede em Mais para que a tela trincada pareça a área de trabalho de verdade.</li>
+          <li>Escolha Tela desligada ou Papel de parede nos ajustes para que a tela trincada pareça a área de trabalho de verdade.</li>
           <li>Pressione F ou toque em Tela cheia e adicione algumas rachaduras onde a tela levaria uma pancada.</li>
           <li>Afaste-se e espere. O cursor some sozinho quando ninguém mexe no mouse.</li>
         </ul>
@@ -64,7 +64,7 @@ export function BrokenScreenGuidePtBr() {
 
       <Section wide id="image-heading" title="Imagem e papel de parede do Efeito Tela Quebrada">
         <p className={p}>
-          Prefere uma imagem de tela quebrada em vez do efeito ao vivo? Trinque o vidro do jeito que quiser, abra Mais e use Baixar PNG.
+          Prefere uma imagem de tela quebrada em vez do efeito ao vivo? Trinque o vidro do jeito que quiser, e use Baixar PNG nos ajustes.
           Defina a imagem como tela de bloqueio do celular ou papel de parede do computador para uma pegadinha que dura o dia todo.
         </p>
       </Section>

@@ -15,8 +15,8 @@ export function FakeZoomMeetingGuideNl() {
           “praat”, een opnamelabel en de bekende werkbalk met een rode knop Beëindigen.
         </p>
         <ul className={ul}>
-          <li>Open Meer om je eigen Vergadertitel te typen.</li>
-          <li>Zet Cameravoorbeeld inschakelen aan om je eigen camera in de tegel “Jij” te zetten. Het beeld blijft op je apparaat.</li>
+          <li>Typ in de instellingen je eigen Vergadertitel.</li>
+          <li>Zet Je camera aan in de instellingen om je eigen beeld in de tegel “Jij” te zetten. Het beeld blijft op je apparaat.</li>
           <li>Druk op F of tik op Volledig scherm, zodat de nepvergadering het hele scherm vult.</li>
         </ul>
       </Section>

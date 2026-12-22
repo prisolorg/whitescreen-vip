@@ -12,7 +12,7 @@ export function HackedScreenGuideDe() {
       <Section wide id="how-heading" title="Gehackter Bildschirm Simulator: So richtest du den Streich ein">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Wähle einen Stil: „Rot-Alarm“ oder „Grünes Terminal“.</li>
-          <li>Öffne „Mehr“, um deine eigene Überschrift einzugeben (standardmäßig SYSTEM GEHACKT) oder den Hinweis „War nur Spaß“ auszublenden.</li>
+          <li>Gib in den Einstellungen deine eigene Überschrift ein (standardmäßig SYSTEM GEHACKT) oder blende den Hinweis „War nur Spaß“ aus.</li>
           <li>Schalte „Sirene“ ein, wenn du einen Alarm willst.</li>
           <li>Tippe doppelt oder drück F für Vollbild und lass den Computer dann stehen, bis dein Freund ihn findet.</li>
         </ol>

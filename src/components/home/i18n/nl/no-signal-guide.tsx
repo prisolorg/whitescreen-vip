@@ -20,7 +20,7 @@ export function NoSignalGuideNl() {
           ]}
         />
         <ul className={ul}>
-          <li>Open Meer om de Melding en de Ingangsnaam (standaard HDMI 1) te wijzigen.</li>
+          <li>Wijzig in de instellingen de Melding en de Ingangsnaam (standaard HDMI 1).</li>
           <li>Zet de toon van 1 kHz aan voor de klassieke piep van een testsignaal.</li>
           <li>Druk op F of tik op Volledig scherm, zodat het geen signaal scherm een tv, monitor of laptop vult.</li>
         </ul>
@@ -50,7 +50,7 @@ export function NoSignalGuideNl() {
         </ul>
         <p className={p}>
           Meer schermgrappen: de <Link href="/hacked-screen" className={link}>gehackt scherm simulator</Link> en de{' '}
-          <Link href="/fake-windows-10-update" className={link}>nep Windows 10 update</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>nep Windows 10 update</Link>.
         </p>
       </Section>
 

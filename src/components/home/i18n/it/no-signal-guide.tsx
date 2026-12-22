@@ -20,7 +20,7 @@ export function NoSignalGuideIt() {
           ]}
         />
         <ul className={ul}>
-          <li>Apri «Altro» per cambiare il «Messaggio» e il «Nome dell’ingresso» (HDMI 1 di default).</li>
+          <li>Nelle impostazioni cambia il «Messaggio» e il «Nome dell’ingresso» (HDMI 1 di default).</li>
           <li>Attiva il tono a 1 kHz per il classico bip del segnale di prova.</li>
           <li>Premi F o tocca «Schermo intero», così lo schermo nessun segnale riempie una TV, un monitor o un portatile.</li>
         </ul>
@@ -50,7 +50,7 @@ export function NoSignalGuideIt() {
         </ul>
         <p className={p}>
           Altri scherzi sullo schermo: il <Link href="/hacked-screen" className={link}>simulatore schermo hackerato</Link> e l’
-          <Link href="/fake-windows-10-update" className={link}>aggiornamento falso Windows 10</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>aggiornamento falso Windows 10</Link>.
         </p>
       </Section>
 

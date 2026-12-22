@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Elige con el control de velocidad lo rápido que sube el porcentaje.',
+      'Ajusta Duración de la actualización y Empezar en para decidir cuánto tarda en llegar al 100 %.',
       'Pulsa Pantalla completa o F para que la simulación llene la pantalla y oculte el navegador.',
       'Aléjate y deja que avance. Pulsa Pausa para que parezca atascada.',
       'Pulsa Esc para salir y revelar la broma.',
@@ -193,7 +193,7 @@ export const es: ToolTranslations = {
       features: ['Código real que sale al aporrear teclas', 'Avisos de acceso concedido y denegado', 'Velocidad y color del texto ajustables', 'Aspecto de terminal a pantalla completa'],
       benefits: ['Escena hacker al instante para vídeos y bromas', 'Una forma divertida de acercar a los niños al código', 'Gratis, sin instalar nada'],
     },
-    steps: ['Haz clic en el terminal y escribe lo que sea, o toca la pantalla en el móvil.', 'Cambia la velocidad para decidir cuántos caracteres salen por tecla.', 'Pulsa Alt tres veces para «ACCESS GRANTED» o Bloq Mayús tres veces para «ACCESS DENIED».', 'Usa el botón Pantalla completa o F11 para el efecto completo, y Esc para salir.'],
+    steps: ['Escribe lo que sea en el teclado, o toca la pantalla en el móvil.', 'Cambia la velocidad para decidir cuántos caracteres salen por tecla.', 'Pulsa Alt tres veces para «ACCESS GRANTED» o Bloq Mayús tres veces para «ACCESS DENIED».', 'Usa el botón Pantalla completa o F11 para el efecto completo, y Esc para salir.'],
     useCases: [
       { title: 'Impresionar a amigos', description: 'Parece un genio mientras tecleas sin sentido.' },
       { title: 'Cine y streaming', description: 'Genera imágenes de «hackeo» convincentes para vídeos.' },
@@ -208,8 +208,8 @@ export const es: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'El simulador de pantalla hackeada muestra un falso aviso de «tu sistema ha sido hackeado» con texto con fallos, registros que corren, una barra de progreso y una cuenta atrás. Es una broma inofensiva: no se accede ni se cambia nada, y al acabar la cuenta un mensaje revela que era broma.',
-      features: ['Estilos alerta roja y terminal verde', 'Titular, registros y cuenta atrás personalizables', 'Sirena opcional', 'Termina con un mensaje claro de «es broma»'],
+      answer: 'El simulador de pantalla hackeada muestra un falso aviso de «tu sistema ha sido hackeado» con texto con fallos, registros que corren, una barra de progreso y una cuenta atrás. Es una broma inofensiva: no se accede ni se cambia nada, y una pequeña nota en la pantalla avisa de que es broma.',
+      features: ['Estilos alerta roja y terminal verde', 'Titular personalizable, registros y cuenta atrás', 'Sirena opcional', 'Nota opcional de «es broma»'],
       benefits: ['Broma inofensiva que parece dramática', 'Atrezo para cine, directos y salas de escape', 'Funciona sin conexión en el navegador'],
     },
     steps: ['Elige un estilo (alerta roja o terminal verde) y el texto a mostrar.', 'Activa o desactiva la sirena; solo suena cuando la inicias.', 'Pon pantalla completa y deja el dispositivo para que tu amigo lo encuentre.', 'Pulsa Esc o mueve el ratón para mostrar el botón de cerrar.'],

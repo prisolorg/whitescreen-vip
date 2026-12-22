@@ -3,7 +3,7 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
  * Sahte Windows 11 Güncellemesi (Türkçe). Windows 11 aramalarını hedefler; genel "sahte Windows güncelleme ekranı"
- * /fake-windows-10-update sayfasına aittir ve aşağıda bağlantısı verilir. Düğme adları aracın Türkçe arayüzüyle aynıdır.
+ * /fake-windows-update-screen sayfasına aittir ve aşağıda bağlantısı verilir. Düğme adları aracın Türkçe arayüzüyle aynıdır.
  */
 export function FakeWindows11UpdateGuideTr() {
   return (
@@ -37,7 +37,7 @@ export function FakeWindows11UpdateGuideTr() {
           head={['Ekran', 'Görünümü', 'Sayfa']}
           rows={[
             ['Windows 11', 'Siyah ekran, dönen halka, sade yüzde', 'Bu sayfa'],
-            ['Windows 10', 'Dönen noktalar ve "Güncellemeler üzerinde çalışılıyor. %14 tamamlandı"', <Link key="w10" href="/fake-windows-10-update" className={link}>Sahte Windows güncelleme ekranı</Link>],
+            ['Windows 10', 'Dönen noktalar ve "Güncellemeler üzerinde çalışılıyor. %14 tamamlandı"', <Link key="w10" href="/fake-windows-update-screen" className={link}>Sahte Windows güncelleme ekranı</Link>],
             ['Windows XP', 'İlerleme çubuklu nostaljik kurulum ekranı', <Link key="xp" href="/fake-windows-xp-update" className={link}>Sahte Windows XP kurulumu</Link>],
             ['Çökme ekranı', 'Mavi ölüm ekranı', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Sahte mavi ölüm ekranı</Link>],
           ]}

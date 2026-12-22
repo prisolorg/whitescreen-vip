@@ -9,42 +9,52 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 export function FakeWindowsUpdateGuideTr() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Sahte Windows 10 Güncellemesi Ekranı Nasıl Çalışır?">
+      <Section wide id="how-heading" title="Sahte Windows Güncellemesi: Beş Sürüm">
         <p className={p}>
-          Bu sahte Windows güncelleme ekranı, Windows 10’un &quot;Güncellemeler üzerinde çalışılıyor&quot; ekranını yeniden oluşturur: koyu
-          bir arka plan, dönen bir yükleme simgesi, yavaşça yükselen bir yüzde ve tanıdık &quot;Bilgisayarınızı kapatmayın. Bu işlem biraz
-          zaman alacak.&quot; yazısı.
+          Görünümü ayarlar kartındaki Windows sürümü bölümünden seçin. Her biri kendi döneminin gerçek güncelleme ekranını taklit eder; hiçbir şey indirilmez veya yüklenmez.
         </p>
         <ul className={ul}>
-          <li>Yüzde kendiliğinden yükselir ve %100’den sonra yeniden başlar; bu yüzden bu sahte yükleme ekranı hiç bitmez.</li>
-          <li>Güncellemenin takılmış gibi görünmesi için Duraklat ile dondurun.</li>
-          <li>Güncellemeyi hızlandırmak veya yavaşlatmak için Daha fazla menüsünü açın.</li>
-          <li>Tarayıcıyı gizlemek için F tuşuna basın veya Tam Ekran’a dokunun. Fare hareketsizken imleç gizlenir.</li>
+          <li>Windows 11: dönen beyaz halka, &quot;Güncellemeler üzerinde çalışılıyor&quot; ve altında yüzde.</li>
+          <li>Windows 10: dönen altı nokta ve &quot;Bilgisayarınızı kapatmayın. Bu biraz zaman alabilir.&quot;</li>
+          <li>Windows 7: mavi arka plan, &quot;Windows güncelleştirmeleri yapılandırılıyor&quot; ve &quot;Bilgisayarınızı kapatmayın.&quot;</li>
+          <li>XP: bloklu ilerleme çubuğu ve kurulum mesajlarıyla mavi kurulum ekranı.</li>
+          <li>XP açılışı: siyah üzerinde logo ve kayan üç mavi blok. Yüzde yoktur, bu yüzden Duraklat yalnızca blokları durdurur.</li>
         </ul>
       </Section>
 
-      <Section wide id="prank-heading" title="Sahte Windows 10 Güncellemesi Şakası: Nasıl Kurulur?">
+      <Section wide id="prank-heading" title="Sahte Windows Güncellemesi Şakası: Nasıl Kurulur?">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Bu sahte güncellemeyi şaka yapmak istediğiniz bilgisayarda açın.</li>
-          <li>Tüm ekranı kaplaması için F tuşuna basın veya Tam Ekran’a dokunun.</li>
-          <li>Uzaklaşın. Onlar beklerken yüzde yükselmeye devam eder.</li>
-          <li>Sürpriz bir son için BSOD şakasını başlat’a dokunun; güncelleme mavi ekranla &quot;başarısız olur&quot;.</li>
-          <li>Bitirmek için Esc tuşuna basın. Bilgisayarda hiçbir şey değişmez.</li>
+          <li>Bilgisayara uyan Windows sürümünü seçin.</li>
+          <li>Güncelleme süresini ve başlangıç yüzdesini ayarlayın; örneğin %10’dan 60 dk ya da hızlı bir bitiş için %80’den 10 dk.</li>
+          <li>Tam ekran’a tıklayın veya F’ye basın. Fare durunca imleç gizlenir.</li>
+          <li>Uzaklaşın ve yüzdenin yükselmesini izleyin. Sürpriz için BSOD şakasını başlat’a tıklayın.</li>
+          <li>Şakayı açıklamak için Esc’ye basın. Bilgisayarda hiçbir şey değişmez.</li>
         </ol>
+        <Table
+          caption="Sahte güncelleme ayarları"
+          head={['Ayar', 'Ne yapar']}
+          rows={[
+            ['Windows sürümü', '11, 10, 7, XP kurulumu veya XP açılışı'],
+            ['Güncelleme süresi', '%0’dan %100’e 5 ila 120 dakika; varsayılan 30'],
+            ['Başlangıç', 'İlk gösterilen yüzde, %0 ila %90; varsayılan %10'],
+            ['Duraklat / Devam et', 'Yüzdeyi dondurur, güncelleme takılmış görünür'],
+            ['Yeniden başlat', 'Başlangıç değerinizden yeniden başlar'],
+            ['BSOD şakasını başlat', 'Güncellemeyi mavi ekranla değiştirir; Güncellemeyi geri getir ile geri döner'],
+          ]}
+        />
+        <p className={p}>%100’e ulaşınca ekran üç saniye bekler ve yeniden başlar, yani güncelleme hiç bitmez.</p>
         <p className={p}>
           Yalnızca çökme ekranı mı istiyorsunuz? <Link href="/fake-blue-screen-of-death" className={link}>Sahte mavi ölüm ekranını</Link>{' '}
           kullanın ya da camı <Link href="/broken-screen" className={link}>kırık ekran efekti</Link> ile çatlatın.
         </p>
       </Section>
 
-      <Section wide id="systems-heading" title="Sahte Windows 10 Güncellemesi Dışında: Windows 11, XP ve Diğer Sistemler">
+      <Section wide id="systems-heading" title="Sahte Windows Güncellemesi ve Diğer Sistemler">
         <Table
           caption="Her sistem için sahte güncelleme ekranları"
           head={['Sistem', 'Sahte güncelleme ekranı']}
           rows={[
-            ['Windows 11', <Link key="w11" href="/fake-windows-11-update" className={link}>Sahte Windows 11 güncellemesi</Link>],
-            ['Windows XP', <Link key="xp" href="/fake-windows-xp-update" className={link}>Sahte Windows XP kurulumu</Link>],
-            ['Windows XP açılışı', <Link key="xpb" href="/fake-windows-xp-boot" className={link}>Sahte Windows XP başlangıcı</Link>],
+            ['Windows 11, 10, 7, XP', 'Bu sayfa: Windows sürümü seçimi'],
             ['Mac', <Link key="mac" href="/fake-mac-update" className={link}>Sahte Mac güncellemesi</Link>],
             ['Chromebook', <Link key="cros" href="/fake-chrome-os-update" className={link}>Sahte Chrome OS güncellemesi</Link>],
             ['Ubuntu / Linux', <Link key="ub" href="/fake-ubuntu-update" className={link}>Sahte Ubuntu terminal güncellemesi</Link>],
@@ -53,7 +63,7 @@ export function FakeWindowsUpdateGuideTr() {
         />
       </Section>
 
-      <Section wide id="real-heading" title="Sahte Windows 10 Güncellemesi mi, Takılan Gerçek Bir Güncelleme mi?">
+      <Section wide id="real-heading" title="Sahte Windows Güncellemesi mi, Takılan Gerçek Bir Güncelleme mi?">
         <p className={p}>
           Gerçek bir Windows güncelleme ekranı veya Windows yükleme ekranı takılmış gibi görünüyorsa bu sayfa onu düzeltemez, ama şu
           adımlar genellikle işe yarar:

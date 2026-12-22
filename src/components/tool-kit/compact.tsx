@@ -1,10 +1,10 @@
 'use client'
 
-import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { useContext, useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { ChevronDown, SlidersHorizontal } from 'lucide-react'
 import { tx } from '@/lib/tx'
 import { cn } from '@/lib/utils'
-import { InRowContext } from './controls'
+import { InRowContext, PANEL_ROW, PanelContext } from './controls'
 
 /**
  * Compact tool controls (one row under a fixed-size stage): only what visitors come for stays in the row,
@@ -24,6 +24,28 @@ export function CompactSelect<T extends string>({
   onChange: (value: T) => void
 }) {
   const id = useId()
+  // Sidebar settings card: a row with the label on the left and the menu on the right.
+  if (useContext(PanelContext))
+    return (
+      <div className={PANEL_ROW}>
+        <label htmlFor={id}>{tx(label)}</label>
+        <div className="relative -my-1 min-w-0">
+          <select
+            id={id}
+            value={value}
+            onChange={(event) => onChange(event.target.value as T)}
+            className="h-8 w-full cursor-pointer appearance-none truncate rounded-lg bg-foreground/[0.07] py-0 pl-3 pr-8 text-[13px] font-medium hover:bg-foreground/[0.11]"
+          >
+            {options.map((option) => (
+              <option key={option.value} value={option.value}>
+                {tx(option.label)}
+              </option>
+            ))}
+          </select>
+          <ChevronDown className="pointer-events-none absolute right-2.5 top-1/2 size-3.5 -translate-y-1/2 opacity-60" aria-hidden="true" />
+        </div>
+      </div>
+    )
   return (
     <div className="flex items-center gap-2 text-sm font-semibold">
       <label htmlFor={id} className="whitespace-nowrap max-sm:sr-only">
@@ -50,6 +72,12 @@ export function CompactSelect<T extends string>({
 
 /** "More" button with a pop-up panel above it for the less used options. */
 export function MoreMenu({ children, label = 'More options' }: { children: ReactNode; label?: string }) {
+  // Sidebar settings card: there's room for everything, so no pop-up: the options are rows of the group.
+  if (useContext(PanelContext)) return <>{children}</>
+  return <MoreMenuPopup label={label}>{children}</MoreMenuPopup>
+}
+
+function MoreMenuPopup({ children, label }: { children: ReactNode; label: string }) {
   const [open, setOpen] = useState(false)
   // Which edge of the button the panel lines up with, so it opens towards the room on screen.
   const [alignRight, setAlignRight] = useState(false)

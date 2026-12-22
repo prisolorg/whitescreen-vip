@@ -59,7 +59,7 @@ export const tr: LocalizedSubtitles = {
     stopwatch: 'Süre ölçmeye başlamak için boşluk tuşuna, tur kaydetmek için L tuşuna basın.',
 
     // Sahte ekranlar
-    'fake-windows-10-update': 'Bir arkadaşınızı kandırmak için sahte Windows 10 güncellemesiyle tam ekrana geçin.',
+    'fake-windows-update-screen': "Windows 11, 10, 7 veya XP'yi seçin ve bir arkadaşınızı kandırmak için tam ekrana geçin.",
     'fake-windows-11-update': 'Şaka olarak koyu Windows 11 güncelleme ekranını tam ekranda gösterin.',
     'fake-blue-screen-of-death': 'Sahte bir çökme ekranıyla tam ekrana geçin, sonra şakayı açıklayın.',
     'fake-mac-update': 'İnce ilerleme çubuklu sahte bir macOS güncellemesini tam ekranda gösterin.',

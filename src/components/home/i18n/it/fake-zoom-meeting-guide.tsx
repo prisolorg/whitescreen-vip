@@ -16,8 +16,8 @@ export function FakeZoomMeetingGuideIt() {
           «Termina».
         </p>
         <ul className={ul}>
-          <li>Apri «Altro» per scrivere il tuo «Titolo della riunione».</li>
-          <li>Attiva «Attiva anteprima fotocamera» per mettere la tua fotocamera nel riquadro «Tu». Il video resta sul tuo dispositivo.</li>
+          <li>Nelle impostazioni scrivi il tuo «Titolo della riunione».</li>
+          <li>Attiva «La tua fotocamera» per mettere la tua fotocamera nel riquadro «Tu». Il video resta sul tuo dispositivo.</li>
           <li>Premi F o tocca «Schermo intero», così la finta riunione riempie tutto lo schermo.</li>
         </ul>
       </Section>

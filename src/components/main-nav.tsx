@@ -76,7 +76,7 @@ function ToolLink({ tool, onNavigate }: { tool: Tool; onNavigate: () => void }) 
       onClick={onNavigate}
       className="flex min-h-10 items-center gap-2.5 rounded-lg px-2.5 py-1.5 text-sm font-medium transition-colors hover:bg-accent"
     >
-      <ToolThumb tool={tool} className="h-5 w-7 shrink-0 rounded-[5px] [&_span]:text-[8px]" />
+      <ToolThumb tool={tool} className={cn('h-5 w-7 shrink-0 rounded-[5px] [&_span]:text-[8px]', tool.category === 'fake-screens' && '[&_span]:hidden')} />
       <span className="truncate">{language === 'en' ? linkLabelEn(tool.slug, tool.name) : getLocalizedTool(tool, language).name}</span>
     </Link>
   )

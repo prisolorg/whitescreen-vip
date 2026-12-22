@@ -30,6 +30,9 @@ import { GreenScreenGuideTr } from '@/components/home/i18n/tr/green-screen-guide
 import { BlueScreenGuideTr } from '@/components/home/i18n/tr/blue-screen-guide'
 import { RedScreenGuideTr } from '@/components/home/i18n/tr/red-screen-guide'
 import { PinkScreenGuideTr } from '@/components/home/i18n/tr/pink-screen-guide'
+import { GrayScreenGuideTr } from '@/components/home/i18n/tr/gray-screen-guide'
+import { OrangeScreenGuideTr } from '@/components/home/i18n/tr/orange-screen-guide'
+import { PurpleScreenGuideTr } from '@/components/home/i18n/tr/purple-screen-guide'
 import { WhiteScreenGuideTr } from '@/components/home/i18n/tr/white-screen-guide'
 
 /** Turkish (siz-form like the Turkish UI, Turkish UI button names, Turkish search terms). */
@@ -102,7 +105,7 @@ export const tr: LanguageGuides = {
         {
           question: 'Sahte Zoom toplantısı kameramı kullanıyor mu?',
           answer:
-            'Yalnızca Kamera önizlemesini aç seçeneğini etkinleştirirseniz. Görüntünüz kendi kutucuğunuzda görünür ve cihazınızdan hiç çıkmaz; hiçbir şey kaydedilmez veya yüklenmez. Mikrofon hiç kullanılmaz.',
+            'Yalnızca ayarlardaki Kameranız anahtarını açarsanız. Görüntünüz kendi kutucuğunuzda görünür ve cihazınızdan hiç çıkmaz; hiçbir şey kaydedilmez veya yüklenmez. Mikrofon hiç kullanılmaz.',
         },
         {
           question: 'Sahte Zoom toplantısında ses var mı?',
@@ -110,7 +113,7 @@ export const tr: LanguageGuides = {
         },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuideTr,
       faqs: [
         {
@@ -119,7 +122,11 @@ export const tr: LanguageGuides = {
         },
         {
           question: 'Sahte Windows güncellemesini takılmış gibi gösterebilir miyim?',
-          answer: 'Evet. Duraklat’a basın, yüzde olduğu yerde durur. Ne kadar hızlı yükseleceğini değiştirmek için Daha fazla menüsünü açın.',
+          answer: 'Evet. Duraklat’a basın, yüzde olduğu yerde durur. Ya da 120 dakikaya kadar uzun bir süre seçin, böylece neredeyse hiç ilerlemez.',
+        },
+        {
+          question: 'Hangi Windows sürümleri var?',
+          answer: 'Beş tane: Windows 11, Windows 10, Windows 7, XP kurulumu ve XP açılışı. Ayarlar kartındaki Windows sürümü bölümünden değiştirin.',
         },
         {
           question: 'Sahte Windows güncellemesi Mac’te veya Chromebook’ta çalışır mı?',
@@ -153,11 +160,11 @@ export const tr: LanguageGuides = {
         },
         {
           question: 'Mavi ölüm ekranı neden artık siyah?',
-          answer: 'Yeni Windows 11 sürümleri çökme ekranını mavi yerine siyah gösterir. Bu görünüm için Stil menüsünden Siyah (yeni) seçeneğini seçin.',
+          answer: 'Yeni Windows 11 sürümleri çökme ekranını mavi yerine siyah gösterir. Bu görünüm için Stil bölümünden Siyah (yeni) seçeneğini seçin.',
         },
         {
           question: 'Mavi ölüm ekranındaki durdurma kodunu değiştirebilir miyim?',
-          answer: 'Evet. Daha fazla menüsünü açın ve CRITICAL_PROCESS_DIED veya MEMORY_MANAGEMENT gibi bir durdurma kodu seçin. Ekranda hemen güncellenir.',
+          answer: 'Evet. Ayarlardan CRITICAL_PROCESS_DIED veya MEMORY_MANAGEMENT gibi bir durdurma kodu seçin. Ekranda hemen güncellenir.',
         },
       ],
     },
@@ -170,7 +177,7 @@ export const tr: LanguageGuides = {
         },
         {
           question: 'Sahte Mac güncellemesini saatlerce sürdürebilir miyim?',
-          answer: 'Daha fazla altından güncelleme süresini 120 dakikaya ayarlayın. Çubuk dolduğunda ekran yeniden başlar ve güncelleme baştan başlar; böylece istediğiniz kadar çalışabilir.',
+          answer: 'Ayarlardan güncelleme süresini 120 dakikaya ayarlayın. Çubuk dolduğunda ekran yeniden başlar ve güncelleme baştan başlar; böylece istediğiniz kadar çalışabilir.',
         },
       ],
     },
@@ -494,11 +501,11 @@ export const tr: LanguageGuides = {
         },
         {
           question: 'SİNYAL YOK yazısını değiştirebilir miyim?',
-          answer: 'Evet. Kendi mesajınızı (en fazla 24 karakter) ve HDMI 2 veya AV gibi giriş adını yazmak için Daha fazla menüsünü açın.',
+          answer: 'Evet. Ayarlarda kendi mesajınızı (en fazla 24 karakter) ve HDMI 2 veya AV gibi giriş adını yazın.',
         },
         {
           question: 'TV renk çubuklarındaki bip sesi nedir?',
-          answer: 'Yayıncıların ses seviyelerini ayarlamak için renk çubuklarıyla birlikte çaldığı sabit 1 kHz test tonudur. 1 kHz ton düğmesiyle açın.',
+          answer: 'Yayıncıların ses seviyelerini ayarlamak için renk çubuklarıyla birlikte çaldığı sabit 1 kHz test tonudur. Ayarlardaki 1 kHz ton anahtarıyla açın.',
         },
       ],
     },
@@ -674,6 +681,73 @@ export const tr: LanguageGuides = {
         },
       ],
     },
+    gray: {
+      Guide: GrayScreenGuideTr,
+      faqs: [
+        {
+          question: 'Grey screen mi, gray screen mi?',
+          answer: 'İkisi de doğrudur. Grey İngiliz, gray Amerikan yazımıdır; renk aynı nötr #808080’dir.',
+        },
+        {
+          question: 'Homojenlik testi için en iyi gri seviyesi hangisi?',
+          answer: 'Kirli ekran etkisi ve renk tonu için %50, karanlık bir odada arka ışık sızması ve bulutlanma için %5–10, koyu köşeler için %75 kullanın.',
+        },
+        {
+          question: 'Gri ekranım neden lekeli görünüyor?',
+          answer: 'Büyük LCD ve OLED panellerde bir miktar düzensizlik normaldir. Lekeler spor yayınları veya web sayfaları gibi günlük içerikte de belirginse panel garanti toleransının dışında olabilir.',
+        },
+        {
+          question: 'Açık gri bir ekranı nasıl elde ederim?',
+          answer: 'Açık gri (#BFBFBF) için önizlemenin altından %75 Gri seviyesini seçin. Fazla loş görünüyorsa Parlaklık’ı %100’e çıkarın.',
+        },
+      ],
+    },
+    orange: {
+      Guide: OrangeScreenGuideTr,
+      faqs: [
+        {
+          question: 'Gece turuncu ışık beyazdan daha mı iyidir?',
+          answer: 'Evet, düşük parlaklıkta. Gece ekranınızı turuncuya çevirdiğinizde mavi kanal olmaz; mavi de beyaz ışığın uyanık kalmayla en çok ilişkilendirilen kısmıdır.',
+        },
+        {
+          question: 'Turuncu ekran neden kırmızı görünüyor?',
+          answer: 'Sıcak bir gece filtresi veya canlı bir renk modu turuncuyu kırmızıya doğru itebilir. Gerçek rengi görmek için standart veya sRGB moduna geçin.',
+        },
+        {
+          question: 'Fotoğraf ışığı olarak kullanabilir miyim?',
+          answer: 'Evet, yakın çekimler için. %100 parlaklıkta tam turuncu ekran gösteren bir tablet veya monitör yumuşak, sıcak bir ışık verir; daha fazla ışık için parlaklığı artırmak yerine ekranı yaklaştırın.',
+        },
+        {
+          question: 'Amber tonunu nasıl elde ederim?',
+          answer: 'Loş bir amber-turuncu parıltı (#804000) için Parlaklık’ı yaklaşık %50’ye düşürün. Daha sarımsı bir amber için #FFC100 gösteren Sıcak ayarındaki [sarı ekranı](/yellow-screen) kullanın.',
+        },
+        {
+          question: 'Ekranımda düzensiz renk olup olmadığını kontrol edebilir mi?',
+          answer: 'Kabaca. Turuncu yeşil alt pikselleri yarım güçte çalıştırır; bu yüzden panel boyunca sarımsı veya kırmızımsı görünen alanlar düzensiz renge işaret eder. [Ekran renk testi](/screen-color-test) bunu daha ayrıntılı kontrol eder.',
+        },
+      ],
+    },
+    purple: {
+      Guide: PurpleScreenGuideTr,
+      faqs: [
+        {
+          question: 'UV veya kara ışık olarak çalışır mı?',
+          answer: 'Hayır. Ekranlar ultraviyole yaymaz; bu yüzden mor ekran floresan boyayı parlatamaz veya UV mürekkebini ortaya çıkaramaz.',
+        },
+        {
+          question: 'Bu morun renk kodu nedir?',
+          answer: '#8000FF’tür (RGB 128, 0, 255), canlı bir menekşe. Sıcak daha kırmızımsı #80008D, Soğuk daha mavimsi #6F00FF, %50 parlaklık ise koyu #400080 gösterir.',
+        },
+        {
+          question: 'Mor ekran neden mavi görünüyor?',
+          answer: 'Ekranınızın kırmızısı mavisinden zayıftır veya soğuk bir renk sıcaklığı ayarlıdır. Önizlemenin altından Sıcak’ı seçin veya ekranı daha sıcak bir moda ya da sRGB moduna geçirin.',
+        },
+        {
+          question: 'Açık mor veya lavanta nasıl elde edilir?',
+          answer: '[Mor arka plan](/backgrounds/purple-background) sayfasında leylak, lavanta veya eflatunu seçin. Bu mor ekran canlı menekşedir ve Parlaklık kaydırıcısıyla açılmaz, koyulaşır.',
+        },
+      ],
+    },
   },
   backgrounds: {
     'green-background': {
@@ -807,7 +881,7 @@ export const tr: LanguageGuides = {
     'dvd-screensaver': 'DVD ekran koruyucu nedir?',
     'broken-screen': 'Kırık ekran efekti nedir?',
     'fake-zoom-meeting': 'Sahte Zoom toplantı ekranı nedir?',
-    'fake-windows-10-update': 'Sahte Windows 10 güncellemesi nedir?',
+    'fake-windows-update-screen': 'Sahte Windows güncellemesi nedir?',
     'fake-windows-11-update': 'Sahte Windows 11 güncellemesi nedir?',
     'fake-blue-screen-of-death': 'Sahte mavi ölüm ekranı nedir?',
     'fake-mac-update': 'Sahte Mac güncellemesi nedir?',
@@ -836,5 +910,8 @@ export const tr: LanguageGuides = {
     'blue-screen': 'Mavi ekran nedir?',
     'yellow-screen': 'Sarı ekran nedir?',
     'pink-screen': 'Pembe ekran nedir?',
+    'gray-screen': 'Gri ekran nedir?',
+    'orange-screen': 'Turuncu ekran nedir?',
+    'purple-screen': 'Mor ekran nedir?',
   },
 }

@@ -4,7 +4,7 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 /**
  * Sections for the Fake Windows 11 Update page (English). The main keyword sits in the H1 only; other headings describe
  * the task. It targets the Windows 11 keywords (~2.5K); the generic "fake windows update screen" terms belong to
- * /fake-windows-10-update, linked below. Facts match FakeUpdateScreen (os="win11"): black screen, spinning ring,
+ * /fake-windows-update-screen, linked below. Facts match FakeUpdateScreen (os="win11"): black screen, spinning ring,
  * "Working on updates", the percentage on its own line, "Please keep your computer on and plugged in."; starts at 12%,
  * climbs in random steps, restarts after 100%; Update Speed 1–10 (default 3); Pause / Resume; Trigger BSOD Prank.
  */
@@ -58,7 +58,7 @@ export function FakeWindows11UpdateGuide() {
           head={['Screen', 'Looks like', 'Page']}
           rows={[
             ['Windows 11', 'Black screen, spinning ring, percentage on its own line', 'This page'],
-            ['Windows 10', 'Six spinning dots and "Working on updates 12% complete."', <Link key="w10" href="/fake-windows-10-update" className={link}>Fake Windows update screen</Link>],
+            ['Windows 10', 'Six spinning dots and "Working on updates 12% complete."', <Link key="w10" href="/fake-windows-update-screen" className={link}>Fake Windows update screen</Link>],
             ['Windows XP', 'Blue installer counting "Installing update N of 18"', <Link key="xp" href="/fake-windows-xp-update" className={link}>Fake Windows XP update</Link>],
             ['Crash screen', 'Blue or black screen of death with a stop code', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Fake blue screen of death</Link>],
           ]}

@@ -8,7 +8,8 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * screen (2.4K); mentions your pc ran into a problem, blue screen prank, bsod simulator. "blue screen" alone (40.5K) belongs to
  * the Blue Screen color page. Line phrases: "make your computer look like it crashed", "prank a friend with a blue screen".
  * Facts match FakeBlueScreen: styles Windows 10 (#0078D7), Windows 11 (#0063B1), Black (new) and Classic (XP/7, #0000AA);
- * 8 stop codes under More; "Reach 100% in" 10–120 s (default 30); the counter climbs in uneven steps and stops at 100%;
+ * 8 stop codes in the settings card, each with its real bug check number on Classic; "Reach 100% in" 10–120 s (default 30); the
+ * counter climbs in uneven steps and stops at 100%;
  * Restart counter; the QR block is decorative. Black has no sad face or QR and says "Your device ran into a problem".
  */
 export function FakeBsodGuide() {
@@ -17,7 +18,7 @@ export function FakeBsodGuide() {
       {/* Cluster: bsod screen / windows blue screen / black screen of death / bsod simulator (~26K) */}
       <Section wide id="styles-heading" title="Style Menu">
         <p className={p}>
-          Pick a look from the Style menu under the preview. Each version of the fake blue screen of death matches a real Windows blue
+          Pick a look under Style in the settings. Each version of the fake blue screen of death matches a real Windows blue
           screen or the newer black screen of death, so it works as a simple BSOD simulator in any browser:
         </p>
         <Table
@@ -45,7 +46,7 @@ export function FakeBsodGuide() {
           100%.
         </p>
         <h3 className={h3}>Error Codes</h3>
-        <p className={p}>Open More and choose one of eight real codes. Critical process died is the one most people recognize:</p>
+        <p className={p}>Choose one of eight real codes under Stop code. Critical process died is the one most people recognize:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED and SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL and PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -70,7 +71,7 @@ export function FakeBsodGuide() {
         </ol>
         <h3 className={h3}>Update Combo</h3>
         <p className={p}>
-          For a bigger reaction, open the <Link href="/fake-windows-10-update" className={link}>fake Windows update screen</Link> first,
+          For a bigger reaction, open the <Link href="/fake-windows-update-screen" className={link}>fake Windows update screen</Link> first,
           then tap Trigger BSOD Prank so the update &quot;crashes&quot; into a fake BSOD. On a phone or tablet, the{' '}
           <Link href="/broken-screen" className={link}>broken screen prank</Link> works better.
         </p>

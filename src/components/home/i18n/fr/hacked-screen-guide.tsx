@@ -12,7 +12,7 @@ export function HackedScreenGuideFr() {
       <Section wide id="how-heading" title="Blague de l'écran piraté : comment la préparer">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Choisissez un style : « Alerte rouge » ou « Terminal vert ».</li>
-          <li>Ouvrez « Plus » pour saisir votre propre titre (SYSTÈME PIRATÉ par défaut) ou masquer la note « c’est une blague ».</li>
+          <li>Dans les réglages, saisissez votre propre titre (SYSTÈME PIRATÉ par défaut) ou masquez la note « c’est une blague ».</li>
           <li>Activez « Sirène » si vous voulez une alarme.</li>
           <li>Touchez deux fois ou appuyez sur F pour le plein écran, puis laissez l&apos;ordinateur à votre ami.</li>
         </ol>

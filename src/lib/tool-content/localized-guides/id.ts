@@ -64,7 +64,7 @@ export const id: LanguageGuides = {
     'broken-screen': {
       Guide: BrokenScreenGuideId,
       faqs: [
-        { question: 'Bisakah prank layar retak merusak layar saya?', answer: 'Tidak. Ini hanya gambar yang digambar di browser Anda. Tekan Esc atau tutup tab dan layar kembali normal.' },
+        { question: 'Bisakah broken screen prank merusak layar saya?', answer: 'Tidak. Ini hanya gambar yang digambar di browser Anda. Tekan Esc atau tutup tab dan layar kembali normal.' },
         { question: 'Apakah prank layar retak berfungsi di Chromebook?', answer: 'Ya. Alat ini berjalan di browser modern apa pun, termasuk Chromebook, komputer Windows dan Mac, HP, tablet, dan browser smart TV. Tidak ada yang dipasang.' },
         { question: 'Bagaimana memakai prank layar retak secara bertanggung jawab?', answer: 'Jangan terlalu lama, pilih orang yang akan tertawa, jangan pernah memakainya untuk mendapatkan uang atau informasi, dan segera ungkapkan leluconnya.' },
       ],
@@ -72,23 +72,24 @@ export const id: LanguageGuides = {
     'fake-zoom-meeting': {
       Guide: FakeZoomMeetingGuideId,
       faqs: [
-        { question: 'Apakah rapat Zoom palsu ini terhubung ke Zoom?', answer: 'Tidak. Ini simulasi bergaya Zoom yang independen dan tidak berafiliasi dengan Zoom Video Communications. Tidak ada yang bisa bergabung, dan tidak ada yang dikirim ke mana pun.' },
-        { question: 'Apakah rapat Zoom palsu memakai kamera saya?', answer: 'Hanya jika Anda menyalakan Aktifkan pratinjau kamera. Video Anda muncul di kotak Anda sendiri dan tidak pernah keluar dari perangkat; tidak ada yang direkam atau diunggah. Mikrofon tidak pernah dipakai.' },
+        { question: 'Apakah fake Zoom meeting ini terhubung ke Zoom?', answer: 'Tidak. Ini simulasi bergaya Zoom yang independen dan tidak berafiliasi dengan Zoom Video Communications. Tidak ada yang bisa bergabung, dan tidak ada yang dikirim ke mana pun.' },
+        { question: 'Apakah rapat Zoom palsu memakai kamera saya?', answer: 'Hanya jika Anda menyalakan Kamera Anda di pengaturan. Video Anda muncul di kotak Anda sendiri dan tidak pernah keluar dari perangkat; tidak ada yang direkam atau diunggah. Mikrofon tidak pernah dipakai.' },
         { question: 'Apakah rapat Zoom palsu punya suara?', answer: 'Tidak, rapatnya tanpa suara. Untuk video rapat palsu, tambahkan suara atau obrolan di editor video Anda.' },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuideId,
       faqs: [
-        { question: 'Bisakah layar update Windows palsu merusak komputer saya?', answer: 'Tidak. Ini hanya halaman di browser Anda. Tidak ada yang dipasang atau diubah, dan menekan Esc atau menutup tab akan mengakhirinya.' },
-        { question: 'Bisakah update Windows palsu dibuat terlihat macet?', answer: 'Bisa. Tekan Jeda dan persentase berhenti di tempatnya. Buka Lainnya untuk mengubah seberapa cepat persentase naik.' },
+        { question: 'Bisakah fake Windows update merusak komputer saya?', answer: 'Tidak. Ini hanya halaman di browser Anda. Tidak ada yang dipasang atau diubah, dan menekan Esc atau menutup tab akan mengakhirinya.' },
+        { question: 'Bisakah update Windows palsu dibuat terlihat macet?', answer: 'Bisa. Tekan Jeda dan persentase berhenti di tempatnya. Atau atur durasi panjang, hingga 120 menit, agar hampir tidak bergerak.' },
+        { question: 'Versi Windows apa saja yang tersedia?', answer: 'Lima: Windows 11, Windows 10, Windows 7, setup XP, dan boot XP. Ganti di Versi Windows pada kartu pengaturan.' },
         { question: 'Apakah update Windows palsu berfungsi di Mac atau Chromebook?', answer: 'Ya. Alat ini berjalan di browser modern apa pun, jadi Anda juga bisa menampilkan update Windows palsu di Mac, Chromebook, atau tablet.' },
       ],
     },
     'fake-windows-11-update': {
       Guide: FakeWindows11UpdateGuideId,
       faqs: [
-        { question: 'Apakah update Windows 11 palsu ini asli?', answer: 'Tidak. Ini halaman di browser Anda yang terlihat seperti layar update Windows 11. Tidak ada yang dipasang, dan Esc atau menutup tab akan mengakhirinya.' },
+        { question: 'Apakah fake Windows 11 update ini asli?', answer: 'Tidak. Ini halaman di browser Anda yang terlihat seperti layar update Windows 11. Tidak ada yang dipasang, dan Esc atau menutup tab akan mengakhirinya.' },
         { question: 'Berapa lama update Windows 11 palsu berlangsung?', answer: 'Tidak pernah selesai: persentase mulai lagi setelah 100%. Gunakan Jeda untuk menahannya di satu angka, atau buka Lainnya untuk mengubah kecepatan.' },
         { question: 'Bisakah update Windows 11 palsu dijalankan di Mac atau Chromebook?', answer: 'Ya. Alat ini berjalan di browser modern apa pun, jadi layar update Windows 11 juga berfungsi di Mac, Chromebook, tablet, dan HP.' },
       ],
@@ -96,16 +97,16 @@ export const id: LanguageGuides = {
     'fake-blue-screen-of-death': {
       Guide: FakeBsodGuideId,
       faqs: [
-        { question: 'Bisakah layar biru kematian palsu merusak komputer saya?', answer: 'Tidak. Ini gambar di browser Anda. Komputer tetap berjalan normal, dan menekan Esc atau menutup tab akan mengakhirinya.' },
-        { question: 'Mengapa layar biru kematian sekarang berwarna hitam?', answer: 'Rilis Windows 11 terbaru menampilkan layar crash berwarna hitam, bukan biru. Pilih Hitam (baru) di menu Gaya untuk tampilan itu.' },
-        { question: 'Bisakah kode stop di layar biru kematian diubah?', answer: 'Bisa. Buka Lainnya dan pilih kode stop, misalnya CRITICAL_PROCESS_DIED atau MEMORY_MANAGEMENT. Kode langsung berubah di layar.' },
+        { question: 'Bisakah fake blue screen of death merusak komputer saya?', answer: 'Tidak. Ini gambar di browser Anda. Komputer tetap berjalan normal, dan menekan Esc atau menutup tab akan mengakhirinya.' },
+        { question: 'Mengapa layar biru kematian sekarang berwarna hitam?', answer: 'Rilis Windows 11 terbaru menampilkan layar crash berwarna hitam, bukan biru. Pilih Hitam (baru) di bagian Gaya untuk tampilan itu.' },
+        { question: 'Bisakah kode stop di layar biru kematian diubah?', answer: 'Bisa. Pilih kode stop di pengaturan, misalnya CRITICAL_PROCESS_DIED atau MEMORY_MANAGEMENT. Kode langsung berubah di layar.' },
       ],
     },
     'fake-mac-update': {
       Guide: FakeMacUpdateGuideId,
       faqs: [
         { question: 'Apakah update Mac palsu ini dibuat oleh Apple?', answer: 'Bukan. Ini simulasi independen dari layar update bergaya macOS dan tidak berafiliasi dengan Apple. Tidak ada yang dipasang atau diubah di Mac Anda.' },
-        { question: 'Bisakah update Mac palsu dibuat berjam-jam?', answer: 'Atur Durasi pembaruan ke 120 menit di menu Lainnya. Saat bilah penuh, layar dimulai ulang dan update mulai lagi, jadi bisa berjalan selama yang Anda mau.' },
+        { question: 'Bisakah update Mac palsu dibuat berjam-jam?', answer: 'Atur Durasi pembaruan ke 120 menit di pengaturan. Saat bilah penuh, layar dimulai ulang dan update mulai lagi, jadi bisa berjalan selama yang Anda mau.' },
       ],
     },
     'pomodoro-timer': {
@@ -248,9 +249,9 @@ export const id: LanguageGuides = {
     'no-signal-screen': {
       Guide: NoSignalGuideId,
       faqs: [
-        { question: 'Bagaimana cara menampilkan layar tanpa sinyal di TV saya?', answer: 'Buka halaman ini di browser TV, atau cast atau sambungkan laptop, lalu tekan F atau ketuk Layar Penuh.' },
-        { question: 'Bisakah teks TIDAK ADA SINYAL diubah?', answer: 'Bisa. Buka Lainnya untuk mengetik Pesan Anda sendiri (hingga 24 karakter) dan Nama input, seperti HDMI 2 atau AV.' },
-        { question: 'Apa bunyi bip pada bilah warna TV?', answer: 'Nada uji 1 kHz yang stabil, yang diputar stasiun TV bersama bilah warna untuk menyelaraskan level audio. Nyalakan dengan tombol nada 1 kHz.' },
+        { question: 'Bagaimana cara menampilkan no signal screen di TV saya?', answer: 'Buka halaman ini di browser TV, atau cast atau sambungkan laptop, lalu tekan F atau ketuk Layar Penuh.' },
+        { question: 'Bisakah teks TIDAK ADA SINYAL diubah?', answer: 'Bisa. Di pengaturan, ketik Pesan Anda sendiri (hingga 24 karakter) dan Nama input, seperti HDMI 2 atau AV.' },
+        { question: 'Apa bunyi bip pada bilah warna TV?', answer: 'Nada uji 1 kHz yang stabil, yang diputar stasiun TV bersama bilah warna untuk menyelaraskan level audio. Nyalakan lewat sakelar Nada 1 kHz di pengaturan.' },
       ],
     },
   },
@@ -291,7 +292,7 @@ export const id: LanguageGuides = {
     green: {
       Guide: GreenScreenGuideId,
       faqs: [
-        { question: 'Apa itu green screen of death?', answer: 'Itu versi hijau dari layar biru kematian Windows, yang muncul saat build Windows Insider Preview crash. Konsol Xbox juga bisa tertahan di layar loading hijau. Ingin menampilkannya untuk iseng? Coba [layar biru kematian palsu](/fake-blue-screen-of-death).' },
+        { question: 'Apa itu green screen of death?', answer: 'Itu versi hijau dari layar biru kematian Windows, yang muncul saat build Windows Insider Preview crash. Konsol Xbox juga bisa tertahan di layar loading hijau. Ingin menampilkannya untuk iseng? Coba [fake blue screen of death](/fake-blue-screen-of-death).' },
         { question: 'Bisakah layar hijau dipakai di HP?', answer: 'Bisa, untuk benda kecil dan close-up. Buka halaman ini, naikkan kecerahan, masuk ke layar penuh, dan nyalakan Biarkan layar tetap menyala. Untuk apa pun yang lebih besar dari HP, gunakan kain hijau atau latar di editor Anda.' },
         { question: 'Apakah situs layar hijau ini menghapus latar belakang saya?', answer: 'Tidak. Halaman ini menampilkan hijau solid dan memungkinkan Anda mengunduh gambar hijau. Penghapusan latar dilakukan di aplikasi video atau streaming Anda, seperti OBS, CapCut, Zoom, atau Teams.' },
       ],
@@ -299,7 +300,7 @@ export const id: LanguageGuides = {
     blue: {
       Guide: BlueScreenGuideId,
       faqs: [
-        { question: 'Apakah layar biru ini sama dengan layar biru kematian Windows?', answer: 'Bukan. Ini layar warna biru polos untuk pencahayaan, pengujian, dan editing. Tidak menampilkan error dan tidak memengaruhi komputer Anda. Mencari layar error untuk prank? Coba [layar biru kematian palsu](/fake-blue-screen-of-death).' },
+        { question: 'Apakah layar biru ini sama dengan layar biru kematian Windows?', answer: 'Bukan. Ini layar warna biru polos untuk pencahayaan, pengujian, dan editing. Tidak menampilkan error dan tidak memengaruhi komputer Anda. Mencari layar error untuk prank? Coba [fake blue screen of death](/fake-blue-screen-of-death).' },
         { question: 'Bisakah layar biru dipakai di laptop, PC, atau HP?', answer: 'Bisa. Layar ini berjalan di browser modern apa pun. Ketuk dua kali untuk layar penuh, nyalakan Biarkan layar tetap menyala, dan gunakan penggeser Kecerahan untuk mengatur nuansanya.' },
         { question: 'Mengapa layar biru murni terlihat sangat gelap?', answer: 'Mata kita paling tidak peka terhadap biru, jadi biru murni tampak jauh lebih gelap daripada hijau atau merah pada kecerahan yang sama. Itu normal dan bukan kerusakan.' },
       ],
@@ -458,12 +459,12 @@ export const id: LanguageGuides = {
     'yellow-screen': 'Apa itu layar kuning?',
     'pink-screen': 'Apa itu layar merah muda?',
     'dvd-screensaver': 'Apa itu screensaver logo DVD?',
-    'broken-screen': 'Apa itu efek layar retak?',
-    'fake-zoom-meeting': 'Apa itu layar rapat Zoom palsu?',
-    'fake-windows-10-update': 'Apa itu pembaruan palsu Windows 10?',
-    'fake-windows-11-update': 'Apa itu pembaruan palsu Windows 11?',
-    'fake-blue-screen-of-death': 'Apa itu layar biru kematian palsu?',
-    'fake-mac-update': 'Apa itu pembaruan palsu Mac?',
+    'broken-screen': 'Apa itu Broken Screen Prank?',
+    'fake-zoom-meeting': 'Apa itu Fake Zoom Meeting?',
+    'fake-windows-update-screen': 'Apa itu fake Windows update screen?',
+    'fake-windows-11-update': 'Apa itu Fake Windows 11 Update?',
+    'fake-blue-screen-of-death': 'Apa itu Fake Blue Screen of Death?',
+    'fake-mac-update': 'Apa itu Fake Mac Update?',
     'pomodoro-timer': 'Apa itu timer Pomodoro?',
     'flip-clock-screensaver': 'Apa itu screensaver jam flip?',
     'zoom-lighting': 'Apa itu pencahayaan panggilan video?',
@@ -480,7 +481,7 @@ export const id: LanguageGuides = {
     'screen-color-test': 'Apa itu uji warna layar monitor?',
     'frame-rate-test': 'Apa itu tes frame rate?',
     'oled-gray-test': 'Apa itu uji abu-abu OLED?',
-    'hacked-screen': 'Apa itu simulator layar diretas?',
-    'no-signal-screen': 'Apa itu layar tanpa sinyal?',
+    'hacked-screen': 'Apa itu Hacked Screen?',
+    'no-signal-screen': 'Apa itu No Signal Screen?',
   },
 }

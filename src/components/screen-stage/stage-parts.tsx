@@ -54,6 +54,9 @@ export const TOOL_STAGE_FIXED =
 /** Tool pages only: 10% smaller than TOOL_STAGE_FIXED so the related tools under it start above the fold. */
 export const TOOL_PAGE_STAGE = TOOL_STAGE_FIXED.replace('calc(59vh*16/9)', 'calc(53vh*16/9)')
 
+/** Sidebar layout (prank pages): the stage fills its column (about 60% of the page), at most 60vh tall at 16:9. */
+export const SIDEBAR_STAGE = TOOL_STAGE_FIXED.replace('calc(59vh*16/9)', 'calc(60vh*16/9)')
+
 /** Page heading that the stage shows on top of itself. Tool pages provide it; ToolStage reads it. */
 export type StageHeading = {
   title: string
@@ -62,6 +65,8 @@ export type StageHeading = {
   studio?: boolean
   /** Controls bar joined to the bottom of the stage as one piece (tool pages). */
   attached?: boolean
+  /** Controls in a settings card beside the stage instead of a bar under it (ToolStage). */
+  sidebar?: boolean
 }
 export const StageHeadingContext = createContext<StageHeading | null>(null)
 export const useStageHeading = () => useContext(StageHeadingContext)

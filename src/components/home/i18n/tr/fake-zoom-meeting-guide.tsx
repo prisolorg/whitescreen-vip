@@ -15,8 +15,8 @@ export function FakeZoomMeetingGuideTr() {
           bir çerçeve, Kaydediliyor rozeti ve kırmızı Bitir düğmeli tanıdık araç çubuğunu gösterir.
         </p>
         <ul className={ul}>
-          <li>Kendi toplantı başlığınızı yazmak için Daha fazla menüsünü açın.</li>
-          <li>Kendi kameranızı &quot;Siz&quot; kutucuğuna koymak için Kamera önizlemesini aç’ı etkinleştirin. Görüntü cihazınızda kalır.</li>
+          <li>Ayarlarda kendi toplantı başlığınızı yazın.</li>
+          <li>Kendi kameranızı &quot;Siz&quot; kutucuğuna koymak için ayarlardaki Kameranız anahtarını açın. Görüntü cihazınızda kalır.</li>
           <li>Sahte toplantının tüm ekranı kaplaması için F tuşuna basın veya Tam Ekran’a dokunun.</li>
         </ul>
       </Section>

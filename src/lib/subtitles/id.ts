@@ -59,7 +59,7 @@ export const id: LocalizedSubtitles = {
     stopwatch: 'Tekan Spasi untuk mulai menghitung dan L untuk mencatat lap.',
 
     // Layar palsu
-    'fake-windows-10-update': 'Tampilkan update Windows 10 palsu dalam layar penuh untuk mengerjai teman.',
+    'fake-windows-update-screen': 'Pilih Windows 11, 10, 7 atau XP lalu tampilkan layar penuh untuk mengerjai teman.',
     'fake-windows-11-update': 'Tampilkan layar update Windows 11 yang gelap dalam layar penuh sebagai prank.',
     'fake-blue-screen-of-death': 'Tampilkan layar crash palsu dalam layar penuh, lalu ungkapkan leluconnya.',
     'fake-mac-update': 'Tampilkan update macOS palsu dengan bilah kemajuan tipis dalam layar penuh.',

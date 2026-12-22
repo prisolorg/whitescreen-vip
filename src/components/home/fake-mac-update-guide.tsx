@@ -66,7 +66,7 @@ export function FakeMacUpdateGuide() {
       <Section wide id="setup-heading" title="Setup Steps">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Open this page on the Mac you want to prank and pick Black or White to match its startup look.</li>
-          <li>Open More and set Update time. A long one, like 120 minutes, keeps the bar barely moving.</li>
+          <li>In the settings, set Update time. A long one, like 120 minutes, keeps the bar barely moving.</li>
           <li>Press F or click Fullscreen. The menu bar, Dock and cursor disappear.</li>
           <li>Walk away, then press Esc to end the joke.</li>
         </ol>
@@ -103,7 +103,7 @@ export function FakeMacUpdateGuide() {
         </p>
         <p className={p}>
           Want a look that matches another system? Try the{' '}
-          <Link href="/fake-windows-10-update" className={link}>fake Windows update</Link>, the{' '}
+          <Link href="/fake-windows-update-screen" className={link}>fake Windows update</Link>, the{' '}
           <Link href="/fake-chrome-os-update" className={link}>fake Chromebook update</Link> or the{' '}
           <Link href="/fake-ubuntu-update" className={link}>fake Ubuntu update</Link>. For phones, the{' '}
           <Link href="/broken-screen" className={link}>broken screen prank</Link> is a quick alternative.

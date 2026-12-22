@@ -9,41 +9,52 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 export function FakeWindowsUpdateGuideNl() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Nep Windows 10 update-scherm: zo werkt het">
+      <Section wide id="how-heading" title="Nep Windows update: vijf versies">
         <p className={p}>
-          Dit nep Windows update-scherm bootst het Windows 10-scherm “Bezig met updates” na: een donkere achtergrond, een draaiende
-          laadindicator, een percentage dat langzaam oploopt en de bekende melding “Zet de pc niet uit. Dit kan even duren.”
+          Kies de look onder Windows-versie in de instellingenkaart. Elke look bootst een echt updatescherm uit zijn tijd na, en er wordt niets gedownload of geïnstalleerd.
         </p>
         <ul className={ul}>
-          <li>Het percentage stijgt vanzelf en begint na 100% opnieuw, dus dit nep laadscherm wordt nooit klaar.</li>
-          <li>Met Pauze zet je het stil, zodat de update vast lijkt te zitten.</li>
-          <li>Open Meer om de update sneller of langzamer te maken.</li>
-          <li>Druk op F of tik op Volledig scherm om de browser te verbergen. De cursor verdwijnt als de muis stilstaat.</li>
+          <li>Windows 11: draaiende witte ring, &quot;Bezig met updates&quot; en het percentage eronder.</li>
+          <li>Windows 10: zes draaiende puntjes en &quot;Zet de pc niet uit. Dit kan even duren.&quot;</li>
+          <li>Windows 7: blauwe achtergrond, &quot;Windows-updates configureren&quot; en &quot;Zet de computer niet uit.&quot;</li>
+          <li>XP: het blauwe installatiescherm met blokjesbalk en installatieberichten.</li>
+          <li>XP opstarten: het logo op zwart met drie schuivende blauwe blokjes. Zonder percentage, dus Pauze stopt alleen de blokjes.</li>
         </ul>
       </Section>
 
-      <Section wide id="prank-heading" title="Nep Windows 10 update als grap: zo stel je het in">
+      <Section wide id="prank-heading" title="Nep Windows update als grap: zo stel je het in">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Open deze nep update op de computer die je wilt foppen.</li>
-          <li>Druk op F of tik op Volledig scherm, zodat hij het hele scherm bedekt.</li>
-          <li>Loop weg. Het percentage blijft oplopen terwijl de ander wacht.</li>
-          <li>Voor een extra draai tik je op BSOD-grap starten en “mislukt” de update met een blauw scherm.</li>
-          <li>Druk op Esc om te stoppen. Er verandert niets aan de computer.</li>
+          <li>Kies de Windows-versie die bij de computer past.</li>
+          <li>Stel de updateduur en het startpercentage in, bijvoorbeeld 60 min vanaf 10%, of 10 min vanaf 80% voor een snel einde.</li>
+          <li>Klik op Volledig scherm of druk op F. De cursor verdwijnt als de muis stilstaat.</li>
+          <li>Loop weg en laat het percentage oplopen. Voor de twist klik je op BSOD-grap starten.</li>
+          <li>Druk op Esc om de grap te onthullen. Er verandert niets aan de computer.</li>
         </ol>
+        <Table
+          caption="Instellingen van de nep update"
+          head={['Instelling', 'Wat het doet']}
+          rows={[
+            ['Windows-versie', '11, 10, 7, XP-installatie of XP opstarten'],
+            ['Updateduur', '5 tot 120 minuten van 0 tot 100%; standaard 30'],
+            ['Starten bij', 'Het eerste percentage, 0 tot 90%; standaard 10%'],
+            ['Pauze / Hervatten', 'Zet het percentage stil, zodat de update vast lijkt te zitten'],
+            ['Herstarten', 'Begint weer bij je startpercentage'],
+            ['BSOD-grap', 'Wisselt de update voor een blauw scherm; Update herstellen brengt hem terug'],
+          ]}
+        />
+        <p className={p}>Bij 100% blijft het scherm drie seconden staan en begint dan opnieuw, dus de update wordt nooit klaar.</p>
         <p className={p}>
           Wil je alleen de crash? Gebruik de <Link href="/fake-blue-screen-of-death" className={link}>nep blue screen of death</Link> of laat
           het glas barsten met het <Link href="/broken-screen" className={link}>gebroken scherm effect</Link>.
         </p>
       </Section>
 
-      <Section wide id="systems-heading" title="Nep Windows update-schermen voor Windows 11, XP en andere systemen">
+      <Section wide id="systems-heading" title="Nep Windows update en andere systemen">
         <Table
           caption="Nep update-schermen per systeem"
           head={['Systeem', 'Nep update-scherm']}
           rows={[
-            ['Windows 11', <Link key="w11" href="/fake-windows-11-update" className={link}>Nep Windows 11 update</Link>],
-            ['Windows XP', <Link key="xp" href="/fake-windows-xp-update" className={link}>Nep Windows XP installatie</Link>],
-            ['Windows XP opstarten', <Link key="xpb" href="/fake-windows-xp-boot" className={link}>Nep Windows XP opstarten</Link>],
+            ['Windows 11, 10, 7, XP', 'Deze pagina: keuze van de Windows-versie'],
             ['Mac', <Link key="mac" href="/fake-mac-update" className={link}>Nep Mac update</Link>],
             ['Chromebook', <Link key="cros" href="/fake-chrome-os-update" className={link}>Nep Chrome OS update</Link>],
             ['Ubuntu / Linux', <Link key="ub" href="/fake-ubuntu-update" className={link}>Nep Ubuntu update</Link>],
@@ -52,7 +63,7 @@ export function FakeWindowsUpdateGuideNl() {
         />
       </Section>
 
-      <Section wide id="real-heading" title="Nep Windows 10 update of een echte die vastzit?">
+      <Section wide id="real-heading" title="Nep Windows update of een echte die vastzit?">
         <p className={p}>
           Lijkt een echt Windows update-scherm of laadscherm vast te zitten? Deze pagina kan dat niet oplossen, maar deze stappen helpen
           meestal:

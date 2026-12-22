@@ -11,7 +11,7 @@ export function HackedScreenGuideTr() {
       <Section wide id="how-heading" title="Hacklenmiş Ekran Simülatörü Şakası: Nasıl Kurulur?">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Bir stil seçin: Kırmızı alarm veya Yeşil terminal.</li>
-          <li>Kendi başlığınızı yazmak (varsayılan: SİSTEM HACKLENDİ) veya &ldquo;Şakaydı&rdquo; notunu gizlemek için Daha fazla menüsünü açın.</li>
+          <li>Ayarlarda kendi başlığınızı yazın (varsayılan: SİSTEM HACKLENDİ) veya &ldquo;Şakaydı&rdquo; notunu gizleyin.</li>
           <li>Alarm istiyorsanız Siren sesi’ni açın.</li>
           <li>Tam ekran için iki kez dokunun veya F tuşuna basın, ardından bilgisayarı arkadaşınızın bulması için bırakın.</li>
         </ol>

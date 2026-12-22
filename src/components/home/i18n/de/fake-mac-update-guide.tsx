@@ -16,7 +16,7 @@ export function FakeMacUpdateGuideDe() {
         </p>
         <ul className={ul}>
           <li>Wähle einen schwarzen oder weißen Bildschirm, passend zum Mac.</li>
-          <li>Öffne „Mehr“, um festzulegen, wie lange das Update dauert (5 bis 120 Minuten) und wo der Balken startet.</li>
+          <li>Lege in den Einstellungen fest, wie lange das Update dauert (5 bis 120 Minuten) und wo der Balken startet.</li>
           <li>Schalte „Restzeit“ aus, dann verrät der Balken nichts.</li>
         </ul>
       </Section>
@@ -36,7 +36,7 @@ export function FakeMacUpdateGuideDe() {
           Safari. Tippe auf „Vollbild“, und er füllt den Bildschirm.
         </p>
         <p className={p}>
-          Willst du einen anderen Computer reinlegen? Nimm die <Link href="/fake-windows-10-update" className={link}>Windows 10 Update Simulation</Link>,
+          Willst du einen anderen Computer reinlegen? Nimm die <Link href="/fake-windows-update-screen" className={link}>Windows 10 Update Simulation</Link>,
           die <Link href="/fake-chrome-os-update" className={link}>Chrome OS Update Simulation</Link> für Chromebooks oder das{' '}
           <Link href="/fake-ubuntu-update" className={link}>Ubuntu Terminal Update</Link>. Für Handys probier den{' '}
           <Link href="/broken-screen" className={link}>Displayschaden-Effekt</Link>.

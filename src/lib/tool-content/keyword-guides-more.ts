@@ -44,12 +44,12 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Is My Camera Recorded or Uploaded?',
         answer:
-          'No. Enable Camera Preview shows your camera only on your own screen, inside your tile. Nothing is recorded or sent anywhere, and the microphone is never used.',
+          'No. Your camera, in the settings, shows your camera only on your own screen, inside your tile. Nothing is recorded or sent anywhere, and the microphone is never used.',
       },
       {
         question: 'Can I Change the Meeting Name?',
         answer:
-          'Yes. Open More and type a Meeting Title of up to 40 characters; it appears in the top bar of the fake Teams meeting.',
+          'Yes. Type a Meeting Title of up to 40 characters in the settings; it appears in the top bar of the fake Teams meeting.',
       },
       {
         question: 'Does the Timer Really Count Up?',
@@ -71,11 +71,11 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Is My Camera Recorded or Uploaded?',
-        answer: 'No. Enable Camera Preview shows your camera only on your own screen, inside your tile. Nothing is recorded or sent anywhere, and the microphone is never used.',
+        answer: 'No. Your camera, in the settings, shows your camera only on your own screen, inside your tile. Nothing is recorded or sent anywhere, and the microphone is never used.',
       },
       {
         question: 'Can I Change the Meeting Name?',
-        answer: 'Yes. Open More and type a Meeting Title; it appears in the bottom bar next to the time and meeting code.',
+        answer: 'Yes. Type a Meeting Title in the settings; it appears in the bottom bar next to the time and meeting code.',
       },
       {
         question: 'Is the Meeting Code Real?',
@@ -100,7 +100,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Does the Progress Ever Finish?',
-        answer: 'It reaches 100% and then starts again from 0, so the update never really ends. Press Pause to freeze it at any point.',
+        answer: 'It reaches 100%, holds for three seconds and then starts again from your Start at value, so the update never really ends. Press Pause to freeze it at any point.',
       },
       {
         question: 'Is This Affiliated With Canonical?',
@@ -123,7 +123,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Does the Update Ever Finish?',
         answer:
-          'No. The percentage climbs at random and starts again after 100%, so it can run as long as the prank needs.',
+          'Only for a moment. It holds at 100% for three seconds, then starts again from your Start at value, so it can run as long as the prank needs.',
       },
       {
         question: 'Does It Work on an iPhone?',
@@ -650,7 +650,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'How Do I Get Access Granted?',
         answer:
-          'Click the terminal, then press Alt three times in a row. Press Caps Lock three times for Access Denied, and Esc or any typing key to close it.',
+          'Start typing, then press Alt three times in a row, or Caps Lock three times for Access Denied. The buttons in the settings do the same. Esc or any typing key closes it.',
       },
       {
         question: 'Does It Work on Phones?',
@@ -660,12 +660,12 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Can I Change the Color or Typing Speed?',
         answer:
-          'Yes. Open More to pick any text color and set Characters per key from 1 to 12.',
+          'Yes. In the settings, pick a text color and set Characters per key from 1 to 12.',
       },
       {
         question: 'Why Doesn’t the F Key Open Fullscreen?',
         answer:
-          'Because every key types code here. Use the Fullscreen button instead, and press Esc to leave.',
+          'Because every key types code here. Use the Go fullscreen button instead, and press Esc to leave.',
       },
       {
         question: 'Is It Safe to Use at School or Work?',
@@ -691,7 +691,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Can I Change the Message?',
-        answer: 'Yes. Open More and type your own headline of up to 24 characters, such as YOU HAVE BEEN HACKED for a classic you have been hacked screen. You can also hide the “just kidding” note there.',
+        answer: 'Yes. Type your own headline in the settings, up to 24 characters, such as YOU HAVE BEEN HACKED for a classic you have been hacked screen. You can also hide the “just kidding” note there.',
       },
       {
         question: 'How Can I Tell a Prank From a Real Hack?',
@@ -729,7 +729,7 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
     faqs: [
       {
         question: 'How Do I Show It on My TV?',
-        answer: 'Open the no signal screen in your TV’s browser, or cast or plug in a laptop, then press F or the Fullscreen button. It is the easiest way to show color bars on any TV.',
+        answer: 'Open the no signal screen in your TV’s browser, or cast or plug in a laptop, then press F or Go fullscreen. It is the easiest way to show color bars on any TV.',
       },
       {
         question: 'Is It Safe to Leave On?',
@@ -737,12 +737,12 @@ export const MORE_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Can I Change the Message?',
-        answer: 'Yes. Open More to type your own message (up to 24 characters) and input name (up to 16), such as HDMI 2 or AV.',
+        answer: 'Yes. In the settings, type your own message (up to 24 characters) and input name (up to 16), such as HDMI 2 or AV.',
       },
       {
         question: 'What Is the Beep With the Bars?',
         answer:
-          'A steady 1 kHz test tone that broadcasters played with test patterns to line up audio levels. Turn it on with the 1 kHz tone button.',
+          'A steady 1 kHz test tone that broadcasters played with test patterns to line up audio levels. Turn it on with the 1 kHz tone switch.',
       },
       {
         question: 'Can I Calibrate My TV With This?',

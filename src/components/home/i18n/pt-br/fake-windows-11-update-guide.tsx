@@ -3,7 +3,7 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
  * Atualização Falsa Windows 11 (português do Brasil). Traduzido do guia em inglês: foca nos termos de Windows 11;
- * os termos genéricos de "tela de atualização falsa do Windows" ficam com /fake-windows-10-update, com link abaixo.
+ * os termos genéricos de "tela de atualização falsa do Windows" ficam com /fake-windows-update-screen, com link abaixo.
  */
 export function FakeWindows11UpdateGuidePtBr() {
   return (
@@ -37,7 +37,7 @@ export function FakeWindows11UpdateGuidePtBr() {
           head={['Tela', 'Parece', 'Página']}
           rows={[
             ['Windows 11', 'Tela preta, anel girando, porcentagem simples', 'Esta página'],
-            ['Windows 10', 'Pontos girando e "Trabalhando nas atualizações. 14% concluído"', <Link key="w10" href="/fake-windows-10-update" className={link}>Atualização falsa Windows 10</Link>],
+            ['Windows 10', 'Pontos girando e "Trabalhando nas atualizações. 14% concluído"', <Link key="w10" href="/fake-windows-update-screen" className={link}>Atualização falsa Windows 10</Link>],
             ['Windows XP', 'Instalador retrô com barra de progresso', <Link key="xp" href="/fake-windows-xp-update" className={link}>Instalação falsa Windows XP</Link>],
             ['Tela de erro', 'A tela azul da morte', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Tela azul da morte falsa</Link>],
           ]}

@@ -1305,9 +1305,9 @@ export function ScreenStudio({
         <div className="mx-auto grid w-full gap-x-6 gap-y-2 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
           {!isFullscreen && (
             <header className="flex items-center justify-between gap-6 lg:col-span-2 lg:row-start-1">
-              {/* Title left, 728×90 on the right (wide desktops only), the title centred on the ad box (the padding offsets the
-                  ad's "Advertisement" label); the ad's right edge meets the controls card's. */}
-              <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 text-center lg:items-start lg:text-left min-[1280px]:pt-5">
+              {/* Title left, 728×90 on the right (wide desktops only), the title centred on the ad box; the ad's
+                  right edge meets the controls card's. */}
+              <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 text-center lg:items-start lg:text-left">
               <h1 id="screen-heading" className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl xl:text-4xl">{title}</h1>
               {/* One-line how-to: keyboard shortcuts on desktop, the tap gesture on touch screens. */}
               <p className="hidden items-center gap-1.5 text-[13px] text-foreground/70 [@media(hover:hover)]:flex">

@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Imposta con il cursore della velocità quanto in fretta sale la percentuale.',
+      'Imposta Durata dell’aggiornamento e Inizia da per decidere quanto ci mette ad arrivare al 100%.',
       'Fai clic su Schermo intero o premi F perché la simulazione riempia lo schermo e nasconda il browser.',
       'Allontanati e lascia avanzare il progresso. Premi Pausa per farlo sembrare bloccato.',
       'Premi Esc per uscire e svelare lo scherzo.',
@@ -193,7 +193,7 @@ export const it: ToolTranslations = {
       features: ['Codice vero che scorre mentre digiti', 'Avvisi di accesso consentito e negato', 'Velocità e colore del testo regolabili', 'Aspetto da terminale a schermo intero'],
       benefits: ['Scena da hacker immediata per video e scherzi', 'Un modo divertente per avvicinare i bambini al codice', 'Gratis, niente da installare'],
     },
-    steps: ['Fai clic sul terminale e digita qualsiasi cosa, o tocca lo schermo da smartphone.', 'Cambia la velocità per decidere quanti caratteri compaiono per tasto.', 'Premi Alt tre volte per «ACCESS GRANTED» o Bloc Maiusc tre volte per «ACCESS DENIED».', 'Usa il pulsante Schermo intero o F11 per l’effetto completo, ed Esc per uscire.'],
+    steps: ['Digita qualsiasi cosa sulla tastiera, o tocca lo schermo da smartphone.', 'Cambia la velocità per decidere quanti caratteri compaiono per tasto.', 'Premi Alt tre volte per «ACCESS GRANTED» o Bloc Maiusc tre volte per «ACCESS DENIED».', 'Usa il pulsante Schermo intero o F11 per l’effetto completo, ed Esc per uscire.'],
     useCases: [
       { title: 'Stupire gli amici', description: 'Sembra un genio mentre digiti a caso.' },
       { title: 'Film e streaming', description: 'Riprese di «hacking» convincenti per i video.' },
@@ -208,8 +208,8 @@ export const it: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'Il simulatore di schermo hackerato mostra un finto avviso «il tuo sistema è stato hackerato» con testo glitch, log che scorrono, barra di avanzamento e conto alla rovescia. È uno scherzo innocuo: nulla viene letto o modificato, e alla fine del conto alla rovescia un messaggio svela che era una burla.',
-      features: ['Stili allarme rosso e terminale verde', 'Titolo, log e conto alla rovescia personalizzabili', 'Sirena opzionale', 'Termina con un chiaro messaggio «era uno scherzo»'],
+      answer: 'Il simulatore di schermo hackerato mostra un finto avviso «il tuo sistema è stato hackerato» con testo glitch, log che scorrono, barra di avanzamento e conto alla rovescia. È uno scherzo innocuo: nulla viene letto o modificato, e una piccola nota sullo schermo dice che è uno scherzo.',
+      features: ['Stili allarme rosso e terminale verde', 'Titolo personalizzabile, log e conto alla rovescia', 'Sirena opzionale', 'Nota opzionale «è uno scherzo»'],
       benefits: ['Scherzo innocuo dall’aspetto drammatico', 'Oggetto di scena per film, dirette ed escape room', 'Funziona offline nel browser'],
     },
     steps: ['Scegli uno stile (allarme rosso o terminale verde) e il testo da mostrare.', 'Attiva o disattiva la sirena; suona solo dopo l’avvio.', 'Passa a schermo intero e lascia il dispositivo al tuo amico.', 'Premi Esc o muovi il mouse per mostrare il pulsante chiudi.'],

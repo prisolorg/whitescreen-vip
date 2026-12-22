@@ -28,14 +28,14 @@ export function FakeGoogleMeetGuide() {
 
       <Section wide id="setup-heading" title="How to Set It Up in Fullscreen">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Open More and type your own Meeting Title, such as &quot;Weekly Team Sync&quot;.</li>
-          <li>Press F or tap Fullscreen so the call fills the display and the browser bar disappears.</li>
+          <li>Type your own Meeting Title in the settings, such as &quot;Weekly Team Sync&quot;.</li>
+          <li>Press F or tap Go fullscreen so the call fills the display and the browser bar disappears.</li>
           <li>Click the microphone or camera button to mute or unmute, just like in a real meeting.</li>
           <li>Press Esc, or move the mouse and use the close button, to leave.</li>
         </ol>
         <h3 className={h3}>Turning On Your Camera Preview</h3>
         <p className={p}>
-          Turn on Enable Camera Preview to show your real camera in your own tile. Your browser asks for permission first. The video stays
+          Turn on Your camera in the settings to show your real camera in your own tile. Your browser asks for permission first. The video stays
           on your device: it is never recorded or uploaded, and the microphone is never used.
         </p>
       </Section>

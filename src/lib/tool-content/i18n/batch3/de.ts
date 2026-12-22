@@ -101,15 +101,15 @@ export const de: ToolTranslations = {
       { question: 'Warum wechselt das Logo die Farbe?', answer: 'Wie beim klassischen Bildschirmschoner wählt das Logo bei jedem Randkontakt eine neue Farbe und wiederholt nie zweimal hintereinander dieselbe.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Ein gefälschter Windows-10-Update-Bildschirm kopiert den blauen Bildschirm „Updates werden bearbeitet“ mit den kreisenden Punkten und einem langsam steigenden Prozentwert. Im Vollbild sieht es aus, als würde der PC gerade aktualisiert – ein klassischer, harmloser Streich. Esc beendet ihn.',
-      features: ['Kreisende Punkte und steigender Prozentwert', 'Einstellbare Update-Geschwindigkeit', 'Vollbild mit ausgeblendetem Mauszeiger', 'Jederzeit mit Esc beenden'],
+        'Eine Windows Update Simulation zeigt „Updates werden bearbeitet“ oder „Windows-Updates werden konfiguriert“ im Stil von Windows 11, 10, 7 oder XP, mit einem langsam steigenden Prozentwert. Im Vollbild sieht es aus, als würde der PC gerade aktualisiert – ein klassischer, harmloser Streich. Mit Esc beendest du ihn.',
+      features: ['Windows 11, 10, 7, XP-Setup und XP-Start', 'Dauer 5–120 Min. und Startwert 0–90 %', 'Pause, Neustart und Bluescreen-Wendung', 'Vollbild mit ausgeblendetem Mauszeiger, Esc beendet'],
       benefits: ['Überzeugender, harmloser Bürostreich', 'Requisite für Videos und Tutorials', 'Es wird nichts installiert oder verändert'],
     },
     steps: [
-      'Stelle mit dem Geschwindigkeitsregler ein, wie schnell der Prozentwert steigt.',
+      'Wähle die Windows-Version und stelle Update-Dauer und Startwert ein.',
       'Klicke auf Vollbild oder drücke F, damit die Simulation den Bildschirm füllt und den Browser verbirgt.',
       'Geh weg und lass den Fortschritt laufen. Mit Pause sieht das Update hängen geblieben aus.',
       'Drücke Esc, um es zu beenden und den Streich aufzulösen.',

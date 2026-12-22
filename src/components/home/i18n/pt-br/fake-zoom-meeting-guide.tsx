@@ -15,8 +15,8 @@ export function FakeZoomMeetingGuidePtBr() {
           para quem está &quot;falando&quot;, um selo de Gravando e a barra de ferramentas conhecida com o botão vermelho Encerrar.
         </p>
         <ul className={ul}>
-          <li>Abra Mais para digitar o seu próprio título da reunião.</li>
-          <li>Ligue Ativar prévia da câmera para colocar sua câmera no bloco &quot;Você&quot;. A imagem fica no seu aparelho.</li>
+          <li>Nos ajustes, digite o seu próprio título da reunião.</li>
+          <li>Ligue a opção Sua câmera nos ajustes para colocar sua imagem no bloco &quot;Você&quot;. A imagem fica no seu aparelho.</li>
           <li>Pressione F ou toque em Tela cheia para a reunião falsa ocupar a tela inteira.</li>
         </ul>
       </Section>

@@ -103,7 +103,7 @@ export const fr: LanguageGuides = {
         {
           question: 'La fausse réunion Zoom utilise-t-elle ma caméra ?',
           answer:
-            'Seulement si vous activez « Activer l’aperçu caméra ». Votre vidéo s’affiche dans votre propre vignette et ne quitte jamais votre appareil ; rien n’est enregistré ni envoyé. Le micro n’est jamais utilisé.',
+            'Seulement si vous activez « Votre caméra ». Votre vidéo s’affiche dans votre propre vignette et ne quitte jamais votre appareil ; rien n’est enregistré ni envoyé. Le micro n’est jamais utilisé.',
         },
         {
           question: 'La fausse réunion Zoom a-t-elle du son ?',
@@ -111,7 +111,7 @@ export const fr: LanguageGuides = {
         },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuideFr,
       faqs: [
         {
@@ -120,7 +120,11 @@ export const fr: LanguageGuides = {
         },
         {
           question: 'Puis-je faire croire que la fausse mise à jour Windows est bloquée ?',
-          answer: 'Oui. Appuyez sur « Pause » et le pourcentage s’arrête là où il est. Ouvrez « Plus » pour changer la vitesse à laquelle il monte.',
+          answer: 'Oui. Appuyez sur « Pause » et le pourcentage s’arrête là où il est. Ou choisissez une longue durée, jusqu’à 120 minutes, pour qu’il bouge à peine.',
+        },
+        {
+          question: 'Quelles versions de Windows sont incluses ?',
+          answer: 'Cinq : Windows 11, Windows 10, Windows 7, installation XP et démarrage XP. Changez-les dans Version de Windows, dans la carte des réglages.',
         },
         {
           question: 'La fausse mise à jour Windows fonctionne-t-elle sur Mac ou Chromebook ?',
@@ -139,12 +143,12 @@ export const fr: LanguageGuides = {
         {
           question: 'Pourquoi l’écran bleu de la mort est-il noir maintenant ?',
           answer:
-            'Les versions récentes de Windows 11 affichent l’écran de plantage en noir au lieu de bleu. Choisissez « Noir (nouveau) » dans le menu « Style » pour ce look.',
+            'Les versions récentes de Windows 11 affichent l’écran de plantage en noir au lieu de bleu. Choisissez « Noir (nouveau) » sous « Style » pour ce look.',
         },
         {
           question: 'Puis-je changer le code d’arrêt de l’écran bleu de la mort ?',
           answer:
-            'Oui. Ouvrez « Plus » et choisissez un code d’arrêt, comme CRITICAL_PROCESS_DIED ou MEMORY_MANAGEMENT. Il se met à jour à l’écran immédiatement.',
+            'Oui. Choisissez un code d’arrêt dans les réglages, comme CRITICAL_PROCESS_DIED ou MEMORY_MANAGEMENT. Il se met à jour à l’écran immédiatement.',
         },
       ],
     },
@@ -179,7 +183,7 @@ export const fr: LanguageGuides = {
         {
           question: 'Puis-je faire durer la fausse mise à jour Mac des heures ?',
           answer:
-            'Réglez la durée de la mise à jour sur 120 minutes dans « Plus ». Quand la barre est pleine, l’écran redémarre et la mise à jour recommence : elle peut tourner aussi longtemps que vous voulez.',
+            'Réglez la durée de la mise à jour sur 120 minutes dans les réglages. Quand la barre est pleine, l’écran redémarre et la mise à jour recommence : elle peut tourner aussi longtemps que vous voulez.',
         },
       ],
     },
@@ -529,12 +533,12 @@ export const fr: LanguageGuides = {
         {
           question: 'Puis-je changer le texte PAS DE SIGNAL ?',
           answer:
-            'Oui. Ouvrez « Plus » pour saisir votre propre message (jusqu’à 24 caractères) et le nom de l’entrée, comme HDMI 2 ou AV.',
+            'Oui. Dans les réglages, saisissez votre propre message (jusqu’à 24 caractères) et le nom de l’entrée, comme HDMI 2 ou AV.',
         },
         {
           question: 'Qu’est-ce que le bip des barres de couleur TV ?',
           answer:
-            'Une tonalité de test continue à 1 kHz que les diffuseurs passaient avec les barres de couleur pour caler les niveaux audio. Activez-la avec le bouton de tonalité 1 kHz.',
+            'Une tonalité de test continue à 1 kHz que les diffuseurs passaient avec les barres de couleur pour caler les niveaux audio. Activez-la dans les réglages avec l’interrupteur « Tonalité 1 kHz ».',
         },
       ],
     },
@@ -856,7 +860,7 @@ export const fr: LanguageGuides = {
     'dvd-screensaver': 'Qu’est-ce que l’écran de veille DVD ?',
     'broken-screen': 'Qu’est-ce que l’effet écran cassé ?',
     'fake-zoom-meeting': 'Qu’est-ce qu’un faux écran de réunion Zoom ?',
-    'fake-windows-10-update': 'Qu’est-ce qu’une fausse mise à jour Windows 10 ?',
+    'fake-windows-update-screen': 'Qu’est-ce qu’une fausse mise à jour Windows ?',
     'fake-windows-11-update': 'Qu’est-ce qu’une fausse mise à jour Windows 11 ?',
     'fake-blue-screen-of-death': 'Qu’est-ce qu’un faux écran bleu de la mort ?',
     'fake-mac-update': 'Qu’est-ce qu’une fausse mise à jour Mac ?',

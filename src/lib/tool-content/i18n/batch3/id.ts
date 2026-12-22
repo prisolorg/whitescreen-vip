@@ -101,15 +101,15 @@ export const id: ToolTranslations = {
       { question: 'Kenapa logo berganti warna?', answer: 'Seperti screensaver klasiknya, logo memilih warna baru setiap menyentuh tepi dan tidak pernah mengulang warna yang sama dua kali berturut-turut.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Layar update Windows 10 palsu meniru layar biru “Sedang mengerjakan pembaruan” dengan titik berputar dan persentase yang naik perlahan. Dalam layar penuh, PC tampak sedang update: prank klasik yang tidak berbahaya. Tekan Esc untuk keluar.',
-      features: ['Titik berputar dan persentase yang naik', 'Kecepatan update bisa diatur', 'Layar penuh dengan kursor tersembunyi', 'Keluar kapan saja dengan Esc'],
+        'Fake Windows update screen meniru layar “Sedang mengerjakan pembaruan” atau “Mengonfigurasi pembaruan Windows” bergaya Windows 11, 10, 7, atau XP, dengan persentase yang naik perlahan. Dalam layar penuh, PC tampak sedang update: prank klasik yang tidak berbahaya. Tekan Esc untuk keluar.',
+      features: ['Tampilan Windows 11, 10, 7, setup XP, dan boot XP', 'Durasi 5–120 menit dan persentase awal 0–90%', 'Jeda, Mulai ulang, dan kejutan layar biru', 'Layar penuh dengan kursor tersembunyi, keluar dengan Esc'],
       benefits: ['Prank kantor yang meyakinkan dan aman', 'Properti untuk video dan tutorial', 'Tidak ada yang diinstal atau diubah'],
     },
     steps: [
-      'Atur dengan slider kecepatan seberapa cepat persentase naik.',
+      'Pilih versi Windows, lalu atur durasi update dan persentase awal.',
       'Klik Layar penuh atau tekan F agar simulasi memenuhi layar dan menyembunyikan browser.',
       'Tinggalkan dan biarkan progres berjalan. Tekan Jeda agar update tampak macet.',
       'Tekan Esc untuk keluar dan mengungkap leluconnya.',
@@ -117,7 +117,7 @@ export const id: ToolTranslations = {
     useCases: [
       { title: 'Prank kantor yang aman', description: 'Buat rekan kerja mengira PC-nya sedang update, lalu beri tahu yang sebenarnya.' },
       { title: 'Istirahat sejenak', description: 'Tampak sibuk saat meninggalkan meja.' },
-      { title: 'Properti film dan video', description: 'Tampilkan update Windows 10 yang meyakinkan di lokasi syuting.' },
+      { title: 'Properti film dan video', description: 'Tampilkan update Windows 11, 10, 7, atau XP yang meyakinkan di lokasi syuting.' },
       { title: 'Nostalgia', description: 'Lihat lagi layar sistem klasik untuk bersenang-senang.' },
     ],
     faqs: [

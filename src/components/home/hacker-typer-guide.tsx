@@ -14,15 +14,16 @@ export function HackerTyperGuide() {
       {/* Cluster: hacker typer / hacker typing / typing hacker (~110K) */}
       <Section wide id="how-heading" title="Quick Start">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Click the black window so it can take your typing.</li>
-          <li>Type anything. Each key adds more code (4 characters by default), so random typing turns into fast, fluent hacker typing.</li>
-          <li>Press the Fullscreen button so the hacker screen fills the display.</li>
+          <li>Open the page and press any letter key. There is no need to click first.</li>
+          <li>Keep typing. Each key adds more code (4 characters by default), so random typing turns into fast, fluent hacker typing.</li>
+          <li>Press Go fullscreen so the hacker screen fills the display.</li>
           <li>Press Clear to start the code again from the top.</li>
         </ol>
         <h3 className={h3}>Access Pop-Ups</h3>
         <p className={p}>
           Press Alt three times in a row for a green ACCESS GRANTED message in the middle of the screen, or Caps Lock three times for a red
-          ACCESS DENIED. Press Esc, or just keep typing, to close it. Esc also leaves fullscreen.
+          ACCESS DENIED. The Access granted and Access denied buttons in the settings do the same, which is handy on a phone. Press Esc, or
+          just keep typing, to close it. Esc also leaves fullscreen.
         </p>
         <p className={p}>The F key doesn&apos;t open fullscreen here, because in Hacker Typer every key types code.</p>
         <h3 className={h3}>Phone Taps</h3>
@@ -65,10 +66,11 @@ export function HackerTyperGuide() {
           caption="Hacker screen options"
           head={['Option', 'What it does']}
           rows={[
-            ['Characters per key (More)', '1 to 12 characters for each key press (default 4)'],
-            ['Text color (More)', 'Any color; the default is classic terminal green'],
+            ['Characters per key', '1 to 12 characters for each key press (default 4)'],
+            ['Text color', 'Green (the default), amber, cyan, white or any color you pick'],
+            ['Access granted and Access denied', 'Show the pop-up without the keyboard shortcut'],
             ['Clear', 'Empties the window and starts the code from the top'],
-            ['Fullscreen', 'Fills the whole display and hides the browser'],
+            ['Go fullscreen', 'Fills the whole display and hides the browser'],
           ]}
         />
         <h3 className={h3}>Color Choices</h3>

@@ -17,7 +17,7 @@ export function FakeMacUpdateGuidePtBr() {
         </p>
         <ul className={ul}>
           <li>Escolha uma tela preta ou branca para combinar com o Mac.</li>
-          <li>Abra Mais para definir quanto tempo a atualização leva (5 a 120 minutos) e onde a barra começa.</li>
+          <li>Nos ajustes, defina quanto tempo a atualização leva (5 a 120 minutos) e onde a barra começa.</li>
           <li>Desligue Tempo restante para uma barra que não entrega nada.</li>
         </ul>
       </Section>
@@ -37,7 +37,7 @@ export function FakeMacUpdateGuidePtBr() {
           ou no iPhone pelo Safari. Toque em Tela cheia e ela ocupa a tela.
         </p>
         <p className={p}>
-          A pegadinha é em outro computador? Use a <Link href="/fake-windows-10-update" className={link}>atualização falsa Windows 10</Link>,
+          A pegadinha é em outro computador? Use a <Link href="/fake-windows-update-screen" className={link}>atualização falsa Windows 10</Link>,
           a <Link href="/fake-chrome-os-update" className={link}>atualização falsa Chrome OS</Link> para Chromebooks ou a{' '}
           <Link href="/fake-ubuntu-update" className={link}>atualização falsa Ubuntu</Link>. Para celulares, experimente o{' '}
           <Link href="/broken-screen" className={link}>efeito tela quebrada</Link>.

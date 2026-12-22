@@ -9,21 +9,21 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 export function BrokenScreenGuideIt() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="styles-heading" title="Stili dell’effetto schermo rotto: crepato, in frantumi e LCD danneggiato">
+      <Section wide id="styles-heading" title="Stili dell’effetto schermo rotto: crepato, in frantumi o con un pezzo mancante">
         <p className={p}>
-          Scegli un tipo di crepa sotto l’anteprima, poi tocca o fai clic in un punto qualsiasi per rompere il vetro proprio lì. Ogni tocco
+          Scegli un tipo di crepa nelle impostazioni, poi tocca o fai clic in un punto qualsiasi per rompere il vetro proprio lì. Ogni tocco
           aggiunge una nuova crepa, così lo schermo crepato si allarga proprio come un vetro vero.
         </p>
         <Table
           caption="Stili dell’effetto schermo rotto e il loro aspetto"
           head={['Stile', 'Aspetto']}
           rows={[
-            ['Ragnatela', 'Il classico schermo crepato: lunghe crepe che partono da un unico punto d’impatto'],
-            ['Colpo nell’angolo', 'Un telefono caduto e atterrato su un angolo'],
-            ['In frantumi', 'Uno schermo distrutto, in frantumi, con vetro sbriciolato ovunque'],
+            ['Vetro realistico', 'Frantumazione totale: tutto il vetro in schegge attorno a un impatto, con polvere di vetro'],
+            ['Pezzo mancante', 'Uno schermo crepato a cui manca un pezzo di vetro, con crepe attorno al foro'],
+            ['Telefono caduto', 'Un telefono caduto su un angolo, con lunghe crepe che attraversano lo schermo'],
+            ['Vetro temperato', 'Uno schermo in frantumi, con il vetro spezzato in centinaia di pezzetti'],
+            ['Macchia nera', 'Una macchia nera dal bordo viola con qualche pixel morto, per portatile e telefono; si vede meglio su uno sfondo chiaro'],
             ['Crepa sottile', 'Una crepa fine e realistica, facile da non notare subito'],
-            ['LCD che cola', 'Macchie nere e colorate simili a inchiostro di un pannello danneggiato'],
-            ['Linee morte', 'Linee verticali luminose, come un display rotto che perde colonne'],
           ]}
         />
       </Section>
@@ -31,7 +31,7 @@ export function BrokenScreenGuideIt() {
       <Section wide id="computer-heading" title="Effetto schermo rotto su PC, portatile o Chromebook">
         <ul className={ul}>
           <li>Per simulare lo schermo del PC rotto, apri questa pagina sul portatile, PC, Chromebook o smart TV a cui vuoi fare lo scherzo.</li>
-          <li>Scegli «Schermo spento» o «Sfondo» in «Altro», così lo schermo crepato sembra il vero desktop.</li>
+          <li>Scegli «Schermo spento» o «Sfondo» nelle impostazioni, così lo schermo crepato sembra il vero desktop.</li>
           <li>Premi F o tocca «Schermo intero», poi aggiungi un paio di crepe dove lo schermo potrebbe aver preso un colpo.</li>
           <li>Fai un passo indietro e aspetta. Il cursore si nasconde da solo quando nessuno muove il mouse.</li>
         </ul>
@@ -65,8 +65,8 @@ export function BrokenScreenGuideIt() {
 
       <Section wide id="image-heading" title="Immagine e sfondo con l’effetto schermo rotto">
         <p className={p}>
-          Preferisci un’immagine dello schermo rotto invece dell’effetto dal vivo? Rompi il vetro come vuoi, poi apri «Altro» e usa «Scarica
-          PNG». Imposta l’immagine come schermata di blocco del telefono o come sfondo del computer per uno scherzo che dura tutto il giorno.
+          Preferisci un’immagine dello schermo rotto invece dell’effetto dal vivo? Rompi il vetro come vuoi, poi usa «Scarica
+          PNG» nelle impostazioni. Imposta l’immagine come schermata di blocco del telefono o come sfondo del computer per uno scherzo che dura tutto il giorno.
         </p>
       </Section>
 

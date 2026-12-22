@@ -82,7 +82,7 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Does It Use My Camera?',
         answer:
-          'Only if you turn on Enable Camera Preview. Your video appears in your own tile and never leaves your device; nothing is recorded or uploaded. The microphone is never used.',
+          'Only if you turn on Your camera. Your video appears in your own tile and never leaves your device; nothing is recorded or uploaded. The microphone is never used.',
       },
       {
         question: 'Does It Have Audio?',
@@ -90,28 +90,32 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Why Does It Say Recording?',
-        answer: 'The Recording badge is part of the look, to make the call feel real. Nothing is being recorded: the page never captures your screen, camera or microphone.',
+        answer: 'The Recording badge is part of the look, to make the call feel real, and Show recording in the settings hides it. Nothing is being recorded: the page never captures your screen, camera or microphone.',
       },
       {
         question: 'Can I Change the Meeting Title?',
-        answer: 'Yes. Open More and type up to 40 characters. On a phone the title is hidden to save space, so check it on a larger screen.',
+        answer: 'Yes. Type up to 40 characters in the Meeting Title box in the settings. On a phone the title is hidden to save space, so check it on a larger screen.',
       },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     Guide: FakeWindowsUpdateGuide,
     faqs: [
       {
         question: 'Can It Harm My Computer?',
-        answer: 'No. The fake Windows update screen is only a page in your browser. Nothing is installed or changed, and pressing Esc or closing the tab ends it.',
+        answer: 'No. It is only a page in your browser. Nothing is installed or changed, and pressing Esc or closing the tab ends it.',
+      },
+      {
+        question: 'Which Windows Versions Are Included?',
+        answer: 'The fake Windows update screen has five looks: Windows 11, Windows 10, Windows 7, XP setup and XP boot. Switch between them under Windows version in the settings card.',
       },
       {
         question: 'Can I Make the Update Look Stuck?',
-        answer: 'Yes. Press Pause and the percentage stops where it is. Open More and set Update Speed from 1 to 10 to change how fast it climbs.',
+        answer: 'Yes. Press Pause and the percentage stops where it is, or set a long Update time, up to 120 minutes, so it barely moves.',
       },
       {
         question: 'Does the Percentage Ever Reach 100%?',
-        answer: 'It does, then starts again from 0, so the update never really ends. Press Esc whenever you want to stop.',
+        answer: 'It does. It holds at 100% for three seconds, then starts again from your Start at value, so the update never really ends. Press Esc whenever you want to stop.',
       },
       {
         question: 'Does It Work on a Mac or Chromebook?',
@@ -132,11 +136,11 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       },
       {
         question: 'Why Is the Crash Screen Black Now?',
-        answer: 'Newer Windows 11 releases show a black screen of death instead of blue. Choose Black (new) in the Style menu for that look.',
+        answer: 'Newer Windows 11 releases show a black screen of death instead of blue. Choose Black (new) under Style for that look.',
       },
       {
         question: 'Can I Change the Stop Code?',
-        answer: 'Yes. Open More and pick one of eight stop codes, such as CRITICAL_PROCESS_DIED or MEMORY_MANAGEMENT. It updates on the screen straight away.',
+        answer: 'Yes. Under Stop code, pick one of eight codes, such as CRITICAL_PROCESS_DIED or MEMORY_MANAGEMENT. It updates on the screen straight away.',
       },
       {
         question: 'Does the QR Code Work?',

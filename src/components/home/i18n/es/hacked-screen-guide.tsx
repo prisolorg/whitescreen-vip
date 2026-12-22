@@ -4,7 +4,7 @@ import { Section, link, p, ul } from '@/components/home/guide-parts'
 /**
  * Simulador de Pantalla Hackeada (español). Búsquedas en español: pantalla hackeada / broma de hackeo / simulador de hackeo →
  * qué muestra → consejos → avisos reales de "te han hackeado".
- * Los ajustes se llaman como en la interfaz española: Alerta roja, Terminal verde, Más, Titular, Sonido de sirena,
+ * Los ajustes se llaman como en la interfaz española: Alerta roja, Terminal verde, Titular, Sonido de sirena,
  * Mostrar nota de «es broma».
  */
 export function HackedScreenGuideEs() {
@@ -13,7 +13,7 @@ export function HackedScreenGuideEs() {
       <Section wide id="how-heading" title="Simulador de pantalla hackeada: cómo preparar la broma">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Elige un estilo: Alerta roja o Terminal verde.</li>
-          <li>Abre Más para escribir tu propio titular (SISTEMA HACKEADO por defecto) u ocultar la nota de &ldquo;es broma&rdquo;.</li>
+          <li>En los ajustes, escribe tu propio titular (SISTEMA HACKEADO por defecto) u oculta la nota de &ldquo;es broma&rdquo;.</li>
           <li>Activa Sonido de sirena si quieres una alarma.</li>
           <li>Toca dos veces o pulsa F para la pantalla completa y deja el ordenador para que tu amigo lo encuentre.</li>
         </ol>

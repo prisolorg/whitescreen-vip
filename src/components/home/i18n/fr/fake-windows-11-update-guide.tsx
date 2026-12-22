@@ -38,7 +38,7 @@ export function FakeWindows11UpdateGuideFr() {
           head={['Écran', 'Ressemble à', 'Page']}
           rows={[
             ['Windows 11', 'Écran noir, anneau qui tourne, pourcentage simple', 'Cette page'],
-            ['Windows 10', 'Points qui tournent et « Mise à jour en cours. 14 % effectué. »', <Link key="w10" href="/fake-windows-10-update" className={link}>Fausse mise à jour Windows 10</Link>],
+            ['Windows 10', 'Points qui tournent et « Mise à jour en cours. 14 % effectué. »', <Link key="w10" href="/fake-windows-update-screen" className={link}>Fausse mise à jour Windows 10</Link>],
             ['Windows XP', 'Installateur rétro avec barre de progression', <Link key="xp" href="/fake-windows-xp-update" className={link}>Fausse installation Windows XP</Link>],
             ['Écran de plantage', 'L’écran bleu de la mort', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Faux écran bleu de la mort</Link>],
           ]}

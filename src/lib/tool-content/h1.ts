@@ -4,7 +4,7 @@
  */
 export const TOOL_H1_EN: Record<string, string> = {
   // Owns "fake windows update screen" (13.5K/mo); the Windows 11 and XP versions have their own pages.
-  'fake-windows-10-update': 'Fake Windows Update Screen',
+  'fake-windows-update-screen': 'Fake Windows Update Screen',
   // "fps test" (22.5K/mo) far outranks "frame rate test" (1K/mo).
   'frame-rate-test': 'FPS Test',
   // "hacked screen" (1.4K/mo) and "hacked screen prank"; the tool keeps its Simulator name elsewhere.
@@ -64,7 +64,7 @@ export const TOOL_H1_I18N: Partial<Record<string, Record<string, string>>> = {
     'ring-light': 'Aro de luz',
     'fake-blue-screen-of-death': 'Pantalla azul de la muerte',
     'fake-zoom-meeting': 'Reunión falsa de Zoom',
-    'fake-windows-10-update': 'Actualización falsa de Windows 10',
+    'fake-windows-update-screen': 'Actualización falsa de Windows',
     'fake-windows-11-update': 'Actualización falsa de Windows 11',
     'fake-mac-update': 'Actualización falsa de Mac',
   },
@@ -76,7 +76,7 @@ export const TOOL_H1_I18N: Partial<Record<string, Record<string, string>>> = {
     'ring-light': 'Ring light',
     'fake-blue-screen-of-death': 'Écran bleu de la mort',
     'fake-zoom-meeting': 'Fausse réunion Zoom',
-    'fake-windows-10-update': 'Fausse mise à jour Windows',
+    'fake-windows-update-screen': 'Fausse mise à jour Windows',
     'hacked-screen': 'Écran piraté',
     'screen-resolution-test': 'Résolution d’écran',
   },

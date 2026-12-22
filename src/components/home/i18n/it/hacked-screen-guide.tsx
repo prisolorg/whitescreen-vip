@@ -12,7 +12,7 @@ export function HackedScreenGuideIt() {
       <Section wide id="how-heading" title="Simulatore schermo hackerato: come preparare lo scherzo">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Scegli uno stile: «Allarme rosso» o «Terminale verde».</li>
-          <li>Apri «Altro» per scrivere il tuo «Titolo» (SISTEMA HACKERATO di default) o nascondere la nota «è uno scherzo».</li>
+          <li>Nelle impostazioni scrivi il tuo «Titolo» (SISTEMA HACKERATO di default) o nascondi la nota «è uno scherzo».</li>
           <li>Attiva «Sirena» se vuoi un allarme.</li>
           <li>Tocca due volte o premi F per lo schermo intero, poi lascia il computer al tuo amico.</li>
         </ol>

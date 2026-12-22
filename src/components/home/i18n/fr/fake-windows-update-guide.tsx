@@ -9,42 +9,52 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 export function FakeWindowsUpdateGuideFr() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Fausse mise à jour Windows 10 : comment ça marche">
+      <Section wide id="how-heading" title="Fausse mise à jour Windows : cinq versions">
         <p className={p}>
-          Ce faux écran de mise à jour Windows reproduit l&apos;écran « Mise à jour en cours » de Windows 10 : un fond sombre, une animation
-          de chargement qui tourne, un pourcentage qui grimpe lentement et le fameux « N’éteignez pas votre PC. Cette opération peut prendre
-          un certain temps. »
+          Choisissez le style dans Version de Windows, dans la carte des réglages. Chacun reproduit un vrai écran de mise à jour de son époque, et rien n’est téléchargé ni installé.
         </p>
         <ul className={ul}>
-          <li>Le pourcentage monte tout seul et repart de zéro après 100 %, donc ce faux écran de chargement ne se termine jamais.</li>
-          <li>Utilisez « Pause » pour le figer, comme si la mise à jour était bloquée.</li>
-          <li>Ouvrez « Plus » pour accélérer ou ralentir la mise à jour.</li>
-          <li>Appuyez sur F ou touchez « Plein écran » pour masquer le navigateur. Le curseur disparaît quand la souris ne bouge pas.</li>
+          <li>Windows 11 : anneau blanc qui tourne, « Mise à jour en cours » et le pourcentage dessous.</li>
+          <li>Windows 10 : six points qui tournent et « N’éteignez pas votre PC. Cela peut prendre un certain temps. »</li>
+          <li>Windows 7 : fond bleu, « Configuration des mises à jour Windows » et « N’éteignez pas votre ordinateur. »</li>
+          <li>XP : l’écran bleu d’installation avec barre en blocs et messages d’installation.</li>
+          <li>Démarrage XP : le logo sur fond noir avec trois blocs bleus qui défilent. Sans pourcentage, Pause arrête seulement les blocs.</li>
         </ul>
       </Section>
 
-      <Section wide id="prank-heading" title="Blague de la fausse mise à jour Windows 10 : comment la préparer">
+      <Section wide id="prank-heading" title="Blague de la fausse mise à jour Windows : comment la préparer">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Ouvrez cette fausse mise à jour sur l&apos;ordinateur à piéger.</li>
-          <li>Appuyez sur F ou touchez « Plein écran » pour couvrir tout l&apos;écran.</li>
-          <li>Éloignez-vous. Le pourcentage continue de grimper pendant qu&apos;ils attendent.</li>
-          <li>Pour un rebondissement, touchez « Déclencher la blague BSOD » et la mise à jour « échoue » sur un écran bleu.</li>
-          <li>Appuyez sur Échap pour arrêter. Rien n&apos;est modifié sur l&apos;ordinateur.</li>
+          <li>Choisissez la version de Windows qui correspond à l’ordinateur.</li>
+          <li>Réglez la durée et le pourcentage de départ, par exemple 60 min depuis 10 %, ou 10 min depuis 80 % pour une fin rapide.</li>
+          <li>Cliquez sur Plein écran ou appuyez sur F. Le curseur disparaît quand la souris ne bouge plus.</li>
+          <li>Éloignez-vous et laissez le pourcentage monter. Pour la chute, cliquez sur Déclencher la blague BSOD.</li>
+          <li>Appuyez sur Échap pour révéler la blague. Rien n’est modifié sur l’ordinateur.</li>
         </ol>
+        <Table
+          caption="Réglages de la fausse mise à jour"
+          head={['Réglage', 'Ce qu’il fait']}
+          rows={[
+            ['Version de Windows', '11, 10, 7, installation XP ou démarrage XP'],
+            ['Durée de la mise à jour', 'De 5 à 120 minutes de 0 à 100 % ; 30 par défaut'],
+            ['Commencer à', 'Le premier pourcentage, de 0 à 90 % ; 10 % par défaut'],
+            ['Pause / Reprendre', 'Fige le pourcentage pour que la mise à jour semble bloquée'],
+            ['Redémarrer', 'Repart de votre valeur de départ'],
+            ['Déclencher la blague BSOD', 'Remplace la mise à jour par un écran bleu ; Rétablir la mise à jour la ramène'],
+          ]}
+        />
+        <p className={p}>À 100 %, l’écran reste trois secondes puis recommence : la mise à jour ne se termine jamais.</p>
         <p className={p}>
           Vous voulez juste le plantage ? Utilisez le <Link href="/fake-blue-screen-of-death" className={link}>faux écran bleu de la mort</Link>,
           ou fissurez la vitre avec l&apos;<Link href="/broken-screen" className={link}>effet écran cassé</Link>.
         </p>
       </Section>
 
-      <Section wide id="systems-heading" title="Fausse mise à jour Windows pour Windows 11, XP et d'autres systèmes">
+      <Section wide id="systems-heading" title="Fausse mise à jour Windows et autres systèmes">
         <Table
           caption="Faux écrans de mise à jour pour chaque système"
           head={['Système', 'Faux écran de mise à jour']}
           rows={[
-            ['Windows 11', <Link key="w11" href="/fake-windows-11-update" className={link}>Fausse mise à jour Windows 11</Link>],
-            ['Windows XP', <Link key="xp" href="/fake-windows-xp-update" className={link}>Fausse installation Windows XP</Link>],
-            ['Démarrage de Windows XP', <Link key="xpb" href="/fake-windows-xp-boot" className={link}>Faux démarrage Windows XP</Link>],
+            ['Windows 11, 10, 7, XP', 'Cette page : sélecteur de version de Windows'],
             ['Mac', <Link key="mac" href="/fake-mac-update" className={link}>Fausse mise à jour Mac</Link>],
             ['Chromebook', <Link key="cros" href="/fake-chrome-os-update" className={link}>Fausse mise à jour Chrome OS</Link>],
             ['Ubuntu / Linux', <Link key="ub" href="/fake-ubuntu-update" className={link}>Fausse mise à jour Ubuntu</Link>],
@@ -53,7 +63,7 @@ export function FakeWindowsUpdateGuideFr() {
         />
       </Section>
 
-      <Section wide id="real-heading" title="Fausse mise à jour Windows 10 ou vraie mise à jour bloquée ?">
+      <Section wide id="real-heading" title="Fausse mise à jour Windows ou vraie mise à jour bloquée ?">
         <p className={p}>
           Si un vrai écran de mise à jour ou de chargement de Windows semble bloqué, cette page ne peut pas le réparer, mais ces étapes aident
           généralement :

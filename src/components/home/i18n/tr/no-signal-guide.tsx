@@ -19,7 +19,7 @@ export function NoSignalGuideTr() {
           ]}
         />
         <ul className={ul}>
-          <li>Mesajı ve giriş adını (varsayılan: HDMI 1) değiştirmek için Daha fazla menüsünü açın.</li>
+          <li>Ayarlarda mesajı ve giriş adını (varsayılan: HDMI 1) değiştirin.</li>
           <li>Klasik test sinyali bip sesi için 1 kHz tonu açın.</li>
           <li>Sinyal yok ekranının bir televizyonu, monitörü veya laptopu doldurması için F tuşuna basın veya Tam Ekran’a dokunun.</li>
         </ul>
@@ -49,7 +49,7 @@ export function NoSignalGuideTr() {
         </ul>
         <p className={p}>
           Daha fazla ekran şakası: <Link href="/hacked-screen" className={link}>hacklenmiş ekran şakası</Link> ve{' '}
-          <Link href="/fake-windows-10-update" className={link}>sahte Windows güncelleme ekranı</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>sahte Windows güncelleme ekranı</Link>.
         </p>
       </Section>
 

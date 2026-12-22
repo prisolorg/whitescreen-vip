@@ -37,7 +37,7 @@ export const OLD_LOCALE_REDIRECTS: Record<string, string> = {
 export const LEGACY_REDIRECTS: Record<string, string> = {
   '/contact-us/': '/contact/',
   '/about-us/': '/about/',
-  '/windows-10-fake-update-screen/': '/fake-windows-10-update/',
+  '/windows-10-fake-update-screen/': '/fake-windows-update-screen/',
   '/fake-broken-screen/': '/broken-screen/',
   '/how-to-check-dead-pixels-on-any-device/': '/guides/dead-pixel-test/',
   '/category/blog/': '/guides/',
@@ -74,6 +74,12 @@ const REMOVED_PAGES: Record<string, string> = {
   '/backgrounds/matrix-code/': '/matrix-screensaver/',
   // Screen uniformity test merged into the gray screen (it now has the 5–75% gray levels).
   '/screen-uniformity-test/': '/gray-screen/',
+  // Renamed Dec 2026 to match its H1 ("fake windows update screen", 1.9K).
+  '/fake-windows-10-update/': '/fake-windows-update-screen/',
+  // Windows 11, XP setup and XP boot update pranks merged (Dec 2026) into the fake Windows update page (version picker).
+  '/fake-windows-11-update/': '/fake-windows-update-screen/',
+  '/fake-windows-xp-update/': '/fake-windows-update-screen/',
+  '/fake-windows-xp-boot/': '/fake-windows-update-screen/',
 }
 
 /** Translated slugs of removed tool pages (taken from the tool's translated name), per language. */
@@ -82,6 +88,27 @@ const REMOVED_TRANSLATED: [from: Record<string, string>, to: string][] = [
     { es: 'prueba-de-uniformidad', 'pt-br': 'teste-de-uniformidade', de: 'bildschirm-homogenitaetstest', fr: 'test-d-uniformite-d-ecran', it: 'test-uniformita-schermo', nl: 'scherm-uniformiteitstest', id: 'uji-keseragaman-layar', tr: 'ekran-homojenlik-testi' },
     '/gray-screen/',
   ],
+  // Indonesian prank screens renamed (Dec 2026) to the English names Indonesians search for.
+  [{ id: 'layar-tanpa-sinyal' }, '/no-signal-screen/'],
+  [{ id: 'efek-layar-retak' }, '/broken-screen/'],
+  [{ id: 'ketik-kode-hacker' }, '/hacker-typer/'],
+  [{ id: 'simulator-layar-diretas' }, '/hacked-screen/'],
+  [{ id: 'pembaruan-palsu-windows-10' }, '/fake-windows-update-screen/'],
+  [{ id: 'pembaruan-palsu-windows-11' }, '/fake-windows-update-screen/'],
+  [{ id: 'pembaruan-palsu-mac' }, '/fake-mac-update/'],
+  [{ id: 'pembaruan-palsu-android' }, '/fake-android-update/'],
+  [{ id: 'booting-palsu-windows-xp' }, '/fake-windows-update-screen/'],
+  // The fake Windows update page dropped "10" from its translated names (Dec 2026): the old translated addresses.
+  [{ es: 'actualizacion-falsa-windows-10', 'pt-br': 'atualizacao-falsa-windows-10', de: 'windows-10-update-simulation', fr: 'fausse-mise-a-jour-windows-10', it: 'aggiornamento-falso-windows-10', nl: 'nep-windows-10-update', tr: 'sahte-windows-10-guncellemesi' }, '/fake-windows-update-screen/'],
+  // Merged Windows update pranks (see REMOVED_PAGES): their translated addresses.
+  [{ es: 'actualizacion-falsa-windows-11', 'pt-br': 'atualizacao-falsa-windows-11', de: 'windows-11-update-simulation', fr: 'fausse-mise-a-jour-windows-11', it: 'aggiornamento-falso-windows-11', nl: 'nep-windows-11-update', tr: 'sahte-windows-11-guncellemesi' }, '/fake-windows-update-screen/'],
+  [{ es: 'instalacion-falsa-windows-xp', 'pt-br': 'instalacao-falsa-windows-xp', de: 'windows-xp-setup-simulation', fr: 'fausse-installation-windows-xp', it: 'installazione-falsa-windows-xp', nl: 'nep-windows-xp-installatie', id: 'instalasi-palsu-windows-xp', tr: 'sahte-windows-xp-kurulumu' }, '/fake-windows-update-screen/'],
+  [{ es: 'arranque-falso-windows-xp', 'pt-br': 'inicializacao-falsa-windows-xp', de: 'windows-xp-boot-simulation', fr: 'demarrage-faux-windows-xp', it: 'avvio-falso-windows-xp', nl: 'nep-windows-xp-opstarten', id: 'windows-xp-boot-screen', tr: 'sahte-windows-xp-baslangici' }, '/fake-windows-update-screen/'],
+  [{ id: 'layar-rapat-zoom-palsu' }, '/fake-zoom-meeting/'],
+  [{ id: 'layar-rapat-teams-palsu' }, '/fake-teams-meeting/'],
+  [{ id: 'layar-google-meet-palsu' }, '/fake-google-meet/'],
+  [{ id: 'layar-biru-kematian-palsu' }, '/fake-blue-screen-of-death/'],
+  [{ id: 'layar-radar-palsu' }, '/fake-radar-screen/'],
 ]
 for (const [slugs, to] of REMOVED_TRANSLATED) {
   for (const lang of SUPPORTED_LOCALES) {

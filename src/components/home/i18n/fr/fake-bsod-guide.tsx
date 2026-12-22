@@ -10,7 +10,7 @@ export function FakeBsodGuideFr() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="styles-heading" title="Faux écran bleu de la mort : Windows 10, 11 et classique">
-        <p className={p}>Choisissez un style de faux BSOD dans le menu « Style » sous l&apos;aperçu. Chacun reproduit un vrai écran bleu de Windows :</p>
+        <p className={p}>Choisissez un style de faux BSOD sous « Style » dans les réglages. Chacun reproduit un vrai écran bleu de Windows :</p>
         <Table
           caption="Styles du faux écran bleu de la mort"
           head={['Style', 'Ce qu’il affiche']}
@@ -29,7 +29,7 @@ export function FakeBsodGuideFr() {
           simplement des informations relatives aux erreurs, puis nous allons redémarrer. » En dessous, un compteur monte jusqu&apos;à 100 % et
           un code d&apos;arrêt nomme l&apos;erreur.
         </p>
-        <p className={p}>Ouvrez « Plus » pour choisir l&apos;un de ces vrais codes d&apos;arrêt :</p>
+        <p className={p}>Choisissez dans les réglages l&apos;un de ces vrais codes d&apos;arrêt :</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED et SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL et PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -48,7 +48,7 @@ export function FakeBsodGuideFr() {
         </ul>
         <h3 className={h3}>Commencer par une fausse mise à jour</h3>
         <p className={p}>
-          Pour une plus grosse réaction, ouvrez d&apos;abord la <Link href="/fake-windows-10-update" className={link}>fausse mise à jour Windows 10</Link>,
+          Pour une plus grosse réaction, ouvrez d&apos;abord la <Link href="/fake-windows-update-screen" className={link}>fausse mise à jour Windows 10</Link>,
           puis touchez « Déclencher la blague BSOD » pour que la mise à jour « plante » sur un écran de plantage Windows. Sur un téléphone ou
           une tablette, l&apos;<Link href="/broken-screen" className={link}>effet écran cassé</Link> fonctionne mieux.
         </p>

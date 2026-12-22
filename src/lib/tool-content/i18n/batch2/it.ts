@@ -115,8 +115,8 @@ export const it: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'Lo scherzo dello schermo rotto riempie il display con un’immagine realistica di vetro incrinato: punto d’impatto, crepe che si allargano e, se vuoi, macchie d’inchiostro dell’LCD, con il rumore del vetro. Lascialo sul telefono o sul PC di un amico e poi svela lo scherzo con il pulsante chiudi o Esc.',
-      features: ['Crepe realistiche, diverse ogni volta', 'Tocca o fai clic per aggiungere altri colpi', 'Effetto LCD danneggiato e rumore di vetro', 'Sfondi: wallpaper, schermata di blocco o nero'],
+        'Lo scherzo dello schermo rotto riempie il display con un’immagine realistica di vetro incrinato: punto d’impatto, crepe che si allargano e polvere di vetro, con il rumore del vetro. Lascialo sul telefono o sul PC di un amico e poi svela lo scherzo con il pulsante chiudi o Esc.',
+      features: ['Crepe realistiche, diverse ogni volta', 'Tocca o fai clic per aggiungere altri colpi', 'Cinque tipi di rottura, macchia nera e rumore di vetro', 'Sfondi: wallpaper, schermata di blocco o nero'],
       benefits: ['Uno scherzo classico e innocuo che sembra vero', 'Funziona su telefoni, tablet e PC', 'Nessuna app, nulla cambia sul dispositivo'],
     },
     steps: [

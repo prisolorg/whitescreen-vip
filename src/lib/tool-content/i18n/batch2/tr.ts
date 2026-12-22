@@ -115,8 +115,8 @@ export const tr: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'Kırık ekran şakası, ekranınızı gerçekçi bir çatlak cam görüntüsüyle doldurur: darbe noktası, yayılan çatlaklar ve isteğe bağlı LCD mürekkep lekeleri, cam sesiyle birlikte. Bir arkadaşınızın telefonunda veya bilgisayarında bırakın, sonra kapat düğmesi ya da Esc ile şakayı açıklayın.',
-      features: ['Her seferinde yeniden çizilen gerçekçi cam çatlakları', 'Daha fazla darbe için dokunun veya tıklayın', 'LCD hasar efekti ve çatlama sesi', 'Arka plan: duvar kâğıdı, kilit ekranı veya siyah'],
+        'Kırık ekran şakası, ekranınızı gerçekçi bir çatlak cam görüntüsüyle doldurur: darbe noktası, yayılan çatlaklar ve ince cam tozu, cam sesiyle birlikte. Bir arkadaşınızın telefonunda veya bilgisayarında bırakın, sonra kapat düğmesi ya da Esc ile şakayı açıklayın.',
+      features: ['Her seferinde yeniden çizilen gerçekçi cam çatlakları', 'Daha fazla darbe için dokunun veya tıklayın', 'Beş kırılma türü, siyah leke ve çatlama sesi', 'Arka plan: duvar kâğıdı, kilit ekranı veya siyah'],
       benefits: ['Gerçek görünen klasik ve zararsız şaka', 'Telefon, tablet ve bilgisayarda çalışır', 'Uygulama yok, cihazda hiçbir şey değişmez'],
     },
     steps: [

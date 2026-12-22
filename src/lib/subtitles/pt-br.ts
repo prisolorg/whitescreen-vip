@@ -59,7 +59,7 @@ export const ptbr: LocalizedSubtitles = {
     stopwatch: 'Aperte a barra de espaço para começar a cronometrar e L para marcar uma volta.',
 
     // Telas falsas
-    'fake-windows-10-update': 'Abra em tela cheia uma atualização falsa do Windows 10 para enganar um amigo.',
+    'fake-windows-update-screen': 'Escolha Windows 11, 10, 7 ou XP e abra em tela cheia para enganar um amigo.',
     'fake-windows-11-update': 'Mostre a tela escura de atualização do Windows 11 em tela cheia como pegadinha.',
     'fake-blue-screen-of-death': 'Abra em tela cheia uma tela de erro falsa e depois revele a brincadeira.',
     'fake-mac-update': 'Mostre uma atualização falsa do macOS com barra de progresso fina em tela cheia.',

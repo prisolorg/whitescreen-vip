@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Stel met de snelheidsschuif in hoe snel het percentage oploopt.',
+      'Stel Updateduur en Starten bij in om te bepalen hoe lang het duurt tot 100%.',
       'Klik op Volledig scherm of druk op F zodat de simulatie het scherm vult en de browser verbergt.',
       'Loop weg en laat de voortgang lopen. Druk op Pauze om de update vast te laten lijken.',
       'Druk op Esc om te stoppen en de grap te onthullen.',
@@ -193,7 +193,7 @@ export const nl: ToolTranslations = {
       features: ['Echte code verschijnt terwijl je ramt op toetsen', 'Meldingen voor toegang verleend en geweigerd', 'Instelbare typsnelheid en tekstkleur', 'Terminallook op volledig scherm'],
       benefits: ['Direct een hackerscène voor video’s en grappen', 'Leuke manier om kinderen kennis te laten maken met code', 'Gratis, niets te installeren'],
     },
-    steps: ['Klik in de terminal en typ wat je wilt, of tik op het scherm op een telefoon.', 'Verander de snelheid om te bepalen hoeveel tekens per toets verschijnen.', 'Druk drie keer op Alt voor “ACCESS GRANTED” of drie keer op Caps Lock voor “ACCESS DENIED”.', 'Gebruik de knop Volledig scherm of F11 voor het volledige effect, en Esc om te stoppen.'],
+    steps: ['Typ wat je wilt op het toetsenbord, of tik op het scherm op een telefoon.', 'Verander de snelheid om te bepalen hoeveel tekens per toets verschijnen.', 'Druk drie keer op Alt voor “ACCESS GRANTED” of drie keer op Caps Lock voor “ACCESS DENIED”.', 'Gebruik de knop Volledig scherm of F11 voor het volledige effect, en Esc om te stoppen.'],
     useCases: [
       { title: 'Vrienden imponeren', description: 'Lijk een genie terwijl je onzin typt.' },
       { title: 'Film en streaming', description: 'Overtuigende “hack”-beelden voor video’s.' },
@@ -208,8 +208,8 @@ export const nl: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'De gehackt-schermsimulator toont een nepwaarschuwing “je systeem is gehackt” met glitchtekst, scrollende logs, een voortgangsbalk en een aftelling. Het is een onschuldige grap: er wordt niets gelezen of veranderd, en als de aftelling klaar is onthult een bericht dat het een grap was.',
-      features: ['Stijlen rood alarm en groene terminal', 'Eigen kop, logs en aftelling', 'Optionele sirene', 'Eindigt met een duidelijk “grapje”-bericht'],
+      answer: 'De gehackt-schermsimulator toont een nepwaarschuwing “je systeem is gehackt” met glitchtekst, scrollende logs, een voortgangsbalk en een aftelling. Het is een onschuldige grap: er wordt niets gelezen of veranderd, en een kleine melding op het scherm zegt dat het een grap is.',
+      features: ['Stijlen rood alarm en groene terminal', 'Eigen kop, lopende logs en een aftelling', 'Optionele sirene', 'Optionele melding “grapje”'],
       benefits: ['Onschuldige grap die dramatisch oogt', 'Rekwisiet voor films, streams en escaperooms', 'Werkt volledig offline in de browser'],
     },
     steps: ['Kies een stijl (rood alarm of groene terminal) en de tekst die je wilt tonen.', 'Zet de optionele sirene aan of uit; hij klinkt pas als je start.', 'Ga naar volledig scherm en laat het apparaat achter voor je vriend.', 'Druk op Esc of beweeg de muis om de sluitknop te tonen.'],

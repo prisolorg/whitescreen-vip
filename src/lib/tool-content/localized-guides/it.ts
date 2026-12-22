@@ -102,7 +102,7 @@ export const it: LanguageGuides = {
         {
           question: 'La finta riunione Zoom usa la mia fotocamera?',
           answer:
-            'Solo se attivi «Attiva anteprima fotocamera». Il tuo video appare nel tuo riquadro e non lascia mai il dispositivo; nulla viene registrato o caricato. Il microfono non viene mai usato.',
+            'Solo se attivi «La tua fotocamera». Il tuo video appare nel tuo riquadro e non lascia mai il dispositivo; nulla viene registrato o caricato. Il microfono non viene mai usato.',
         },
         {
           question: 'La finta riunione Zoom ha l’audio?',
@@ -110,7 +110,7 @@ export const it: LanguageGuides = {
         },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuideIt,
       faqs: [
         {
@@ -119,7 +119,11 @@ export const it: LanguageGuides = {
         },
         {
           question: 'Posso far sembrare bloccato l’aggiornamento falso di Windows?',
-          answer: 'Sì. Premi «Pausa» e la percentuale si ferma dov’è. Apri «Altro» per cambiare la velocità con cui sale.',
+          answer: 'Sì. Premi «Pausa» e la percentuale si ferma dov’è. Oppure imposta una durata lunga, fino a 120 minuti, così si muove appena.',
+        },
+        {
+          question: 'Quali versioni di Windows sono incluse?',
+          answer: 'Cinque: Windows 11, Windows 10, Windows 7, installazione XP e avvio XP. Cambiale in Versione di Windows, nella scheda delle impostazioni.',
         },
         {
           question: 'L’aggiornamento falso di Windows funziona su Mac o Chromebook?',
@@ -136,11 +140,11 @@ export const it: LanguageGuides = {
         },
         {
           question: 'Perché ora la schermata blu della morte è nera?',
-          answer: 'Le versioni più recenti di Windows 11 mostrano la schermata di crash in nero invece che in blu. Scegli «Nero (nuovo)» nel menu «Stile» per quell’aspetto.',
+          answer: 'Le versioni più recenti di Windows 11 mostrano la schermata di crash in nero invece che in blu. Scegli «Nero (nuovo)» alla voce «Stile» per quell’aspetto.',
         },
         {
           question: 'Posso cambiare il codice di arresto della schermata blu della morte?',
-          answer: 'Sì. Apri «Altro» e scegli un codice di arresto, come CRITICAL_PROCESS_DIED o MEMORY_MANAGEMENT. Si aggiorna subito sullo schermo.',
+          answer: 'Sì. Scegli un codice di arresto nelle impostazioni, come CRITICAL_PROCESS_DIED o MEMORY_MANAGEMENT. Si aggiorna subito sullo schermo.',
         },
       ],
     },
@@ -170,7 +174,7 @@ export const it: LanguageGuides = {
         },
         {
           question: 'Posso far durare ore l’aggiornamento falso del Mac?',
-          answer: 'Imposta la durata dell’aggiornamento a 120 minuti in «Altro». Quando la barra si riempie, la schermata si riavvia e l’aggiornamento ricomincia, quindi può andare avanti quanto vuoi.',
+          answer: 'Imposta la durata dell’aggiornamento a 120 minuti nelle impostazioni. Quando la barra si riempie, la schermata si riavvia e l’aggiornamento ricomincia, quindi può andare avanti quanto vuoi.',
         },
       ],
     },
@@ -494,11 +498,11 @@ export const it: LanguageGuides = {
         },
         {
           question: 'Posso cambiare il testo NESSUN SEGNALE?',
-          answer: 'Sì. Apri «Altro» per scrivere il tuo messaggio (fino a 24 caratteri) e il nome dell’ingresso, come HDMI 2 o AV.',
+          answer: 'Sì. Nelle impostazioni scrivi il tuo messaggio (fino a 24 caratteri) e il nome dell’ingresso, come HDMI 2 o AV.',
         },
         {
           question: 'Cos’è il bip delle barre colorate TV?',
-          answer: 'Un tono di prova costante a 1 kHz che le emittenti trasmettevano con le barre colorate per allineare i livelli audio. Attivalo con il pulsante del tono a 1 kHz.',
+          answer: 'Un tono di prova costante a 1 kHz che le emittenti trasmettevano con le barre colorate per allineare i livelli audio. Attivalo nelle impostazioni con l’interruttore «Tono a 1 kHz».',
         },
       ],
     },
@@ -817,7 +821,7 @@ export const it: LanguageGuides = {
     'dvd-screensaver': 'Che cos’è il salvaschermo DVD?',
     'broken-screen': 'Che cos’è l’effetto schermo rotto?',
     'fake-zoom-meeting': 'Che cos’è una schermata finta di riunione Zoom?',
-    'fake-windows-10-update': 'Che cos’è l’aggiornamento falso di Windows 10?',
+    'fake-windows-update-screen': 'Che cos’è un aggiornamento falso di Windows?',
     'fake-windows-11-update': 'Che cos’è l’aggiornamento falso di Windows 11?',
     'fake-blue-screen-of-death': 'Che cos’è la finta schermata blu della morte?',
     'fake-mac-update': 'Che cos’è l’aggiornamento falso del Mac?',

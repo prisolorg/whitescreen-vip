@@ -16,6 +16,7 @@ function AdUnit({
   label,
   className,
   reserve = false,
+  caption = true,
 }: {
   slot: string
   sizeClass: string
@@ -23,6 +24,8 @@ function AdUnit({
   className?: string
   /** Keep the unit's space and label even before (or without) an ad, like the dedicated desktop rail. */
   reserve?: boolean
+  /** The small "Advertisement" line above the unit (the header ad beside the title has none). */
+  caption?: boolean
 }) {
   const { t } = useTranslation()
   return (
@@ -34,7 +37,7 @@ function AdUnit({
       aria-label={t('advertisement', 'Advertisement')}
       className={cn('flex-col items-center', reserve && '[&_ins[data-ad-status=unfilled]]:opacity-0', ADSENSE_CLIENT && !reserve && 'max-h-0 overflow-hidden has-[[data-ad-status=filled]]:max-h-none has-[[data-ad-status=filled]]:overflow-visible', className)}
     >
-      <p className="mb-1 text-center text-[11px] uppercase tracking-wider text-muted-foreground">{t('advertisement', 'Advertisement')}</p>
+      {caption && <p className="mb-1 text-center text-[11px] uppercase tracking-wider text-muted-foreground">{t('advertisement', 'Advertisement')}</p>}
       {ADSENSE_CLIENT ? (
         <div
           // Reserved units: the holder has the ad's exact size, so Google resizing its own box (e.g. 90px to 63px
@@ -88,7 +91,7 @@ export function InlineAd({ className }: { className?: string }) {
  */
 export function HeaderAd({ className }: { className?: string }) {
   if (!SHOW_ADS) return null
-  return <AdUnit slot={AD_SLOTS.under} sizeClass="h-[90px] w-[728px]" label="Ad 728×90" className={cn('hidden min-[1280px]:flex', className)} reserve />
+  return <AdUnit slot={AD_SLOTS.under} sizeClass="h-[90px] w-[728px]" label="Ad 728×90" className={cn('hidden min-[1280px]:flex', className)} reserve caption={false} />
 }
 
 /**

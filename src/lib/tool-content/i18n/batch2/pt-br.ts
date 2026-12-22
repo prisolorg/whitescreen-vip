@@ -115,8 +115,8 @@ export const ptBr: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'A pegadinha de tela quebrada enche o display com uma imagem realista de vidro trincado: ponto de impacto, rachaduras se espalhando e, se quiser, manchas de tinta no LCD, com som de vidro. Deixe no celular ou computador de um amigo e revele a brincadeira tocando em fechar ou apertando Esc.',
-      features: ['Rachaduras realistas, diferentes a cada vez', 'Toque ou clique para adicionar mais impactos', 'Efeito de dano no LCD e som de vidro', 'Fundos: papel de parede, tela de bloqueio ou preto'],
+        'A pegadinha de tela quebrada enche o display com uma imagem realista de vidro trincado: ponto de impacto, rachaduras se espalhando e pó de vidro, com som de vidro. Deixe no celular ou computador de um amigo e revele a brincadeira tocando em fechar ou apertando Esc.',
+      features: ['Rachaduras realistas, diferentes a cada vez', 'Toque ou clique para adicionar mais impactos', 'Cinco tipos de quebra, mancha preta e som de vidro', 'Fundos: papel de parede, tela de bloqueio ou preto'],
       benefits: ['Pegadinha clássica e inofensiva que parece real', 'Funciona em celulares, tablets e PCs', 'Sem app, nada muda no aparelho'],
     },
     steps: [

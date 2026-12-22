@@ -2,29 +2,29 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Layar Rapat Zoom Palsu (Bahasa Indonesia). Diterjemahkan dari panduan bahasa Inggris dengan istilah pencarian Indonesia:
+ * Fake Zoom Meeting (Bahasa Indonesia). Diterjemahkan dari panduan bahasa Inggris dengan istilah pencarian Indonesia:
  * zoom palsu / rapat zoom palsu → video, kelas, prank → versi Teams dan Google Meet.
  * Nama tombol mengikuti antarmuka alat dalam bahasa Indonesia.
  */
 export function FakeZoomMeetingGuideId() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="setup-heading" title="Layar Rapat Zoom Palsu: Cara Menyiapkannya">
+      <Section wide id="setup-heading" title="Fake Zoom Meeting: Cara Menyiapkannya">
         <p className={p}>
-          Layar rapat Zoom palsu menampilkan galeri bergaya Zoom dengan lima peserta bernama, garis hijau yang berpindah ke siapa pun yang
+          Fake Zoom meeting menampilkan galeri bergaya Zoom dengan lima peserta bernama, garis hijau yang berpindah ke siapa pun yang
           sedang &quot;berbicara&quot;, lencana Merekam, dan bilah alat yang sudah akrab dengan tombol merah Akhiri.
         </p>
         <ul className={ul}>
-          <li>Buka Lainnya untuk mengetik Judul rapat Anda sendiri.</li>
-          <li>Nyalakan Aktifkan pratinjau kamera untuk menampilkan kamera Anda di kotak &quot;Anda&quot;. Videonya tetap di perangkat Anda.</li>
+          <li>Di pengaturan, ketik Judul rapat Anda sendiri.</li>
+          <li>Nyalakan Kamera Anda di pengaturan untuk menampilkan video Anda di kotak &quot;Anda&quot;. Videonya tetap di perangkat Anda.</li>
           <li>Tekan F atau ketuk Layar Penuh agar rapat palsu memenuhi seluruh layar.</li>
         </ul>
       </Section>
 
-      <Section wide id="uses-heading" title="Layar Rapat Zoom Palsu untuk Video, Kelas, dan Prank">
+      <Section wide id="uses-heading" title="Fake Zoom Meeting untuk Video, Kelas, dan Prank">
         <p className={p}>Panggilan Zoom palsu berguna setiap kali Anda butuh rapat yang meyakinkan di layar tanpa rapat sungguhan:</p>
         <Table
-          caption="Cara memakai layar rapat Zoom palsu"
+          caption="Cara memakai fake Zoom meeting"
           head={['Kegunaan', 'Tips']}
           rows={[
             ['Properti film, TikTok, dan YouTube', 'Rekam layar dalam layar penuh untuk video rapat palsu'],
@@ -39,15 +39,15 @@ export function FakeZoomMeetingGuideId() {
         </p>
       </Section>
 
-      <Section wide id="other-heading" title="Layar Rapat Zoom Palsu, Teams, atau Google Meet?">
+      <Section wide id="other-heading" title="Fake Zoom Meeting, Teams, atau Google Meet?">
         <p className={p}>Butuh aplikasi lain? Masing-masing punya layarnya sendiri:</p>
         <ul className={ul}>
           <li>
-            <Link href="/fake-teams-meeting" className={link}>Layar Rapat Teams Palsu</Link>: kontrol dan tombol merah Keluar di bilah atas,
+            <Link href="/fake-teams-meeting" className={link}>Fake Teams Meeting</Link>: kontrol dan tombol merah Keluar di bilah atas,
             dengan timer yang berjalan.
           </li>
           <li>
-            <Link href="/fake-google-meet" className={link}>Layar Google Meet Palsu</Link>: kotak membulat, inisial untuk kamera yang mati, dan
+            <Link href="/fake-google-meet" className={link}>Fake Google Meet Screen</Link>: kotak membulat, inisial untuk kamera yang mati, dan
             kode rapat.
           </li>
           <li>

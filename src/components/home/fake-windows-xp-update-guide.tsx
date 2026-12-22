@@ -60,7 +60,7 @@ export function FakeWindowsXpUpdateGuide() {
 
       <Section wide id="more-heading" title="Newer Windows Versions and the XP Startup Screen">
         <p className={p}>
-          Pranking a modern PC? Use the <Link href="/fake-windows-10-update" className={link}>fake Windows update screen</Link> or the{' '}
+          Pranking a modern PC? Use the <Link href="/fake-windows-update-screen" className={link}>fake Windows update screen</Link> or the{' '}
           <Link href="/fake-windows-11-update" className={link}>fake Windows 11 update</Link>, so the screen matches the machine. For the
           classic startup logo and its scrolling blue blocks, open the{' '}
           <Link href="/fake-windows-xp-boot" className={link}>fake Windows XP boot</Link>.

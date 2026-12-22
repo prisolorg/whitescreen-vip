@@ -6,10 +6,10 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * Keyword plan: main keyword once (glance answer); partial matches radar screen / fake radar / radar display; semantic
  * variants radar sweep / range rings / blips; long-tail "radar screen for escape rooms".
  * Facts match FakeRadarScreen: Color green / amber / blue; Ping sound (off by default, a short tone when the sweep hits a
- * contact); More: Sweep speed 4–40 rpm (default 12), Contacts 0–24 (default 8), Contact labels (TGT-xx, on by default).
+ * contact); settings card: Sweep speed 4–40 rpm (default 12), Contacts 0–24 (default 8), Contact labels (TGT-xx, on by default).
  * Four evenly spaced range rings (outer ring 40 NM, so 10 NM apart), a crosshair, bearing ticks every 10° with labels every
  * 30°; corner readouts BRG, RNG 40 NM · rpm, the real UTC time and CONTACTS. Contacts drift slowly and fade within one
- * rotation. Double-click or double-tap for fullscreen. No wake lock, so the device's screen timeout still applies.
+ * rotation. Go fullscreen in the card, or double-click or double-tap the scope. No wake lock, so the device's screen timeout still applies.
  */
 export function FakeRadarScreenGuide() {
   return (
@@ -48,7 +48,7 @@ export function FakeRadarScreenGuide() {
             until you turn it on.
           </li>
           <li>
-            <strong className="text-foreground">Sweep speed (under More):</strong> 4 to 40 rpm, 12 by default.
+            <strong className="text-foreground">Sweep speed:</strong> 4 to 40 rpm, 12 by default.
           </li>
           <li>
             <strong className="text-foreground">Contacts:</strong> 0 to 24 targets, 8 by default. Set 0 for an empty, waiting scope.

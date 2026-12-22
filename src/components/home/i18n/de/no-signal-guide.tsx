@@ -20,7 +20,7 @@ export function NoSignalGuideDe() {
           ]}
         />
         <ul className={ul}>
-          <li>Öffne „Mehr“, um die Meldung und den Eingangsnamen (standardmäßig HDMI 1) zu ändern.</li>
+          <li>Ändere in den Einstellungen die Meldung und den Eingangsnamen (standardmäßig HDMI 1).</li>
           <li>Schalte den 1-kHz-Ton für den klassischen Testsignal-Piepton ein.</li>
           <li>Drück F oder tippe auf „Vollbild“, damit der Kein-Signal-Bildschirm einen Fernseher, Monitor oder Laptop füllt.</li>
         </ul>
@@ -50,7 +50,7 @@ export function NoSignalGuideDe() {
         </ul>
         <p className={p}>
           Weitere Bildschirm-Streiche: der <Link href="/hacked-screen" className={link}>Gehackter-Bildschirm-Simulator</Link> und die{' '}
-          <Link href="/fake-windows-10-update" className={link}>Windows 10 Update Simulation</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>Windows 10 Update Simulation</Link>.
         </p>
       </Section>
 

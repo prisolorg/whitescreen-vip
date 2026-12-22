@@ -9,21 +9,21 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 export function BrokenScreenGuideTr() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="styles-heading" title="Kırık Ekran Efekti Stilleri: Çatlak, Paramparça ve LCD Hasarı">
+      <Section wide id="styles-heading" title="Kırık Ekran Efekti Stilleri: Çatlak, Paramparça ve Eksik Parçalı">
         <p className={p}>
-          Önizlemenin altından bir çatlak türü seçin, ardından camı o noktadan çatlatmak için herhangi bir yere dokunun veya tıklayın. Her
+          Ayarlardan bir çatlak türü seçin, ardından camı o noktadan çatlatmak için herhangi bir yere dokunun veya tıklayın. Her
           dokunuş yeni bir ekran çatlağı ekler; böylece çatlak ekran tıpkı gerçek cam gibi yayılır.
         </p>
         <Table
           caption="Kırık ekran efekti stilleri ve görünümleri"
           head={['Stil', 'Görünümü']}
           rows={[
-            ['Örümcek ağı', 'Klasik çatlak ekran: tek bir darbe noktasından yayılan uzun çatlaklar'],
-            ['Köşe darbesi', 'Köşesinin üzerine düşmüş bir telefon'],
-            ['Paramparça', 'Her yeri ezilmiş camla dolu, paramparça olmuş bir ekran'],
+            ['Gerçekçi cam', 'Tamamen paramparça: tüm cam tek bir darbe noktası çevresinde kırıklara ayrılmış, cam tozuyla'],
+            ['Eksik parça', 'Bir cam parçası kopmuş çatlak ekran; çatlaklar boşluğun çevresini sarar'],
+            ['Düşen telefon', 'Köşesinin üzerine düşmüş bir telefon; uzun çatlaklar ekran boyunca uzanır'],
+            ['Temperli cam', 'Yüzlerce küçük cam parçasına ayrılmış, paramparça bir ekran'],
+            ['Siyah leke', 'Mor kenarlı siyah bir leke ve birkaç ölü piksel; dizüstü ve telefon için, en iyi açık arka planda görünür'],
             ['İnce çatlak', 'İlk bakışta gözden kaçabilen ince, gerçekçi bir çatlak'],
-            ['Akan LCD', 'Hasarlı bir panelden mürekkep gibi yayılan siyah ve renkli lekeler'],
-            ['Ölü çizgiler', 'Sütunlarını kaybeden çatlak bir ekran gibi parlak dikey çizgiler'],
           ]}
         />
       </Section>
@@ -31,7 +31,7 @@ export function BrokenScreenGuideTr() {
       <Section wide id="computer-heading" title="Bilgisayarda, Laptopta veya Chromebook’ta Kırık Ekran Efekti Şakası">
         <ul className={ul}>
           <li>Bilgisayar ekranı kırılmış gibi göstermek için bu sayfayı şaka yapmak istediğiniz laptopta, PC’de, Chromebook’ta veya akıllı TV’de açın.</li>
-          <li>Çatlak bilgisayar ekranının gerçek masaüstü gibi görünmesi için Daha fazla altından Ekran kapalı veya Duvar kâğıdı seçin.</li>
+          <li>Çatlak bilgisayar ekranının gerçek masaüstü gibi görünmesi için ayarlardan Ekran kapalı veya Duvar kâğıdı seçin.</li>
           <li>F tuşuna basın veya Tam Ekran’a dokunun, ardından ekranın darbe alacağı yerlere birkaç çatlak ekleyin.</li>
           <li>Geri çekilin ve bekleyin. Kimse fareyi oynatmadığında imleç kendiliğinden gizlenir.</li>
         </ul>
@@ -63,7 +63,7 @@ export function BrokenScreenGuideTr() {
 
       <Section wide id="image-heading" title="Kırık Ekran Efekti Görseli ve Duvar Kâğıdı">
         <p className={p}>
-          Canlı efekt yerine kırık ekran resmi mi istiyorsunuz? Camı istediğiniz gibi çatlatın, ardından Daha fazla menüsünü açıp PNG indir’i
+          Canlı efekt yerine kırık ekran resmi mi istiyorsunuz? Camı istediğiniz gibi çatlatın, ardından ayarlardan PNG indir’i
           kullanın. Bütün gün süren bir şaka için görseli telefonunuzun kilit ekranı veya bilgisayarınızın duvar kâğıdı yapın.
         </p>
       </Section>

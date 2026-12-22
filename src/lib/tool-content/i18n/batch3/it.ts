@@ -101,15 +101,15 @@ export const it: ToolTranslations = {
       { question: 'Perché il logo cambia colore?', answer: 'Come nello screensaver classico, il logo sceglie un nuovo colore a ogni bordo toccato e non ripete mai lo stesso due volte di fila.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Una finta schermata di aggiornamento di Windows 10 riproduce la schermata blu «Aggiornamenti in corso» con i puntini che girano e una percentuale che sale piano. A schermo intero sembra che il PC si stia aggiornando: uno scherzo classico e innocuo. Premi Esc per uscire.',
-      features: ['Puntini che girano e percentuale che sale', 'Velocità dell’aggiornamento regolabile', 'Schermo intero con cursore nascosto', 'Esci quando vuoi con Esc'],
+        'Un aggiornamento falso di Windows riproduce «Aggiornamenti in corso» o «Configurazione degli aggiornamenti di Windows» in stile Windows 11, 10, 7 o XP, con una percentuale che sale piano. A schermo intero sembra che il PC si stia aggiornando: uno scherzo classico e innocuo. Premi Esc per uscire.',
+      features: ['Stili Windows 11, 10, 7, installazione XP e avvio XP', 'Durata da 5 a 120 min e partenza da 0 a 90%', 'Pausa, Riavvia e colpo di scena con schermata blu', 'Schermo intero con cursore nascosto, Esc per uscire'],
       benefits: ['Scherzo da ufficio convincente e innocuo', 'Oggetto di scena per video e tutorial', 'Non si installa né modifica nulla'],
     },
     steps: [
-      'Imposta con il cursore della velocità quanto in fretta sale la percentuale.',
+      'Scegli la versione di Windows e imposta durata e percentuale di partenza.',
       'Fai clic su Schermo intero o premi F perché la simulazione riempia lo schermo e nasconda il browser.',
       'Allontanati e lascia avanzare il progresso. Premi Pausa per farlo sembrare bloccato.',
       'Premi Esc per uscire e svelare lo scherzo.',
@@ -117,7 +117,7 @@ export const it: ToolTranslations = {
     useCases: [
       { title: 'Scherzi in ufficio', description: 'Fai credere a un collega che il PC si stia aggiornando, poi svela tutto.' },
       { title: 'Fare una pausa', description: 'Sembra che tu sia occupato quando ti allontani dalla scrivania.' },
-      { title: 'Oggetto di scena per film e video', description: 'Mostra un aggiornamento di Windows 10 credibile sul set.' },
+      { title: 'Oggetto di scena per film e video', description: 'Mostra un aggiornamento credibile di Windows 11, 10, 7 o XP sul set.' },
       { title: 'Nostalgia', description: 'Rivedi una classica schermata di sistema per divertimento.' },
     ],
     faqs: [

@@ -12,7 +12,7 @@ export function HackedScreenGuide() {
       <Section wide id="how-heading" title="Prank Setup">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Pick a style: Red alert or Green terminal.</li>
-          <li>Open More to type your own headline (up to 24 characters, SYSTEM HACKED by default).</li>
+          <li>Type your own headline (up to 24 characters, SYSTEM HACKED by default).</li>
           <li>Turn on Siren sound if you want an alarm to go with it.</li>
           <li>Double-tap or press F for fullscreen, then leave the computer for your friend to find.</li>
         </ol>
@@ -25,7 +25,7 @@ export function HackedScreenGuide() {
         <h3 className={h3}>Joke Reveal Note</h3>
         <p className={p}>
           A small line at the bottom says it is a harmless prank and how to exit. Leave it on for anyone who might really panic, or turn it
-          off under More for a more convincing scene.
+          off in the settings for a more convincing scene.
         </p>
       </Section>
 
@@ -37,7 +37,7 @@ export function HackedScreenGuide() {
           <li>Scrolling fake logs, scanlines and a pulsing red or green glow.</li>
         </ul>
         <p className={p}>
-          Nothing is installed and nothing on the computer is touched. The fake hacked screen is only a web page with animations, and closing the tab ends it.
+          Nothing is installed and nothing on the computer is touched. The fake hacked screen is only a web page with animations, and closing the tab ends it. Press Restart to run the scene from the beginning, which helps when you film several takes.
         </p>
       </Section>
 

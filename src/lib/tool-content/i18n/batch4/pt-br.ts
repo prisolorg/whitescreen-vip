@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Defina no controle de velocidade o quão rápido a porcentagem sobe.',
+      'Ajuste Duração da atualização e Começar em para decidir quanto tempo leva até 100%.',
       'Clique em Tela cheia ou aperte F para a simulação ocupar a tela e esconder o navegador.',
       'Saia de perto e deixe avançar. Aperte Pausar para parecer travada.',
       'Aperte Esc para sair e revelar a brincadeira.',
@@ -193,7 +193,7 @@ export const ptBr: ToolTranslations = {
       features: ['Código de verdade saindo enquanto você digita', 'Alertas de acesso concedido e negado', 'Velocidade e cor do texto ajustáveis', 'Visual de terminal em tela cheia'],
       benefits: ['Cena hacker na hora para vídeos e pegadinhas', 'Jeito divertido de apresentar código às crianças', 'Grátis, sem instalar nada'],
     },
-    steps: ['Clique no terminal e digite qualquer coisa, ou toque na tela no celular.', 'Mude a velocidade para definir quantos caracteres saem por tecla.', 'Aperte Alt três vezes para “ACCESS GRANTED” ou Caps Lock três vezes para “ACCESS DENIED”.', 'Use o botão Tela cheia ou F11 para o efeito completo, e Esc para sair.'],
+    steps: ['Digite qualquer coisa no teclado, ou toque na tela no celular.', 'Mude a velocidade para definir quantos caracteres saem por tecla.', 'Aperte Alt três vezes para “ACCESS GRANTED” ou Caps Lock três vezes para “ACCESS DENIED”.', 'Use o botão Tela cheia ou F11 para o efeito completo, e Esc para sair.'],
     useCases: [
       { title: 'Impressionar os amigos', description: 'Pareça um gênio digitando qualquer coisa.' },
       { title: 'Filmes e lives', description: 'Gere imagens de “hacking” convincentes para vídeos.' },
@@ -208,8 +208,8 @@ export const ptBr: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'O simulador de tela hackeada mostra um falso aviso de “seu sistema foi hackeado” com texto falhando, logs rolando, barra de progresso e contagem regressiva. É uma pegadinha inofensiva: nada é acessado nem alterado, e quando a contagem acaba uma mensagem revela que era brincadeira.',
-      features: ['Estilos alerta vermelho e terminal verde', 'Título, logs e contagem personalizáveis', 'Sirene opcional', 'Termina com uma mensagem clara de “é brincadeira”'],
+      answer: 'O simulador de tela hackeada mostra um falso aviso de “seu sistema foi hackeado” com texto falhando, logs rolando, barra de progresso e contagem regressiva. É uma pegadinha inofensiva: nada é acessado nem alterado, e um pequeno aviso na tela diz que é brincadeira.',
+      features: ['Estilos alerta vermelho e terminal verde', 'Título personalizável, logs e contagem regressiva', 'Sirene opcional', 'Aviso opcional de “é brincadeira”'],
       benefits: ['Pegadinha inofensiva e dramática', 'Cenário para filmes, lives e salas de fuga', 'Funciona offline no navegador'],
     },
     steps: ['Escolha um estilo (alerta vermelho ou terminal verde) e o texto exibido.', 'Ligue ou desligue a sirene; ela só toca depois que você começa.', 'Coloque em tela cheia e deixe o aparelho para seu amigo encontrar.', 'Aperte Esc ou mexa o mouse para mostrar o botão de fechar.'],

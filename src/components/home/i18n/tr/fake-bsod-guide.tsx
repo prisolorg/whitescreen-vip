@@ -10,7 +10,7 @@ export function FakeBsodGuideTr() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="styles-heading" title="Sahte Mavi Ölüm Ekranı: Windows 10, 11 ve Klasik">
-        <p className={p}>Önizlemenin altındaki Stil menüsünden bir sahte BSOD stili seçin. Her biri gerçek bir Windows mavi ekranına karşılık gelir:</p>
+        <p className={p}>Ayarlardaki Stil bölümünden bir sahte BSOD stili seçin. Her biri gerçek bir Windows mavi ekranına karşılık gelir:</p>
         <Table
           caption="Sahte mavi ölüm ekranı stilleri"
           head={['Stil', 'Ne gösterir']}
@@ -29,7 +29,7 @@ export function FakeBsodGuideTr() {
           bilgilerini topluyoruz, ardından sizin için yeniden başlatacağız.&quot; yazar. Altında bir sayaç %100’e kadar yükselir ve bir durdurma
           kodu hatanın adını verir.
         </p>
-        <p className={p}>Bu gerçek durdurma kodlarından birini seçmek için Daha fazla menüsünü açın:</p>
+        <p className={p}>Ayarlardan bu gerçek durdurma kodlarından birini seçin:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED ve SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL ve PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -48,7 +48,7 @@ export function FakeBsodGuideTr() {
         </ul>
         <h3 className={h3}>Sahte Bir Güncellemeyle Başlayın</h3>
         <p className={p}>
-          Daha büyük bir tepki için önce <Link href="/fake-windows-10-update" className={link}>sahte Windows güncelleme ekranını</Link> açın,
+          Daha büyük bir tepki için önce <Link href="/fake-windows-update-screen" className={link}>sahte Windows güncelleme ekranını</Link> açın,
           ardından BSOD şakasını başlat’a dokunun; güncelleme bir Windows çökme ekranına &quot;düşer&quot;. Telefonda veya tablette{' '}
           <Link href="/broken-screen" className={link}>kırık ekran efekti</Link> daha iyi işe yarar.
         </p>

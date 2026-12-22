@@ -12,7 +12,7 @@ export function HackedScreenGuideNl() {
       <Section wide id="how-heading" title="Gehackt scherm als grap: zo stel je het in">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Kies een stijl: Rood alarm of Groene terminal.</li>
-          <li>Open Meer om je eigen Kop te typen (standaard SYSTEEM GEHACKT) of de melding “grapje” te verbergen.</li>
+          <li>Typ in de instellingen je eigen Kop (standaard SYSTEEM GEHACKT) of verberg de melding “grapje”.</li>
           <li>Zet Sirene aan als je een alarm wilt.</li>
           <li>Dubbeltik of druk op F voor volledig scherm en laat de computer achter zodat je vriend hem vindt.</li>
         </ol>

@@ -22,7 +22,7 @@
     },
     {
       "source": "/windows-10-fake-update-screen/",
-      "destination": "/fake-windows-10-update/",
+      "destination": "/fake-windows-update-screen/",
       "permanent": true
     },
     {
@@ -153,6 +153,226 @@
     {
       "source": "/tr/ekran-homojenlik-testi/",
       "destination": "/tr/gri-ekran/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-tanpa-sinyal/",
+      "destination": "/id/no-signal-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/id/efek-layar-retak/",
+      "destination": "/id/broken-screen-prank/",
+      "permanent": true
+    },
+    {
+      "source": "/id/ketik-kode-hacker/",
+      "destination": "/id/hacker-typer/",
+      "permanent": true
+    },
+    {
+      "source": "/id/simulator-layar-diretas/",
+      "destination": "/id/hacked-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/id/pembaruan-palsu-windows-10/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/id/pembaruan-palsu-windows-11/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/id/pembaruan-palsu-mac/",
+      "destination": "/id/fake-mac-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/pembaruan-palsu-android/",
+      "destination": "/id/fake-android-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/booting-palsu-windows-xp/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/actualizacion-falsa-windows-10/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/atualizacao-falsa-windows-10/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/windows-10-update-simulation/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fausse-mise-a-jour-windows-10/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/aggiornamento-falso-windows-10/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/nep-windows-10-update/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/sahte-windows-10-guncellemesi/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
+      "source": "/es/actualizacion-falsa-windows-11/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/atualizacao-falsa-windows-11/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/windows-11-update-simulation/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fausse-mise-a-jour-windows-11/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/aggiornamento-falso-windows-11/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/nep-windows-11-update/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/sahte-windows-11-guncellemesi/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
+      "source": "/es/instalacion-falsa-windows-xp/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/instalacao-falsa-windows-xp/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/windows-xp-setup-simulation/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fausse-installation-windows-xp/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/installazione-falsa-windows-xp/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/nep-windows-xp-installatie/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/instalasi-palsu-windows-xp/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/sahte-windows-xp-kurulumu/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
+      "source": "/es/arranque-falso-windows-xp/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/inicializacao-falsa-windows-xp/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/windows-xp-boot-simulation/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/demarrage-faux-windows-xp/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/avvio-falso-windows-xp/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/nep-windows-xp-opstarten/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/windows-xp-boot-screen/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/sahte-windows-xp-baslangici/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-rapat-zoom-palsu/",
+      "destination": "/id/fake-zoom-meeting/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-rapat-teams-palsu/",
+      "destination": "/id/fake-teams-meeting/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-google-meet-palsu/",
+      "destination": "/id/fake-google-meet-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-biru-kematian-palsu/",
+      "destination": "/id/fake-blue-screen-of-death/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-radar-palsu/",
+      "destination": "/id/fake-radar-screen/",
       "permanent": true
     },
     {
@@ -1056,6 +1276,186 @@
       "permanent": true
     },
     {
+      "source": "/fake-windows-10-update/",
+      "destination": "/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fake-windows-10-update/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/fake-windows-10-update/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/fake-windows-10-update/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fake-windows-10-update/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/fake-windows-10-update/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/fake-windows-10-update/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fake-windows-10-update/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/fake-windows-10-update/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
+      "source": "/fake-windows-11-update/",
+      "destination": "/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fake-windows-11-update/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/fake-windows-11-update/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/fake-windows-11-update/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fake-windows-11-update/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/fake-windows-11-update/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/fake-windows-11-update/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fake-windows-11-update/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/fake-windows-11-update/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
+      "source": "/fake-windows-xp-update/",
+      "destination": "/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fake-windows-xp-update/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/fake-windows-xp-update/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/fake-windows-xp-update/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fake-windows-xp-update/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/fake-windows-xp-update/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/fake-windows-xp-update/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fake-windows-xp-update/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/fake-windows-xp-update/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
+      "source": "/fake-windows-xp-boot/",
+      "destination": "/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fake-windows-xp-boot/",
+      "destination": "/es/actualizacion-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/fake-windows-xp-boot/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/de/fake-windows-xp-boot/",
+      "destination": "/de/windows-update-simulation/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fake-windows-xp-boot/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/it/fake-windows-xp-boot/",
+      "destination": "/it/aggiornamento-falso-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/fake-windows-xp-boot/",
+      "destination": "/nl/nep-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/id/fake-windows-xp-boot/",
+      "destination": "/id/fake-windows-update-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/fake-windows-xp-boot/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
+      "permanent": true
+    },
+    {
       "source": "/es/tools/",
       "destination": "/es/herramientas/",
       "permanent": true
@@ -1301,13 +1701,8 @@
       "permanent": true
     },
     {
-      "source": "/es/fake-windows-10-update/",
-      "destination": "/es/actualizacion-falsa-windows-10/",
-      "permanent": true
-    },
-    {
-      "source": "/es/fake-windows-11-update/",
-      "destination": "/es/actualizacion-falsa-windows-11/",
+      "source": "/es/fake-windows-update-screen/",
+      "destination": "/es/actualizacion-falsa-windows/",
       "permanent": true
     },
     {
@@ -1318,16 +1713,6 @@
     {
       "source": "/es/fake-android-update/",
       "destination": "/es/actualizacion-falsa-android/",
-      "permanent": true
-    },
-    {
-      "source": "/es/fake-windows-xp-update/",
-      "destination": "/es/instalacion-falsa-windows-xp/",
-      "permanent": true
-    },
-    {
-      "source": "/es/fake-windows-xp-boot/",
-      "destination": "/es/arranque-falso-windows-xp/",
       "permanent": true
     },
     {
@@ -1901,13 +2286,8 @@
       "permanent": true
     },
     {
-      "source": "/pt-br/fake-windows-10-update/",
-      "destination": "/pt-br/atualizacao-falsa-windows-10/",
-      "permanent": true
-    },
-    {
-      "source": "/pt-br/fake-windows-11-update/",
-      "destination": "/pt-br/atualizacao-falsa-windows-11/",
+      "source": "/pt-br/fake-windows-update-screen/",
+      "destination": "/pt-br/atualizacao-falsa-windows/",
       "permanent": true
     },
     {
@@ -1918,16 +2298,6 @@
     {
       "source": "/pt-br/fake-android-update/",
       "destination": "/pt-br/atualizacao-falsa-android/",
-      "permanent": true
-    },
-    {
-      "source": "/pt-br/fake-windows-xp-update/",
-      "destination": "/pt-br/instalacao-falsa-windows-xp/",
-      "permanent": true
-    },
-    {
-      "source": "/pt-br/fake-windows-xp-boot/",
-      "destination": "/pt-br/inicializacao-falsa-windows-xp/",
       "permanent": true
     },
     {
@@ -2496,13 +2866,8 @@
       "permanent": true
     },
     {
-      "source": "/de/fake-windows-10-update/",
-      "destination": "/de/windows-10-update-simulation/",
-      "permanent": true
-    },
-    {
-      "source": "/de/fake-windows-11-update/",
-      "destination": "/de/windows-11-update-simulation/",
+      "source": "/de/fake-windows-update-screen/",
+      "destination": "/de/windows-update-simulation/",
       "permanent": true
     },
     {
@@ -2513,16 +2878,6 @@
     {
       "source": "/de/fake-android-update/",
       "destination": "/de/android-update-simulation/",
-      "permanent": true
-    },
-    {
-      "source": "/de/fake-windows-xp-update/",
-      "destination": "/de/windows-xp-setup-simulation/",
-      "permanent": true
-    },
-    {
-      "source": "/de/fake-windows-xp-boot/",
-      "destination": "/de/windows-xp-boot-simulation/",
       "permanent": true
     },
     {
@@ -3086,13 +3441,8 @@
       "permanent": true
     },
     {
-      "source": "/fr/fake-windows-10-update/",
-      "destination": "/fr/fausse-mise-a-jour-windows-10/",
-      "permanent": true
-    },
-    {
-      "source": "/fr/fake-windows-11-update/",
-      "destination": "/fr/fausse-mise-a-jour-windows-11/",
+      "source": "/fr/fake-windows-update-screen/",
+      "destination": "/fr/fausse-mise-a-jour-windows/",
       "permanent": true
     },
     {
@@ -3103,16 +3453,6 @@
     {
       "source": "/fr/fake-android-update/",
       "destination": "/fr/fausse-mise-a-jour-android/",
-      "permanent": true
-    },
-    {
-      "source": "/fr/fake-windows-xp-update/",
-      "destination": "/fr/fausse-installation-windows-xp/",
-      "permanent": true
-    },
-    {
-      "source": "/fr/fake-windows-xp-boot/",
-      "destination": "/fr/demarrage-faux-windows-xp/",
       "permanent": true
     },
     {
@@ -3671,13 +4011,8 @@
       "permanent": true
     },
     {
-      "source": "/it/fake-windows-10-update/",
-      "destination": "/it/aggiornamento-falso-windows-10/",
-      "permanent": true
-    },
-    {
-      "source": "/it/fake-windows-11-update/",
-      "destination": "/it/aggiornamento-falso-windows-11/",
+      "source": "/it/fake-windows-update-screen/",
+      "destination": "/it/aggiornamento-falso-windows/",
       "permanent": true
     },
     {
@@ -3688,16 +4023,6 @@
     {
       "source": "/it/fake-android-update/",
       "destination": "/it/aggiornamento-falso-android/",
-      "permanent": true
-    },
-    {
-      "source": "/it/fake-windows-xp-update/",
-      "destination": "/it/installazione-falsa-windows-xp/",
-      "permanent": true
-    },
-    {
-      "source": "/it/fake-windows-xp-boot/",
-      "destination": "/it/avvio-falso-windows-xp/",
       "permanent": true
     },
     {
@@ -4231,13 +4556,8 @@
       "permanent": true
     },
     {
-      "source": "/nl/fake-windows-10-update/",
-      "destination": "/nl/nep-windows-10-update/",
-      "permanent": true
-    },
-    {
-      "source": "/nl/fake-windows-11-update/",
-      "destination": "/nl/nep-windows-11-update/",
+      "source": "/nl/fake-windows-update-screen/",
+      "destination": "/nl/nep-windows-update/",
       "permanent": true
     },
     {
@@ -4248,16 +4568,6 @@
     {
       "source": "/nl/fake-android-update/",
       "destination": "/nl/nep-android-update/",
-      "permanent": true
-    },
-    {
-      "source": "/nl/fake-windows-xp-update/",
-      "destination": "/nl/nep-windows-xp-installatie/",
-      "permanent": true
-    },
-    {
-      "source": "/nl/fake-windows-xp-boot/",
-      "destination": "/nl/nep-windows-xp-opstarten/",
       "permanent": true
     },
     {
@@ -4751,11 +5061,6 @@
       "permanent": true
     },
     {
-      "source": "/id/no-signal-screen/",
-      "destination": "/id/layar-tanpa-sinyal/",
-      "permanent": true
-    },
-    {
       "source": "/id/white-noise-generator/",
       "destination": "/id/generator-white-noise/",
       "permanent": true
@@ -4772,12 +5077,7 @@
     },
     {
       "source": "/id/broken-screen/",
-      "destination": "/id/efek-layar-retak/",
-      "permanent": true
-    },
-    {
-      "source": "/id/hacker-typer/",
-      "destination": "/id/ketik-kode-hacker/",
+      "destination": "/id/broken-screen-prank/",
       "permanent": true
     },
     {
@@ -4826,36 +5126,6 @@
       "permanent": true
     },
     {
-      "source": "/id/fake-windows-10-update/",
-      "destination": "/id/pembaruan-palsu-windows-10/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-windows-11-update/",
-      "destination": "/id/pembaruan-palsu-windows-11/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-mac-update/",
-      "destination": "/id/pembaruan-palsu-mac/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-android-update/",
-      "destination": "/id/pembaruan-palsu-android/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-windows-xp-update/",
-      "destination": "/id/instalasi-palsu-windows-xp/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-windows-xp-boot/",
-      "destination": "/id/booting-palsu-windows-xp/",
-      "permanent": true
-    },
-    {
       "source": "/id/fake-chrome-os-update/",
       "destination": "/id/pembaruan-palsu-chrome-os/",
       "permanent": true
@@ -4866,18 +5136,8 @@
       "permanent": true
     },
     {
-      "source": "/id/fake-zoom-meeting/",
-      "destination": "/id/layar-rapat-zoom-palsu/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-teams-meeting/",
-      "destination": "/id/layar-rapat-teams-palsu/",
-      "permanent": true
-    },
-    {
       "source": "/id/fake-google-meet/",
-      "destination": "/id/layar-google-meet-palsu/",
+      "destination": "/id/fake-google-meet-screen/",
       "permanent": true
     },
     {
@@ -4888,11 +5148,6 @@
     {
       "source": "/id/zoom-lighting/",
       "destination": "/id/pencahayaan-panggilan-video/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-blue-screen-of-death/",
-      "destination": "/id/layar-biru-kematian-palsu/",
       "permanent": true
     },
     {
@@ -4928,16 +5183,6 @@
     {
       "source": "/id/ring-light/",
       "destination": "/id/ring-light-online/",
-      "permanent": true
-    },
-    {
-      "source": "/id/hacked-screen/",
-      "destination": "/id/simulator-layar-diretas/",
-      "permanent": true
-    },
-    {
-      "source": "/id/fake-radar-screen/",
-      "destination": "/id/layar-radar-palsu/",
       "permanent": true
     },
     {
@@ -5431,13 +5676,8 @@
       "permanent": true
     },
     {
-      "source": "/tr/fake-windows-10-update/",
-      "destination": "/tr/sahte-windows-10-guncellemesi/",
-      "permanent": true
-    },
-    {
-      "source": "/tr/fake-windows-11-update/",
-      "destination": "/tr/sahte-windows-11-guncellemesi/",
+      "source": "/tr/fake-windows-update-screen/",
+      "destination": "/tr/sahte-windows-guncellemesi/",
       "permanent": true
     },
     {
@@ -5448,16 +5688,6 @@
     {
       "source": "/tr/fake-android-update/",
       "destination": "/tr/sahte-android-guncellemesi/",
-      "permanent": true
-    },
-    {
-      "source": "/tr/fake-windows-xp-update/",
-      "destination": "/tr/sahte-windows-xp-kurulumu/",
-      "permanent": true
-    },
-    {
-      "source": "/tr/fake-windows-xp-boot/",
-      "destination": "/tr/sahte-windows-xp-baslangici/",
       "permanent": true
     },
     {

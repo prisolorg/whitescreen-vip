@@ -25,7 +25,7 @@ export const H1_KEYWORD_VOLUME: Record<string, number> = {
   'contrast-checker': 22150, // "contrast checker"
   'screen-refresh-rate-test': 19150, // "refresh rate test"
   'monitor-ghosting-test': 16260, // "ghosting test"
-  'fake-windows-10-update': 13460, // "fake windows update screen"
+  'fake-windows-update-screen': 13460, // "fake windows update screen"
   'screen-color-test': 12980, // "color test"
   'touch-screen-test': 12490,
   'ring-light': 11210, // "ring light"

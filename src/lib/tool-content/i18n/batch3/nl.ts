@@ -101,15 +101,15 @@ export const nl: ToolTranslations = {
       { question: 'Waarom verandert het logo van kleur?', answer: 'Net als de klassieke schermbeveiliging kiest het logo bij elke rand een nieuwe kleur en herhaalt het nooit twee keer achter elkaar dezelfde.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Een nep-updatescherm van Windows 10 bootst het blauwe scherm “Bezig met updates” na, met draaiende puntjes en een langzaam oplopend percentage. Op volledig scherm lijkt het alsof de pc wordt bijgewerkt: een klassieke, onschuldige grap. Druk op Esc om te stoppen.',
-      features: ['Draaiende puntjes en oplopend percentage', 'Instelbare updatesnelheid', 'Volledig scherm met verborgen cursor', 'Altijd te stoppen met Esc'],
+        'Een nep Windows update toont “Bezig met updates” of “Windows-updates configureren” in de stijl van Windows 11, 10, 7 of XP, met een langzaam oplopend percentage. Op volledig scherm lijkt het alsof de pc wordt bijgewerkt: een klassieke, onschuldige grap. Druk op Esc om te stoppen.',
+      features: ['Windows 11, 10, 7, XP-installatie en XP opstarten', 'Duur 5–120 min en startpercentage 0–90%', 'Pauze, Opnieuw en blauwe-schermtwist', 'Volledig scherm met verborgen cursor, Esc stopt'],
       benefits: ['Overtuigende, onschuldige kantoorgrap', 'Rekwisiet voor video’s en tutorials', 'Er wordt niets geïnstalleerd of gewijzigd'],
     },
     steps: [
-      'Stel met de snelheidsschuif in hoe snel het percentage oploopt.',
+      'Kies de Windows-versie en stel de updateduur en het startpercentage in.',
       'Klik op Volledig scherm of druk op F zodat de simulatie het scherm vult en de browser verbergt.',
       'Loop weg en laat de voortgang lopen. Druk op Pauze om de update vast te laten lijken.',
       'Druk op Esc om te stoppen en de grap te onthullen.',
@@ -117,7 +117,7 @@ export const nl: ToolTranslations = {
     useCases: [
       { title: 'Onschuldige kantoorgrappen', description: 'Laat een collega denken dat zijn pc wordt bijgewerkt en vertel het daarna.' },
       { title: 'Even pauze', description: 'Lijk bezig als je even van je bureau wegloopt.' },
-      { title: 'Rekwisiet voor film en video', description: 'Toon een geloofwaardige Windows 10-update op de set.' },
+      { title: 'Rekwisiet voor film en video', description: 'Toon een geloofwaardige update van Windows 11, 10, 7 of XP op de set.' },
       { title: 'Nostalgie', description: 'Bekijk een klassiek systeemscherm voor de lol.' },
     ],
     faqs: [

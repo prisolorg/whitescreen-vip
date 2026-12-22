@@ -2,15 +2,15 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Pembaruan Palsu Windows 11 (Bahasa Indonesia). Menargetkan kata kunci Windows 11; kata kunci umum
- * "update Windows palsu" milik /fake-windows-10-update, ditautkan di bawah.
+ * Fake Windows 11 Update (Bahasa Indonesia). Menargetkan kata kunci Windows 11; kata kunci umum
+ * "update Windows palsu" milik /fake-windows-update-screen, ditautkan di bawah.
  */
 export function FakeWindows11UpdateGuideId() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Pembaruan Palsu Windows 11: Cara Kerjanya">
+      <Section wide id="how-heading" title="Fake Windows 11 Update: Cara Kerjanya">
         <p className={p}>
-          Layar pembaruan palsu Windows 11 meniru tampilan modernnya: layar hitam, cincin yang berputar, &quot;Sedang mengerjakan
+          Fake Windows 11 update meniru tampilan modernnya: layar hitam, cincin yang berputar, &quot;Sedang mengerjakan
           pembaruan&quot;, persentase yang naik, dan &quot;Biarkan komputer tetap menyala dan tersambung ke listrik.&quot;
         </p>
         <ul className={ul}>
@@ -21,7 +21,7 @@ export function FakeWindows11UpdateGuideId() {
         </ul>
       </Section>
 
-      <Section wide id="prank-heading" title="Prank Pembaruan Palsu Windows 11: Cara Menyiapkannya">
+      <Section wide id="prank-heading" title="Prank Fake Windows 11 Update: Cara Menyiapkannya">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Buka layar update palsu ini di PC Windows 11 yang ingin Anda prank.</li>
           <li>Tekan F atau ketuk Layar Penuh agar memenuhi layar.</li>
@@ -31,15 +31,15 @@ export function FakeWindows11UpdateGuideId() {
         </ol>
       </Section>
 
-      <Section wide id="compare-heading" title="Pembaruan Palsu Windows 11 vs Windows 10 dan XP">
+      <Section wide id="compare-heading" title="Fake Windows 11 Update vs Windows 10 dan XP">
         <Table
           caption="Layar update Windows palsu mana yang dipakai"
           head={['Layar', 'Terlihat seperti', 'Halaman']}
           rows={[
             ['Windows 11', 'Layar hitam, cincin berputar, persentase polos', 'Halaman ini'],
-            ['Windows 10', 'Titik berputar dan "Sedang mengerjakan pembaruan. 14% selesai."', <Link key="w10" href="/fake-windows-10-update" className={link}>Pembaruan Palsu Windows 10</Link>],
+            ['Windows 10', 'Titik berputar dan "Sedang mengerjakan pembaruan. 14% selesai."', <Link key="w10" href="/fake-windows-update-screen" className={link}>Fake Windows 10 Update</Link>],
             ['Windows XP', 'Penginstal retro dengan bilah kemajuan', <Link key="xp" href="/fake-windows-xp-update" className={link}>Instalasi Palsu Windows XP</Link>],
-            ['Layar crash', 'Layar biru kematian', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Layar Biru Kematian Palsu</Link>],
+            ['Layar crash', 'Layar biru kematian', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Fake Blue Screen of Death</Link>],
           ]}
         />
         <p className={p}>

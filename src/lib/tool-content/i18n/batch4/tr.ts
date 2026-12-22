@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Hız kaydırıcısıyla yüzdenin ne kadar hızlı yükseleceğini ayarlayın.',
+      '%100’e ne kadar sürede ulaşacağını Güncelleme süresi ve Başlangıç ile ayarlayın.',
       'Simülasyonun ekranı doldurup tarayıcıyı gizlemesi için Tam ekran’a tıklayın veya F’ye basın.',
       'Uzaklaşın ve ilerlemenin sürmesine izin verin. Güncellemenin takılmış görünmesi için Duraklat’a basın.',
       'Çıkmak ve şakayı açıklamak için Esc’ye basın.',
@@ -193,7 +193,7 @@ export const tr: ToolTranslations = {
       features: ['Tuşlara bastıkça gerçek kod akar', 'Erişim verildi ve reddedildi uyarıları', 'Ayarlanabilir yazma hızı ve metin rengi', 'Tam ekran terminal görünümü'],
       benefits: ['Videolar ve şakalar için anında hacker sahnesi', 'Çocukları kodla tanıştırmanın eğlenceli yolu', 'Ücretsiz, kurulum yok'],
     },
-    steps: ['Terminale tıklayın ve herhangi bir şey yazın, ya da telefonda ekrana dokunun.', 'Tuş başına kaç karakter çıkacağını belirlemek için hızı değiştirin.', '“ACCESS GRANTED” için üç kez Alt’a, “ACCESS DENIED” için üç kez Caps Lock’a basın.', 'Tam etki için Tam ekran düğmesini veya F11’i kullanın, çıkmak için Esc’ye basın.'],
+    steps: ['Klavyede herhangi bir şey yazın, ya da telefonda ekrana dokunun.', 'Tuş başına kaç karakter çıkacağını belirlemek için hızı değiştirin.', '“ACCESS GRANTED” için üç kez Alt’a, “ACCESS DENIED” için üç kez Caps Lock’a basın.', 'Tam etki için Tam ekran düğmesini veya F11’i kullanın, çıkmak için Esc’ye basın.'],
     useCases: [
       { title: 'Arkadaşları etkileyin', description: 'Saçma sapan yazarken bir dahi gibi görünün.' },
       { title: 'Film ve yayın', description: 'Videolar için inandırıcı “hackleme” görüntüleri.' },
@@ -208,8 +208,8 @@ export const tr: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'Hacklenmiş ekran simülatörü, bozuk efektli metin, kayan kayıtlar, ilerleme çubuğu ve geri sayımla sahte bir “sisteminiz hacklendi” uyarısı gösterir. Zararsız bir şakadır: hiçbir şeye erişilmez veya değiştirilmez, geri sayım bitince bir mesaj bunun şaka olduğunu açıklar.',
-      features: ['Kırmızı alarm ve yeşil terminal stilleri', 'Özel başlık, kayıtlar ve geri sayım', 'İsteğe bağlı siren', 'Net bir “şakaydı” mesajıyla biter'],
+      answer: 'Hacklenmiş ekran simülatörü, bozuk efektli metin, kayan kayıtlar, ilerleme çubuğu ve geri sayımla sahte bir “sisteminiz hacklendi” uyarısı gösterir. Zararsız bir şakadır: hiçbir şeye erişilmez veya değiştirilmez, ekrandaki küçük bir not bunun şaka olduğunu söyler.',
+      features: ['Kırmızı alarm ve yeşil terminal stilleri', 'Özel başlık, akan kayıtlar ve geri sayım', 'İsteğe bağlı siren', 'İsteğe bağlı “şakaydı” notu'],
       benefits: ['Dramatik görünen zararsız şaka', 'Filmler, yayınlar ve kaçış odaları için dekor', 'Tarayıcıda tamamen çevrimdışı çalışır'],
     },
     steps: ['Bir stil (kırmızı alarm veya yeşil terminal) ve gösterilecek metni seçin.', 'İsteğe bağlı sireni açın veya kapatın; yalnızca başlattıktan sonra çalar.', 'Tam ekrana geçin ve cihazı arkadaşınızın bulması için bırakın.', 'Kapat düğmesini görmek için Esc’ye basın veya fareyi oynatın.'],

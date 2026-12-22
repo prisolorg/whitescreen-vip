@@ -103,7 +103,7 @@ export const ptbr: LanguageGuides = {
         {
           question: 'A reunião falsa do Zoom usa minha câmera?',
           answer:
-            'Só se você ligar Ativar prévia da câmera. Seu vídeo aparece no seu próprio bloco e nunca sai do seu aparelho; nada é gravado nem enviado. O microfone nunca é usado.',
+            'Só se você ligar a opção Sua câmera nos ajustes. Seu vídeo aparece no seu próprio bloco e nunca sai do seu aparelho; nada é gravado nem enviado. O microfone nunca é usado.',
         },
         {
           question: 'A reunião falsa do Zoom tem áudio?',
@@ -111,7 +111,7 @@ export const ptbr: LanguageGuides = {
         },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuidePtBr,
       faqs: [
         {
@@ -120,7 +120,11 @@ export const ptbr: LanguageGuides = {
         },
         {
           question: 'Posso fazer a atualização falsa do Windows parecer travada?',
-          answer: 'Sim. Toque em Pausar e a porcentagem para onde está. Abra Mais para mudar a velocidade com que ela sobe.',
+          answer: 'Sim. Toque em Pausar e a porcentagem para onde está, ou defina uma duração longa, de até 120 minutos, para ela quase não andar.',
+        },
+        {
+          question: 'Quais versões do Windows estão incluídas?',
+          answer: 'Cinco: Windows 11, Windows 10, Windows 7, instalação do XP e inicialização do XP. Troque em Versão do Windows, no cartão de ajustes.',
         },
         {
           question: 'A atualização falsa do Windows funciona no Mac ou no Chromebook?',
@@ -157,12 +161,12 @@ export const ptbr: LanguageGuides = {
         },
         {
           question: 'Por que a tela azul da morte agora é preta?',
-          answer: 'As versões mais novas do Windows 11 mostram a tela de erro em preto em vez de azul. Escolha Preto (novo) no menu Estilo para esse visual.',
+          answer: 'As versões mais novas do Windows 11 mostram a tela de erro em preto em vez de azul. Escolha Preto (novo) em Estilo para esse visual.',
         },
         {
           question: 'Posso mudar o código de parada da tela azul da morte?',
           answer:
-            'Sim. Abra Mais e escolha um código de parada, como CRITICAL_PROCESS_DIED ou MEMORY_MANAGEMENT. Ele muda na tela na mesma hora.',
+            'Sim. Escolha um código de parada nos ajustes, como CRITICAL_PROCESS_DIED ou MEMORY_MANAGEMENT. Ele muda na tela na mesma hora.',
         },
       ],
     },
@@ -177,7 +181,7 @@ export const ptbr: LanguageGuides = {
         {
           question: 'Posso fazer a atualização falsa do Mac durar horas?',
           answer:
-            'Defina a Duração da atualização em 120 minutos em Mais. Quando a barra enche, a tela reinicia e a atualização começa de novo, então ela pode rodar o tempo que você quiser.',
+            'Defina a Duração da atualização em 120 minutos nos ajustes. Quando a barra enche, a tela reinicia e a atualização começa de novo, então ela pode rodar o tempo que você quiser.',
         },
       ],
     },
@@ -518,12 +522,12 @@ export const ptbr: LanguageGuides = {
         },
         {
           question: 'Posso mudar o texto SEM SINAL?',
-          answer: 'Sim. Abra Mais para digitar sua própria mensagem (até 24 caracteres) e o nome da entrada, como HDMI 2 ou AV.',
+          answer: 'Sim. Nos ajustes, digite sua própria mensagem (até 24 caracteres) e o nome da entrada, como HDMI 2 ou AV.',
         },
         {
           question: 'O que é o bipe das barras de cores da TV?',
           answer:
-            'Um tom de teste constante de 1 kHz que as emissoras tocavam com as barras de cores para alinhar os níveis de áudio. Ligue com o botão do tom de 1 kHz.',
+            'Um tom de teste constante de 1 kHz que as emissoras tocavam com as barras de cores para alinhar os níveis de áudio. Ligue nos ajustes com a chave Tom de 1 kHz.',
         },
       ],
     },
@@ -843,7 +847,7 @@ export const ptbr: LanguageGuides = {
     'dvd-screensaver': 'O que é o protetor de tela DVD?',
     'broken-screen': 'O que é o efeito tela quebrada?',
     'fake-zoom-meeting': 'O que é a tela falsa de reunião do Zoom?',
-    'fake-windows-10-update': 'O que é a atualização falsa do Windows 10?',
+    'fake-windows-update-screen': 'O que é a atualização falsa do Windows?',
     'fake-windows-11-update': 'O que é a atualização falsa do Windows 11?',
     'fake-blue-screen-of-death': 'O que é a tela azul da morte falsa?',
     'fake-mac-update': 'O que é a atualização falsa do Mac?',

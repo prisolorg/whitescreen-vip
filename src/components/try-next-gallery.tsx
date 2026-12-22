@@ -1,5 +1,6 @@
 'use client'
 
+import { tx } from '@/lib/tx'
 import { useId, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { cn } from '@/lib/utils'
@@ -35,18 +36,12 @@ const THUMBS: Record<string, string> = {
   'screen-burn-in-test': '#808080',
   'zoom-lighting': 'radial-gradient(circle at 50% 45%, #fffaf0, #ffd59a)',
   'ring-light': 'radial-gradient(circle, transparent 0 30%, #fff7ea 32% 46%, transparent 48%), #111',
-  'hacked-screen': 'repeating-linear-gradient(0deg, #1a0000 0 3px, #2a0000 3px 4px)',
   'pomodoro-timer': '#b91c1c',
   'contrast-checker': 'linear-gradient(135deg, #111 0 50%, #fff 50%)',
-  'fake-blue-screen-of-death': '#0078d7',
-  'fake-radar-screen': 'radial-gradient(circle, transparent 0 20%, #14532d 21% 22%, transparent 23% 45%, #14532d 46% 47%, transparent 48%), conic-gradient(from 0deg, #22c55e88, transparent 25%), #021007',
   'visual-noise': 'repeating-linear-gradient(-45deg, #5a5a5a 0 1px, #1f1f1f 1px 2px)',
-  'no-signal-screen': BARS,
   'white-noise-generator': STATIC,
   'pink-noise-generator': 'radial-gradient(circle at 30% 30%, #8a4f72, transparent 60%), #3a1f33',
   'brown-noise-generator': 'radial-gradient(circle at 30% 30%, #6b4a2f, transparent 60%), #24170f',
-  'broken-screen': 'linear-gradient(135deg, #111 46%, #d4d4d4 47%, #111 48%), linear-gradient(60deg, #111 55%, #a3a3a3 56%, #111 57%)',
-  'hacker-typer': '#02130a',
   'color-cycle': 'conic-gradient(#f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00)',
   'gradient-screen': 'linear-gradient(135deg, #6d28d9, #f97316)',
   'matrix-screensaver': '#02130a',
@@ -55,36 +50,23 @@ const THUMBS: Record<string, string> = {
   'motivational-quote-screensaver': 'linear-gradient(135deg,#0f172a,#1e1b4b)',
   'countdown-timer': '#1e3a8a',
   stopwatch: '#000',
-  'fake-windows-10-update': '#0078D7',
   'fake-windows-11-update': '#1b1b1f',
-  'fake-mac-update': '#000',
-  'fake-android-update': '#0f172a',
   'fake-windows-xp-update': '#003399',
   'fake-windows-xp-boot': '#000',
-  'fake-chrome-os-update': '#202124',
-  'fake-ubuntu-update': '#300a24',
-  'fake-zoom-meeting': '#1c1c1c',
-  'fake-teams-meeting': '#292a4a',
-  'fake-google-meet': '#202124',
-  'fake-slack-huddle': '#3f0e40',
 }
 
 const GLYPHS: Record<string, string> = {
-  'hacker-typer': '>_',
   'matrix-screensaver': '01',
   'flip-clock-screensaver': '12:45',
   'pomodoro-timer': '25:00',
   'screen-refresh-rate-test': 'Hz',
   'frame-rate-test': 'FPS',
   'hacked-screen': 'HACKED',
-  'fake-blue-screen-of-death': ':(',
   'dvd-screensaver': 'DVD',
   'motivational-quote-screensaver': '“ ”',
   'countdown-timer': '05:00',
   stopwatch: '00:42',
-  'fake-windows-10-update': '27%',
   'fake-windows-11-update': '…',
-  'fake-mac-update': '▬▬▭',
   'fake-windows-xp-boot': '▮▮▮',
 }
 
@@ -111,7 +93,9 @@ function tilesFor(tab: GalleryTabId, currentSlug: string): Tool[] {
 }
 
 export function ToolThumb({ tool, className }: { tool: Tool; className?: string }) {
-  const background = tool.swatch ?? THUMBS[tool.slug]
+  // Prank screens are little scenes, drawn as files in public/thumbs (made by dev-tools/prank-thumbs.py).
+  const isPrank = tool.category === 'fake-screens'
+  const background = isPrank ? `#111 url(/thumbs/${tool.slug}.svg) center / cover` : tool.swatch ?? THUMBS[tool.slug]
   const { t } = useTranslation()
   const glyph = tool.slug === 'hacked-screen' ? t('hackedGlyph', GLYPHS[tool.slug]) : GLYPHS[tool.slug]
   const Icon = tool.icon
@@ -127,7 +111,13 @@ export function ToolThumb({ tool, className }: { tool: Tool; className?: string 
     >
       {glyph ? (
         // Drawn with CSS content so the glyph never becomes part of the link text.
-        <span data-glyph={glyph} className="font-mono text-[11px] font-bold text-white/90 before:content-[attr(data-glyph)]" />
+        <span
+          data-glyph={glyph}
+          className={cn(
+            'font-mono text-[11px] font-bold text-white/90 before:content-[attr(data-glyph)]',
+            isPrank && 'mt-[3%] text-[15px] font-black leading-none tracking-tight text-white [text-shadow:1px_0_#ff1f3d,-1px_0_#22d3ee,0_0_8px_#ff1f3d]',
+          )}
+        />
       ) : !background ? (
         <Icon className="size-5" />
       ) : null}
@@ -401,6 +391,33 @@ export function HomeSidePanels({ currentSlug, className, variant = 'checks', row
     )
   }
 
+  // Prank pages in the sidebar layout: the other pranks as one row of thumbnails under the tool, then a link to all of them.
+  if (row && card) {
+    return (
+      <nav aria-label={t(card.title[0], tx(card.title[1]))} className={className}>
+        <ul className="grid grid-cols-3 gap-2.5 sm:grid-cols-7">
+          {checks.map((tool) => (
+            <li key={tool.slug} className="min-w-0">
+              <Link href={toolPath(tool.slug)} className="group block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2">
+                <ToolThumb tool={tool} className="aspect-[2/1] w-full rounded-lg ring-1 ring-inset ring-foreground/15 transition-all group-hover:-translate-y-0.5 group-hover:ring-2 group-hover:ring-foreground/40" />
+                <span className="mt-1.5 block truncate text-center text-xs font-medium text-foreground/80 group-hover:text-foreground">{shortName(tool)}</span>
+              </Link>
+            </li>
+          ))}
+          <li className="min-w-0">
+            <Link href={card.href} className="group block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2">
+              <span className="flex aspect-[2/1] items-center justify-center gap-1 rounded-lg bg-foreground/[0.045] text-sm font-semibold text-foreground/80 ring-1 ring-inset ring-foreground/10 transition-colors group-hover:text-foreground group-hover:ring-foreground/30">
+                {tx('All')} {tabCount}
+                <ChevronRight className="size-4" aria-hidden="true" />
+              </span>
+              <span className="mt-1.5 block truncate text-center text-xs font-medium text-foreground/80 group-hover:text-foreground">{t(card.title[0], tx(card.title[1]))}</span>
+            </Link>
+          </li>
+        </ul>
+      </nav>
+    )
+  }
+
   return (
     <div className={cn('flex flex-col gap-3 lg:h-full', className)}>
       {variant === 'checks' && (
@@ -427,7 +444,7 @@ export function HomeSidePanels({ currentSlug, className, variant = 'checks', row
       {card && (
       <SideCard
         icon={card.icon}
-        title={card ? t(card.title[0], card.title[1]) : t('moreChecks', 'More checks')}
+        title={card ? t(card.title[0], tx(card.title[1])) : tx('More checks')}
         className="lg:min-h-0 lg:flex-1"
         bodyClassName="min-h-0 flex-1"
         action={
@@ -435,7 +452,7 @@ export function HomeSidePanels({ currentSlug, className, variant = 'checks', row
             href={card?.href ?? '/tools'}
             className="flex items-center gap-0.5 rounded-lg border px-2.5 py-1 text-xs font-semibold text-muted-foreground transition-colors hover:text-foreground"
           >
-            {t('allCount', 'All')} {tabCount}
+            {tx('All')} {tabCount}
             <ChevronRight className="size-3.5" aria-hidden="true" />
           </Link>
         }

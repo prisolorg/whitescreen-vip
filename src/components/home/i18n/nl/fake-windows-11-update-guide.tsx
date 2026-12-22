@@ -38,7 +38,7 @@ export function FakeWindows11UpdateGuideNl() {
           head={['Scherm', 'Ziet eruit als', 'Pagina']}
           rows={[
             ['Windows 11', 'Zwart scherm, draaiende ring, eenvoudig percentage', 'Deze pagina'],
-            ['Windows 10', 'Draaiende puntjes en “Bezig met updates 14% voltooid”', <Link key="w10" href="/fake-windows-10-update" className={link}>Nep Windows 10 update</Link>],
+            ['Windows 10', 'Draaiende puntjes en “Bezig met updates 14% voltooid”', <Link key="w10" href="/fake-windows-update-screen" className={link}>Nep Windows 10 update</Link>],
             ['Windows XP', 'Retro installatieprogramma met voortgangsbalk', <Link key="xp" href="/fake-windows-xp-update" className={link}>Nep Windows XP installatie</Link>],
             ['Crashscherm', 'Het blue screen of death', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Nep blue screen of death</Link>],
           ]}

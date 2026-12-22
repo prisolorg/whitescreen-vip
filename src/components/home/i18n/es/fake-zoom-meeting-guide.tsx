@@ -4,7 +4,7 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 /**
  * Pantalla Falsa de Reunión de Zoom (español). Búsquedas en español: reunión falsa de Zoom / pantalla falsa de Zoom →
  * videollamada falsa para vídeos, clases y bromas → versiones de Teams y Google Meet.
- * Los botones se llaman como en la interfaz española: Más, Activar vista previa de la cámara, Finalizar.
+ * Los botones se llaman como en la interfaz española: Tu cámara, Finalizar.
  */
 export function FakeZoomMeetingGuideEs() {
   return (
@@ -15,8 +15,8 @@ export function FakeZoomMeetingGuideEs() {
           quien esté &quot;hablando&quot;, la etiqueta Grabando y la conocida barra de herramientas con el botón rojo Finalizar.
         </p>
         <ul className={ul}>
-          <li>Abre Más para escribir tu propio título de la reunión.</li>
-          <li>Activa Activar vista previa de la cámara para ver tu propia cámara en el recuadro &quot;Tú&quot;. No sale de tu dispositivo.</li>
+          <li>En los ajustes, escribe tu propio título de la reunión.</li>
+          <li>Activa «Tu cámara» en los ajustes para ver tu imagen en el recuadro &quot;Tú&quot;. No sale de tu dispositivo.</li>
           <li>Pulsa F o toca Pantalla completa para que la reunión falsa ocupe toda la pantalla.</li>
         </ul>
       </Section>

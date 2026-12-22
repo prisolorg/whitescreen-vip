@@ -1,7 +1,7 @@
 'use client'
 
 import { tx } from '@/lib/tx'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   Mic,
   MicOff,
@@ -31,6 +31,7 @@ import {
   RotateCcw,
 } from 'lucide-react'
 import { ToolStage } from '@/components/tool-kit/tool-stage'
+import { useStageHeading } from '@/components/screen-stage/stage-parts'
 import { CompactSelect, MoreMenu } from '@/components/tool-kit/compact'
 import { ControlRow, Segmented, Slider, Toggle, TextInput, ActionButton } from '@/components/tool-kit/controls'
 import { useAnimationFrame, useCanvasSize } from '@/components/tool-kit/hooks'
@@ -42,29 +43,62 @@ import { cn } from '@/lib/utils'
 export type UpdateOS =
   | 'win10'
   | 'win11'
+  | 'win7'
   | 'android'
   | 'winxp-boot'
   | 'winxp-update'
   | 'chrome'
   | 'ubuntu'
 
-export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
-  const [percent, setPercent] = useState(12)
-  const [speed, setSpeed] = useState(3)
+/** The Windows versions of the fake Windows update page (one page, a version picker in its settings). */
+const WINDOWS_VERSIONS = [
+  { value: 'win11', label: '11' },
+  { value: 'win10', label: '10' },
+  { value: 'win7', label: '7' },
+  { value: 'winxp-update', label: 'XP' },
+  { value: 'winxp-boot', label: 'XP boot' },
+] as const satisfies readonly { value: UpdateOS; label: string }[]
+type WindowsVersion = (typeof WINDOWS_VERSIONS)[number]['value']
+const isWindows = (os: UpdateOS): os is WindowsVersion => WINDOWS_VERSIONS.some((version) => version.value === os)
+
+export function FakeUpdateScreen({ os: initialOs = 'win10' }: { os?: UpdateOS }) {
+  // Windows pages can switch version; the other systems (Android, Chrome OS, Ubuntu) stay as they are.
+  const [os, setOs] = useState<UpdateOS>(initialOs)
+  // Update time and starting point, as on the Mac update: the bar fills over the chosen time with uneven,
+  // stalling steps, holds at 100% for a moment, then starts again.
+  const [minutes, setMinutes] = useState(30)
+  const [startAt, setStartAt] = useState(10)
+  const [elapsed, setElapsed] = useState(0)
+  const [seed, setSeed] = useState(1)
   const [isPaused, setIsPaused] = useState(false)
   const [isBsod, setIsBsod] = useState(false)
+  // Pages moved to the sidebar layout get Settings-style rows; the others keep the one-row bar.
+  const sidebar = Boolean(useStageHeading()?.sidebar)
+
+  const restart = useCallback(() => {
+    setElapsed(0)
+    setSeed(Math.floor(Math.random() * 2_000_000) + 1)
+  }, [])
+  // Any change to the length or starting point begins a new run.
+  useEffect(() => restart(), [minutes, startAt, restart])
+
+  const totalMs = minutes * 60_000 * (1 - startAt / 100)
+  const curve = useMemo(() => macProgressCurve(seed), [seed])
+  const fraction = Math.min(1, totalMs ? elapsed / totalMs : 1)
+  const percent = Math.floor(startAt + (100 - startAt) * (curve(fraction) / 100))
 
   useEffect(() => {
     if (isPaused || isBsod) return
-    const interval = setInterval(() => {
-      setPercent((prev) => {
-        if (prev >= 100) return 0
-        const step = Math.floor(Math.random() * speed) + 1
-        return Math.min(100, prev + step)
-      })
-    }, 2500 / speed)
-    return () => clearInterval(interval)
-  }, [isPaused, isBsod, speed])
+    const id = window.setInterval(() => setElapsed((value) => value + 500), 500)
+    return () => window.clearInterval(id)
+  }, [isPaused, isBsod])
+
+  // At 100% hold for 3 s, then a new run.
+  useEffect(() => {
+    if (fraction < 1) return
+    const id = window.setTimeout(restart, 3000)
+    return () => window.clearTimeout(id)
+  }, [fraction, restart])
 
   return (
     <ToolStage
@@ -72,6 +106,39 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
       tone="dark"
       badge="Simulation"
       controls={
+        sidebar ? (
+          // Settings card (sidebar layout): the update (time, start, pause, restart), then the BSOD twist on its own.
+          <>
+            <ControlRow>
+              {isWindows(initialOs) && (
+                <Segmented label="Windows version" value={os as WindowsVersion} options={WINDOWS_VERSIONS} onChange={setOs} />
+              )}
+              {/* The XP boot screen has no percentage: only its loading bar, which Pause stops. */}
+              {os !== 'winxp-boot' && (
+                <>
+                  <Slider label="Update time" value={minutes} min={5} max={120} step={5} onChange={setMinutes} format={(value) => `${value} min`} />
+                  <Slider label="Start at" value={startAt} min={0} max={90} step={5} onChange={setStartAt} format={(value) => `${value}%`} />
+                </>
+              )}
+              <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
+                {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+                {isPaused ? tx('Resume') : tx('Pause')}
+              </ActionButton>
+              {os !== 'winxp-boot' && (
+                <ActionButton onClick={restart}>
+                  <RotateCcw aria-hidden="true" />
+                  {tx('Restart')}
+                </ActionButton>
+              )}
+            </ControlRow>
+            <ControlRow>
+              <ActionButton className="text-red-600 dark:text-red-400" onClick={() => setIsBsod((b) => !b)}>
+                <AlertTriangle aria-hidden="true" />
+                {isBsod ? tx('Restore Update') : tx('Trigger BSOD Prank')}
+              </ActionButton>
+            </ControlRow>
+          </>
+        ) : (
         <ControlRow>
           <ActionButton onClick={() => setIsPaused((p) => !p)} aria-pressed={isPaused}>
             {isPaused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
@@ -86,9 +153,15 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
             {isBsod ? tx('Restore Update') : tx('Trigger BSOD Prank')}
           </ActionButton>
           <MoreMenu>
-            <Slider label="Update Speed" value={speed} min={1} max={10} onChange={setSpeed} />
+            <Slider label="Update time" value={minutes} min={5} max={120} step={5} onChange={setMinutes} format={(value) => `${value} min`} />
+            <Slider label="Start at" value={startAt} min={0} max={90} step={5} onChange={setStartAt} format={(value) => `${value}%`} />
+            <ActionButton onClick={restart}>
+              <RotateCcw aria-hidden="true" />
+              {tx('Restart')}
+            </ActionButton>
           </MoreMenu>
         </ControlRow>
+        )
       }
     >
       <div className="relative flex size-full flex-col items-center justify-center select-none text-white">
@@ -141,6 +214,27 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
               </div>
             )}
 
+            {/* Windows 7: "Configuring Windows updates" on the blue welcome background */}
+            {os === 'win7' && (
+              <div
+                className="flex size-full flex-col items-center justify-center p-6 text-center"
+                style={{ background: 'radial-gradient(ellipse at 50% 45%, #2f7fc8 0%, #1a5a9e 45%, #0c3768 100%)', fontFamily: '"Segoe UI", Tahoma, sans-serif' }}
+              >
+                <div className="flex items-center gap-3">
+                  <div aria-hidden="true" className="size-6 animate-spin rounded-full border-[3px] border-white/25 border-t-white sm:size-7" style={{ animationDuration: '1.2s' }} />
+                  <p className="text-lg text-white sm:text-2xl" style={{ textShadow: '0 1px 3px rgba(0,0,0,0.45)' }}>
+                    {tx('Configuring Windows updates')}
+                  </p>
+                </div>
+                <p className="mt-2 text-base text-white sm:text-xl" style={{ textShadow: '0 1px 3px rgba(0,0,0,0.45)' }}>
+                  {tx('{n}% complete.').replace('{n}', String(percent))}
+                </p>
+                <p className="mt-1 text-base text-white sm:text-xl" style={{ textShadow: '0 1px 3px rgba(0,0,0,0.45)' }}>
+                  {tx('Do not turn off your computer.')}
+                </p>
+              </div>
+            )}
+
             {/* Windows 11 */}
             {os === 'win11' && (
               <div className="flex size-full flex-col items-center justify-center bg-[#000000] p-6 text-center">
@@ -178,7 +272,7 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
 
                 {/* XP Scrolling 3-blocks Track */}
                 <div className="w-56 h-4 rounded-full border border-neutral-600 bg-neutral-900 overflow-hidden relative p-0.5">
-                  <div className="flex gap-1 h-full w-12 animate-[xp-travel_2s_infinite_linear]">
+                  <div className="flex gap-1 h-full w-12 animate-[xp-travel_2s_infinite_linear]" style={{ animationPlayState: isPaused ? 'paused' : 'running' }}>
                     <div className="w-3 h-full rounded-sm bg-gradient-to-b from-blue-400 to-blue-600 shadow-[0_0_6px_#0078D7]" />
                     <div className="w-3 h-full rounded-sm bg-gradient-to-b from-blue-400 to-blue-600 shadow-[0_0_6px_#0078D7]" />
                     <div className="w-3 h-full rounded-sm bg-gradient-to-b from-blue-400 to-blue-600 shadow-[0_0_6px_#0078D7]" />
@@ -260,7 +354,7 @@ export function FakeUpdateScreen({ os = 'win10' }: { os?: UpdateOS }) {
 
 /* ---------------- macOS update ---------------- */
 
-const APPLE_LOGO = 'M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.67-7.81-11.96-14.31-7.06-10.74-12.72-22.99-16.99-36.75-4.26-13.76-6.39-26.68-6.39-38.77 0-14.65 3.73-26.97 11.2-36.96 7.47-9.98 17.1-15.09 28.9-15.34 4.58 0 9.87 1.25 15.86 3.76 5.99 2.5 9.77 3.8 11.34 3.91 1.9-.22 5.86-1.55 11.89-4 6.03-2.45 11.19-3.61 15.49-3.48 10.96.65 19.86 4.7 26.71 12.16-9.67 5.86-14.39 14.19-14.16 24.99.23 8.35 3.37 15.39 9.42 21.13 6.05 5.74 13.25 9.07 21.6 10 1.2 5.1 1.96 10.27 2.28 15.52.32 5.25.05 10.51-.81 15.78zM119.22 33.64c0-7.05 2.5-13.73 7.51-20.04 5.01-6.31 11.23-10.36 18.66-12.14.77 7.05-1.46 13.77-6.68 20.15-5.22 6.38-11.71 10.39-19.49 12.03z'
+const APPLE_LOGO = 'm150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.197-2.12-9.973-3.17-14.34-3.17-4.58 0-9.492 1.05-14.746 3.17-5.262 2.13-9.501 3.24-12.742 3.35-4.929 0.21-9.842-1.96-14.746-6.52-3.13-2.73-7.045-7.41-11.735-14.04-5.032-7.08-9.169-15.29-12.41-24.65-3.471-10.11-5.211-19.9-5.211-29.378 0-10.857 2.346-20.221 7.045-28.068 3.693-6.303 8.606-11.275 14.755-14.925s12.793-5.51 19.948-5.629c3.915 0 9.049 1.211 15.429 3.591 6.362 2.388 10.447 3.599 12.238 3.599 1.339 0 5.877-1.416 13.57-4.239 7.275-2.618 13.415-3.702 18.445-3.275 13.63 1.1 23.87 6.473 30.68 16.153-12.19 7.386-18.22 17.731-18.1 31.002 0.11 10.337 3.86 18.939 11.23 25.769 3.34 3.17 7.07 5.62 11.22 7.36-0.9 2.61-1.85 5.11-2.86 7.51zm-31.26-123.01c0 8.1021-2.96 15.667-8.86 22.669-7.12 8.324-15.732 13.134-25.071 12.375-0.119-0.972-0.188-1.995-0.188-3.07 0-7.778 3.386-16.102 9.399-22.908 3.002-3.446 6.82-6.311 11.45-8.597 4.62-2.252 8.99-3.497 13.1-3.71 0.12 1.083 0.17 2.166 0.17 3.24z'
 
 type MacPhase = 'installing' | 'restarting' | 'booting'
 
@@ -358,26 +452,29 @@ export function FakeMacUpdate() {
       reserveHeadingSpace
       style={{ background: isWhite ? '#ffffff' : '#000000' }}
       controls={
-        <ControlRow>
-          <Segmented
-            label="Screen"
-            value={theme}
-            onChange={setTheme}
-            options={[
-              { value: 'black', label: 'Black' },
-              { value: 'white', label: 'White' },
-            ]}
-          />
-          <ActionButton onClick={restart}>
-            <RotateCcw aria-hidden="true" />
-            {tx('Restart')}
-          </ActionButton>
-          <MoreMenu>
+        // Settings card (sidebar layout): how the screen looks first, then the extras.
+        <>
+          <ControlRow>
+            <Segmented
+              label="Screen"
+              value={theme}
+              onChange={setTheme}
+              options={[
+                { value: 'black', label: 'Black' },
+                { value: 'white', label: 'White' },
+              ]}
+            />
             <Slider label="Update time" value={minutes} min={5} max={120} step={5} onChange={setMinutes} format={(value) => `${value} min`} />
             <Slider label="Start at" value={startAt} min={0} max={90} step={5} onChange={setStartAt} format={(value) => `${value}%`} />
+          </ControlRow>
+          <ControlRow>
             <Toggle label="Time remaining" checked={showEstimate} onChange={setShowEstimate} />
-          </MoreMenu>
-        </ControlRow>
+            <ActionButton onClick={restart}>
+              <RotateCcw aria-hidden="true" />
+              {tx('Restart')}
+            </ActionButton>
+          </ControlRow>
+        </>
       }
     >
       <div
@@ -402,14 +499,14 @@ export function FakeMacUpdate() {
                 marginTop: 'clamp(28px, 11cqmin, 110px)',
                 width: 'clamp(120px, 30cqmin, 300px)',
                 height: 'clamp(4px, 0.8cqmin, 7px)',
-                background: isWhite ? '#d1d1d6' : '#3a3a3c',
+                background: isWhite ? '#c7c7cc' : '#808080',
               }}
             >
               <div className="h-full rounded-full transition-[width] duration-300 ease-linear" style={{ width: `${percent}%`, background: isWhite ? '#1d1d1f' : '#ffffff' }} />
             </div>
             <p
               className={showEstimate ? '' : 'invisible'}
-              style={{ marginTop: 'clamp(10px, 3cqmin, 26px)', fontSize: 'clamp(10px, 2cqmin, 15px)', color: isWhite ? '#6e6e73' : '#8e8e93' }}
+              style={{ marginTop: 'clamp(10px, 3cqmin, 26px)', fontSize: 'clamp(10px, 2cqmin, 15px)', color: isWhite ? '#6e6e73' : '#a1a1a6' }}
             >
               {estimate}
             </p>
@@ -437,6 +534,8 @@ export function FakeCallScreen({ appType = 'zoom' }: { appType?: AppType }) {
   const [isMuted, setIsMuted] = useState(false)
   const [isVideoOn, setIsVideoOn] = useState(false)
   const [isHandRaised, setIsHandRaised] = useState(false)
+  const [isRecording, setIsRecording] = useState(true)
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [activeSpeaker, setActiveSpeaker] = useState(0)
 
   const [elapsed, setElapsed] = useState(0)
@@ -506,6 +605,18 @@ export function FakeCallScreen({ appType = 'zoom' }: { appType?: AppType }) {
       tone="dark"
       badge="Simulation"
       controls={
+        sidebar ? (
+          <>
+            <ControlRow>
+              <TextInput label="Meeting Title" value={meetingTitle} onChange={setMeetingTitle} maxLength={40} />
+            </ControlRow>
+            <ControlRow>
+              <Toggle label="Your camera" checked={isVideoOn} onChange={setIsVideoOn} />
+              <Toggle label="Mic muted" checked={isMuted} onChange={setIsMuted} />
+              {appType !== 'teams' && appType !== 'meet' && <Toggle label="Show recording" checked={isRecording} onChange={setIsRecording} />}
+            </ControlRow>
+          </>
+        ) : (
         <ControlRow>
           <Toggle
             label="Enable Camera Preview"
@@ -521,6 +632,7 @@ export function FakeCallScreen({ appType = 'zoom' }: { appType?: AppType }) {
             />
           </MoreMenu>
         </ControlRow>
+        )
       }
     >
       {appType === 'teams' ? (
@@ -750,10 +862,12 @@ export function FakeCallScreen({ appType = 'zoom' }: { appType?: AppType }) {
           <div className="flex items-center justify-between gap-2 px-3 py-1.5 text-[12px] text-neutral-300">
             <div className="flex min-w-0 items-center gap-2">
               <ShieldCheck className="size-4 shrink-0 text-[#23d160]" aria-hidden="true" />
-              <span className="flex items-center gap-1.5 rounded bg-white/10 px-1.5 py-0.5 text-[11px] text-white">
-                <span className="size-2 rounded-full bg-[#e02828]" />
-                {tx('Recording…')}
-              </span>
+              {isRecording && (
+                <span className="flex items-center gap-1.5 rounded bg-white/10 px-1.5 py-0.5 text-[11px] text-white">
+                  <span className="size-2 rounded-full bg-[#e02828]" />
+                  {tx('Recording…')}
+                </span>
+              )}
             </div>
             <span className="hidden min-w-0 truncate text-[12px] font-medium text-neutral-200 sm:block">{meetingTitle}</span>
             <span className="flex shrink-0 items-center gap-1.5 rounded px-2 py-0.5 text-[12px] text-neutral-200">
@@ -882,7 +996,7 @@ export function FakeCallScreen({ appType = 'zoom' }: { appType?: AppType }) {
               <span className="truncate max-w-[200px] sm:max-w-md">{meetingTitle}</span>
             </div>
             <div className="flex items-center gap-3">
-              <span className="rounded bg-white/10 px-2 py-0.5 font-mono text-[11px]">{tx('REC')}</span>
+              {isRecording && <span className="rounded bg-white/10 px-2 py-0.5 font-mono text-[11px]">{tx('REC')}</span>}
               <span className="hidden sm:inline">{tx('{n} participants').replace('{n}', String(CALL_PARTICIPANTS.length + 1))}</span>
             </div>
           </div>
@@ -1052,6 +1166,7 @@ export function FakeRadarScreen() {
   const [count, setCount] = useState(8)
   const [ping, setPing] = useState(false)
   const [labels, setLabels] = useState(true)
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const contactsRef = useRef<Contact[]>([])
   const sweepRef = useRef(0)
   const timeRef = useRef(0)
@@ -1182,11 +1297,31 @@ export function FakeRadarScreen() {
     <ToolStage
       label="Fake radar screen"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       badge="Simulation"
       style={{ background: RADAR_COLORS[palette].background }}
       controls={
+        sidebar ? (
+          <>
+            <ControlRow>
+              <Segmented
+                label="Color"
+                value={palette}
+                onChange={setPalette}
+                options={(Object.keys(RADAR_COLORS) as (keyof typeof RADAR_COLORS)[]).map((key) => ({ value: key, label: RADAR_COLORS[key].label }))}
+              />
+            </ControlRow>
+            <ControlRow>
+              <Slider label="Sweep speed" value={rpm} min={4} max={40} onChange={setRpm} format={(v) => `${v} rpm`} />
+              <Slider label="Contacts" value={count} min={0} max={24} onChange={setCount} />
+            </ControlRow>
+            <ControlRow>
+              <Toggle label="Contact labels" checked={labels} onChange={setLabels} />
+              <Toggle label="Ping sound" checked={ping} onChange={setPing} />
+            </ControlRow>
+          </>
+        ) : (
         <ControlRow>
           <Segmented
             label="Color"
@@ -1201,6 +1336,7 @@ export function FakeRadarScreen() {
             <Toggle label="Contact labels" checked={labels} onChange={setLabels} />
           </MoreMenu>
         </ControlRow>
+        )
       }
     >
       <div className="relative size-full">
@@ -1219,16 +1355,18 @@ const BSOD_STYLES = {
   classic: { label: 'Classic (XP/7)', background: '#0000aa' },
 } as const
 
-const STOP_CODES = [
-  'CRITICAL_PROCESS_DIED',
-  'IRQL_NOT_LESS_OR_EQUAL',
-  'SYSTEM_SERVICE_EXCEPTION',
-  'PAGE_FAULT_IN_NONPAGED_AREA',
-  'KMODE_EXCEPTION_NOT_HANDLED',
-  'MEMORY_MANAGEMENT',
-  'DPC_WATCHDOG_VIOLATION',
-  'VIDEO_TDR_FAILURE',
-] as const
+/** Windows stop codes with the bug check number the classic text screen prints for each. */
+const STOP_CODES = {
+  CRITICAL_PROCESS_DIED: '0x000000EF',
+  IRQL_NOT_LESS_OR_EQUAL: '0x0000000A',
+  SYSTEM_SERVICE_EXCEPTION: '0x0000003B',
+  PAGE_FAULT_IN_NONPAGED_AREA: '0x00000050',
+  KMODE_EXCEPTION_NOT_HANDLED: '0x0000001E',
+  MEMORY_MANAGEMENT: '0x0000001A',
+  DPC_WATCHDOG_VIOLATION: '0x00000133',
+  VIDEO_TDR_FAILURE: '0x00000116',
+} as const
+type StopCode = keyof typeof STOP_CODES
 
 /** A decorative square of blocks in the place of the QR code (it does not encode anything). */
 function FakeQr() {
@@ -1261,21 +1399,21 @@ function FakeQr() {
 }
 
 export function FakeBlueScreen() {
+  const sidebar = Boolean(useStageHeading()?.sidebar)
   const [style, setStyle] = useState<keyof typeof BSOD_STYLES>('win10')
-  const [stopCode, setStopCode] = useState<string>(STOP_CODES[0])
+  const [stopCode, setStopCode] = useState<StopCode>('CRITICAL_PROCESS_DIED')
   const [seconds, setSeconds] = useState(30)
-  const [progress, setProgress] = useState(0)
-  const [isRunning, setIsRunning] = useState(true)
+  const [exact, setExact] = useState(0)
+  const progress = Math.floor(exact)
 
   useEffect(() => {
-    if (!isRunning) return
-    // Jumps in uneven steps, like the real counter.
-    const id = window.setInterval(() => {
-      setProgress((value) => (value >= 100 ? 100 : Math.min(100, value + Math.ceil(Math.random() * (200 / seconds)))))
-    }, 1000)
+    // Jumps in uneven steps, like the real counter, that add up to the chosen time on average.
+    const id = window.setInterval(() => setExact((value) => Math.min(100, value + Math.random() * (200 / seconds))), 1000)
     return () => window.clearInterval(id)
-  }, [isRunning, seconds])
+  }, [seconds])
 
+  const styles = (Object.keys(BSOD_STYLES) as (keyof typeof BSOD_STYLES)[]).map((key) => ({ value: key, label: BSOD_STYLES[key].label }))
+  const codes = (Object.keys(STOP_CODES) as StopCode[]).map((code) => ({ value: code, label: code }))
   const look = BSOD_STYLES[style]
   const classic = style === 'classic'
 
@@ -1283,41 +1421,36 @@ export function FakeBlueScreen() {
     <ToolStage
       label="Fake blue screen of death"
       tone="dark"
-      reserveHeadingSpace
+      reserveHeadingSpace={!sidebar}
       doubleClickFullscreen
       badge="Simulation"
       compact
       style={{ background: look.background }}
       controls={
-        <>
-          <CompactSelect
-            label="Style"
-            value={style}
-            onChange={setStyle}
-            options={(Object.keys(BSOD_STYLES) as (keyof typeof BSOD_STYLES)[]).map((key) => ({ value: key, label: BSOD_STYLES[key].label }))}
-          />
-          <ActionButton
-            onClick={() => {
-              setProgress(0)
-              setIsRunning(true)
-            }}
-          >
-            {tx('Restart counter')}
-          </ActionButton>
-          <MoreMenu>
-          <label className="flex flex-col gap-1.5 text-sm font-medium">
-            {tx('Stop code')}
-            <select value={stopCode} onChange={(e) => setStopCode(e.target.value)} className="h-10 rounded-xl border bg-background px-2.5 text-sm">
-              {STOP_CODES.map((code) => (
-                <option key={code} value={code}>
-                  {code}
-                </option>
-              ))}
-            </select>
-          </label>
-          <Slider label="Reach 100% in" value={seconds} min={10} max={120} step={5} onChange={setSeconds} format={(v) => `~${v} s`} />
-          </MoreMenu>
-        </>
+        sidebar ? (
+          <>
+            <ControlRow>
+              <Segmented label="Style" value={style} onChange={setStyle} options={styles} />
+              <CompactSelect label="Stop code" value={stopCode} onChange={setStopCode} options={codes} />
+              <Slider label="Reach 100% in" value={seconds} min={10} max={120} step={5} onChange={setSeconds} format={(v) => `~${v} s`} />
+            </ControlRow>
+            <ControlRow>
+              <ActionButton onClick={() => setExact(0)}>
+                <RotateCcw aria-hidden="true" />
+                {tx('Restart counter')}
+              </ActionButton>
+            </ControlRow>
+          </>
+        ) : (
+          <>
+            <CompactSelect label="Style" value={style} onChange={setStyle} options={styles} />
+            <CompactSelect label="Stop code" value={stopCode} onChange={setStopCode} options={codes} />
+            <ActionButton onClick={() => setExact(0)}>{tx('Restart counter')}</ActionButton>
+            <MoreMenu>
+              <Slider label="Reach 100% in" value={seconds} min={10} max={120} step={5} onChange={setSeconds} format={(v) => `~${v} s`} />
+            </MoreMenu>
+          </>
+        )
       }
     >
       <div className="size-full select-none text-white" style={{ containerType: 'size' }}>
@@ -1326,11 +1459,11 @@ export function FakeBlueScreen() {
             <p>{tx('A problem has been detected and Windows has been shut down to prevent damage to your computer.')}</p>
             <p>{stopCode}</p>
             <p>
-              If this is the first time you&apos;ve seen this stop error screen, restart your computer. If this screen appears again, follow these steps:
+              {tx("If this is the first time you've seen this stop error screen, restart your computer. If this screen appears again, follow these steps:")}
             </p>
             <p>{tx('Check to make sure any new hardware or software is properly installed. If this is a new installation, ask your hardware or software manufacturer for any updates you might need.')}</p>
             <p>{tx('Technical information:')}</p>
-            <p>*** STOP: 0x000000EF (0x8A2C1B20, 0x00000000, 0x00000000, 0x00000000)</p>
+            <p>*** STOP: {STOP_CODES[stopCode]} (0x8A2C1B20, 0x00000000, 0x00000000, 0x00000000)</p>
             <p>{tx('Collecting data for crash dump ... Dumping physical memory to disk:')}{' '}{progress}</p>
           </div>
         ) : (

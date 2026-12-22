@@ -6,9 +6,8 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
  * top-volume keyword ("broken screen"). Order follows search demand: cracked screen styles (~24K + shattered ~1.3K) →
  * computer, laptop, Chromebook and TV (~9.5K) + phone (~750) → prank tips (~7.8K) → image and wallpaper (~4.5K) →
  * real damage check (repair intent).
- * Facts match BrokenScreen: Crack style Spider web (default) / Corner hit / Shattered / Hairline / Bleeding LCD / Dead
- * lines; tap or click to add an impact (the latest 8 stay; changing style clears them); New crack draws a fresh random
- * crack; More: Background Wallpaper / Lock screen (live clock) / Screen off (default) / White, Crack sound (on by default),
+ * Facts match BrokenScreen: Crack style Realistic glass (default) / Missing piece / Phone drop / Tempered glass / Black spot (switches Screen off to Wallpaper; clicks add small spots) / Hairline; tap or click to add an impact (the latest 8 stay; changing style clears them); New crack draws a fresh random
+ * crack; settings card: Background Wallpaper / Lock screen (live clock) / Screen off (default) / White, Crack sound (on by default),
  * Download PNG at the device's screen resolution (capped at 4096 px; Lock screen adds the time and date). F or the
  * Fullscreen button (a click adds a crack, so there is no double-click fullscreen).
  */
@@ -18,7 +17,7 @@ export function BrokenScreenGuide() {
       {/* Cluster: cracked screen / crack screen / screen crack (~24K) + shattered / smashed / realistic (~1.3K) */}
       <Section wide id="styles-heading" title="Crack Styles">
         <p className={p}>
-          Pick a style for the fake cracked screen under the preview, then tap or click anywhere to make your screen look broken at that point. Each tap adds a new impact with
+          Pick a style for the fake cracked screen in the settings, then tap or click anywhere to make your screen look broken at that point. Each tap adds a new impact with
           its own sound, so the damage spreads the way real glass does. The latest eight impacts stay on screen, and New crack wipes
           them for a fresh random pattern, so no two fake broken screens look the same.
         </p>
@@ -26,12 +25,12 @@ export function BrokenScreenGuide() {
           caption="Crack styles and what they look like"
           head={['Style', 'Looks like']}
           rows={[
-            ['Spider web', 'The classic cracked screen: long lines spreading from one impact'],
-            ['Corner hit', 'A dropped phone that landed on its corner'],
-            ['Shattered', 'Shattered glass broken into small pieces all over'],
+            ['Realistic glass', 'A full shatter: the whole pane broken into shards around one impact, with glass dust (the default)'],
+            ['Missing piece', 'A cracked screen with a chunk of glass knocked out and cracks bending around the hole'],
+            ['Phone drop', 'A dropped phone that landed on its corner, with long cracks sweeping across'],
+            ['Tempered glass', 'Shattered glass crazed into hundreds of small chunks'],
+            ['Black spot', 'A dead black patch with a violet edge and a few dead pixels, for laptops and phones; it shows best on a light background'],
             ['Hairline', 'A thin, realistic crack that is easy to miss at first'],
-            ['Bleeding LCD', 'Ink-like black and colored blotches from a damaged panel'],
-            ['Dead lines', 'Bright vertical lines, like a display losing columns'],
           ]}
         />
       </Section>
@@ -40,14 +39,14 @@ export function BrokenScreenGuide() {
       <Section wide id="computer-heading" title="Laptop and PC Setup">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>To prank someone with a cracked screen, open the fake broken screen on the laptop, PC, Chromebook or smart TV you want to fool.</li>
-          <li>Open More and pick a background: Screen off looks like a dead, broken screen, Wallpaper like a normal desktop.</li>
+          <li>Pick a background in the settings: Screen off looks like a dead, broken screen, Wallpaper like a normal desktop.</li>
           <li>Press F or the Fullscreen button, then add a crack or two where a knock would land.</li>
           <li>Step back. The cursor hides on its own once the mouse is still.</li>
         </ol>
         <h3 className={h3}>Phones and Tablets</h3>
         <p className={p}>
           In the phone&apos;s browser, choose the Lock screen background, which shows a live clock, then go fullscreen and place the crack effect
-          near a corner to make your screen look broken right where a real drop would hit. The crack sound is on by default; turn it off under More for a silent setup.
+          near a corner to make your screen look broken right where a real drop would hit. The crack sound is on by default; turn off Crack sound in the settings for a silent setup.
         </p>
       </Section>
 
@@ -96,7 +95,7 @@ export function BrokenScreenGuide() {
       {/* Cluster: broken screen image / picture / prank wallpaper / realistic broken screen wallpaper (~4.5K) */}
       <Section wide id="image-heading" title="Cracked Wallpaper Download">
         <p className={p}>
-          Want a still picture instead of a live effect? Crack the glass the way you like, then open More and press Download PNG. The image
+          Want a still picture instead of a live effect? Crack the glass the way you like, then press Download PNG in the settings. The image
           matches your device&apos;s screen resolution, and the Lock screen version includes the time and date. Set it as a lock screen or
           desktop wallpaper and the broken screen look lasts all day.
         </p>

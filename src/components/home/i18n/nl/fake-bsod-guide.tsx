@@ -10,7 +10,7 @@ export function FakeBsodGuideNl() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="styles-heading" title="Nep Blue Screen of Death: Windows 10, 11 en klassiek">
-        <p className={p}>Kies een nep BSOD-stijl in het menu Stijl onder het voorbeeld. Elke stijl lijkt op een echt blauw scherm van Windows:</p>
+        <p className={p}>Kies een nep BSOD-stijl bij Stijl in de instellingen. Elke stijl lijkt op een echt blauw scherm van Windows:</p>
         <Table
           caption="Stijlen van de nep blue screen of death"
           head={['Stijl', 'Wat je ziet']}
@@ -29,7 +29,7 @@ export function FakeBsodGuideNl() {
           verzamelen alleen wat foutgegevens en daarna wordt de pc opnieuw opgestart.” Daaronder loopt een teller op naar 100% en noemt een
           stopcode de fout.
         </p>
-        <p className={p}>Open Meer om een van deze echte stopcodes te kiezen:</p>
+        <p className={p}>Kies in de instellingen een van deze echte stopcodes:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED en SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL en PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -48,7 +48,7 @@ export function FakeBsodGuideNl() {
         </ul>
         <h3 className={h3}>Begin met een nep update</h3>
         <p className={p}>
-          Voor een grotere reactie open je eerst de <Link href="/fake-windows-10-update" className={link}>nep Windows 10 update</Link> en tik je
+          Voor een grotere reactie open je eerst de <Link href="/fake-windows-update-screen" className={link}>nep Windows 10 update</Link> en tik je
           daarna op BSOD-grap starten, zodat de update “crasht” in een Windows-crashscherm. Op een telefoon of tablet werkt het{' '}
           <Link href="/broken-screen" className={link}>gebroken scherm effect</Link> beter.
         </p>

@@ -101,15 +101,15 @@ export const fr: ToolTranslations = {
       { question: 'Pourquoi le logo change-t-il de couleur ?', answer: 'Comme l’économiseur classique, le logo choisit une nouvelle couleur à chaque bord touché et ne répète jamais la même deux fois de suite.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Un faux écran de mise à jour Windows 10 reproduit l’écran bleu « Mise à jour en cours » avec les points qui tournent et un pourcentage qui monte lentement. En plein écran, on dirait que le PC se met à jour : une blague classique et inoffensive. Échap pour quitter.',
-      features: ['Points qui tournent et pourcentage qui monte', 'Vitesse de mise à jour réglable', 'Plein écran avec curseur masqué', 'Quittez à tout moment avec Échap'],
+        'Une fausse mise à jour Windows reproduit « Mise à jour en cours » ou « Configuration des mises à jour Windows » au style de Windows 11, 10, 7 ou XP, avec un pourcentage qui monte lentement. En plein écran, on dirait que le PC se met à jour : une blague classique et inoffensive. Appuyez sur Échap pour quitter.',
+      features: ['Styles Windows 11, 10, 7, installation XP et démarrage XP', 'Durée de 5 à 120 min et départ de 0 à 90 %', 'Pause, Redémarrer et écran bleu surprise', 'Plein écran avec curseur masqué, Échap pour quitter'],
       benefits: ['Blague de bureau convaincante et inoffensive', 'Accessoire pour vidéos et tutoriels', 'Rien n’est installé ni modifié'],
     },
     steps: [
-      'Réglez avec le curseur de vitesse la rapidité de montée du pourcentage.',
+      'Choisissez la version de Windows, puis réglez la durée et le pourcentage de départ.',
       'Cliquez sur Plein écran ou appuyez sur F pour que la simulation remplisse l’écran et masque le navigateur.',
       'Éloignez-vous et laissez la progression tourner. Appuyez sur Pause pour qu’elle semble bloquée.',
       'Appuyez sur Échap pour quitter et révéler la blague.',
@@ -117,7 +117,7 @@ export const fr: ToolTranslations = {
     useCases: [
       { title: 'Blagues de bureau', description: 'Faites croire à un collègue que son PC se met à jour, puis dites-lui tout.' },
       { title: 'Faire une pause', description: 'Ayez l’air occupé quand vous quittez votre bureau.' },
-      { title: 'Accessoire de tournage', description: 'Montrez une mise à jour Windows 10 crédible sur un plateau.' },
+      { title: 'Accessoire de tournage', description: 'Montrez une mise à jour Windows 11, 10, 7 ou XP crédible sur un plateau.' },
       { title: 'Nostalgie', description: 'Retrouvez un écran système classique, pour le plaisir.' },
     ],
     faqs: [

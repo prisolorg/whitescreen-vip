@@ -9,21 +9,21 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 export function BrokenScreenGuideNl() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="styles-heading" title="Gebroken scherm effect: gebarsten, verbrijzeld en lcd-schade">
+      <Section wide id="styles-heading" title="Gebroken scherm effect: gebarsten, verbrijzeld of met een stuk eruit">
         <p className={p}>
-          Kies een Soort barst onder het voorbeeld en tik of klik ergens om het glas op die plek te laten barsten. Elke tik voegt een nieuwe
+          Kies een Soort barst in de instellingen en tik of klik ergens om het glas op die plek te laten barsten. Elke tik voegt een nieuwe
           barst toe, zodat het gebarsten scherm zich uitbreidt zoals echt glas.
         </p>
         <Table
           caption="Stijlen van het gebroken scherm effect en hoe ze eruitzien"
           head={['Stijl', 'Ziet eruit als']}
           rows={[
-            ['Spinnenweb', 'Het klassieke gebarsten scherm: lange barsten vanuit één inslag'],
-            ['Klap in de hoek', 'Een gevallen telefoon die op de hoek terechtkwam'],
-            ['Verbrijzeld', 'Een kapot, verbrijzeld scherm met overal verpulverd glas'],
+            ['Realistisch glas', 'Volledig verbrijzeld: het hele glas in scherven rond één inslag, met glasstof'],
+            ['Ontbrekend stuk', 'Een gebarsten scherm waar een stuk glas uit is, met barsten rond het gat'],
+            ['Gevallen telefoon', 'Een gevallen telefoon die op de hoek terechtkwam, met lange barsten over het scherm'],
+            ['Gehard glas', 'Een verbrijzeld scherm, in honderden kleine stukjes glas gebroken'],
+            ['Zwarte vlek', 'Een zwarte vlek met paarse rand en een paar dode pixels, voor laptop en telefoon; het best zichtbaar op een lichte achtergrond'],
             ['Haarscheur', 'Een dunne, realistische barst die je eerst makkelijk mist'],
-            ['Lekkend lcd', 'Inktachtige zwarte en gekleurde vlekken van een beschadigd paneel'],
-            ['Dode lijnen', 'Felle verticale lijnen, alsof een gebarsten scherm kolommen verliest'],
           ]}
         />
       </Section>
@@ -31,7 +31,7 @@ export function BrokenScreenGuideNl() {
       <Section wide id="computer-heading" title="Gebroken scherm grap op een computer, laptop of Chromebook">
         <ul className={ul}>
           <li>Voor een nep kapot computerscherm open je deze pagina op de laptop, pc, Chromebook of smart-tv die je wilt foppen.</li>
-          <li>Kies Scherm uit of Achtergrond onder Meer, zodat het gebarsten computerscherm op het echte bureaublad lijkt.</li>
+          <li>Kies Scherm uit of Achtergrond in de instellingen, zodat het gebarsten computerscherm op het echte bureaublad lijkt.</li>
           <li>Druk op F of tik op Volledig scherm en voeg een paar barsten toe waar het scherm een klap zou krijgen.</li>
           <li>Stap terug en wacht af. De cursor verdwijnt vanzelf als niemand de muis beweegt.</li>
         </ul>
@@ -65,8 +65,8 @@ export function BrokenScreenGuideNl() {
 
       <Section wide id="image-heading" title="Gebroken scherm als afbeelding en achtergrond">
         <p className={p}>
-          Liever een afbeelding van een gebroken scherm dan een live effect? Laat het glas barsten zoals je wilt, open Meer en gebruik PNG
-          downloaden. Stel de afbeelding in als vergrendelscherm van je telefoon of als achtergrond van je computer voor een grap die de hele
+          Liever een afbeelding van een gebroken scherm dan een live effect? Laat het glas barsten zoals je wilt en gebruik dan PNG
+          downloaden in de instellingen. Stel de afbeelding in als vergrendelscherm van je telefoon of als achtergrond van je computer voor een grap die de hele
           dag duurt.
         </p>
       </Section>

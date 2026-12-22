@@ -163,7 +163,7 @@ export const effectsContent: Record<string, ToolContent> = {
   'broken-screen': {
     title: 'Broken Screen Prank – Realistic Cracked Glass Effect',
     intro:
-      'Tap anywhere and the screen "shatters": a spider-web of cracks spreads from the impact point, with glass shards that catch the light, a crushed centre and a sharp crack sound. Pick a wallpaper, lock screen or black background, go fullscreen and hand over the phone or laptop. Nothing is actually broken; it is a picture drawn in your browser. For a different scare, try the [Hacked Screen Prank](/hacked-screen/).',
+      'Tap anywhere and the screen "shatters": a burst of cracks spreads from the impact point, with splintered edges, glass dust, a crushed centre and a sharp crack sound. Pick a wallpaper, lock screen or black background, go fullscreen and hand over the phone or laptop. Nothing is actually broken; it is a picture drawn in your browser. For a different scare, try the [Hacked Screen Prank](/hacked-screen/).',
     steps: [
       'Pick a background: wallpaper, phone lock screen or black.',
       'Tap or click anywhere on the screen to crack the glass at that point. Each tap adds another impact.',
@@ -212,7 +212,7 @@ export const effectsContent: Record<string, ToolContent> = {
     intro:
       'Mash any keys and watch realistic-looking code pour onto a terminal, like a hacker in the movies. It is pure fiction: no real commands run and nothing connects to anything.',
     steps: [
-      'Click the terminal, then type anything on your keyboard or tap the screen on mobile.',
+      'Type anything on your keyboard, or tap the screen on mobile.',
       'Change the speed to control how many characters appear per key press.',
       'Press Alt three times for “ACCESS GRANTED”, or Caps Lock three times for “ACCESS DENIED”.',
       'Press F11 or the Fullscreen button for the full effect, and Esc to exit.',

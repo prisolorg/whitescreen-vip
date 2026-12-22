@@ -115,8 +115,8 @@ export const id: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'Prank layar retak memenuhi layar Anda dengan gambar kaca pecah yang realistis: titik benturan, retakan yang menyebar, dan bila mau noda tinta LCD, lengkap dengan suara kaca. Tinggalkan di ponsel atau komputer teman, lalu ungkap leluconnya dengan tombol tutup atau Esc.',
-      features: ['Retakan kaca realistis, berbeda setiap kali', 'Ketuk atau klik untuk menambah benturan', 'Efek kerusakan LCD dan suara retak', 'Latar: wallpaper, layar kunci, atau hitam'],
+        'Broken screen prank memenuhi layar Anda dengan gambar kaca pecah yang realistis: titik benturan, retakan yang menyebar, dan debu kaca halus, lengkap dengan suara kaca. Tinggalkan di ponsel atau komputer teman, lalu ungkap leluconnya dengan tombol tutup atau Esc.',
+      features: ['Retakan kaca realistis, berbeda setiap kali', 'Ketuk atau klik untuk menambah benturan', 'Lima gaya kaca pecah, bercak hitam, dan suara retak', 'Latar: wallpaper, layar kunci, atau hitam'],
       benefits: ['Prank klasik yang aman dan tampak nyata', 'Bisa di ponsel, tablet, dan PC', 'Tanpa aplikasi, tidak ada yang berubah di perangkat'],
     },
     steps: [

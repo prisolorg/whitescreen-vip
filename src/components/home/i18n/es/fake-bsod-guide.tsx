@@ -11,7 +11,7 @@ export function FakeBsodGuideEs() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="styles-heading" title="Pantalla azul de la muerte falsa: Windows 10, 11 y clásica">
         <p className={p}>
-          Elige un estilo de BSOD falso en el menú Estilo, debajo de la vista previa. Cada uno reproduce un pantallazo azul real de Windows:
+          Elige un estilo de BSOD falso en Estilo, dentro de los ajustes. Cada uno reproduce un pantallazo azul real de Windows:
         </p>
         <Table
           caption="Estilos de la pantalla azul de la muerte falsa"
@@ -31,7 +31,7 @@ export function FakeBsodGuideEs() {
           sobre el error y, a continuación, se reiniciará automáticamente.&quot; Debajo, un contador sube hasta el 100 % y un código de detención
           nombra el error.
         </p>
-        <p className={p}>Abre Más para elegir uno de estos códigos de detención reales:</p>
+        <p className={p}>Elige en los ajustes uno de estos códigos de detención reales:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED y SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL y PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -50,7 +50,7 @@ export function FakeBsodGuideEs() {
         </ul>
         <h3 className={h3}>Empieza con una actualización falsa</h3>
         <p className={p}>
-          Para una reacción mayor, abre primero la <Link href="/fake-windows-10-update" className={link}>actualización falsa de Windows 10</Link>{' '}
+          Para una reacción mayor, abre primero la <Link href="/fake-windows-update-screen" className={link}>actualización falsa de Windows 10</Link>{' '}
           y toca Activar broma de BSOD para que la actualización &quot;se cuelgue&quot; con una pantalla de error de Windows. En un móvil o tableta
           funciona mejor el <Link href="/broken-screen" className={link}>efecto pantalla rota</Link>.
         </p>

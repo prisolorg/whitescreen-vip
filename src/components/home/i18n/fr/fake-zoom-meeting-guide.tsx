@@ -15,8 +15,8 @@ export function FakeZoomMeetingGuideFr() {
           « parle », un badge d&apos;enregistrement et la barre d&apos;outils familière avec un bouton rouge « Fin ».
         </p>
         <ul className={ul}>
-          <li>Ouvrez « Plus » pour saisir votre propre titre de réunion.</li>
-          <li>Activez « Activer l’aperçu caméra » pour afficher votre caméra dans la vignette « Vous ». L&apos;image reste sur votre appareil.</li>
+          <li>Dans les réglages, saisissez votre propre titre de réunion.</li>
+          <li>Activez « Votre caméra » pour afficher votre caméra dans la vignette « Vous ». L&apos;image reste sur votre appareil.</li>
           <li>Appuyez sur F ou touchez « Plein écran » pour que la fausse réunion remplisse tout l&apos;écran.</li>
         </ul>
       </Section>

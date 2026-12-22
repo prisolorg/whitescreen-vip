@@ -59,7 +59,7 @@ export const nl: LocalizedSubtitles = {
     stopwatch: 'Druk op de spatiebalk om te starten en op L om een ronde op te slaan.',
 
     // Nepschermen
-    'fake-windows-10-update': 'Ga naar volledig scherm met een nep Windows 10 update om een vriend te foppen.',
+    'fake-windows-update-screen': 'Kies Windows 11, 10, 7 of XP en ga naar volledig scherm om een vriend te foppen.',
     'fake-windows-11-update': 'Toon het donkere update-scherm van Windows 11 op volledig scherm als grap.',
     'fake-blue-screen-of-death': 'Ga naar volledig scherm met een nep crashscherm en onthul dan de grap.',
     'fake-mac-update': 'Toon een nep macOS-update met een slanke voortgangsbalk op volledig scherm.',

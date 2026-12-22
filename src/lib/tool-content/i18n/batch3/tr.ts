@@ -101,15 +101,15 @@ export const tr: ToolTranslations = {
       { question: 'Logo neden renk değiştiriyor?', answer: 'Klasik ekran koruyucuda olduğu gibi logo her kenara değdiğinde yeni bir renk seçer ve aynı rengi iki kez üst üste kullanmaz.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Sahte Windows 10 güncelleme ekranı, dönen noktalar ve yavaşça yükselen yüzdeyle mavi “Güncellemeler üzerinde çalışılıyor” ekranını taklit eder. Tam ekranda bilgisayar güncelleniyormuş gibi görünür: klasik ve zararsız bir şaka. Çıkmak için Esc’ye basın.',
-      features: ['Dönen noktalar ve yükselen yüzde', 'Ayarlanabilir güncelleme hızı', 'Gizli imleçle tam ekran', 'İstediğiniz an Esc ile çıkın'],
+        'Sahte Windows güncellemesi, Windows 11, 10, 7 veya XP tarzında “Güncellemeler üzerinde çalışılıyor” ya da “Windows güncelleştirmeleri yapılandırılıyor” ekranını yavaşça yükselen bir yüzdeyle taklit eder. Tam ekranda bilgisayar güncelleniyormuş gibi görünür: klasik ve zararsız bir şaka. Çıkmak için Esc’ye basın.',
+      features: ['Windows 11, 10, 7, XP kurulumu ve XP açılışı', '5–120 dk süre ve %0–90 başlangıç', 'Duraklat, Yeniden başlat ve mavi ekran sürprizi', 'Gizli imleçle tam ekran, Esc ile çıkış'],
       benefits: ['İnandırıcı ve zararsız ofis şakası', 'Video ve eğitimler için dekor', 'Hiçbir şey kurulmaz veya değiştirilmez'],
     },
     steps: [
-      'Hız kaydırıcısıyla yüzdenin ne kadar hızlı yükseleceğini ayarlayın.',
+      'Windows sürümünü seçin, güncelleme süresini ve başlangıç yüzdesini ayarlayın.',
       'Simülasyonun ekranı doldurup tarayıcıyı gizlemesi için Tam ekran’a tıklayın veya F’ye basın.',
       'Uzaklaşın ve ilerlemenin sürmesine izin verin. Güncellemenin takılmış görünmesi için Duraklat’a basın.',
       'Çıkmak ve şakayı açıklamak için Esc’ye basın.',
@@ -117,7 +117,7 @@ export const tr: ToolTranslations = {
     useCases: [
       { title: 'Zararsız ofis şakaları', description: 'Bir iş arkadaşınıza bilgisayarının güncellendiğini düşündürün, sonra gerçeği söyleyin.' },
       { title: 'Mola vermek', description: 'Masanızdan kalktığınızda meşgul görünün.' },
-      { title: 'Film ve video dekoru', description: 'Sette inandırıcı bir Windows 10 güncellemesi gösterin.' },
+      { title: 'Film ve video dekoru', description: 'Sette inandırıcı bir Windows 11, 10, 7 veya XP güncellemesi gösterin.' },
       { title: 'Nostalji', description: 'Klasik bir sistem ekranını eğlence için yeniden görün.' },
     ],
     faqs: [

@@ -115,8 +115,8 @@ export const nl: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'De kapotte-schermgrap vult je beeldscherm met een realistisch beeld van gebarsten glas: inslagpunt, uitwaaierende barsten en eventueel inktvlekken in het LCD, met een glasgeluid. Laat het achter op de telefoon of computer van een vriend en onthul de grap met de sluitknop of Esc.',
-      features: ['Realistische glasbarsten, telkens anders', 'Tik of klik voor extra inslagen', 'LCD-schade-effect en glasgeluid', 'Achtergronden: wallpaper, vergrendelscherm of zwart'],
+        'De kapotte-schermgrap vult je beeldscherm met een realistisch beeld van gebarsten glas: inslagpunt, uitwaaierende barsten en fijn glasstof, met een glasgeluid. Laat het achter op de telefoon of computer van een vriend en onthul de grap met de sluitknop of Esc.',
+      features: ['Realistische glasbarsten, telkens anders', 'Tik of klik voor extra inslagen', 'Vijf soorten glasbreuk, zwarte vlek en glasgeluid', 'Achtergronden: wallpaper, vergrendelscherm of zwart'],
       benefits: ['Klassieke, onschuldige grap die echt lijkt', 'Werkt op telefoons, tablets en pc’s', 'Geen app, er verandert niets aan het apparaat'],
     },
     steps: [

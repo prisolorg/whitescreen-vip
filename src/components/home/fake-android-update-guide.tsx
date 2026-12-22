@@ -8,7 +8,7 @@ import { Section, h3, link, p, ul } from '@/components/home/guide-parts'
  * phrases "make your phone look like it's updating" and "prank someone with a fake system update" ×2. "update screen" is
  * capped near 1% (H1 counts twice). Phone brand names are left out.
  * Facts match FakeUpdateScreen (os="android"): black screen, a dashed green spinning ring, "Installing system update",
- * a green bar and the percentage; starts at 12%, climbs in random steps, restarts after 100%; Update Speed 1–10 (default 3);
+ * a green bar and the percentage; Update time 5–120 min (default 30) and Start at 0–90% (default 10%); holds 3 s at 100% then restarts; Restart;
  * Pause / Resume; Trigger BSOD Prank shows a Windows-style crash screen. In fullscreen a tap brings back the exit button.
  */
 function Meter({ label, value }: { label: string; value: number }) {
@@ -51,15 +51,16 @@ export function FakeAndroidUpdateGuide() {
         </p>
         <h3 className={h3}>Looping Percentage</h3>
         <p className={p}>
-          The bar starts at 12% and creeps up in uneven jumps. After 100% it drops back to 0 and starts again, so the device looks stuck
-          updating for as long as you like. Real installs also stall and leap, which is why the random steps feel believable.
+          The bar starts at the Start at value (10% by default) and creeps up in uneven jumps over the Update time you set. At 100% it
+          holds for three seconds, then starts again, so the device looks stuck updating for as long as you like. Real installs also
+          stall and leap, which is why the uneven steps feel believable.
         </p>
       </Section>
 
       <Section wide id="prank-heading" title="Phone Setup">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Open this page in the browser on the phone or tablet you want to prank.</li>
-          <li>Open More and set Update Speed to 1 or 2 so it crawls.</li>
+          <li>In the settings, set Update time to 60 min or more so the bar crawls.</li>
           <li>Tap Fullscreen, then hand the phone back or leave it face up on the table.</li>
           <li>Reveal the joke before anyone tries to restart the device.</li>
         </ol>
@@ -67,10 +68,10 @@ export function FakeAndroidUpdateGuide() {
           Turning the brightness down a little and closing other apps first helps the fake update screen look like it belongs there. If
           notifications are likely, switch on do-not-disturb so nothing slides over the progress bar.
         </p>
-        <h3 className={h3}>Speed and Pause</h3>
+        <h3 className={h3}>Timer and Pause</h3>
         <ul className={ul}>
-          <li>Update Speed runs from 1 (slow) to 10 (fast). The default, 3, looks believable.</li>
-          <li>Pause holds the bar on one number so the update seems stuck. Resume starts it again.</li>
+          <li>Update time sets how long the bar takes to reach 100%, from 5 to 120 minutes. Start at picks the first number, up to 90%.</li>
+          <li>Pause holds the bar on one number so the update seems stuck. Resume starts it again, and Restart goes back to the start.</li>
           <li>
             Trigger BSOD Prank swaps in a blue computer crash screen. It&apos;s Windows-style, so on a phone it works better as a silly twist
             than a convincing one.
@@ -98,7 +99,7 @@ export function FakeAndroidUpdateGuide() {
       <Section wide id="scenarios-heading" title="Prank Ratings">
         <div className="mt-3 grid gap-4 sm:grid-cols-2">
           <Rated who="Teen at dinner" belief={5} reveal="dessert">
-            Sets Speed 1 on a parent&apos;s tablet, then taps Pause at 47%. The android update screen sitting still through a whole meal is
+            Sets a 120 min update time on a parent&apos;s tablet, then taps Pause at 47%. The android update screen sitting still through a whole meal is
             more convincing than any message could be.
           </Rated>
           <Rated who="Friend at a sleepover" belief={4} reveal="2 minutes">
@@ -113,7 +114,7 @@ export function FakeAndroidUpdateGuide() {
             story instead of a game.
           </Rated>
           <Rated who="Creator filming a reaction video" belief={3} reveal="on camera">
-            Speed 2, then Trigger BSOD Prank as the twist when the bar gets close to 100%. Short reaction clips work best with a quick,
+            Update time 5 min from 80%, then Trigger BSOD Prank as the twist when the bar gets close to 100%. Short reaction clips work best with a quick,
             friendly reveal.
           </Rated>
         </div>
@@ -149,7 +150,7 @@ export function FakeAndroidUpdateGuide() {
       <Section wide id="computer-heading" title="Computer Versions">
         <p className={p}>
           Want a fake software update for a bigger screen? Use the{' '}
-          <Link href="/fake-windows-10-update" className={link}>fake Windows update</Link> on a PC or the{' '}
+          <Link href="/fake-windows-update-screen" className={link}>fake Windows update</Link> on a PC or the{' '}
           <Link href="/fake-mac-update" className={link}>fake Mac update</Link> on a MacBook. Both work as a fake update prank on a laptop or
           desktop, just like this one does on a phone.
         </p>

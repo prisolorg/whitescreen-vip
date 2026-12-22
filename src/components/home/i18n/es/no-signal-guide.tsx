@@ -4,8 +4,7 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 /**
  * Pantalla Sin Señal (español). Búsquedas en español: pantalla sin señal / carta de ajuste / barras de color de TV →
  * qué significan las barras → ideas → "sin señal" en tu tele real.
- * Los estilos se llaman como en la interfaz española: Barras de color, Rebotando, Entrada azul, Más.
- * El botón del tono aún se muestra en inglés en la herramienta ("1 kHz tone").
+ * Los estilos se llaman como en la interfaz española: Barras de color, Rebotando, Entrada azul.
  */
 export function NoSignalGuideEs() {
   return (
@@ -21,7 +20,7 @@ export function NoSignalGuideEs() {
           ]}
         />
         <ul className={ul}>
-          <li>Abre Más para cambiar el mensaje y el nombre de la entrada (HDMI 1 por defecto).</li>
+          <li>En los ajustes, cambia el mensaje y el nombre de la entrada (HDMI 1 por defecto).</li>
           <li>Activa el tono de 1 kHz para el clásico pitido de señal de prueba.</li>
           <li>Pulsa F o toca Pantalla completa para que la pantalla sin señal llene una tele, un monitor o un portátil.</li>
         </ul>
@@ -51,7 +50,7 @@ export function NoSignalGuideEs() {
         </ul>
         <p className={p}>
           Más bromas de pantalla: el <Link href="/hacked-screen" className={link}>simulador de pantalla hackeada</Link> y la{' '}
-          <Link href="/fake-windows-10-update" className={link}>actualización falsa de Windows 10</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>actualización falsa de Windows 10</Link>.
         </p>
       </Section>
 

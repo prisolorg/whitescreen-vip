@@ -2,17 +2,17 @@ import Link from 'next/link'
 import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Layar Biru Kematian Palsu (Bahasa Indonesia). Diterjemahkan dari panduan bahasa Inggris dengan istilah pencarian Indonesia:
+ * Fake Blue Screen of Death (Bahasa Indonesia). Diterjemahkan dari panduan bahasa Inggris dengan istilah pencarian Indonesia:
  * blue screen Windows / BSOD palsu → layar error dan kode stop → prank → blue screen asli.
  * Nama tombol dan teks layar mengikuti antarmuka alat dalam bahasa Indonesia.
  */
 export function FakeBsodGuideId() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="styles-heading" title="Layar Biru Kematian Palsu: Windows 10, 11, dan Klasik">
-        <p className={p}>Pilih gaya BSOD palsu dari menu Gaya di bawah pratinjau. Masing-masing meniru blue screen Windows yang asli:</p>
+      <Section wide id="styles-heading" title="Fake Blue Screen of Death: Windows 10, 11, dan Klasik">
+        <p className={p}>Pilih gaya BSOD palsu di bagian Gaya pada pengaturan. Masing-masing meniru blue screen Windows yang asli:</p>
         <Table
-          caption="Gaya layar biru kematian palsu"
+          caption="Gaya fake blue screen of death"
           head={['Gaya', 'Yang ditampilkan']}
           rows={[
             ['Windows 10', 'Layar error biru terang dengan wajah sedih :(, penghitung persentase, kode QR, dan kode stop'],
@@ -23,12 +23,12 @@ export function FakeBsodGuideId() {
         />
       </Section>
 
-      <Section wide id="error-heading" title="Layar Error Layar Biru Kematian Palsu: Pesan dan Kode Stop">
+      <Section wide id="error-heading" title="Layar Error Fake Blue Screen of Death: Pesan dan Kode Stop">
         <p className={p}>
           Layar error Windows modern berbunyi &quot;PC Anda mengalami masalah dan perlu dimulai ulang. Kami sedang mengumpulkan info kesalahan,
           lalu kami akan memulai ulang untuk Anda.&quot; Di bawahnya, penghitung naik sampai 100% dan kode stop menyebutkan nama error-nya.
         </p>
-        <p className={p}>Buka Lainnya untuk memilih salah satu kode stop asli berikut:</p>
+        <p className={p}>Di pengaturan, pilih salah satu kode stop asli berikut:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED dan SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL dan PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -38,7 +38,7 @@ export function FakeBsodGuideId() {
         <p className={p}>Penggeser &quot;Capai 100% dalam&quot; mengatur lama penghitung naik, dari sekitar 10 detik sampai 2 menit.</p>
       </Section>
 
-      <Section wide id="prank-heading" title="Prank Layar Biru Kematian Palsu: Cara Menyiapkannya">
+      <Section wide id="prank-heading" title="Prank Fake Blue Screen of Death: Cara Menyiapkannya">
         <ul className={ul}>
           <li>Buka layar crash komputer palsu ini di PC yang ingin Anda prank dan pilih gaya yang cocok dengan PC tersebut.</li>
           <li>Ketuk layar dua kali atau tekan F untuk masuk ke layar penuh.</li>
@@ -47,13 +47,13 @@ export function FakeBsodGuideId() {
         </ul>
         <h3 className={h3}>Mulai dengan Update Palsu</h3>
         <p className={p}>
-          Untuk reaksi yang lebih besar, buka <Link href="/fake-windows-10-update" className={link}>Pembaruan Palsu Windows 10</Link> terlebih
+          Untuk reaksi yang lebih besar, buka <Link href="/fake-windows-update-screen" className={link}>Fake Windows 10 Update</Link> terlebih
           dahulu, lalu ketuk Picu prank BSOD agar update &quot;crash&quot; menjadi layar crash Windows. Di HP atau tablet,{' '}
-          <Link href="/broken-screen" className={link}>Efek Layar Retak</Link> lebih cocok.
+          <Link href="/broken-screen" className={link}>Broken Screen Prank</Link> lebih cocok.
         </p>
       </Section>
 
-      <Section wide id="real-heading" title="Bukan Layar Biru Kematian Palsu, tapi Asli?">
+      <Section wide id="real-heading" title="Bukan Fake Blue Screen of Death, tapi Asli?">
         <p className={p}>Blue screen asli berarti Windows berhenti untuk melindungi dirinya. Biasanya langkah-langkah ini bisa mengatasinya:</p>
         <ul className={ul}>
           <li>Catat kode stop yang muncul di bagian bawah layar.</li>

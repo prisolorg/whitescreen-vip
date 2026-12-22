@@ -59,7 +59,7 @@ export const fr: LocalizedSubtitles = {
     stopwatch: 'Appuyez sur Espace pour lancer le chrono et sur L pour enregistrer un tour.',
 
     // Faux écrans
-    'fake-windows-10-update': 'Passez en plein écran avec une fausse mise à jour Windows 10 pour piéger un ami.',
+    'fake-windows-update-screen': 'Choisissez Windows 11, 10, 7 ou XP et passez en plein écran pour piéger un ami.',
     'fake-windows-11-update': 'Affichez en plein écran le sombre écran de mise à jour Windows 11 pour une blague.',
     'fake-blue-screen-of-death': 'Passez en plein écran avec un faux écran de plantage, puis révélez la blague.',
     'fake-mac-update': 'Affichez en plein écran une fausse mise à jour macOS avec sa fine barre de progression.',

@@ -16,7 +16,7 @@ export function FakeMacUpdateGuideTr() {
         </p>
         <ul className={ul}>
           <li>Mac’e uyması için siyah veya beyaz ekran seçin.</li>
-          <li>Güncellemenin ne kadar süreceğini (5 ila 120 dakika) ve çubuğun nereden başlayacağını ayarlamak için Daha fazla menüsünü açın.</li>
+          <li>Güncellemenin ne kadar süreceğini (5 ila 120 dakika) ve çubuğun nereden başlayacağını ayarlarda belirleyin.</li>
           <li>Hiçbir ipucu vermeyen bir çubuk için Kalan süre’yi kapatın.</li>
         </ul>
       </Section>
@@ -36,7 +36,7 @@ export function FakeMacUpdateGuideTr() {
           çalışır. Tam Ekran’a dokunun, ekranı kaplasın.
         </p>
         <p className={p}>
-          Başka bir bilgisayara mı şaka yapıyorsunuz? <Link href="/fake-windows-10-update" className={link}>Sahte Windows güncelleme ekranını</Link>,
+          Başka bir bilgisayara mı şaka yapıyorsunuz? <Link href="/fake-windows-update-screen" className={link}>Sahte Windows güncelleme ekranını</Link>,
           Chromebook’lar için <Link href="/fake-chrome-os-update" className={link}>sahte Chrome OS güncellemesini</Link> veya{' '}
           <Link href="/fake-ubuntu-update" className={link}>sahte Ubuntu güncellemesini</Link> kullanın. Telefonlar için{' '}
           <Link href="/broken-screen" className={link}>kırık ekran efektini</Link> deneyin.

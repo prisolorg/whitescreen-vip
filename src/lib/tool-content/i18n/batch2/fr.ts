@@ -115,8 +115,8 @@ export const fr: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'La blague de l’écran cassé remplit votre écran d’une image réaliste de verre brisé : point d’impact, fissures qui s’étendent et, en option, taches d’encre sur l’écran LCD, avec un bruit de verre. Laissez-la sur le téléphone ou l’ordinateur d’un ami, puis révélez la blague avec le bouton fermer ou Échap.',
-      features: ['Fissures réalistes, différentes à chaque fois', 'Touchez ou cliquez pour ajouter des impacts', 'Effet d’écran LCD abîmé et bruit de verre', 'Fonds : fond d’écran, écran verrouillé ou noir'],
+        'La blague de l’écran cassé remplit votre écran d’une image réaliste de verre brisé : point d’impact, fissures qui s’étendent et poussière de verre, avec un bruit de verre. Laissez-la sur le téléphone ou l’ordinateur d’un ami, puis révélez la blague avec le bouton fermer ou Échap.',
+      features: ['Fissures réalistes, différentes à chaque fois', 'Touchez ou cliquez pour ajouter des impacts', 'Cinq types de casse, tache noire et bruit de verre', 'Fonds : fond d’écran, écran verrouillé ou noir'],
       benefits: ['Une blague classique et inoffensive qui paraît vraie', 'Fonctionne sur téléphone, tablette et PC', 'Sans appli, rien ne change sur l’appareil'],
     },
     steps: [

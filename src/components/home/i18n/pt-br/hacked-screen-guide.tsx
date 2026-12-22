@@ -12,7 +12,7 @@ export function HackedScreenGuidePtBr() {
       <Section wide id="how-heading" title="Simulador de Tela Hackeada: como montar a pegadinha">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Escolha um estilo: Alerta vermelho ou Terminal verde.</li>
-          <li>Abra Mais para digitar seu próprio título (SISTEMA INVADIDO por padrão) ou esconder o aviso de &ldquo;é brincadeira&rdquo;.</li>
+          <li>Nos ajustes, digite seu próprio título (SISTEMA INVADIDO por padrão) ou esconda o aviso de &ldquo;é brincadeira&rdquo;.</li>
           <li>Ligue o Som de sirene se quiser um alarme.</li>
           <li>Toque duas vezes ou pressione F para abrir em tela cheia e deixe o computador para o seu amigo encontrar.</li>
         </ol>

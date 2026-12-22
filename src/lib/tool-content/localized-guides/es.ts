@@ -102,7 +102,7 @@ export const es: LanguageGuides = {
         {
           question: '¿La reunión falsa de Zoom usa mi cámara?',
           answer:
-            'Solo si activas Activar vista previa de la cámara. Tu vídeo aparece en tu propio recuadro y nunca sale de tu dispositivo; no se graba ni se sube nada. El micrófono no se usa nunca.',
+            'Solo si activas «Tu cámara» en los ajustes. Tu vídeo aparece en tu propio recuadro y nunca sale de tu dispositivo; no se graba ni se sube nada. El micrófono no se usa nunca.',
         },
         {
           question: '¿La reunión falsa de Zoom tiene audio?',
@@ -110,7 +110,7 @@ export const es: LanguageGuides = {
         },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuideEs,
       faqs: [
         {
@@ -119,7 +119,11 @@ export const es: LanguageGuides = {
         },
         {
           question: '¿Puedo hacer que la actualización falsa de Windows parezca atascada?',
-          answer: 'Sí. Pulsa Pausa y el porcentaje se detiene donde está. Abre Más para cambiar lo rápido que sube.',
+          answer: 'Sí. Pulsa Pausa y el porcentaje se detiene donde está, o pon una duración larga, de hasta 120 minutos, para que apenas avance.',
+        },
+        {
+          question: '¿Qué versiones de Windows incluye?',
+          answer: 'Cinco: Windows 11, Windows 10, Windows 7, instalación de XP y arranque de XP. Cámbialas en Versión de Windows, dentro de la tarjeta de ajustes.',
         },
         {
           question: '¿Funciona la actualización falsa de Windows en un Mac o un Chromebook?',
@@ -136,11 +140,11 @@ export const es: LanguageGuides = {
         },
         {
           question: '¿Por qué ahora la pantalla azul de la muerte es negra?',
-          answer: 'Las versiones más recientes de Windows 11 muestran la pantalla de error en negro en lugar de azul. Elige Negro (nuevo) en el menú Estilo para ese aspecto.',
+          answer: 'Las versiones más recientes de Windows 11 muestran la pantalla de error en negro en lugar de azul. Elige Negro (nuevo) en Estilo para ese aspecto.',
         },
         {
           question: '¿Puedo cambiar el código de detención de la pantalla azul de la muerte?',
-          answer: 'Sí. Abre Más y elige un código de detención, como CRITICAL_PROCESS_DIED o MEMORY_MANAGEMENT. Se actualiza en la pantalla al instante.',
+          answer: 'Sí. Elige un código de detención en los ajustes, como CRITICAL_PROCESS_DIED o MEMORY_MANAGEMENT. Se actualiza en la pantalla al instante.',
         },
       ],
     },
@@ -171,7 +175,7 @@ export const es: LanguageGuides = {
         {
           question: '¿Puedo hacer que la actualización falsa de Mac dure horas?',
           answer:
-            'Pon la duración de la actualización en 120 minutos en Más. Cuando la barra se llena, la pantalla se reinicia y la actualización empieza de nuevo, así que puede durar todo lo que quieras.',
+            'Pon la duración de la actualización en 120 minutos en los ajustes. Cuando la barra se llena, la pantalla se reinicia y la actualización empieza de nuevo, así que puede durar todo lo que quieras.',
         },
       ],
     },
@@ -496,11 +500,11 @@ export const es: LanguageGuides = {
         },
         {
           question: '¿Puedo cambiar el texto SIN SEÑAL?',
-          answer: 'Sí. Abre Más para escribir tu propio mensaje (hasta 24 caracteres) y el nombre de la entrada, como HDMI 2 o AV.',
+          answer: 'Sí. En los ajustes, escribe tu propio mensaje (hasta 24 caracteres) y el nombre de la entrada, como HDMI 2 o AV.',
         },
         {
           question: '¿Qué es el pitido de las barras de color de la tele?',
-          answer: 'Un tono de prueba constante de 1 kHz que las cadenas emitían con las barras de color para ajustar los niveles de audio. Actívalo con el botón del tono de 1 kHz.',
+          answer: 'Un tono de prueba constante de 1 kHz que las cadenas emitían con las barras de color para ajustar los niveles de audio. Actívalo en los ajustes con el interruptor «Tono de 1 kHz».',
         },
       ],
     },
@@ -818,7 +822,7 @@ export const es: LanguageGuides = {
     'dvd-screensaver': '¿Qué es el salvapantallas DVD?',
     'broken-screen': '¿Qué es el efecto pantalla rota?',
     'fake-zoom-meeting': '¿Qué es una pantalla falsa de reunión de Zoom?',
-    'fake-windows-10-update': '¿Qué es una actualización falsa de Windows 10?',
+    'fake-windows-update-screen': '¿Qué es una actualización falsa de Windows?',
     'fake-windows-11-update': '¿Qué es una actualización falsa de Windows 11?',
     'fake-blue-screen-of-death': '¿Qué es una pantalla azul de la muerte falsa?',
     'fake-mac-update': '¿Qué es una actualización falsa de Mac?',

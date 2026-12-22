@@ -4,7 +4,7 @@ import { Section, link, p, ul } from '@/components/home/guide-parts'
 /**
  * Actualización Falsa Mac (español). Búsquedas en español: actualización falsa de Mac / pantalla de actualización de
  * Apple → broma en el Mac → iPad, iPhone y otros ordenadores.
- * Los ajustes se llaman como en la interfaz española: Más, Duración de la actualización, Tiempo restante.
+ * Los ajustes se llaman como en la interfaz española: Duración de la actualización, Tiempo restante.
  */
 export function FakeMacUpdateGuideEs() {
   return (
@@ -17,7 +17,7 @@ export function FakeMacUpdateGuideEs() {
         </p>
         <ul className={ul}>
           <li>Elige pantalla negra o blanca según el Mac.</li>
-          <li>Abre Más para fijar cuánto dura la actualización (de 5 a 120 minutos) y dónde empieza la barra.</li>
+          <li>En los ajustes, fija cuánto dura la actualización (de 5 a 120 minutos) y dónde empieza la barra.</li>
           <li>Desactiva Tiempo restante para que la barra no dé ninguna pista.</li>
         </ul>
       </Section>
@@ -37,7 +37,7 @@ export function FakeMacUpdateGuideEs() {
           iPhone con Safari. Toca Pantalla completa y ocupará toda la pantalla.
         </p>
         <p className={p}>
-          ¿La broma es para otro ordenador? Usa la <Link href="/fake-windows-10-update" className={link}>actualización falsa de Windows 10</Link>,
+          ¿La broma es para otro ordenador? Usa la <Link href="/fake-windows-update-screen" className={link}>actualización falsa de Windows 10</Link>,
           la <Link href="/fake-chrome-os-update" className={link}>actualización falsa de Chrome OS</Link> para Chromebooks o la{' '}
           <Link href="/fake-ubuntu-update" className={link}>actualización falsa de Ubuntu</Link>. Para móviles, prueba el{' '}
           <Link href="/broken-screen" className={link}>efecto pantalla rota</Link>.

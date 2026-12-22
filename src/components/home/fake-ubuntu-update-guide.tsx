@@ -18,14 +18,14 @@ export function FakeUbuntuUpdateGuide() {
 
       <Section wide id="setup-heading" title="How to Set It Up">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Open More and set Update Speed from 1 (slow) to 10 (fast). The default, 3, looks the most believable.</li>
+          <li>In the settings, set Update time (5 to 120 minutes to reach 100%) and Start at (the first percentage, up to 90%).</li>
           <li>Press F or click Fullscreen so the screen hides the browser.</li>
-          <li>Walk away and let the percentage climb. When it reaches 100% it starts again from 0.</li>
+          <li>Walk away and let the percentage climb. When it reaches 100% it holds for three seconds, then starts again.</li>
           <li>Press Esc to exit and reveal the joke.</li>
         </ol>
         <h3 className={h3}>Making the Progress Look Stuck</h3>
         <p className={p}>
-          Press Pause and the percentage freezes, just like an update that seems to hang. Press Resume when you want it to move again.
+          Press Pause and the percentage freezes, just like an update that seems to hang. Press Resume when you want it to move again, or Restart to begin from your Start at value.
         </p>
         <h3 className={h3}>The Crash-Screen Twist</h3>
         <p className={p}>
@@ -60,7 +60,7 @@ export function FakeUbuntuUpdateGuide() {
 
       <Section wide id="more-heading" title="Other Fake Update Screens">
         <p className={p}>
-          Prefer a different system? Try the <Link href="/fake-windows-10-update" className={link}>fake Windows 10 update</Link>, the{' '}
+          Prefer a different system? Try the <Link href="/fake-windows-update-screen" className={link}>fake Windows 10 update</Link>, the{' '}
           <Link href="/fake-mac-update" className={link}>fake Mac update</Link> or the{' '}
           <Link href="/fake-chrome-os-update" className={link}>fake Chromebook update</Link>.
         </p>

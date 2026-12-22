@@ -9,21 +9,21 @@ import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 export function BrokenScreenGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="styles-heading" title="Displayschaden-Effekt: gesprungen, zersplittert oder LCD-Schaden">
+      <Section wide id="styles-heading" title="Displayschaden-Effekt: gesprungen, zersplittert oder mit fehlendem Stück">
         <p className={p}>
-          Wähle unter der Vorschau einen Riss-Stil und tippe oder klicke dann irgendwo hin, um das Glas an dieser Stelle springen zu lassen.
+          Wähle in den Einstellungen einen Riss-Stil und tippe oder klicke dann irgendwo hin, um das Glas an dieser Stelle springen zu lassen.
           Jeder Tipp fügt einen weiteren Riss hinzu, so breitet sich das gesprungene Display aus wie echtes Glas.
         </p>
         <Table
           caption="Stile des Displayschaden-Effekts und wie sie aussehen"
           head={['Stil', 'Sieht aus wie']}
           rows={[
-            ['Spinnennetz', 'Das klassische gesprungene Display: lange Risse, die von einem Aufprall ausgehen'],
-            ['Ecke getroffen', 'Ein heruntergefallenes Handy, das auf der Ecke gelandet ist'],
-            ['Zersplittert', 'Ein zertrümmerter, zersplitterter Bildschirm mit zerbröseltem Glas überall'],
+            ['Realistisches Glas', 'Komplett zersplittert: die ganze Scheibe in Scherben rund um einen Aufprall, mit Glasstaub'],
+            ['Fehlendes Stück', 'Ein gesprungenes Display, aus dem ein Stück Glas herausgebrochen ist, mit Rissen rund um das Loch'],
+            ['Handysturz', 'Ein heruntergefallenes Handy, das auf der Ecke gelandet ist, mit langen Rissen über das ganze Display'],
+            ['Sicherheitsglas', 'Ein zersplitterter Bildschirm, zerfallen in Hunderte kleine Glasstücke'],
+            ['Schwarzer Fleck', 'Ein toter schwarzer Fleck mit violettem Rand und ein paar toten Pixeln, für Laptop und Handy; am besten auf hellem Hintergrund'],
             ['Haarriss', 'Ein feiner, realistischer Riss, den man zuerst leicht übersieht'],
-            ['Auslaufendes LCD', 'Tintenartige schwarze und farbige Flecken von einem beschädigten Panel'],
-            ['Tote Linien', 'Helle senkrechte Linien, wie bei einem gesprungenen Display, das Spalten verliert'],
           ]}
         />
       </Section>
@@ -31,7 +31,7 @@ export function BrokenScreenGuideDe() {
       <Section wide id="computer-heading" title="Displayschaden-Effekt am Computer, Laptop oder Chromebook">
         <ul className={ul}>
           <li>Für einen falschen kaputten Computerbildschirm öffnest du diese Seite auf dem Laptop, PC, Chromebook oder Smart-TV, den du reinlegen willst.</li>
-          <li>Wähle unter „Mehr“ die Option „Bildschirm aus“ oder „Hintergrundbild“, damit der kaputte Bildschirm wie der echte Desktop aussieht.</li>
+          <li>Wähle in den Einstellungen die Option „Bildschirm aus“ oder „Hintergrundbild“, damit der kaputte Bildschirm wie der echte Desktop aussieht.</li>
           <li>Drück F oder tippe auf „Vollbild“ und setz dann ein paar Risse dorthin, wo der Bildschirm einen Schlag abbekommen würde.</li>
           <li>Tritt zurück und warte. Der Mauszeiger verschwindet von selbst, wenn niemand die Maus bewegt.</li>
         </ul>
@@ -64,7 +64,7 @@ export function BrokenScreenGuideDe() {
 
       <Section wide id="image-heading" title="Displayschaden-Effekt als Bild und Hintergrund">
         <p className={p}>
-          Lieber ein Bild vom kaputten Bildschirm statt eines Live-Effekts? Lass das Glas so springen, wie du willst, öffne dann „Mehr“ und nutze
+          Lieber ein Bild vom kaputten Bildschirm statt eines Live-Effekts? Lass das Glas so springen, wie du willst, und tippe dann in den Einstellungen auf
           „PNG herunterladen“. Leg das Bild als Sperrbildschirm deines Handys oder als Hintergrundbild deines Computers fest, dann hält der Streich
           den ganzen Tag.
         </p>

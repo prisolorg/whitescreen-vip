@@ -294,8 +294,8 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'broken-screen': {
     answer:
-      'The broken screen prank fills your display with a realistic cracked-glass image: impact point, spreading cracks and optional LCD ink damage, with a crack sound. Leave it on a friend’s phone or computer, then reveal the joke by tapping the close button or pressing Esc.',
-    features: ['Six crack styles, from spider web to bleeding LCD', 'Tap or click to add up to 8 impacts', 'Crack sound, on by default', 'Wallpaper, lock screen, screen off or white backgrounds', 'Download PNG at your screen resolution'],
+      'The broken screen prank fills your display with a realistic cracked-glass image: impact point, spreading cracks and fine glass dust, with a crack sound. Leave it on a friend’s phone or computer, then reveal the joke by tapping the close button or pressing Esc.',
+    features: ['Five realistic glass breaks plus a black spot with dead pixels', 'Tap or click to add up to 8 impacts', 'Crack sound, on by default', 'Wallpaper, lock screen, screen off or white backgrounds', 'Download PNG at your screen resolution'],
     benefits: ['Classic harmless prank that looks real', 'Works on phones, tablets and PCs', 'No app install, nothing is changed on the device'],
   },
   'hacker-typer': {
@@ -306,8 +306,8 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   },
   'hacked-screen': {
     answer:
-      'The hacked screen prank shows a fake "your system has been hacked" warning with glitch text, scrolling logs, a progress bar and a countdown. It is a harmless prank: nothing is accessed or changed, and when the countdown ends a message reveals it was a joke.',
-    features: ['Red alert and green terminal styles', 'Custom headline, logs and countdown', 'Optional siren sound', 'Ends with a clear "just kidding" message'],
+      'The hacked screen prank shows a fake "your system has been hacked" warning with glitch text, scrolling logs, a progress bar and a countdown. It is a harmless prank: nothing is accessed or changed, and a small note on the screen says it is a joke.',
+    features: ['Red alert and green terminal styles', 'Custom headline, moving logs and a countdown', 'Optional siren sound', 'Optional "just kidding" note'],
     benefits: ['Harmless prank that looks dramatic', 'Prop for films, streams and escape rooms', 'Runs entirely in your browser'],
   },
   'zoom-lighting': {
@@ -404,10 +404,10 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
     benefits: ['Large display for gyms and classrooms', 'Accurate lap timing', 'Free, no sign-up'],
     sources: [WIKI('Stopwatch')],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     answer:
-      'A fake Windows 10 update copies the black "Working on updates" screen with the spinning dots and a percentage that slowly climbs. Shown fullscreen, it looks like the PC is busy updating, which makes it a classic harmless prank. Press Esc to exit.',
-    features: ['Spinning dots and rising percentage', 'Update speed from 1 to 10, plus Pause', 'Blue crash-screen twist', 'Fullscreen with hidden cursor, Esc to exit'],
+      'A fake Windows update screen shows a convincing "Working on updates" or "Configuring Windows updates" screen in Windows 11, 10, 7 or XP style, with a percentage that slowly climbs. Shown fullscreen, the PC looks busy updating, a classic harmless prank. Press Esc to exit.',
+    features: ['Windows 11, 10, 7, XP setup and XP boot looks', 'Update time 5–120 min and Start at 0–90%', 'Pause, Restart and a blue crash-screen twist', 'Fullscreen with hidden cursor, Esc to exit'],
     benefits: ['Convincing, harmless office prank', 'Prop for videos and tutorials', 'Nothing is installed or changed'],
     sources: [WIKI('Windows_Update', 'Windows Update')],
   },
@@ -438,7 +438,7 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'fake-android-update': {
     answer:
       'A fake Android update screen shows "Installing system update" with a dashed green spinning ring, a green progress bar and a percentage that never finishes. Open it in fullscreen on a phone or tablet to make it look like it is updating, then tap the screen and the exit button to reveal the prank.',
-    features: ['Android-style install screen and progress', 'Update speed from 1 to 10, plus Pause', 'Fullscreen on phones and tablets', 'Tap the screen to show the exit button'],
+    features: ['Android-style install screen and progress', 'Update time 5–120 min, Start at and Pause', 'Fullscreen on phones and tablets', 'Tap the screen to show the exit button'],
     benefits: ['Prank that works on any phone', 'No app install', 'Free'],
     sources: [WIKI('Android_(operating_system)', 'Android (operating system)')],
   },
@@ -459,14 +459,14 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
   'fake-chrome-os-update': {
     answer:
       'A fake ChromeOS update screen shows a Chromebook-style update in progress: a four-color spinning ring, "Updating your device" and a slow blue progress bar. Run it fullscreen on a Chromebook or any computer to make it look like the system is updating, as a harmless prank or a demo prop, then press Esc to exit.',
-    features: ['ChromeOS-style update screen', 'Update speed from 1 to 10, plus Pause', 'Progress that restarts after 100%', 'Fullscreen with hidden cursor, Esc to exit'],
+    features: ['ChromeOS-style update screen', 'Update time 5–120 min, Start at and Pause', 'Progress that restarts after 100%', 'Fullscreen with hidden cursor, Esc to exit'],
     benefits: ['Works on school and work Chromebooks', 'Harmless prank', 'Free'],
     sources: [WIKI('ChromeOS')],
   },
   'fake-ubuntu-update': {
     answer:
       'A fake Ubuntu update screen shows a Linux-style boot splash: an aubergine background, pulsing orange dots and an "Installing updates" percentage that slowly climbs. It looks like a real system upgrade, which makes it a fun prank for developers and a believable prop for videos about Linux.',
-    features: ['Aubergine boot splash with pulsing orange dots', 'Update Speed from 1 to 10, plus Pause', 'Optional blue crash-screen twist', 'Fullscreen, Esc to exit'],
+    features: ['Aubergine boot splash with pulsing orange dots', 'Update time 5–120 min, Start at and Pause', 'Optional blue crash-screen twist', 'Fullscreen, Esc to exit'],
     benefits: ['Developer-friendly prank', 'Realistic terminal prop', 'Free'],
     sources: [WIKI('Ubuntu')],
   },

@@ -20,7 +20,7 @@ export function NoSignalGuidePtBr() {
           ]}
         />
         <ul className={ul}>
-          <li>Abra Mais para mudar a Mensagem e o Nome da entrada (HDMI 1 por padrão).</li>
+          <li>Nos ajustes, mude a Mensagem e o Nome da entrada (HDMI 1 por padrão).</li>
           <li>Ligue o tom de 1 kHz para o clássico bipe de sinal de teste.</li>
           <li>Pressione F ou toque em Tela cheia para a tela sem sinal ocupar a TV, o monitor ou o notebook.</li>
         </ul>
@@ -50,7 +50,7 @@ export function NoSignalGuidePtBr() {
         </ul>
         <p className={p}>
           Mais pegadinhas de tela: o <Link href="/hacked-screen" className={link}>simulador de tela hackeada</Link> e a{' '}
-          <Link href="/fake-windows-10-update" className={link}>atualização falsa Windows 10</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>atualização falsa Windows 10</Link>.
         </p>
       </Section>
 

@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Stelle mit dem Geschwindigkeitsregler ein, wie schnell der Prozentwert steigt.',
+      'Stelle mit Update-Dauer und Start bei ein, wie lange es bis 100 % dauert.',
       'Klicke auf Vollbild oder drücke F, damit die Simulation den Bildschirm füllt und den Browser verbirgt.',
       'Geh weg und lass den Fortschritt laufen. Mit Pause sieht das Update hängen geblieben aus.',
       'Drücke Esc, um es zu beenden und den Streich aufzulösen.',
@@ -193,7 +193,7 @@ export const de: ToolTranslations = {
       features: ['Echter Code erscheint beim wilden Tippen', 'Meldungen für Zugriff gewährt und verweigert', 'Einstellbares Tipptempo und Textfarbe', 'Terminal-Look im Vollbild'],
       benefits: ['Sofortige Hacker-Szene für Videos und Streiche', 'Spielerischer Einstieg ins Programmieren für Kinder', 'Kostenlos, nichts zu installieren'],
     },
-    steps: ['Klicke ins Terminal und tippe irgendetwas, oder tippe auf dem Handy auf den Bildschirm.', 'Ändere das Tempo, um festzulegen, wie viele Zeichen pro Tastendruck erscheinen.', 'Drücke dreimal Alt für „ACCESS GRANTED“ oder dreimal die Feststelltaste für „ACCESS DENIED“.', 'Nutze die Vollbild-Taste oder F11 für den vollen Effekt und Esc zum Beenden.'],
+    steps: ['Tippe irgendetwas auf der Tastatur, oder tippe auf dem Handy auf den Bildschirm.', 'Ändere das Tempo, um festzulegen, wie viele Zeichen pro Tastendruck erscheinen.', 'Drücke dreimal Alt für „ACCESS GRANTED“ oder dreimal die Feststelltaste für „ACCESS DENIED“.', 'Nutze die Vollbild-Taste oder F11 für den vollen Effekt und Esc zum Beenden.'],
     useCases: [
       { title: 'Freunde beeindrucken', description: 'Wirk wie ein Genie, während du Unsinn tippst.' },
       { title: 'Film und Streaming', description: 'Überzeugende „Hacking“-Aufnahmen für Videos.' },
@@ -208,8 +208,8 @@ export const de: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'Der Hacked-Screen-Simulator zeigt eine gefälschte Warnung „Ihr System wurde gehackt“ mit Glitch-Text, laufenden Logs, Fortschrittsbalken und Countdown. Es ist ein harmloser Streich: Nichts wird ausgelesen oder verändert, und am Ende des Countdowns verrät eine Meldung, dass es ein Scherz war.',
-      features: ['Stile Rot-Alarm und grünes Terminal', 'Eigene Überschrift, Logs und Countdown', 'Optionale Sirene', 'Endet mit einer klaren „War nur Spaß“-Meldung'],
+      answer: 'Der Hacked-Screen-Simulator zeigt eine gefälschte Warnung „Ihr System wurde gehackt“ mit Glitch-Text, laufenden Logs, Fortschrittsbalken und Countdown. Es ist ein harmloser Streich: Nichts wird ausgelesen oder verändert, und ein kleiner Hinweis auf dem Bildschirm sagt, dass es ein Scherz ist.',
+      features: ['Stile Rot-Alarm und grünes Terminal', 'Eigene Überschrift, laufende Logs und Countdown', 'Optionale Sirene', 'Optionaler Hinweis „War nur Spaß“'],
       benefits: ['Harmloser Streich mit dramatischem Look', 'Requisite für Filme, Streams und Escape Rooms', 'Läuft komplett offline im Browser'],
     },
     steps: ['Wähle einen Stil (Rot-Alarm oder grünes Terminal) und den angezeigten Text.', 'Schalte die optionale Sirene ein oder aus; sie spielt erst, wenn du startest.', 'Wechsle ins Vollbild und lass das Gerät für deinen Freund liegen.', 'Drücke Esc oder bewege die Maus, um die Schließen-Taste einzublenden.'],

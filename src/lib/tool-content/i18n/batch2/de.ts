@@ -115,8 +115,8 @@ export const de: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'Der Broken-Screen-Streich füllt dein Display mit einem realistischen Bild von gesprungenem Glas: Einschlagpunkt, sich ausbreitende Risse und auf Wunsch LCD-Tintenflecken, dazu ein Splittergeräusch. Lass es auf dem Handy oder PC eines Freundes und löse den Spaß dann per Schließen-Button oder Esc auf.',
-      features: ['Realistische Glasrisse, jedes Mal neu gezeichnet', 'Tippen oder klicken für weitere Einschläge', 'LCD-Schaden-Effekt und Splittergeräusch', 'Hintergründe: Wallpaper, Sperrbildschirm oder Schwarz'],
+        'Der Broken-Screen-Streich füllt dein Display mit einem realistischen Bild von gesprungenem Glas: Einschlagpunkt, sich ausbreitende Risse und feiner Glasstaub, dazu ein Splittergeräusch. Lass es auf dem Handy oder PC eines Freundes und löse den Spaß dann per Schließen-Button oder Esc auf.',
+      features: ['Realistische Glasrisse, jedes Mal neu gezeichnet', 'Tippen oder klicken für weitere Einschläge', 'Fünf Bruchstile, schwarzer Fleck und Splittergeräusch', 'Hintergründe: Wallpaper, Sperrbildschirm oder Schwarz'],
       benefits: ['Klassischer, harmloser Streich, der echt aussieht', 'Funktioniert auf Handys, Tablets und PCs', 'Keine App, am Gerät ändert sich nichts'],
     },
     steps: [

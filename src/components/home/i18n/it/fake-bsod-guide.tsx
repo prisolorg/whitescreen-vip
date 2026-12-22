@@ -11,7 +11,7 @@ export function FakeBsodGuideIt() {
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
       <Section wide id="styles-heading" title="Finta schermata blu della morte: Windows 10, 11 e classica">
         <p className={p}>
-          Scegli uno stile di BSOD finto dal menu «Stile» sotto l’anteprima. Ognuno riproduce una vera schermata blu di Windows:
+          Scegli uno stile di BSOD finto alla voce «Stile» nelle impostazioni. Ognuno riproduce una vera schermata blu di Windows:
         </p>
         <Table
           caption="Stili della finta schermata blu della morte"
@@ -30,7 +30,7 @@ export function FakeBsodGuideIt() {
           La schermata di errore moderna di Windows dice «Il PC ha riscontrato un problema e deve essere riavviato. Stiamo raccogliendo alcune
           informazioni sull’errore e quindi lo riavvieremo.» Sotto, un contatore sale fino al 100% e un codice di arresto indica l’errore.
         </p>
-        <p className={p}>Apri «Altro» per scegliere uno di questi codici di arresto reali:</p>
+        <p className={p}>Scegli nelle impostazioni uno di questi codici di arresto reali:</p>
         <ul className={ul}>
           <li>CRITICAL_PROCESS_DIED e SYSTEM_SERVICE_EXCEPTION</li>
           <li>IRQL_NOT_LESS_OR_EQUAL e PAGE_FAULT_IN_NONPAGED_AREA</li>
@@ -49,7 +49,7 @@ export function FakeBsodGuideIt() {
         </ul>
         <h3 className={h3}>Inizia con un finto aggiornamento</h3>
         <p className={p}>
-          Per una reazione più grande, apri prima l’<Link href="/fake-windows-10-update" className={link}>aggiornamento falso Windows 10</Link>,
+          Per una reazione più grande, apri prima l’<Link href="/fake-windows-update-screen" className={link}>aggiornamento falso Windows 10</Link>,
           poi tocca «Avvia scherzo BSOD» così l’aggiornamento «va in crash» con una schermata di errore di Windows. Su telefono o tablet funziona
           meglio l’<Link href="/broken-screen" className={link}>effetto schermo rotto</Link>.
         </p>

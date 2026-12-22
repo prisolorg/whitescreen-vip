@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Atur dengan slider kecepatan seberapa cepat persentase naik.',
+      'Atur Durasi pembaruan dan Mulai dari untuk menentukan berapa lama sampai 100%.',
       'Klik Layar penuh atau tekan F agar simulasi memenuhi layar dan menyembunyikan browser.',
       'Tinggalkan dan biarkan progres berjalan. Tekan Jeda agar update tampak macet.',
       'Tekan Esc untuk keluar dan mengungkap leluconnya.',
@@ -170,7 +170,7 @@ export const id: ToolTranslations = {
   },
   'no-signal-screen': {
     glance: {
-      answer: 'Layar “Tidak ada sinyal” menampilkan pesan TV atau monitor yang tidak menerima input dari HDMI atau kabel. Dalam layar penuh dengan bilah warna dan kotak pesan yang bergeser, layar ini jadi prank yang meyakinkan, properti film, atau tampilan sementara untuk layar cadangan.',
+      answer: 'No signal screen menampilkan pesan TV atau monitor yang tidak menerima input dari HDMI atau kabel. Dalam layar penuh dengan bilah warna dan kotak pesan yang bergeser, layar ini jadi prank yang meyakinkan, properti film, atau tampilan sementara untuk layar cadangan.',
       features: ['Bilah warna klasik atau latar biru', 'Kotak “Tidak ada sinyal” yang bergeser seperti di TV sungguhan', 'Nada uji 1 kHz opsional dan nama input yang bisa diubah', 'Layar penuh dengan kursor tersembunyi'],
       benefits: ['Prank mudah dan aman', 'Properti untuk film, escape room, dan lokasi syuting', 'Bisa di Smart TV lewat browser'],
     },
@@ -193,7 +193,7 @@ export const id: ToolTranslations = {
       features: ['Kode asli muncul saat Anda mengetik asal', 'Pesan akses diterima dan ditolak', 'Kecepatan ketik dan warna teks bisa diatur', 'Tampilan terminal layar penuh'],
       benefits: ['Adegan hacker instan untuk video dan prank', 'Cara seru mengenalkan kode ke anak', 'Gratis, tanpa instalasi'],
     },
-    steps: ['Klik terminal lalu ketik apa saja, atau ketuk layar di ponsel.', 'Ubah kecepatan untuk mengatur berapa karakter yang muncul per tombol.', 'Tekan Alt tiga kali untuk “ACCESS GRANTED” atau Caps Lock tiga kali untuk “ACCESS DENIED”.', 'Gunakan tombol Layar penuh atau F11 untuk efek penuh, dan Esc untuk keluar.'],
+    steps: ['Ketik apa saja di keyboard, atau ketuk layar di ponsel.', 'Ubah kecepatan untuk mengatur berapa karakter yang muncul per tombol.', 'Tekan Alt tiga kali untuk “ACCESS GRANTED” atau Caps Lock tiga kali untuk “ACCESS DENIED”.', 'Gunakan tombol Layar penuh atau F11 untuk efek penuh, dan Esc untuk keluar.'],
     useCases: [
       { title: 'Membuat kagum teman', description: 'Tampak jenius sambil mengetik asal.' },
       { title: 'Film dan siaran', description: 'Rekaman “hacking” yang meyakinkan untuk video.' },
@@ -208,8 +208,8 @@ export const id: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'Simulator layar diretas menampilkan peringatan palsu “sistem Anda telah diretas” dengan teks glitch, log yang bergulir, bilah progres, dan hitung mundur. Ini prank yang aman: tidak ada yang diakses atau diubah, dan saat hitung mundur selesai sebuah pesan mengungkap bahwa itu hanya lelucon.',
-      features: ['Gaya peringatan merah dan terminal hijau', 'Judul, log, dan hitung mundur bisa diubah', 'Sirene opsional', 'Diakhiri pesan jelas “cuma bercanda”'],
+      answer: 'Hacked screen menampilkan peringatan palsu “sistem Anda telah diretas” dengan teks glitch, log yang bergulir, bilah progres, dan hitung mundur. Ini prank yang aman: tidak ada yang diakses atau diubah, dan catatan kecil di layar menyebutkan bahwa itu hanya lelucon.',
+      features: ['Gaya peringatan merah dan terminal hijau', 'Judul bisa diubah, dengan log dan hitung mundur', 'Sirene opsional', 'Catatan “cuma bercanda” opsional'],
       benefits: ['Prank aman yang tampak dramatis', 'Properti untuk film, siaran, dan escape room', 'Berjalan offline sepenuhnya di browser'],
     },
     steps: ['Pilih gaya (peringatan merah atau terminal hijau) dan teks yang ditampilkan.', 'Nyalakan atau matikan sirene opsional; baru berbunyi setelah Anda memulai.', 'Jadikan layar penuh dan tinggalkan perangkat untuk ditemukan teman Anda.', 'Tekan Esc atau gerakkan mouse untuk memunculkan tombol tutup.'],
@@ -340,17 +340,17 @@ export const id: ToolTranslations = {
     ],
   },
   'fake-windows-11-update': update('Windows 11', 'Microsoft', {
-    answer: 'Layar update Windows 11 palsu menampilkan layar gelap “Sedang mengerjakan pembaruan” dengan spinner dan persentase yang naik perlahan. Jalankan layar penuh agar komputer tampak sibuk update, sebagai prank atau properti film, lalu tekan Esc untuk kembali.',
+    answer: 'Fake Windows 11 update menampilkan layar gelap “Sedang mengerjakan pembaruan” dengan spinner dan persentase yang naik perlahan. Jalankan layar penuh agar komputer tampak sibuk update, sebagai prank atau properti film, lalu tekan Esc untuk kembali.',
     features: ['Spinner dan teks gaya Windows 11', 'Kecepatan bisa diatur dan jeda', 'Layar penuh dengan kursor tersembunyi', 'Esc untuk keluar'],
     benefits: ['Prank realistis dan aman', 'Properti bersih untuk rekaman layar', 'Gratis'],
   }, { question: 'Apa bedanya dengan versi Windows 10?', answer: 'Versi ini memakai latar lebih gelap dan tata letak lebih sederhana seperti sistem baru.' }),
   'fake-mac-update': update('macOS', 'Apple', {
-    answer: 'Layar update Mac palsu menampilkan layar update macOS hitam dengan bilah progres dan sisa waktu. Dalam layar penuh, Mac tampak sedang memasang update, untuk prank yang aman atau properti video. Tekan Esc untuk keluar.',
+    answer: 'Fake Mac update menampilkan layar update macOS hitam dengan bilah progres dan sisa waktu. Dalam layar penuh, Mac tampak sedang memasang update, untuk prank yang aman atau properti video. Tekan Esc untuk keluar.',
     features: ['Bilah progres dan sisa waktu gaya macOS', 'Kecepatan update bisa diatur', 'Layar penuh dengan kursor tersembunyi', 'Esc untuk keluar'],
     benefits: ['Prank aman untuk pengguna Mac', 'Properti bersih untuk video', 'Gratis'],
   }, { question: 'Apakah memakai logo Apple asli?', answer: 'Tidak. Memakai tanda umum yang netral untuk menghindari penyalahgunaan merek, sambil mempertahankan tata letak yang dikenal.' }),
   'fake-android-update': update('Android', 'Google', {
-    answer: 'Layar update Android palsu menampilkan update sistem yang sedang berjalan dengan bilah progres. Buka dalam layar penuh di ponsel atau tablet agar tampak sedang update, lalu ketuk tombol tutup untuk mengungkap prank.',
+    answer: 'Fake Android update menampilkan update sistem yang sedang berjalan dengan bilah progres. Buka dalam layar penuh di ponsel atau tablet agar tampak sedang update, lalu ketuk tombol tutup untuk mengungkap prank.',
     features: ['Layar update dan progres gaya Android', 'Kecepatan bisa diatur', 'Layar penuh di ponsel dan tablet', 'Ketuk untuk keluar'],
     benefits: ['Prank yang bisa di ponsel apa pun', 'Tanpa instal aplikasi', 'Gratis'],
   }, { question: 'Apakah bisa di ponsel?', answer: 'Bisa. Di kebanyakan browser Android, layar penuh menyembunyikan bilah alamat. Di Safari iPhone, layar memenuhi jendela browser.' }),
@@ -371,7 +371,7 @@ export const id: ToolTranslations = {
   }, { question: 'Apakah baris log itu perintah sungguhan?', answer: 'Bukan. Itu teks siap pakai untuk tampilan dan tidak ada yang dijalankan di komputer Anda.' }),
   'fake-windows-xp-boot': {
     glance: {
-      answer: 'Layar booting Windows XP palsu memutar layar startup klasik dengan bilah loading biru yang bergerak di atas hitam. Properti retro cepat untuk video, film, dan prank, sekaligus screensaver nostalgia bagi penggemar sistem tahun 2001 itu.',
+      answer: 'Windows XP boot screen ini memutar layar startup klasik dengan bilah loading biru yang bergerak di atas hitam. Properti retro cepat untuk video, film, dan prank, sekaligus screensaver nostalgia bagi penggemar sistem tahun 2001 itu.',
       features: ['Layar booting klasik dengan bilah loading beranimasi', 'Berulang selama yang Anda mau', 'Layar penuh dengan kursor tersembunyi', 'Esc untuk keluar'],
       benefits: ['Properti retro sekali klik', 'Screensaver nostalgia', 'Gratis'],
     },
@@ -390,17 +390,17 @@ export const id: ToolTranslations = {
     ],
   },
   'fake-zoom-meeting': call('Zoom Video Communications', {
-    answer: 'Layar rapat Zoom palsu menampilkan panggilan video bergaya Zoom dengan grid peserta, toolbar, dan pratinjau kamera Anda sendiri. Untuk prank, properti film, tangkapan layar, dan latihan di depan kamera. Gambar kamera tetap di perangkat Anda dan tidak pernah direkam atau diunggah.',
+    answer: 'Fake Zoom meeting menampilkan panggilan video bergaya Zoom dengan grid peserta, toolbar, dan pratinjau kamera Anda sendiri. Untuk prank, properti film, tangkapan layar, dan latihan di depan kamera. Gambar kamera tetap di perangkat Anda dan tidak pernah direkam atau diunggah.',
     features: ['Grid peserta dengan nama dan ikon mute', 'Kamera langsung Anda, juga di layar penuh', 'Timer rapat dan toolbar', 'Judul rapat bisa diubah'],
     benefits: ['Properti panggilan realistis untuk video', 'Latihan presentasi di depan kamera', 'Privat: tidak ada yang keluar dari perangkat'],
   }, { question: 'Apa bedanya dengan layar rapat Teams?', answer: 'Layar ini mengikuti tata letak Zoom: galeri kotak peserta dengan kontrol di bawah. Layar Teams meletakkan kontrol dan tombol Keluar merah di bilah atas dengan timer rapat.' }),
   'fake-teams-meeting': call('Microsoft', {
-    answer: 'Layar rapat Microsoft Teams palsu menampilkan panggilan bergaya Teams dengan kotak peserta, bilah rapat, dan pratinjau kamera Anda. Gunakan untuk prank, properti film, atau latihan presentasi. Pratinjau tetap di browser dan tidak pernah direkam.',
+    answer: 'Fake Teams meeting menampilkan panggilan bergaya Teams dengan kotak peserta, bilah rapat, dan pratinjau kamera Anda. Gunakan untuk prank, properti film, atau latihan presentasi. Pratinjau tetap di browser dan tidak pernah direkam.',
     features: ['Kotak dan kontrol gaya Teams', 'Kamera langsung di layar penuh', 'Timer rapat', 'Judul rapat bisa diubah'],
     benefits: ['Properti kantor yang meyakinkan', 'Latihan panggilan dengan tenang', 'Privat dan gratis'],
   }, { question: 'Bisakah saya mengubah nama rapat?', answer: 'Bisa. Ketik nama baru di kolom judul di bawah layar. Nama langsung muncul di bilah atas, dan tidak ada yang disimpan atau dikirim.' }),
   'fake-google-meet': call('Google', {
-    answer: 'Layar Google Meet palsu menampilkan panggilan video bergaya Meet dengan kotak peserta, bilah kontrol bawah, dan pratinjau kamera Anda sendiri. Cocok untuk prank, video, dan latihan presentasi, dan gambar kamera Anda tidak pernah meninggalkan perangkat.',
+    answer: 'Fake Google Meet screen menampilkan panggilan video bergaya Meet dengan kotak peserta, bilah kontrol bawah, dan pratinjau kamera Anda sendiri. Cocok untuk prank, video, dan latihan presentasi, dan gambar kamera Anda tidak pernah meninggalkan perangkat.',
     features: ['Kotak dan bilah kontrol gaya Meet', 'Kamera langsung di layar penuh', 'Timer dan judul rapat yang bisa diubah', 'Tanpa login Google'],
     benefits: ['Properti realistis untuk film dan tutorial', 'Latihan di depan kamera', 'Privat dan gratis'],
   }, { question: 'Apakah kode rapatnya asli?', answer: 'Bukan. “abc-defg-hij” hanya teks contoh. Tidak ada yang bisa bergabung, dan halaman tidak pernah terhubung ke Google Meet atau layanan lain.' }),
@@ -411,7 +411,7 @@ export const id: ToolTranslations = {
   }),
   'fake-radar-screen': {
     glance: {
-      answer: 'Layar radar palsu menampilkan tampilan radar bundar klasik, disebut plan position indicator, dengan garis sapuan yang berputar, kontak yang memudar, dan cincin jarak. Pembacaan data dan ping opsional menjadikannya properti meyakinkan untuk film, escape room, game, dan prank fiksi ilmiah.',
+      answer: 'Fake radar screen menampilkan tampilan radar bundar klasik, disebut plan position indicator, dengan garis sapuan yang berputar, kontak yang memudar, dan cincin jarak. Pembacaan data dan ping opsional menjadikannya properti meyakinkan untuk film, escape room, game, dan prank fiksi ilmiah.',
       features: ['Sapuan berputar dengan jejak cahaya', 'Kontak bergerak dan cincin jarak', 'Pembacaan arah dan jarak', 'Ping gaya sonar opsional'],
       benefits: ['Properti fiksi ilmiah atau militer instan', 'Cocok untuk escape room dan panggung', 'Gratis dan bisa offline'],
     },

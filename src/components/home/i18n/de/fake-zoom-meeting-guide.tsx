@@ -15,8 +15,8 @@ export function FakeZoomMeetingGuideDe() {
           Person wandert, die gerade „spricht“, einem Aufnahme-Hinweis und der bekannten Leiste mit rotem Beenden-Knopf.
         </p>
         <ul className={ul}>
-          <li>Öffne „Mehr“, um deinen eigenen Meeting-Titel einzugeben.</li>
-          <li>Schalte „Kameravorschau aktivieren“ ein, um deine eigene Kamera in die Kachel „Du“ zu holen. Sie bleibt auf deinem Gerät.</li>
+          <li>Gib in den Einstellungen deinen eigenen Meeting-Titel ein.</li>
+          <li>Schalte „Deine Kamera“ ein, um deine eigene Kamera in die Kachel „Du“ zu holen. Sie bleibt auf deinem Gerät.</li>
           <li>Drück F oder tippe auf „Vollbild“, damit das falsche Meeting den ganzen Bildschirm füllt.</li>
         </ul>
       </Section>

@@ -101,15 +101,15 @@ export const ptBr: ToolTranslations = {
       { question: 'Por que o logo muda de cor?', answer: 'Como no protetor de tela clássico, o logo escolhe uma cor nova a cada batida e nunca repete a mesma cor duas vezes seguidas.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Uma tela falsa de atualização do Windows 10 copia a tela azul “Trabalhando nas atualizações” com os pontinhos girando e uma porcentagem que sobe devagar. Em tela cheia parece que o PC está atualizando: uma pegadinha clássica e inofensiva. Aperte Esc para sair.',
-      features: ['Pontinhos girando e porcentagem subindo', 'Velocidade da atualização ajustável', 'Tela cheia com cursor oculto', 'Saia quando quiser com Esc'],
+        'Uma tela de atualização falsa do Windows recria “Trabalhando nas atualizações” ou “Configurando atualizações do Windows” no estilo do Windows 11, 10, 7 ou XP, com uma porcentagem que sobe devagar. Em tela cheia parece que o PC está atualizando: uma pegadinha clássica e inofensiva. Aperte Esc para sair.',
+      features: ['Visual do Windows 11, 10, 7, instalação XP e inicialização XP', 'Duração de 5 a 120 min e porcentagem inicial de 0 a 90%', 'Pausar, Reiniciar e reviravolta com tela azul', 'Tela cheia com cursor oculto; saia com Esc'],
       benefits: ['Pegadinha de escritório convincente e inofensiva', 'Cenário para vídeos e tutoriais', 'Nada é instalado ou alterado'],
     },
     steps: [
-      'Defina no controle de velocidade o quão rápido a porcentagem sobe.',
+      'Escolha a versão do Windows e ajuste a duração da atualização e o ponto de partida.',
       'Clique em Tela cheia ou aperte F para a simulação ocupar a tela e esconder o navegador.',
       'Saia de perto e deixe avançar. Aperte Pausar para parecer travada.',
       'Aperte Esc para sair e revelar a brincadeira.',
@@ -117,7 +117,7 @@ export const ptBr: ToolTranslations = {
     useCases: [
       { title: 'Pegadinhas no escritório', description: 'Faça um colega achar que o PC está atualizando e depois conte a verdade.' },
       { title: 'Fazer uma pausa', description: 'Pareça ocupado quando sair da mesa.' },
-      { title: 'Cenário para filmes e vídeos', description: 'Mostre uma atualização do Windows 10 convincente no set.' },
+      { title: 'Cenário para filmes e vídeos', description: 'Mostre uma atualização convincente do Windows 11, 10, 7 ou XP no set.' },
       { title: 'Nostalgia', description: 'Reveja uma tela clássica do sistema por diversão.' },
     ],
     faqs: [

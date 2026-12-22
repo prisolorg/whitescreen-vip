@@ -6,8 +6,8 @@ import { Section, h3, link, p, ul } from '@/components/home/guide-parts'
  * the task. Order follows search demand: fake meeting screen / meeting screen (~780) → fake teams meeting screen / fake
  * teams meeting / video (~210) → teams call screenshot / teams call screen / teams screen (~190). "fake zoom screen" (~40)
  * is linked to the Zoom version. Facts match FakeCallScreen (appType="teams"): top bar with a timer from 00:00 and the
- * Meeting Title (up to 40 characters); Chat, People, Raise, React, Camera, Mic, Share and a red Leave; your tile plus five
- * colleagues with initials; a purple speaking ring that moves every 4 seconds; Enable Camera Preview; phones show 4 tiles.
+ * settings card: Meeting Title (up to 40 characters), Your camera, Mic muted; Chat, People, Raise, React, Camera, Mic, Share and a red Leave; your tile plus five
+ * colleagues with initials; a purple speaking ring that moves every 4 seconds; phones show 4 tiles.
  */
 export function FakeTeamsMeetingGuide() {
   return (
@@ -33,13 +33,13 @@ export function FakeTeamsMeetingGuide() {
       {/* Cluster: fake teams meeting screen / fake teams meeting / fake teams meeting video (~210) */}
       <Section wide id="setup-heading" title="Getting It Ready in Under a Minute">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Open More and type a Meeting Title of up to 40 characters, such as &quot;Q4 Planning&quot;.</li>
-          <li>Press F or click Fullscreen so the fake Teams meeting fills the display and the cursor hides.</li>
+          <li>Type a Meeting Title of up to 40 characters in the settings, such as &quot;Q4 Planning&quot;.</li>
+          <li>Press F or Go fullscreen so the fake Teams meeting fills the display and the cursor hides.</li>
           <li>Press Esc when you&apos;re done.</li>
         </ol>
         <h3 className={h3}>Showing Your Real Camera</h3>
         <p className={p}>
-          Turn on Enable Camera Preview to put your live camera in your own tile. Your browser asks for permission first. The video stays
+          Turn on Your camera in the settings to put your live camera in your own tile. Your browser asks for permission first. The video stays
           on your device: it is never recorded or uploaded, and the microphone is never used.
         </p>
         <h3 className={h3}>Buttons That Respond</h3>

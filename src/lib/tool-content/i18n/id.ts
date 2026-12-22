@@ -210,7 +210,7 @@ export const id: ToolTranslations = {
   'fake-blue-screen-of-death': {
     glance: {
       answer:
-        'Layar biru kematian palsu (BSOD) meniru layar error Windows: wajah sedih, “PC Anda mengalami masalah”, kode stop, dan penghitung progres. Ini hanya tampilan: tidak ada yang rusak dan Anda keluar dengan Esc. Pilih Windows 10, Windows 11, layar hitam baru, atau XP klasik.',
+        'Fake blue screen of death (BSOD palsu) meniru layar error Windows: wajah sedih, “PC Anda mengalami masalah”, kode stop, dan penghitung progres. Ini hanya tampilan: tidak ada yang rusak dan Anda keluar dengan Esc. Pilih Windows 10, Windows 11, layar hitam baru, atau XP klasik.',
       features: ['Gaya Windows 10, 11, hitam, dan XP klasik', 'Kode stop asli seperti CRITICAL_PROCESS_DIED', 'Persentase naik dan blok mirip QR', 'Layar penuh dengan kursor tersembunyi'],
       benefits: ['Prank komputer paling meyakinkan', 'Properti realistis untuk video dan tutorial', 'Sepenuhnya aman'],
     },

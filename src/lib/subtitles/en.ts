@@ -61,7 +61,7 @@ export const TOOL_SUBTITLE_EN: Record<string, string> = {
   'contrast-checker': 'Pick text and background colors to see if they pass WCAG.',
 
   // Fake screens
-  'fake-windows-10-update': 'Go fullscreen with a fake Windows 10 update to fool a friend.',
+  'fake-windows-update-screen': 'Pick Windows 11, 10, 7 or XP and go fullscreen to fool a friend.',
   'fake-windows-11-update': 'Show the dark Windows 11 update screen in fullscreen as a prank.',
   'fake-blue-screen-of-death': 'Go fullscreen with a fake crash screen, then reveal the joke.',
   'fake-mac-update': 'Show a fake macOS update with a slim progress bar in fullscreen.',

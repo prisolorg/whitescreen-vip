@@ -101,15 +101,15 @@ export const es: ToolTranslations = {
       { question: '¿Por qué cambia de color?', answer: 'Como el salvapantallas clásico, el logo elige un color nuevo cada vez que toca un borde y nunca repite el mismo dos veces seguidas.' },
     ],
   },
-  'fake-windows-10-update': {
+  'fake-windows-update-screen': {
     glance: {
       answer:
-        'Una pantalla falsa de actualización de Windows 10 imita la pantalla azul «Trabajando en las actualizaciones» con los puntos girando y un porcentaje que sube despacio. A pantalla completa parece que el PC se está actualizando: una broma clásica e inofensiva. Pulsa Esc para salir.',
-      features: ['Puntos girando y porcentaje que sube', 'Velocidad de actualización ajustable', 'Pantalla completa con el cursor oculto', 'Sal en cualquier momento con Esc'],
+        'Una pantalla de actualización falsa de Windows recrea «Trabajando en las actualizaciones» o «Configurando actualizaciones de Windows» al estilo de Windows 11, 10, 7 o XP, con un porcentaje que sube despacio. A pantalla completa parece que el PC se está actualizando: una broma clásica e inofensiva. Pulsa Esc para salir.',
+      features: ['Aspecto de Windows 11, 10, 7, instalación XP y arranque XP', 'Duración de 5 a 120 min y porcentaje inicial de 0 a 90 %', 'Pausa, Reiniciar y giro de pantalla azul', 'Pantalla completa con el cursor oculto; sal con Esc'],
       benefits: ['Broma de oficina convincente e inofensiva', 'Atrezo para vídeos y tutoriales', 'No se instala ni cambia nada'],
     },
     steps: [
-      'Elige con el control de velocidad lo rápido que sube el porcentaje.',
+      'Elige la versión de Windows y ajusta Duración de la actualización y Empezar en.',
       'Pulsa Pantalla completa o F para que la simulación llene la pantalla y oculte el navegador.',
       'Aléjate y deja que avance. Pulsa Pausa para que parezca atascada.',
       'Pulsa Esc para salir y revelar la broma.',
@@ -117,7 +117,7 @@ export const es: ToolTranslations = {
     useCases: [
       { title: 'Bromas en la oficina', description: 'Haz creer a un compañero que su PC se está actualizando y luego cuéntaselo.' },
       { title: 'Tomarte un descanso', description: 'Parece que estás ocupado cuando te levantas de la mesa.' },
-      { title: 'Atrezo para cine y vídeo', description: 'Muestra una actualización de Windows 10 creíble en el rodaje.' },
+      { title: 'Atrezo para cine y vídeo', description: 'Muestra una actualización de Windows 11, 10, 7 o XP creíble en el rodaje.' },
       { title: 'Nostalgia', description: 'Recupera una pantalla clásica del sistema por diversión.' },
     ],
     faqs: [

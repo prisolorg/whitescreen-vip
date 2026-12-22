@@ -141,7 +141,7 @@ export const de: LanguageGuides = {
         {
           question: 'Nutzt der Fake-Zoom-Meeting-Bildschirm meine Kamera?',
           answer:
-            'Nur wenn du „Kameravorschau aktivieren“ einschaltest. Dein Video erscheint in deiner eigenen Kachel und verlässt nie dein Gerät; nichts wird aufgenommen oder hochgeladen. Das Mikrofon wird nie verwendet.',
+            'Nur wenn du „Deine Kamera“ einschaltest. Dein Video erscheint in deiner eigenen Kachel und verlässt nie dein Gerät; nichts wird aufgenommen oder hochgeladen. Das Mikrofon wird nie verwendet.',
         },
         {
           question: 'Hat das falsche Zoom-Meeting Ton?',
@@ -149,7 +149,7 @@ export const de: LanguageGuides = {
         },
       ],
     },
-    'fake-windows-10-update': {
+    'fake-windows-update-screen': {
       Guide: FakeWindowsUpdateGuideDe,
       faqs: [
         {
@@ -158,10 +158,14 @@ export const de: LanguageGuides = {
         },
         {
           question: 'Kann ich das falsche Windows-Update hängen lassen?',
-          answer: 'Ja. Drück „Pause“, und die Prozentzahl bleibt stehen. Öffne „Mehr“, um zu ändern, wie schnell sie steigt.',
+          answer: 'Ja. Drück „Pause“, und die Prozentzahl bleibt stehen. Oder stell eine lange Update-Dauer ein, bis zu 120 Minuten, dann bewegt sie sich kaum.',
         },
         {
-          question: 'Funktioniert die Windows 10 Update Simulation auf einem Mac oder Chromebook?',
+          question: 'Welche Windows-Versionen gibt es?',
+          answer: 'Fünf: Windows 11, Windows 10, Windows 7, XP-Setup und XP-Start. Du wechselst sie unter Windows-Version in der Einstellungskarte.',
+        },
+        {
+          question: 'Funktioniert die Windows Update Simulation auf einem Mac oder Chromebook?',
           answer: 'Ja. Sie läuft in jedem modernen Browser, du kannst ein falsches Windows-Update also auch auf einem Mac, Chromebook oder Tablet zeigen.',
         },
       ],
@@ -193,11 +197,11 @@ export const de: LanguageGuides = {
         },
         {
           question: 'Warum ist der Bluescreen jetzt schwarz?',
-          answer: 'Neuere Windows-11-Versionen zeigen den Absturzbildschirm in Schwarz statt Blau. Wähle im Menü „Stil“ die Option „Schwarz (neu)“ für diesen Look.',
+          answer: 'Neuere Windows-11-Versionen zeigen den Absturzbildschirm in Schwarz statt Blau. Wähle unter „Stil“ die Option „Schwarz (neu)“ für diesen Look.',
         },
         {
           question: 'Kann ich den Stoppcode auf dem Bluescreen ändern?',
-          answer: 'Ja. Öffne „Mehr“ und wähle einen Stoppcode wie CRITICAL_PROCESS_DIED oder MEMORY_MANAGEMENT. Er ändert sich sofort auf dem Bildschirm.',
+          answer: 'Ja. Wähle in den Einstellungen einen Stoppcode wie CRITICAL_PROCESS_DIED oder MEMORY_MANAGEMENT. Er ändert sich sofort auf dem Bildschirm.',
         },
       ],
     },
@@ -212,7 +216,7 @@ export const de: LanguageGuides = {
         {
           question: 'Kann das falsche Mac-Update Stunden dauern?',
           answer:
-            'Stell die Update-Dauer unter „Mehr“ auf 120 Minuten. Ist der Balken voll, startet der Bildschirm neu und das Update beginnt von vorn, es kann also so lange laufen, wie du willst.',
+            'Stell die Update-Dauer in den Einstellungen auf 120 Minuten. Ist der Balken voll, startet der Bildschirm neu und das Update beginnt von vorn, es kann also so lange laufen, wie du willst.',
         },
       ],
     },
@@ -506,12 +510,12 @@ export const de: LanguageGuides = {
         },
         {
           question: 'Kann ich den Text KEIN SIGNAL ändern?',
-          answer: 'Ja. Öffne „Mehr“, um deine eigene Meldung (bis zu 24 Zeichen) und einen Eingangsnamen wie HDMI 2 oder AV einzugeben.',
+          answer: 'Ja. Gib in den Einstellungen deine eigene Meldung (bis zu 24 Zeichen) und einen Eingangsnamen wie HDMI 2 oder AV ein.',
         },
         {
           question: 'Was ist der Piepton bei TV-Farbbalken?',
           answer:
-            'Ein gleichmäßiger 1-kHz-Testton, den Sender zusammen mit den Farbbalken abspielten, um die Tonpegel abzugleichen. Schalte ihn mit der Taste für den 1-kHz-Ton ein.',
+            'Ein gleichmäßiger 1-kHz-Testton, den Sender zusammen mit den Farbbalken abspielten, um die Tonpegel abzugleichen. Schalte ihn in den Einstellungen mit dem Schalter „1-kHz-Ton“ ein.',
         },
       ],
     },
@@ -834,7 +838,7 @@ export const de: LanguageGuides = {
     'dvd-screensaver': 'Was ist ein DVD-Bildschirmschoner?',
     'broken-screen': 'Was ist ein Displayschaden-Effekt?',
     'fake-zoom-meeting': 'Was ist ein Fake-Zoom-Meeting-Bildschirm?',
-    'fake-windows-10-update': 'Was ist eine Windows 10 Update Simulation?',
+    'fake-windows-update-screen': 'Was ist eine Windows Update Simulation?',
     'fake-windows-11-update': 'Was ist eine Windows 11 Update Simulation?',
     'fake-blue-screen-of-death': 'Was ist ein Fake Bluescreen?',
     'fake-mac-update': 'Was ist eine Mac Update Simulation?',

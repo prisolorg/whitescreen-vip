@@ -13,3 +13,9 @@ export const usesStudioLayout = (colorId: string) => STUDIO_LAYOUT_COLORS.has(co
 /** Every tool page (/dead-pixel-test etc.) and every background page uses the studio layout too. */
 export const STUDIO_TOOL_PAGES = true
 export const STUDIO_BACKGROUND_PAGES = true
+
+/**
+ * Prank pages moving, one at a time, to the sidebar layout of the colour screens (title with a 728×90 beside it,
+ * the prank on the left, its settings card on the right, the other pranks in a row underneath).
+ */
+export const PRANK_SIDEBAR_SLUGS: ReadonlySet<string> = new Set(['fake-mac-update', 'fake-windows-update-screen', 'fake-android-update', 'fake-chrome-os-update', 'fake-ubuntu-update', 'broken-screen', 'fake-blue-screen-of-death', 'hacker-typer', 'hacked-screen', 'no-signal-screen', 'fake-zoom-meeting', 'fake-teams-meeting', 'fake-google-meet', 'fake-slack-huddle', 'fake-radar-screen'])

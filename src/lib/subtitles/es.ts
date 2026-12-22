@@ -59,7 +59,7 @@ export const es: LocalizedSubtitles = {
     stopwatch: 'Pulsa la barra espaciadora para empezar a cronometrar y L para registrar una vuelta.',
 
     // Pantallas falsas
-    'fake-windows-10-update': 'Pon a pantalla completa una actualización falsa de Windows 10 para engañar a un amigo.',
+    'fake-windows-update-screen': 'Elige Windows 11, 10, 7 o XP y ponlo a pantalla completa para engañar a un amigo.',
     'fake-windows-11-update': 'Muestra la pantalla oscura de actualización de Windows 11 a pantalla completa como broma.',
     'fake-blue-screen-of-death': 'Pon a pantalla completa una pantalla de error falsa y luego revela la broma.',
     'fake-mac-update': 'Muestra una actualización falsa de macOS con una barra de progreso fina a pantalla completa.',

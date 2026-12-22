@@ -8,7 +8,7 @@ function update(name: string, brand: string, glance: LocalizedToolContent['glanc
   return {
     glance,
     steps: [
-      'Réglez avec le curseur de vitesse la rapidité de montée du pourcentage.',
+      'Réglez Durée de la mise à jour et Commencer à pour choisir le temps jusqu’à 100 %.',
       'Cliquez sur Plein écran ou appuyez sur F pour que la simulation remplisse l’écran et masque le navigateur.',
       'Éloignez-vous et laissez la progression tourner. Appuyez sur Pause pour qu’elle semble bloquée.',
       'Appuyez sur Échap pour quitter et révéler la blague.',
@@ -193,7 +193,7 @@ export const fr: ToolTranslations = {
       features: ['Du vrai code défile quand vous tapez', 'Alertes accès autorisé et refusé', 'Vitesse de frappe et couleur du texte réglables', 'Look terminal en plein écran'],
       benefits: ['Une scène de hacker immédiate pour vidéos et blagues', 'Une façon ludique d’initier les enfants au code', 'Gratuit, rien à installer'],
     },
-    steps: ['Cliquez dans le terminal puis tapez n’importe quoi, ou touchez l’écran sur mobile.', 'Changez la vitesse pour régler le nombre de caractères par touche.', 'Appuyez trois fois sur Alt pour « ACCESS GRANTED » ou trois fois sur Verr Maj pour « ACCESS DENIED ».', 'Utilisez le bouton Plein écran ou F11 pour l’effet complet, et Échap pour quitter.'],
+    steps: ['Tapez n’importe quoi au clavier, ou touchez l’écran sur mobile.', 'Changez la vitesse pour régler le nombre de caractères par touche.', 'Appuyez trois fois sur Alt pour « ACCESS GRANTED » ou trois fois sur Verr Maj pour « ACCESS DENIED ».', 'Utilisez le bouton Plein écran ou F11 pour l’effet complet, et Échap pour quitter.'],
     useCases: [
       { title: 'Impressionner ses amis', description: 'Ayez l’air d’un génie en tapant n’importe quoi.' },
       { title: 'Cinéma et streaming', description: 'Des images de « piratage » convaincantes pour vos vidéos.' },
@@ -208,8 +208,8 @@ export const fr: ToolTranslations = {
   },
   'hacked-screen': {
     glance: {
-      answer: 'Le simulateur d’écran piraté affiche un faux avertissement « votre système a été piraté » avec texte glitché, journaux qui défilent, barre de progression et compte à rebours. C’est une blague inoffensive : rien n’est consulté ni modifié, et à la fin du compte à rebours un message révèle la plaisanterie.',
-      features: ['Styles alerte rouge et terminal vert', 'Titre, journaux et compte à rebours personnalisables', 'Sirène en option', 'Se termine par un message clair « c’était une blague »'],
+      answer: 'Le simulateur d’écran piraté affiche un faux avertissement « votre système a été piraté » avec texte glitché, journaux qui défilent, barre de progression et compte à rebours. C’est une blague inoffensive : rien n’est consulté ni modifié, et une petite note à l’écran précise que c’est une plaisanterie.',
+      features: ['Styles alerte rouge et terminal vert', 'Titre personnalisable, journaux et compte à rebours', 'Sirène en option', 'Note « c’est une blague » en option'],
       benefits: ['Blague inoffensive au look dramatique', 'Accessoire pour films, streams et escape games', 'Fonctionne hors ligne dans le navigateur'],
     },
     steps: ['Choisissez un style (alerte rouge ou terminal vert) et le texte affiché.', 'Activez ou non la sirène ; elle ne joue qu’après le démarrage.', 'Passez en plein écran et laissez l’appareil à votre ami.', 'Appuyez sur Échap ou bougez la souris pour afficher le bouton fermer.'],

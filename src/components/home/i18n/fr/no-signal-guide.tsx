@@ -20,7 +20,7 @@ export function NoSignalGuideFr() {
           ]}
         />
         <ul className={ul}>
-          <li>Ouvrez « Plus » pour changer le message et le nom de l&apos;entrée (HDMI 1 par défaut).</li>
+          <li>Dans les réglages, changez le message et le nom de l&apos;entrée (HDMI 1 par défaut).</li>
           <li>Activez la tonalité 1 kHz pour le bip classique du signal de test.</li>
           <li>Appuyez sur F ou touchez « Plein écran » pour que l&apos;écran Aucun signal remplisse une TV, un moniteur ou un PC portable.</li>
         </ul>
@@ -50,7 +50,7 @@ export function NoSignalGuideFr() {
         </ul>
         <p className={p}>
           D&apos;autres blagues d&apos;écran : le <Link href="/hacked-screen" className={link}>simulateur d&apos;écran piraté</Link> et la{' '}
-          <Link href="/fake-windows-10-update" className={link}>fausse mise à jour Windows 10</Link>.
+          <Link href="/fake-windows-update-screen" className={link}>fausse mise à jour Windows 10</Link>.
         </p>
       </Section>
 

@@ -9,41 +9,52 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 export function FakeWindowsUpdateGuideIt() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Aggiornamento falso Windows 10: come funziona la schermata">
+      <Section wide id="how-heading" title="Aggiornamento falso Windows: cinque versioni">
         <p className={p}>
-          Questo aggiornamento falso di Windows 10 ricrea la schermata «Aggiornamenti in corso»: sfondo scuro, un’icona di caricamento che
-          gira, una percentuale che sale lentamente e il classico «Non spegnere il PC. L’operazione potrebbe richiedere un po’ di tempo.»
+          Scegli lo stile in Versione di Windows, nella scheda delle impostazioni. Ognuno riproduce una vera schermata di aggiornamento della sua epoca, e non si scarica né si installa nulla.
         </p>
         <ul className={ul}>
-          <li>La percentuale sale da sola e ricomincia dopo il 100%, quindi questa finta schermata di caricamento non finisce mai.</li>
-          <li>Usa «Pausa» per fermarla, così l’aggiornamento sembra bloccato.</li>
-          <li>Apri «Altro» per rendere l’aggiornamento più veloce o più lento.</li>
-          <li>Premi F o tocca «Schermo intero» per nascondere il browser. Il cursore sparisce quando il mouse è fermo.</li>
+          <li>Windows 11: anello bianco che gira, «Aggiornamenti in corso» e la percentuale sotto.</li>
+          <li>Windows 10: sei puntini che girano e «Non spegnere il PC. L’operazione potrebbe richiedere del tempo.»</li>
+          <li>Windows 7: sfondo blu, «Configurazione degli aggiornamenti di Windows» e «Non spegnere il computer.»</li>
+          <li>XP: la schermata blu di installazione con barra a blocchi e messaggi di setup.</li>
+          <li>Avvio XP: il logo su nero con tre blocchetti blu che scorrono. Senza percentuale, Pausa ferma solo i blocchetti.</li>
         </ul>
       </Section>
 
       <Section wide id="prank-heading" title="Scherzo con l’aggiornamento falso di Windows: come prepararlo">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
-          <li>Apri questo finto aggiornamento sul computer a cui vuoi fare lo scherzo.</li>
-          <li>Premi F o tocca «Schermo intero», così copre tutto lo schermo.</li>
-          <li>Allontanati. La percentuale continua a salire mentre l’altra persona aspetta.</li>
-          <li>Per un colpo di scena, tocca «Avvia scherzo BSOD» e l’aggiornamento «fallisce» con una schermata blu.</li>
-          <li>Premi Esc per terminare. Sul computer non cambia nulla.</li>
+          <li>Scegli la versione di Windows uguale a quella del computer.</li>
+          <li>Imposta durata e percentuale di partenza, per esempio 60 min dal 10%, o 10 min dall’80% per un finale rapido.</li>
+          <li>Fai clic su Schermo intero o premi F. Il cursore sparisce quando il mouse è fermo.</li>
+          <li>Allontanati e lascia salire la percentuale. Per il colpo di scena, fai clic su Avvia scherzo BSOD.</li>
+          <li>Premi Esc per svelare lo scherzo. Sul computer non cambia nulla.</li>
         </ol>
+        <Table
+          caption="Impostazioni dell’aggiornamento falso"
+          head={['Impostazione', 'Cosa fa']}
+          rows={[
+            ['Versione di Windows', '11, 10, 7, installazione XP o avvio XP'],
+            ['Durata dell’aggiornamento', 'Da 5 a 120 minuti da 0 a 100%; predefinito 30'],
+            ['Inizia da', 'La prima percentuale, da 0 a 90%; predefinito 10%'],
+            ['Pausa / Riprendi', 'Blocca la percentuale, così sembra bloccato'],
+            ['Riavvia', 'Riparte dal tuo valore di partenza'],
+            ['Avvia scherzo BSOD', 'Sostituisce l’aggiornamento con una schermata blu; Ripristina aggiornamento lo riporta'],
+          ]}
+        />
+        <p className={p}>Al 100% la schermata resta ferma tre secondi e poi ricomincia, quindi l’aggiornamento non finisce mai.</p>
         <p className={p}>
           Vuoi solo il crash? Usa la <Link href="/fake-blue-screen-of-death" className={link}>finta schermata blu della morte</Link>, oppure
           rompi il vetro con l’<Link href="/broken-screen" className={link}>effetto schermo rotto</Link>.
         </p>
       </Section>
 
-      <Section wide id="systems-heading" title="Aggiornamento falso Windows anche per Windows 11, XP e altri sistemi">
+      <Section wide id="systems-heading" title="Aggiornamento falso Windows e altri sistemi">
         <Table
           caption="Finte schermate di aggiornamento per ogni sistema"
           head={['Sistema', 'Finta schermata di aggiornamento']}
           rows={[
-            ['Windows 11', <Link key="w11" href="/fake-windows-11-update" className={link}>Aggiornamento falso Windows 11</Link>],
-            ['Windows XP', <Link key="xp" href="/fake-windows-xp-update" className={link}>Installazione falsa Windows XP</Link>],
-            ['Avvio di Windows XP', <Link key="xpb" href="/fake-windows-xp-boot" className={link}>Avvio falso Windows XP</Link>],
+            ['Windows 11, 10, 7, XP', 'Questa pagina: selettore della versione di Windows'],
             ['Mac', <Link key="mac" href="/fake-mac-update" className={link}>Aggiornamento falso Mac</Link>],
             ['Chromebook', <Link key="cros" href="/fake-chrome-os-update" className={link}>Aggiornamento falso Chrome OS</Link>],
             ['Ubuntu / Linux', <Link key="ub" href="/fake-ubuntu-update" className={link}>Aggiornamento falso Ubuntu</Link>],

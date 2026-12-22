@@ -319,7 +319,7 @@ export const TOOLS: readonly Tool[] = [
       'A retro "No Signal" display with color bars or a floating message box, with your own custom text.',
     icon: WifiOff,
     keywords: ['no signal', 'color bars', 'test card', 'tv', 'input not found'],
-    related: ['broken-screen', 'hacked-screen', 'fake-blue-screen-of-death', 'fake-windows-10-update'],
+    related: ['broken-screen', 'hacked-screen', 'fake-blue-screen-of-death', 'fake-windows-update-screen'],
   },
   {
     slug: 'white-noise-generator',
@@ -356,10 +356,10 @@ export const TOOLS: readonly Tool[] = [
     name: 'Broken Screen Prank',
     category: 'fake-screens',
     description:
-      'Tap to shatter a realistic glass screen, with spider-web cracks, glass shards and a crack sound. A harmless prank.',
+      'Tap to shatter a realistic glass screen, with spreading cracks, glass shards and a crack sound. A harmless prank.',
     icon: Zap,
     keywords: ['broken screen', 'cracked screen', 'prank', 'shattered glass', 'effect'],
-    related: ['fake-windows-10-update', 'fake-blue-screen-of-death', 'hacked-screen', 'hacker-typer'],
+    related: ['fake-windows-update-screen', 'fake-blue-screen-of-death', 'hacked-screen', 'hacker-typer'],
   },
   {
     slug: 'hacker-typer',
@@ -519,25 +519,16 @@ export const TOOLS: readonly Tool[] = [
 
   // Fake screens
   {
-    slug: 'fake-windows-10-update',
-    name: 'Fake Windows 10 Update',
+    slug: 'fake-windows-update-screen',
+    name: 'Fake Windows Update',
     category: 'fake-screens',
     description:
-      'A harmless simulation of a classic blue "working on updates" screen with a configurable progress.',
+      'A harmless fake Windows update screen: Windows 10, 11, 7, XP setup or XP boot, with an update time, starting percentage and pause you control.',
     icon: Monitor,
-    keywords: ['fake windows update', 'windows 10', 'update prank', 'fake update', 'blue update screen'],
-    related: ['broken-screen', 'fake-blue-screen-of-death', 'fake-windows-11-update', 'fake-mac-update'],
+    keywords: ['fake windows update', 'windows 10', 'fake windows 11 update', 'windows 7', 'windows xp update', 'windows xp boot', 'update prank', 'fake update'],
+    related: ['broken-screen', 'fake-blue-screen-of-death', 'fake-mac-update', 'fake-android-update'],
   },
   {
-    slug: 'fake-windows-11-update',
-    name: 'Fake Windows 11 Update',
-    category: 'fake-screens',
-    description:
-      'A simulated modern dark update screen with spinning dots and a progress percentage you control.',
-    icon: Monitor,
-    keywords: ['fake windows 11 update', 'windows 11', 'update prank', 'fake update'],
-    related: ['fake-windows-10-update', 'fake-blue-screen-of-death', 'broken-screen', 'fake-mac-update'],
-  },  {
     slug: 'fake-blue-screen-of-death',
     name: 'Fake Blue Screen of Death',
     category: 'fake-screens',
@@ -545,7 +536,7 @@ export const TOOLS: readonly Tool[] = [
       'A realistic Windows Blue Screen of Death prank with the :( face, a rising percentage, stop codes, and Windows 10, 11, black and classic XP styles.',
     icon: Frown,
     keywords: ['fake blue screen of death', 'fake bsod', 'blue screen prank', 'windows crash screen', 'bsod simulator'],
-    related: ['fake-windows-10-update', 'broken-screen', 'hacked-screen', 'fake-windows-11-update'],
+    related: ['fake-windows-update-screen', 'broken-screen', 'hacked-screen', 'fake-mac-update'],
   },
 
   {
@@ -556,7 +547,7 @@ export const TOOLS: readonly Tool[] = [
       'A simulated minimalist desktop update screen with a slim progress bar and time remaining.',
     icon: Laptop,
     keywords: ['fake mac update', 'macos', 'update prank', 'fake update', 'apple'],
-    related: ['fake-windows-10-update', 'broken-screen', 'fake-windows-11-update', 'fake-android-update'],
+    related: ['fake-windows-update-screen', 'broken-screen', 'fake-mac-update', 'fake-android-update'],
   },
   {
     slug: 'fake-android-update',
@@ -566,27 +557,7 @@ export const TOOLS: readonly Tool[] = [
       'A simulated phone system update screen with installing steps and a progress you can configure.',
     icon: Smartphone,
     keywords: ['fake android update', 'phone update', 'update prank', 'system update'],
-    related: ['broken-screen', 'fake-windows-10-update', 'fake-mac-update', 'fake-chrome-os-update'],
-  },
-  {
-    slug: 'fake-windows-xp-update',
-    name: 'Fake Windows XP Update',
-    category: 'fake-screens',
-    description:
-      'A nostalgic simulation of a 2000s-era install screen with a blocky progress bar and setup messages.',
-    icon: Monitor,
-    keywords: ['windows xp update', 'xp', 'retro update', 'nostalgia', 'fake update'],
-    related: ['fake-windows-xp-boot', 'fake-windows-10-update', 'fake-blue-screen-of-death', 'no-signal-screen'],
-  },
-  {
-    slug: 'fake-windows-xp-boot',
-    name: 'Fake Windows XP Boot',
-    category: 'fake-screens',
-    description:
-      'A retro boot screen simulation with the iconic sliding progress blocks on a black background.',
-    icon: Loader,
-    keywords: ['windows xp boot', 'boot screen', 'startup screen', 'retro', 'nostalgia'],
-    related: ['fake-windows-xp-update', 'fake-windows-10-update', 'fake-blue-screen-of-death', 'no-signal-screen'],
+    related: ['broken-screen', 'fake-windows-update-screen', 'fake-mac-update', 'fake-chrome-os-update'],
   },
   {
     slug: 'fake-chrome-os-update',
@@ -596,7 +567,7 @@ export const TOOLS: readonly Tool[] = [
       'A simulated light, friendly laptop update screen with a progress bar and changing status steps.',
     icon: Laptop,
     keywords: ['chrome os update', 'chromebook update', 'fake update', 'update prank'],
-    related: ['fake-android-update', 'fake-windows-10-update', 'fake-mac-update', 'broken-screen'],
+    related: ['fake-android-update', 'fake-windows-update-screen', 'fake-mac-update', 'broken-screen'],
   },
   {
     slug: 'fake-ubuntu-update',
@@ -606,7 +577,7 @@ export const TOOLS: readonly Tool[] = [
       'A simulated Linux terminal upgrade that prints package logs and a text progress bar.',
     icon: Terminal,
     keywords: ['ubuntu update', 'linux update', 'apt upgrade', 'terminal', 'fake update'],
-    related: ['hacker-typer', 'fake-windows-10-update', 'hacked-screen', 'fake-chrome-os-update'],
+    related: ['hacker-typer', 'fake-windows-update-screen', 'hacked-screen', 'fake-chrome-os-update'],
   },
   {
     slug: 'fake-zoom-meeting',
@@ -616,7 +587,7 @@ export const TOOLS: readonly Tool[] = [
       'A gallery-view meeting simulation in a dark theme with a toolbar, timer, webcam preview and active-speaker outline.',
     icon: Users,
     keywords: ['fake zoom meeting', 'fake zoom call', 'zoom meeting screen', 'gallery view', 'film prop', 'meeting simulation'],
-    related: ['fake-teams-meeting', 'fake-google-meet', 'fake-slack-huddle', 'fake-windows-10-update'],
+    related: ['fake-teams-meeting', 'fake-google-meet', 'fake-slack-huddle', 'fake-windows-update-screen'],
   },
   {
     slug: 'fake-teams-meeting',
@@ -626,7 +597,7 @@ export const TOOLS: readonly Tool[] = [
       'A Teams-style meeting simulation with a dark stage, participant tiles, a top control bar with a Leave button and a running meeting timer.',
     icon: Users,
     keywords: ['fake teams meeting', 'fake teams call', 'teams meeting screen', 'microsoft teams', 'film prop', 'meeting simulation'],
-    related: ['fake-zoom-meeting', 'fake-google-meet', 'fake-slack-huddle', 'fake-windows-10-update'],
+    related: ['fake-zoom-meeting', 'fake-google-meet', 'fake-slack-huddle', 'fake-windows-update-screen'],
   },
   {
     slug: 'fake-google-meet',
@@ -636,7 +607,7 @@ export const TOOLS: readonly Tool[] = [
       'A Google Meet-style meeting simulation with rounded participant tiles, initial avatars, a blue speaking outline and round call controls.',
     icon: Users,
     keywords: ['fake google meet', 'google meet screen', 'fake meet call', 'meeting screen', 'film prop', 'meeting simulation'],
-    related: ['fake-zoom-meeting', 'fake-teams-meeting', 'fake-slack-huddle', 'fake-windows-10-update'],
+    related: ['fake-zoom-meeting', 'fake-teams-meeting', 'fake-slack-huddle', 'fake-windows-update-screen'],
   },
   {
     slug: 'fake-slack-huddle',
@@ -646,7 +617,7 @@ export const TOOLS: readonly Tool[] = [
       'A compact audio huddle simulation with Slack-styled avatars, live speaking rings and an active huddle timer.',
     icon: MessagesSquare,
     keywords: ['fake slack huddle', 'huddle', 'audio call', 'film prop', 'call simulation'],
-    related: ['fake-zoom-meeting', 'fake-teams-meeting', 'fake-google-meet', 'fake-windows-10-update'],
+    related: ['fake-zoom-meeting', 'fake-teams-meeting', 'fake-google-meet', 'fake-windows-update-screen'],
   },
   {
     slug: 'fake-radar-screen',
@@ -669,7 +640,7 @@ export const POPULAR_TOOL_SLUGS = [
   'dvd-screensaver',
   'countdown-timer',
   'broken-screen',
-  'fake-windows-10-update',
+  'fake-windows-update-screen',
 ] as const
 
 export const COLOR_TOOL_SLUGS = TOOLS.filter((tool) => tool.swatch).map((tool) => tool.slug)

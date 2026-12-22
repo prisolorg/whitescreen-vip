@@ -118,8 +118,8 @@ export const es: ToolTranslations = {
   'broken-screen': {
     glance: {
       answer:
-        'La broma de pantalla rota llena tu pantalla con una imagen realista de cristal roto: punto de impacto, grietas que se extienden y, si quieres, manchas de tinta del LCD, con sonido de cristal. Déjala en el móvil u ordenador de un amigo y revela la broma tocando cerrar o pulsando Esc.',
-      features: ['Grietas realistas, distintas cada vez', 'Toca o haz clic para añadir más impactos', 'Efecto de daño del LCD y sonido de rotura', 'Fondos: fondo de pantalla, bloqueo o negro'],
+        'La broma de pantalla rota llena tu pantalla con una imagen realista de cristal roto: punto de impacto, grietas que se extienden y polvo de vidrio, con sonido de cristal. Déjala en el móvil u ordenador de un amigo y revela la broma tocando cerrar o pulsando Esc.',
+      features: ['Grietas realistas, distintas cada vez', 'Toca o haz clic para añadir más impactos', 'Cinco tipos de rotura, mancha negra y sonido de cristal', 'Fondos: fondo de pantalla, bloqueo o negro'],
       benefits: ['Una broma clásica e inofensiva que parece real', 'Funciona en móviles, tabletas y ordenadores', 'Sin apps, no cambia nada en el dispositivo'],
     },
     steps: [

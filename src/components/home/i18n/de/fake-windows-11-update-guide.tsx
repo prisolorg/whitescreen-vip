@@ -3,7 +3,7 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
  * Windows 11 Update Simulation (Deutsch). Zielt auf die Windows-11-Suchbegriffe; das allgemeine „Fake Windows Update“
- * gehört zu /fake-windows-10-update (unten verlinkt). Schaltflächen und Bildschirmtexte wie in der deutschen Oberfläche.
+ * gehört zu /fake-windows-update-screen (unten verlinkt). Schaltflächen und Bildschirmtexte wie in der deutschen Oberfläche.
  */
 export function FakeWindows11UpdateGuideDe() {
   return (
@@ -37,7 +37,7 @@ export function FakeWindows11UpdateGuideDe() {
           head={['Bildschirm', 'Sieht aus wie', 'Seite']}
           rows={[
             ['Windows 11', 'Schwarzer Bildschirm, drehender Ring, schlichte Prozentzahl', 'Diese Seite'],
-            ['Windows 10', 'Drehende Punkte und „Updates werden bearbeitet 14 % abgeschlossen“', <Link key="w10" href="/fake-windows-10-update" className={link}>Windows 10 Update Simulation</Link>],
+            ['Windows 10', 'Drehende Punkte und „Updates werden bearbeitet 14 % abgeschlossen“', <Link key="w10" href="/fake-windows-update-screen" className={link}>Windows 10 Update Simulation</Link>],
             ['Windows XP', 'Retro-Installationsprogramm mit Fortschrittsbalken', <Link key="xp" href="/fake-windows-xp-update" className={link}>Windows XP Setup Simulation</Link>],
             ['Absturzbildschirm', 'Der Bluescreen (Blue Screen of Death)', <Link key="bsod" href="/fake-blue-screen-of-death" className={link}>Fake Bluescreen</Link>],
           ]}

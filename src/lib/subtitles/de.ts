@@ -59,7 +59,7 @@ export const de: LocalizedSubtitles = {
     stopwatch: 'Drück die Leertaste zum Starten und L, um eine Runde zu speichern.',
 
     // Simulationen
-    'fake-windows-10-update': 'Schalte ein falsches Windows-10-Update auf Vollbild und leg einen Freund rein.',
+    'fake-windows-update-screen': 'Wähle Windows 11, 10, 7 oder XP und leg einen Freund im Vollbild rein.',
     'fake-windows-11-update': 'Zeig den dunklen Windows-11-Update-Bildschirm als Streich im Vollbild.',
     'fake-blue-screen-of-death': 'Schalte einen falschen Absturzbildschirm auf Vollbild und lös den Scherz dann auf.',
     'fake-mac-update': 'Zeig ein falsches macOS-Update mit schmalem Fortschrittsbalken im Vollbild.',
