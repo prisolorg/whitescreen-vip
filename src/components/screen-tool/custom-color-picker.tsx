@@ -10,9 +10,12 @@ type CustomColorPickerProps = {
   isSelected: boolean
   onChange: (hex: string) => void
   onSelect: () => void
+  /** 'plain': no box, reads like a row value (swatch dot + grey hex) for settings-style rows. */
+  variant?: 'box' | 'plain'
 }
 
-export function CustomColorPicker({ value, isSelected, onChange, onSelect }: CustomColorPickerProps) {
+export function CustomColorPicker({ value, isSelected, onChange, onSelect, variant = 'box' }: CustomColorPickerProps) {
+  const plain = variant === 'plain'
   const { t } = useTranslation()
   const pickerId = useId()
   const hexId = useId()
@@ -35,14 +38,16 @@ export function CustomColorPicker({ value, isSelected, onChange, onSelect }: Cus
   return (
     <div
       className={cn(
-        'flex h-8 sm:h-9 items-center gap-1.5 sm:gap-2 rounded-lg border bg-background pl-1.5 pr-1 shadow-xs',
-        isSelected && 'border-foreground/40 bg-accent ring-1 ring-foreground/20',
+        plain
+          ? 'flex h-8 items-center gap-1.5'
+          : 'flex h-8 sm:h-9 items-center gap-1.5 sm:gap-2 rounded-lg border bg-background pl-1.5 pr-1 shadow-xs',
+        !plain && isSelected && 'border-foreground/40 bg-accent ring-1 ring-foreground/20',
       )}
     >
-      <label htmlFor={pickerId} className="relative size-5 sm:size-6 cursor-pointer shrink-0">
+      <label htmlFor={pickerId} className={cn('relative cursor-pointer shrink-0', plain ? 'size-5' : 'size-5 sm:size-6')}>
         <span className="sr-only">{t('chooseCustomColor', 'Choose a custom color')}</span>
         <span
-          className="absolute inset-0 rounded-md ring-1 ring-black/10"
+          className={cn('absolute inset-0 ring-1 ring-black/10', plain ? 'rounded-full ring-inset ring-foreground/20' : 'rounded-md')}
           style={{ backgroundColor: value }}
           aria-hidden="true"
         />
@@ -74,7 +79,10 @@ export function CustomColorPicker({ value, isSelected, onChange, onSelect }: Cus
           if (event.nativeEvent.isComposing || event.keyCode === 229) return
           if (event.key === 'Enter') commitDraft()
         }}
-        className="h-8 w-20 rounded-md bg-transparent px-1.5 font-mono text-sm uppercase outline-none focus-visible:ring-2 focus-visible:ring-ring aria-[invalid=true]:text-destructive"
+        className={cn(
+          'h-8 rounded-md bg-transparent uppercase outline-none focus-visible:ring-2 focus-visible:ring-ring aria-[invalid=true]:text-destructive',
+          plain ? 'w-[4.25rem] px-1 text-right text-[13px] tabular-nums text-foreground/60 hover:bg-foreground/[0.06] focus:bg-background focus:text-foreground' : 'w-20 px-1.5 font-mono text-sm',
+        )}
       />
     </div>
   )

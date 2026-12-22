@@ -357,3 +357,42 @@ body:has([data-compact-header]) .site-header-inner {
     animation: none;
   }
 }
+
+/* Studio sidebar slider: a thick track filled up to the thumb (--fill), easy to grab with a mouse or a finger. */
+.studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #2563eb var(--fill, 100%), color-mix(in oklab, currentColor 18%, transparent) var(--fill, 100%));
+  cursor: pointer;
+}
+.studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #fff;
+  border: 2px solid #2563eb;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.3);
+}
+.studio-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #fff;
+  border: 2px solid #2563eb;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.3);
+}
+.studio-range:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 4px;
+}
+
+/* Studio sidebar: sub-panels slide in from the right, like a navigation push. */
+@keyframes studio-slide-in {
+  from { opacity: 0; transform: translateX(16px); }
+  to { opacity: 1; transform: none; }
+}
+.studio-slide-in { animation: studio-slide-in 0.22s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@media (prefers-reduced-motion: reduce) { .studio-slide-in { animation: none; } }

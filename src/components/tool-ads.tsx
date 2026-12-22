@@ -83,6 +83,15 @@ export function InlineAd({ className }: { className?: string }) {
 }
 
 /**
+ * 728×90 beside the page title (sidebar tool layout), only on wide desktops where the title and the ad fit side by side.
+ * Space reserved from the first paint, so the ad arriving never moves the page.
+ */
+export function HeaderAd({ className }: { className?: string }) {
+  if (!SHOW_ADS) return null
+  return <AdUnit slot={AD_SLOTS.under} sizeClass="h-[90px] w-[728px]" label="Ad 728×90" className={cn('hidden min-[1280px]:flex', className)} reserve />
+}
+
+/**
  * The unit straight under the tool, on every screen: 320×100 on phones, 728×90 from 800px, 468×60 on small desktops
  * where the tool column beside the rail is narrower than 728px (1024–1099px), and 728×90 again from 1100px.
  * Placed by ToolWithAds, or by hand inside a grid. Its space is reserved, so the ad arriving never moves the page.

@@ -4,7 +4,7 @@ import { ScreenStudio } from "@/components/screen-studio/screen-studio";
 import { usesStudioLayout } from "@/lib/studio-layout";
 import { HomeSidePanels, TryNextGallery } from "@/components/try-next-gallery";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { InlineAd, ToolWithAds } from "@/components/tool-ads";
+import { ToolWithAds } from "@/components/tool-ads";
 import { COLOR_HUB_NAMES } from "@/lib/hubs";
 import { useTranslation } from "@/lib/i18n";
 
@@ -52,8 +52,7 @@ export function Hero({ colorId = "white", title, intro }: HeroProps) {
         )}
         {usesStudioLayout(colorId) ? (
           <>
-            {/* 728×90 above the tool on tablets and desktops (phones keep the tool first). */}
-            <InlineAd className="mx-auto hidden md:flex" />
+            {/* Sidebar layout: title with a 728×90 beside it (wide desktops), tool + controls card, colours underneath. */}
             <ScreenStudio
               key={colorId}
               initialColorId={colorId}
@@ -63,7 +62,8 @@ export function Hero({ colorId = "white", title, intro }: HeroProps) {
               grown
               attached
               swatches={false}
-              side={<HomeSidePanels currentSlug={`${colorId}-screen`} />}
+              sidebar
+              belowTool={<HomeSidePanels currentSlug={`${colorId}-screen`} row />}
             />
           </>
         ) : (

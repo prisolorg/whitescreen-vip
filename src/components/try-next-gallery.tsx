@@ -336,7 +336,7 @@ const SIDE_CARDS = {
 } as const satisfies Record<string, { tab: GalleryTabId; fill?: GalleryTabId; title: readonly [string, string]; href: string; icon: typeof LayoutGrid }>
 export type SideVariant = 'checks' | keyof typeof SIDE_CARDS
 
-export function HomeSidePanels({ currentSlug, className, variant = 'checks' }: { currentSlug: string; className?: string; variant?: SideVariant }) {
+export function HomeSidePanels({ currentSlug, className, variant = 'checks', row = false }: { currentSlug: string; className?: string; variant?: SideVariant; row?: boolean }) {
   const { t, language } = useTranslation()
   // Same order on every color page; the current color is marked in place.
   const colors = useMemo(() => byKeywordVolume(TOOLS.filter((tool) => tabOf(tool) === 'colors')), [])
@@ -377,6 +377,29 @@ export function HomeSidePanels({ currentSlug, className, variant = 'checks' }: {
   }
   const swatch = 'block h-6 w-full shrink-0 lg:h-auto lg:min-h-6 lg:flex-1 rounded-md ring-1 ring-inset ring-black/10 transition-all'
   const label = 'mt-1 block truncate text-center text-xs text-muted-foreground'
+
+  // Under the tool: the colors as one light row of swatches (no card), so the page carries less visual weight.
+  if (row && variant === 'checks') {
+    return (
+      <nav aria-label={t('colorsTab', 'Colors')} className={className}>
+        <ul className="grid grid-cols-6 gap-x-2.5 gap-y-3 sm:grid-cols-12">
+          {colors.map((tool) => tool.slug === currentSlug ? (
+            <li key={tool.slug} aria-current="page">
+              <span className="block h-10 rounded-lg ring-2 ring-blue-600 ring-offset-2 ring-offset-background" style={{ background: tool.swatch }} />
+              <span className="mt-1.5 block truncate text-center text-xs font-semibold text-blue-700 dark:text-blue-300">{colorName(tool)}</span>
+            </li>
+          ) : (
+            <li key={tool.slug}>
+              <Link href={toolPath(tool.slug)} className="group block rounded-md focus-visible:outline-2 focus-visible:outline-offset-2">
+                <span className="block h-10 rounded-lg ring-1 ring-inset ring-foreground/20 transition-all group-hover:-translate-y-0.5 group-hover:ring-2 group-hover:ring-foreground/40" style={{ background: tool.swatch }} />
+                <span className="mt-1.5 block truncate text-center text-xs font-medium text-foreground/80 group-hover:text-foreground">{colorName(tool)}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
 
   return (
     <div className={cn('flex flex-col gap-3 lg:h-full', className)}>

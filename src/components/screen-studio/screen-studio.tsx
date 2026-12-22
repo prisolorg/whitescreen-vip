@@ -6,7 +6,7 @@
  * color temperature, and no ads in the first viewport. Other pages keep HomeTool / ScreenTool.
  */
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
-import { AlertCircle, Check, ChevronDown, ChevronLeft, ChevronRight, Coffee, Download, Sun, Image as ImageIcon, Lamp, Maximize, RefreshCw, ScanSearch, Sliders, Sparkles, Trash2, X } from 'lucide-react'
+import { AlertCircle, BookOpen, Camera, Check, Clapperboard, Contrast, Flame, Heart, Layers, Leaf, Lightbulb, MonitorOff, Moon, Sunset, Video, type LucideIcon, ChevronDown, ChevronLeft, ChevronRight, Coffee, Download, Palette, Sun, SunDim, Image as ImageIcon, Lamp, Maximize, RefreshCw, ScanSearch, Sliders, Sparkles, Trash2, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { tx } from '@/lib/tx'
 import { SCREEN_COLORS, isLightColor } from '@/lib/screen-colors'
@@ -17,12 +17,12 @@ import { signalToolUsed, useSignalOnFullscreenExit } from '@/lib/ratings'
 import { CustomColorPicker } from '@/components/screen-tool/custom-color-picker'
 import { RESOLUTION_PRESETS, MAX_DIM, MIN_DIM } from '@/components/home/home-tool'
 import { RatingRow, ToolRatingPrompt } from '@/components/tool-rating'
-import { RailAd } from '@/components/tool-ads'
+import { HeaderAd, RailAd } from '@/components/tool-ads'
 import { TOOL_SUBTITLE_EN, localizedSubtitle } from '@/lib/subtitles'
 
 type FullscreenDocument = Document & { webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => Promise<void> | void }
 type FullscreenElement = HTMLElement & { webkitRequestFullscreen?: () => Promise<void> | void }
-type Mode = 'normal' | 'zoom' | 'clean' | 'pixel'
+type Mode = 'normal' | 'zoom' | 'clean' | 'pixel' | 'custom'
 
 const getFullscreenElement = () => {
   const doc = document as FullscreenDocument
@@ -34,6 +34,81 @@ const RAIL_TILE = 'w-[calc((100%-50px)/6)] min-w-[64px]'
 
 /** Colors the Dead Pixel Test cycles through on each click (in place, no page change). */
 const PIXEL_TEST_COLORS = ['#FFFFFF', '#000000', '#FF0000', '#00FF00', '#0000FF']
+
+/** A colour screen's quick mode: runs in fullscreen with its own colour, warmth and brightness, or a colour cycle
+ *  (click or ← → for the next one). Clean modes hide the cursor and hints. Unset fields keep the page's colour. */
+type ModeSpec = { id: string; label: string; icon: LucideIcon; hex?: string; kelvin?: number; brightness?: number; cycle?: readonly string[]; clean?: boolean }
+const RGB_CYCLE = ['#FF0000', '#00FF00', '#0000FF']
+const CMY_CYCLE = ['#00FFFF', '#FF00FF', '#FFFF00']
+/** Each colour's three most common uses, so the panel offers the right shortcuts on every colour page. */
+const COLOR_MODES: Record<string, readonly ModeSpec[]> = {
+  white: [
+    { id: 'zoom', label: 'Zoom Light', icon: Video, hex: '#FFFFFF', kelvin: 3500 },
+    { id: 'clean', label: 'Clean Screen', icon: Sparkles, hex: '#FFFFFF', clean: true },
+    { id: 'pixel', label: 'Dead Pixel Test', icon: ScanSearch, cycle: PIXEL_TEST_COLORS },
+  ],
+  black: [
+    { id: 'off', label: 'Screen Off', icon: MonitorOff, hex: '#000000', clean: true },
+    { id: 'pixel', label: 'Stuck Pixel Test', icon: ScanSearch, cycle: ['#000000', ...PIXEL_TEST_COLORS.filter((c) => c !== '#000000')] },
+    { id: 'blacks', label: 'Black Levels', icon: Contrast, cycle: ['#000000', '#0D0D0D', '#1A1A1A', '#262626'] },
+  ],
+  red: [
+    { id: 'night', label: 'Night Light', icon: Moon, hex: '#FF0000', brightness: 25 },
+    { id: 'darkroom', label: 'Darkroom Light', icon: Lightbulb, hex: '#FF0000', brightness: 12, clean: true },
+    { id: 'subpixel', label: 'Subpixel Test', icon: ScanSearch, cycle: RGB_CYCLE },
+  ],
+  green: [
+    { id: 'chroma', label: 'Chroma Key', icon: Clapperboard, hex: '#00B140', clean: true },
+    { id: 'rest', label: 'Eye Rest', icon: Leaf, hex: '#4CAF50', brightness: 60 },
+    { id: 'subpixel', label: 'Subpixel Test', icon: ScanSearch, cycle: ['#00FF00', '#FF0000', '#0000FF'] },
+  ],
+  blue: [
+    { id: 'chroma', label: 'Chroma Key', icon: Clapperboard, hex: '#0047BB', clean: true },
+    { id: 'calm', label: 'Calm Light', icon: Moon, hex: '#3B82F6', brightness: 50 },
+    { id: 'subpixel', label: 'Subpixel Test', icon: ScanSearch, cycle: ['#0000FF', '#FF0000', '#00FF00'] },
+  ],
+  yellow: [
+    { id: 'reading', label: 'Reading Overlay', icon: BookOpen, hex: '#FFF7B0' },
+    { id: 'glow', label: 'Warm Glow', icon: Flame, hex: '#FFD400', kelvin: 3500, brightness: 70 },
+    { id: 'night', label: 'Night Light', icon: Moon, hex: '#FFC000', brightness: 25 },
+  ],
+  orange: [
+    { id: 'sunset', label: 'Sunset Light', icon: Sunset, hex: '#FF8C1A', brightness: 80 },
+    { id: 'candle', label: 'Candle Glow', icon: Flame, hex: '#FF7A00', kelvin: 3500, brightness: 40 },
+    { id: 'night', label: 'Night Light', icon: Moon, hex: '#FF8000', brightness: 20 },
+  ],
+  pink: [
+    { id: 'selfie', label: 'Selfie Light', icon: Camera, hex: '#FFD1DC' },
+    { id: 'mood', label: 'Mood Light', icon: Heart, hex: '#FF69B4', brightness: 60 },
+    { id: 'night', label: 'Night Light', icon: Moon, hex: '#FF69B4', brightness: 20 },
+  ],
+  purple: [
+    { id: 'mood', label: 'Mood Light', icon: Heart, hex: '#8000FF', brightness: 70 },
+    { id: 'night', label: 'Night Light', icon: Moon, hex: '#8000FF', brightness: 20 },
+    { id: 'pixel', label: 'Dead Pixel Test', icon: ScanSearch, cycle: PIXEL_TEST_COLORS },
+  ],
+  gray: [
+    { id: 'uniformity', label: 'Uniformity Test', icon: ScanSearch, hex: '#808080', clean: true },
+    { id: 'dark', label: 'Dark Gray Test', icon: Contrast, hex: '#1A1A1A', clean: true },
+    { id: 'steps', label: 'Gray Steps', icon: Layers, cycle: ['#0D0D0D', '#262626', '#404040', '#808080', '#BFBFBF'] },
+  ],
+  cyan: [
+    { id: 'cool', label: 'Cool Light', icon: Lightbulb, hex: '#00FFFF', brightness: 70 },
+    { id: 'night', label: 'Night Light', icon: Moon, hex: '#00FFFF', brightness: 20 },
+    { id: 'cmy', label: 'CMY Test', icon: ScanSearch, cycle: CMY_CYCLE },
+  ],
+  magenta: [
+    { id: 'mood', label: 'Mood Light', icon: Heart, hex: '#FF00FF', brightness: 70 },
+    { id: 'night', label: 'Night Light', icon: Moon, hex: '#FF00FF', brightness: 20 },
+    { id: 'cmy', label: 'CMY Test', icon: ScanSearch, cycle: ['#FF00FF', '#00FFFF', '#FFFF00'] },
+  ],
+}
+/** Custom colours: the page colour as a clean screen or a dim night light, plus the dead pixel test. */
+const CUSTOM_MODES: readonly ModeSpec[] = [
+  { id: 'clean', label: 'Clean Screen', icon: Sparkles, clean: true },
+  { id: 'night', label: 'Night Light', icon: Moon, brightness: 25 },
+  { id: 'pixel', label: 'Dead Pixel Test', icon: ScanSearch, cycle: PIXEL_TEST_COLORS },
+]
 const NEUTRAL_K = 6500
 const QUICK_SIZES = ['1080p', '4k', '8k']
 
@@ -69,6 +144,7 @@ export function ScreenStudio({
   swatches = true,
   belowTool,
   side,
+  sidebar = false,
 }: {
   initialColorId?: string
   title: string
@@ -85,6 +161,8 @@ export function ScreenStudio({
   belowTool?: ReactNode
   /** Rail layout: content for the right column instead of the 300×600 ad (homepage: a compact color list). */
   side?: ReactNode
+  /** Side layout with only the controls card in the right column (the page puts its colors in belowTool). */
+  sidebar?: boolean
 }) {
   // Same width for the preview, controls card and rating row (full literal classes so Tailwind keeps them).
   const boxWidth = rail ? (grown ? 'max-w-[min(100%,calc(59vh*16/9))]' : 'max-w-[min(100%,calc(56vh*16/9))]') : focus ? 'max-w-[min(1024px,calc(58vh*16/9))]' : 'max-w-[min(854px,calc(52vh*16/9))]'
@@ -99,6 +177,7 @@ export function ScreenStudio({
   const [hintVisible, setHintVisible] = useState(false)
   const [mode, setMode] = useState<Mode>('normal')
   const [pixelIndex, setPixelIndex] = useState(0)
+  const [modeSpec, setModeSpec] = useState<ModeSpec | null>(null)
   const [brightness, setBrightness] = useState(100)
   const [kelvin, setKelvin] = useState(NEUTRAL_K)
   const [applyToExport, setApplyToExport] = useState(false)
@@ -107,6 +186,7 @@ export function ScreenStudio({
   const [format, setFormat] = useState<'png' | 'jpeg'>('png')
   const [panel, setPanel] = useState<'none' | 'sizes' | 'tone'>('none')
   const [moreOpen, setMoreOpen] = useState(false)
+  const [sidePanel, setSidePanel] = useState<'none' | 'download' | 'more'>('none')
   const [keepAwake, setKeepAwake] = useState(false)
   const [wakeSupported, setWakeSupported] = useState(true)
   const [downloadState, setDownloadState] = useState<'idle' | 'busy' | 'done'>('idle')
@@ -123,9 +203,15 @@ export function ScreenStudio({
   const preset = SCREEN_COLORS.find((color) => color.id === selectedId)
   // Preset modes show their own look and leave the visitor's saved color, brightness and tone untouched.
   const inMode = isFullscreen && mode !== 'normal'
-  const baseHex = inMode && mode === 'pixel' ? PIXEL_TEST_COLORS[pixelIndex] : inMode ? '#FFFFFF' : preset ? (preset.id === 'gray' ? grayHex : preset.hex) : customHex
-  const shownKelvin = inMode ? (mode === 'zoom' ? 3500 : NEUTRAL_K) : kelvin
-  const shownBrightness = inMode ? 100 : brightness
+  const spec = mode === 'custom' ? modeSpec : null
+  // The colour list a cycling mode steps through (click or ← →), or null.
+  const modeCycle = mode === 'pixel' ? PIXEL_TEST_COLORS : spec?.cycle ?? null
+  const isCycling = inMode && !!modeCycle
+  const isClean = mode === 'clean' || !!spec?.clean
+  const pageHex = preset ? (preset.id === 'gray' ? grayHex : preset.hex) : customHex
+  const baseHex = isCycling ? modeCycle![pixelIndex % modeCycle!.length] : inMode ? (spec ? spec.hex ?? pageHex : '#FFFFFF') : pageHex
+  const shownKelvin = inMode ? (mode === 'zoom' ? 3500 : spec?.kelvin ?? NEUTRAL_K) : kelvin
+  const shownBrightness = inMode ? spec?.brightness ?? 100 : brightness
   const background = uploadedImage && !inMode ? '#000000' : shownColor(baseHex, shownKelvin, shownBrightness)
   const isLight = uploadedImage && !inMode ? false : isLightColor(baseHex) && shownBrightness > 55
   const activeSize = RESOLUTION_PRESETS.find((p) => p.width === width && p.height === height)
@@ -204,14 +290,14 @@ export function ScreenStudio({
 
   const cycle = useCallback(
     (direction: 1 | -1) => {
-      if (mode === 'pixel') {
-        setPixelIndex((i) => (i + direction + PIXEL_TEST_COLORS.length) % PIXEL_TEST_COLORS.length)
+      if (isCycling && modeCycle) {
+        setPixelIndex((i) => (i + direction + modeCycle.length) % modeCycle.length)
         return
       }
       const index = Math.max(0, SCREEN_COLORS.findIndex((color) => color.id === selectedId))
       goToColor(SCREEN_COLORS[(index + direction + SCREEN_COLORS.length) % SCREEN_COLORS.length].id)
     },
-    [goToColor, mode, selectedId],
+    [goToColor, isCycling, modeCycle, selectedId],
   )
 
   useEffect(() => {
@@ -226,12 +312,12 @@ export function ScreenStudio({
       } else if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
         event.preventDefault()
         cycle(event.key === 'ArrowRight' ? 1 : -1)
-        if (isFullscreen && mode !== 'clean') revealHint()
+        if (isFullscreen && !isClean) revealHint()
       }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [cycle, enterFullscreen, exitFullscreen, isFallback, isFullscreen, mode, revealHint])
+  }, [cycle, enterFullscreen, exitFullscreen, isFallback, isFullscreen, isClean, revealHint])
 
   // Screen wake lock: always while fullscreen, and outside it when "Keep screen awake" is on.
   useEffect(() => {
@@ -269,6 +355,13 @@ export function ScreenStudio({
 
   // Zoom Light: warm white at full brightness (the video-call light). Clean Screen: plain white, no cursor or
   // hints. Dead Pixel Test: each click shows the next test color. All three run in fullscreen and end with it.
+  const startColorMode = (next: ModeSpec) => {
+    setPixelIndex(0)
+    setModeSpec(next)
+    setMode('custom')
+    void enterFullscreen()
+  }
+
   const startMode = (next: Mode) => {
     if (next === 'pixel') setPixelIndex(0)
     setMode(next)
@@ -421,7 +514,7 @@ export function ScreenStudio({
   )
 
   const hintText =
-    mode === 'pixel' ? tx('Click the screen for the next color · Esc to exit') : t('exitHintCycle', 'Press Esc or double-click to exit · ← → to cycle color')
+    isCycling ? tx('Click the screen for the next color · Esc to exit') : t('exitHintCycle', 'Press Esc or double-click to exit · ← → to cycle color')
 
   const header = (
       <header className="flex flex-col items-center gap-1 text-center">
@@ -446,19 +539,19 @@ export function ScreenStudio({
         data-rating-anchor=""
         role="region"
         aria-label={t('screenPreview', '{color} screen preview').replace('{color}', title)}
-        onMouseMove={isFullscreen && mode !== 'clean' ? revealHint : undefined}
-        onTouchStart={isFullscreen && mode !== 'clean' ? revealHint : undefined}
-        onClick={isFullscreen && mode === 'pixel' ? () => cycle(1) : undefined}
-        onDoubleClick={mode === 'pixel' && isFullscreen ? undefined : () => void (isFullscreen ? exitFullscreen() : enterFullscreen())}
+        onMouseMove={isFullscreen && !isClean ? revealHint : undefined}
+        onTouchStart={isFullscreen && !isClean ? revealHint : undefined}
+        onClick={isCycling ? () => cycle(1) : undefined}
+        onDoubleClick={isCycling ? undefined : () => void (isFullscreen ? exitFullscreen() : enterFullscreen())}
         style={{ backgroundColor: background }}
         className={cn(
           'relative flex touch-manipulation select-none items-center justify-center overflow-hidden transition-colors duration-150',
           isFullscreen
             ? 'h-full w-full'
             : cn('mx-auto w-full rounded-2xl border', rail ? 'aspect-[4/3] sm:aspect-video' : 'aspect-video', 'border-black/10 shadow-[0_1px_2px_rgba(0,0,0,0.06),0_16px_40px_-12px_rgba(0,0,0,0.28)] dark:border-white/15 dark:shadow-[0_0_0_1px_rgba(255,255,255,0.04),0_16px_40px_-12px_rgba(0,0,0,0.7)]', !rail && boxWidth),
-          attached && rail && !isFullscreen && 'rounded-b-none border-b-0 shadow-none',
+          attached && rail && !side && !sidebar && !isFullscreen && 'rounded-b-none border-b-0 shadow-none',
           isFallback && 'fixed inset-0 z-[100] h-dvh rounded-none border-0',
-          isFullscreen && (mode === 'clean' || !hintVisible) && 'cursor-none',
+          isFullscreen && (isClean || !hintVisible) && 'cursor-none',
         )}
       >
         {rail && !attached && !isFullscreen && (
@@ -477,7 +570,7 @@ export function ScreenStudio({
           />
         )}
         {isFullscreen ? (
-          mode !== 'clean' && (
+          !isClean && (
             <div aria-live="polite" className={cn('pointer-events-none absolute inset-x-0 top-4 flex justify-center px-4 transition-opacity duration-300', hintVisible ? 'opacity-100' : 'opacity-0')}>
               <div className={cn('pointer-events-auto flex items-center gap-3 rounded-full py-1.5 pl-4 pr-1.5 text-xs shadow-md ring-1 backdrop-blur sm:text-sm', chipTone)}>
                 <span>{hintText}</span>
@@ -1049,25 +1142,197 @@ export function ScreenStudio({
     </section>
   )
 
+  // Side layout (Hick's law): one main action, Fullscreen. Download, Brightness and More sit under it as small
+  // labelled icons; each opens its own panel, one at a time, so the card stays light until someone needs more.
+  const sizeChip = (id: string) => {
+    const size = RESOLUTION_PRESETS.find((p) => p.id === id)!
+    const on = activeSize?.id === id
+    return (
+      <button key={id} type="button" aria-pressed={on} onClick={() => pickSize(id)}
+        className={cn('h-8 rounded-lg px-2.5 text-xs font-semibold transition-colors', on ? 'bg-blue-600/15 text-blue-700 ring-1 ring-blue-600/50 dark:text-blue-300' : 'bg-foreground/[0.07] text-foreground/85 ring-1 ring-inset ring-foreground/10 hover:bg-foreground/[0.12]')}>
+        {tx(size.shortLabel)}
+      </button>
+    )
+  }
+  const segmented = <V extends string | number>(label: string, value: V, options: readonly (readonly [string, V])[], onPick: (v: V) => void) => (
+    <div role="radiogroup" aria-label={label} className="grid rounded-lg bg-foreground/[0.07] p-1 text-[13px] font-semibold ring-1 ring-inset ring-foreground/10" style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))` }}>
+      {options.map(([text, v]) => (
+        <button key={String(v)} type="button" role="radio" aria-checked={value === v} onClick={() => onPick(v)}
+          className={cn('h-8 rounded-md transition-colors', value === v ? 'bg-background text-foreground shadow-sm ring-1 ring-foreground/15' : 'text-foreground/75 hover:text-foreground')}>
+          {text}
+        </button>
+      ))}
+    </div>
+  )
+  const sizeLabel = activeSize ? tx(activeSize.shortLabel) : `${width}×${height}`
+  // Inset grouped rows (Settings-style): brightness and warmth on top, then rows that open a panel.
+  const group = 'overflow-hidden rounded-xl bg-foreground/[0.045] ring-1 ring-inset ring-foreground/[0.06]'
+  const rowDivider = 'border-t border-foreground/[0.08]'
+  const kbd = 'inline-flex h-5 min-w-5 items-center justify-center rounded-md bg-foreground/[0.06] px-1.5 font-sans text-[11px] font-semibold text-foreground/80 ring-1 ring-inset ring-foreground/15 shadow-[0_1px_0_rgba(0,0,0,0.08)]'
+  const iconTile = 'grid size-6 shrink-0 place-items-center rounded-md bg-foreground/[0.08] text-foreground/75'
+  const navRow = (id: 'download' | 'more', label: string, Icon: typeof Download, value?: string) => (
+    <button type="button" aria-expanded={sidePanel === id} aria-controls={`studio-${id}`} onClick={() => setSidePanel(id)}
+      className="flex w-full items-center gap-3 px-3.5 py-2.5 text-left text-[14px] text-foreground transition-colors hover:bg-foreground/[0.04] focus-visible:bg-foreground/[0.06] focus-visible:outline-none">
+      <span className={iconTile}><Icon className="size-4" strokeWidth={2} aria-hidden="true" /></span>
+      <span className="min-w-0 flex-1 truncate font-medium">{label}</span>
+      {value && (
+        <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-[13px] tabular-nums text-foreground/60">
+          {value.startsWith('#') && <span aria-hidden="true" className="size-3.5 rounded-full ring-1 ring-inset ring-foreground/20" style={{ background: value }} />}
+          {value}
+        </span>
+      )}
+      <ChevronRight className="size-4 text-foreground/35" aria-hidden="true" />
+    </button>
+  )
+  const subView = (id: 'download' | 'more', title: string, body: ReactNode) => (
+    <div id={`studio-${id}`} className="studio-slide-in flex min-h-0 flex-1 flex-col gap-3">
+      <div className="relative flex h-8 shrink-0 items-center justify-center">
+        <button type="button" onClick={() => setSidePanel('none')}
+          className="absolute left-0 inline-flex items-center gap-0.5 rounded-md pr-1.5 text-[14px] font-medium text-blue-600 hover:text-blue-700 dark:text-blue-400">
+          <ChevronLeft className="size-5" aria-hidden="true" />
+          {tx('Back')}
+        </button>
+        <span className="text-[14px] font-semibold">{title}</span>
+      </div>
+      <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto [scrollbar-width:thin]">{body}</div>
+    </div>
+  )
+  const colorModes = COLOR_MODES[preset?.id ?? ''] ?? CUSTOM_MODES
+  const sideControls = (
+    <section aria-label={tx('Screen controls')} className="flex flex-col gap-3 overflow-hidden rounded-[20px] border border-foreground/10 bg-card p-3.5 text-card-foreground shadow-sm lg:h-full">
+      {sidePanel === 'none' && (
+        <div className="flex min-h-0 flex-1 flex-col gap-3">
+          {/* Spare card height is shared out as row padding: groups grow, rows centre their content. */}
+          <div className={cn(group, 'flex grow flex-col')}>
+            <label className="flex grow flex-col justify-center gap-2 px-3.5 py-2.5">
+              <span className="flex items-center justify-between text-[14px]">
+                <span className="font-medium text-foreground">{tx('Brightness')}</span>
+                <span className="tabular-nums text-foreground/60">{brightness}%</span>
+              </span>
+              <span className="flex items-center gap-2.5">
+                <SunDim className="size-4 shrink-0 text-foreground/50" aria-hidden="true" />
+                <input type="range" min={10} max={100} value={brightness} onChange={(e) => setBrightness(Number(e.target.value))}
+                  className="studio-range min-w-0 flex-1 text-foreground" style={{ ['--fill' as string]: `${((brightness - 10) / 90) * 100}%` }} />
+                <Sun className="size-5 shrink-0 text-foreground/50" aria-hidden="true" />
+              </span>
+            </label>
+            {/* Where Warmth was: this colour's three most-used modes, one tap each (they open in fullscreen). */}
+            <div className={cn('flex grow flex-col justify-center gap-2 px-3.5 py-2.5', rowDivider)}>
+              <span className="text-[14px] font-medium text-foreground">{tx('Modes')}</span>
+              <div role="group" aria-label={tx('Modes')} className="grid grid-cols-3 gap-1.5">
+                {colorModes.map((m) => (
+                  <button key={m.id} type="button" onClick={() => startColorMode(m)}
+                    className="flex min-w-0 flex-col items-center justify-center gap-1 rounded-lg bg-background px-1 py-1.5 text-center text-[12px] font-medium leading-tight text-foreground shadow-sm ring-1 ring-foreground/10 transition-[background-color,transform] duration-150 hover:bg-foreground/[0.03] active:scale-[0.97]">
+                    <m.icon className="size-4 text-foreground/65" aria-hidden="true" />
+                    <span className="line-clamp-2">{tx(m.label)}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+          <div className={cn(group, 'flex grow flex-col')}>
+            {/* The row opens size and format; the round button downloads the shown size right away. */}
+            <div className="flex grow items-center pr-3">
+              <div className="flex min-w-0 flex-1 self-stretch [&>button]:flex-1">{navRow('download', tx('Download image'), ImageIcon, `${sizeLabel} ${formatLabel}`)}</div>
+              <button type="button" onClick={() => handleDownload({ w: width || 1920, h: height || 1080 })} disabled={downloadState === 'busy'}
+                aria-label={`${tx('Download')} ${sizeLabel} ${formatLabel}`} title={`${tx('Download')} ${sizeLabel} ${formatLabel}`}
+                className="ml-1 grid size-8 shrink-0 place-items-center rounded-full bg-foreground/[0.08] text-foreground/80 transition-[background-color,transform] hover:bg-foreground/[0.14] active:scale-95 disabled:opacity-50">
+                {downloadState === 'done' ? <Check className="size-4" aria-hidden="true" /> : <Download className="size-4" aria-hidden="true" />}
+              </button>
+            </div>
+            {/* Gray Screen: the five gray levels as dots in place of the custom colour row. */}
+            {selectedId === 'gray' ? (
+              <div className={cn('flex grow items-center gap-3 px-3.5 py-2', rowDivider)}>
+                <span className={iconTile}><Palette className="size-4" strokeWidth={2} aria-hidden="true" /></span>
+                <span className="min-w-0 flex-1 truncate text-[14px] font-medium">{tx('Gray level')}</span>
+                <div role="radiogroup" aria-label={tx('Gray level')} className="flex items-center gap-1.5">
+                  {GRAY_LEVELS.map(([percent, hex]) => (
+                    <button key={hex} type="button" role="radio" aria-checked={grayHex === hex} aria-label={`${percent}%`} title={`${percent}%`} onClick={() => setGrayHex(hex)}
+                      className={cn('size-7 rounded-full ring-1 ring-inset ring-foreground/20 transition-transform hover:scale-110', grayHex === hex && 'ring-2 ring-blue-600 ring-offset-2 ring-offset-card')}
+                      style={{ background: hex }} />
+                  ))}
+                </div>
+              </div>
+            ) : (
+            /* Custom colour edits in place: swatch + hex field right in the row, no extra panel. */
+            <div className={cn('flex grow items-center gap-3 py-2 pl-3.5 pr-3', rowDivider)}>
+              <span className={iconTile}><Palette className="size-4" strokeWidth={2} aria-hidden="true" /></span>
+              <span className="min-w-0 flex-1 truncate text-[14px] font-medium">{tx('Custom colour')}</span>
+              <CustomColorPicker value={preset ? baseHex.toUpperCase() : customHex} isSelected={!preset && !uploadedImage} onChange={applyCustom} onSelect={() => applyCustom(customHex)} variant="plain" />
+            </div>
+            )}
+          </div>
+        </div>
+      )}
+      {sidePanel === 'download' && subView('download', tx('Download image'), (
+        <>
+          <div className={cn(group, 'flex flex-col gap-2.5 px-3.5 py-3')}>
+            <span className="text-[13px] font-medium text-foreground/70">{tx('Size')}</span>
+            <div role="group" aria-label={tx('Size')} className="flex flex-wrap gap-1.5">{['720p', '1080p', '1440p', '4k', '8k'].map(sizeChip)}</div>
+            <div className="flex items-center gap-1.5 text-[13px]">
+              <input type="number" inputMode="numeric" aria-label={tx('Width')} min={MIN_DIM} max={MAX_DIM} value={width} onChange={(e) => setWidth(Number(e.target.value))} className="h-8 w-full min-w-0 rounded-lg bg-background px-2.5 tabular-nums ring-1 ring-inset ring-foreground/15" />
+              <span aria-hidden="true" className="text-foreground/50">×</span>
+              <input type="number" inputMode="numeric" aria-label={tx('Height')} min={MIN_DIM} max={MAX_DIM} value={height} onChange={(e) => setHeight(Number(e.target.value))} className="h-8 w-full min-w-0 rounded-lg bg-background px-2.5 tabular-nums ring-1 ring-inset ring-foreground/15" />
+            </div>
+          </div>
+          {segmented(tx('Format'), format, [[tx('PNG'), 'png'], [tx('JPG'), 'jpeg']] as const, setFormat)}
+          <button type="button" onClick={() => handleDownload({ w: width || 1920, h: height || 1080 })} disabled={downloadState === 'busy'}
+            className={cn('inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-full text-[14px] font-semibold transition-colors', downloadState === 'done' ? 'bg-emerald-600/15 text-emerald-700 dark:text-emerald-400' : 'bg-blue-600/12 text-blue-700 hover:bg-blue-600/20 dark:text-blue-300')}>
+            {downloadState === 'busy' ? <RefreshCw className="size-4 animate-spin" aria-hidden="true" /> : downloadState === 'done' ? <Check className="size-4" aria-hidden="true" /> : <Download className="size-4" aria-hidden="true" />}
+            {downloadState === 'done' ? t('downloaded', 'Downloaded!') : `${tx('Download')} ${sizeLabel} ${formatLabel}`}
+          </button>
+        </>
+      ))}
+      <button type="button" onClick={() => void enterFullscreen()}
+        className="mt-auto inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-blue-600 text-[15px] font-semibold tracking-[-0.01em] text-white transition-[background-color,transform] duration-200 hover:bg-blue-700 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
+        <Maximize className="size-5" aria-hidden="true" />
+        {tx('Go fullscreen')}
+      </button>
+      {errorMsg && (
+        <p className="flex items-center gap-1.5 text-xs text-destructive" role="alert">
+          <AlertCircle className="size-3.5" aria-hidden="true" />
+          {errorMsg}
+        </p>
+      )}
+    </section>
+  )
+
   // Homepage: the title in its own row, then the tool card and the side cards in one row, so the side column is
   // exactly as tall as the tool card (it fills that height and never stretches the row). Phones: one column.
-  if (side && attached) {
+  if ((side || sidebar) && attached) {
     return (
       <div className={cn('flex flex-col gap-3', band.replace('flex flex-col gap-3 ', ''), 'pt-2.5 sm:pt-3')}>
         <div className="mx-auto grid w-full gap-x-6 gap-y-2 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
           {!isFullscreen && (
-            <header className="flex flex-col items-center text-center lg:col-start-1 lg:row-start-1">
-              <h1 id="screen-heading" className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl">{title}</h1>
+            <header className="flex items-center justify-between gap-6 lg:col-span-2 lg:row-start-1">
+              {/* Title left, 728×90 on the right (wide desktops only), the title centred on the ad box (the padding offsets the
+                  ad's "Advertisement" label); the ad's right edge meets the controls card's. */}
+              <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 text-center lg:items-start lg:text-left min-[1280px]:pt-5">
+              <h1 id="screen-heading" className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl xl:text-4xl">{title}</h1>
+              {/* One-line how-to: keyboard shortcuts on desktop, the tap gesture on touch screens. */}
+              <p className="hidden items-center gap-1.5 text-[13px] text-foreground/70 [@media(hover:hover)]:flex">
+                {tx('Press')} <kbd className={kbd}>F</kbd> {tx('for fullscreen')}
+                <span aria-hidden="true" className="text-foreground/30">·</span>
+                <kbd className={kbd} aria-label={tx('Left arrow')}>←</kbd><kbd className={kbd} aria-label={tx('Right arrow')}>→</kbd> {tx('to switch colours')}
+                <span aria-hidden="true" className="text-foreground/30">·</span>
+                <kbd className={kbd}>Esc</kbd> {tx('to exit')}
+              </p>
+              <p className="text-[13px] text-foreground/70 [@media(hover:hover)]:hidden">{tx('Tap Go fullscreen or double-tap the screen.')}</p>
+              </div>
+              <HeaderAd className="shrink-0" />
             </header>
           )}
-          <div className={cn('flex min-w-0 flex-col lg:col-start-1 lg:row-start-2', !isFullscreen && 'mx-auto w-full max-w-[min(100%,calc(53vh*16/9))]')}>
+          <div className={cn('flex min-w-0 flex-col lg:col-start-1 lg:row-start-2', !isFullscreen && 'mx-auto w-full max-w-[min(100%,calc(60vh*16/9))]')}>
             {screen}
-            {!isFullscreen && controlsPanel}
           </div>
-          {!isFullscreen && belowTool && <div className="min-w-0 lg:col-start-1 lg:row-start-3">{belowTool}</div>}
+          {!isFullscreen && belowTool && <div className="mt-2 w-full min-w-0 max-lg:order-last lg:col-span-2 lg:col-start-1 lg:row-start-3">{belowTool}</div>}
           {!isFullscreen && (
             <div className="mt-4 lg:relative lg:col-start-2 lg:row-start-2 lg:mt-0">
-              <div className="lg:absolute lg:inset-0">{side}</div>
+              {/* Always exactly the tool's height; panels open inside the card's fixed slot. */}
+              <div className="flex flex-col gap-3 lg:absolute lg:inset-0">
+                {sideControls}
+                {side && <div className="lg:min-h-[184px] lg:flex-1">{side}</div>}
+              </div>
             </div>
           )}
         </div>
