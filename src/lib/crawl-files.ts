@@ -11,7 +11,8 @@ import { siteConfig } from './site'
 
 const hreflang = (lang: LanguageCode) => (lang === 'pt-br' ? 'pt-BR' : lang)
 
-export function buildSitemap(lastmod = new Date().toISOString().slice(0, 10)): string {
+// No lastmod on purpose: the build date is not when a page changed, and a false date is worse than none.
+export function buildSitemap(): string {
   // The menu keeps its own short list of problem links; fail the build if it drifts from the data.
   const navProblems = PROBLEM_NAV_LINKS.map((item) => item.slug).join(',')
   const allProblems = SCREEN_PROBLEMS.map((item) => item.slug).join(',')
@@ -24,10 +25,11 @@ export function buildSitemap(lastmod = new Date().toISOString().slice(0, 10)): s
       const alternates =
         locales.length < 2
           ? ''
-          : [...locales.map((alt) => [hreflang(alt), alt] as const), ['x-default', 'en'] as const]
+          : // x-default is the English page, only while that page is indexed (same rule as the page head).
+            [...locales.map((alt) => [hreflang(alt), alt] as const), ...(locales.includes('en') ? [['x-default', 'en'] as const] : [])]
             .map(([code, alt]) => `\n    <xhtml:link rel="alternate" hreflang="${code}" href="${SITE_URL}${getLocalizedPath(route, alt)}"/>`)
             .join('')
-      urls.push(`  <url>\n    <loc>${SITE_URL}${getLocalizedPath(route, lang)}</loc>\n    <lastmod>${lastmod}</lastmod>${alternates}\n  </url>`)
+      urls.push(`  <url>\n    <loc>${SITE_URL}${getLocalizedPath(route, lang)}</loc>${alternates}\n  </url>`)
     }
   }
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`
