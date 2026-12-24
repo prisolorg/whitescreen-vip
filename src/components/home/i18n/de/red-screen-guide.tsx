@@ -69,7 +69,7 @@ export function RedScreenGuideDe() {
         <p className={p}>
           Reines Rot lässt nur die roten Subpixel leuchten. Ein dunkler Punkt ist ein toter roter Subpixel, ein gelber oder magentafarbener Punkt
           bedeutet, dass ein grüner oder blauer Subpixel dauerhaft an ist. Bei Rot wirken günstigere Monitore außerdem oft orange oder rosa;
-          vergleiche mit einem anderen Gerät oder mach den <Link href="/screen-color-test" className={link}>Bildschirm-Farbtest</Link> und den{' '}
+          vergleiche mit einem anderen Gerät oder mach den <Link href="/screen-color-test" className={link}>Farbtest</Link> und den{' '}
           <Link href="/dead-pixel-test" className={link}>Pixelfehlertest</Link>.
         </p>
       </Section>

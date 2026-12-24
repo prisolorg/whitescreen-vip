@@ -36,8 +36,8 @@ export function HackedScreenGuideDe() {
           <li>Lass den Hinweis „War nur Spaß“ an, wenn du nicht sicher bist, wie jemand reagiert.</li>
         </ul>
         <p className={p}>
-          Weitere Bildschirm-Streiche: die <Link href="/hacker-typer" className={link}>Hacker-Tippsimulation</Link>, der{' '}
-          <Link href="/broken-screen" className={link}>Displayschaden-Effekt</Link> und der{' '}
+          Weitere Bildschirm-Streiche: der <Link href="/hacker-typer" className={link}>Hacker Typer</Link>, der{' '}
+          <Link href="/broken-screen" className={link}>Kaputter-Bildschirm-Effekt</Link> und der{' '}
           <Link href="/fake-blue-screen-of-death" className={link}>Fake Bluescreen</Link>.
         </p>
       </Section>

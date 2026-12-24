@@ -1,7 +1,7 @@
 import type { GuideTranslation } from './types'
 
 export const fr: Record<string, GuideTranslation> = {
-  'dead-pixel-test': {
+  'how-to-check-dead-pixels': {
     slug: 'test-de-pixels-morts',
     navLabel: 'Test de pixels morts',
     title: 'Test de pixels morts : repérer les pixels morts, bloqués et chauds sur n’importe quel écran',
@@ -80,7 +80,7 @@ export const fr: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'screen-color-test': {
+  'check-monitor-color-accuracy': {
     slug: 'test-des-couleurs-d-ecran',
     navLabel: 'Test des couleurs',
     title: 'Test des couleurs d’écran : évaluer la fidélité et l’équilibre des couleurs de votre moniteur',
@@ -338,7 +338,7 @@ export const fr: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'monitor-test': {
+  'how-to-test-a-new-monitor': {
     slug: 'test-de-moniteur',
     navLabel: 'Test de moniteur',
     title: 'Guide complet pour tester un moniteur : défauts, couleurs et vitesse',

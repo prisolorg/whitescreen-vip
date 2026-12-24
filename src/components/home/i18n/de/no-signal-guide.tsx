@@ -38,7 +38,7 @@ export function NoSignalGuideDe() {
         </ul>
         <p className={p}>
           Die TV-Farbbalken passen sich jedem Bildschirm an, auch 1080p- und 4K-Fernsehern. Sie sind für den Look gedacht, nicht zur Kalibrierung;
-          um Farben zu prüfen, nimm den <Link href="/screen-color-test" className={link}>Bildschirm-Farbtest</Link>.
+          um Farben zu prüfen, nimm den <Link href="/screen-color-test" className={link}>Farbtest</Link>.
         </p>
       </Section>
 

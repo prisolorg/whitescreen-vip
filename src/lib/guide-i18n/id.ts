@@ -1,7 +1,7 @@
 import type { GuideTranslation } from './types'
 
 export const id: Record<string, GuideTranslation> = {
-  'dead-pixel-test': {
+  'how-to-check-dead-pixels': {
     slug: 'tes-piksel-mati',
     navLabel: 'Tes piksel mati',
     title: 'Tes piksel mati: cara menemukan piksel mati, macet, dan panas di layar apa pun',
@@ -80,7 +80,7 @@ export const id: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'screen-color-test': {
+  'check-monitor-color-accuracy': {
     slug: 'uji-warna-layar',
     navLabel: 'Uji warna layar',
     title: 'Uji warna layar: cara menilai akurasi dan keseimbangan warna monitor',
@@ -338,7 +338,7 @@ export const id: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'monitor-test': {
+  'how-to-test-a-new-monitor': {
     slug: 'uji-monitor',
     navLabel: 'Uji monitor',
     title: 'Panduan lengkap uji monitor: memeriksa cacat, warna, dan kecepatan layar baru',

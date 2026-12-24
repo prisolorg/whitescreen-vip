@@ -43,11 +43,11 @@ export { HEADER_GUIDES } from './nav-links'
 export const GUIDES: readonly GuideArticle[] = [
   // 1. Dead Pixel Test
   {
-    slug: 'dead-pixel-test',
-    path: '/guides/dead-pixel-test/',
-    navLabel: 'Dead Pixel Test',
-    title: 'Dead Pixel Test: How to Spot Dead, Stuck, and Hot Pixels on Any Screen',
-    metaTitle: 'Dead Pixel Test – Spot Dead & Stuck Pixels on Any Screen | WhiteScreen.vip',
+    slug: 'how-to-check-dead-pixels',
+    path: '/guides/how-to-check-dead-pixels/',
+    navLabel: 'How to Check for Dead Pixels',
+    title: 'How to Check for Dead Pixels on Any Screen (and Tell Them From Stuck and Hot Pixels)',
+    metaTitle: 'How to Check for Dead Pixels on Any Screen | WhiteScreen.vip',
     metaDescription:
       'Learn how to run a dead pixel test on Windows, Mac, iPhone, and Android. Spot dead, stuck, and hot pixels using full-screen primary colors with step-by-step instructions.',
     readingTime: '6 min read',
@@ -131,16 +131,16 @@ export const GUIDES: readonly GuideArticle[] = [
           'Change your viewing angle by moving your head 6 inches to the left or right. Because monitor glass has thickness, surface dust will shift slightly relative to the light layer underneath (parallax effect), whereas a dead pixel stays locked to the pixel grid.',
       },
     ],
-    relatedSlugs: ['screen-color-test', 'screen-uniformity-test', 'clean-laptop-screen', 'monitor-test'],
+    relatedSlugs: ['check-monitor-color-accuracy', 'screen-uniformity-test', 'clean-laptop-screen', 'how-to-test-a-new-monitor'],
   },
 
   // 2. Screen Color Test
   {
-    slug: 'screen-color-test',
-    path: '/guides/screen-color-test/',
-    navLabel: 'Screen Color Test',
-    title: 'Screen Color Test: How to Evaluate Color Accuracy and Balance on Your Monitor',
-    metaTitle: 'Screen Color Test – Check Color Accuracy & Balance | WhiteScreen.vip',
+    slug: 'check-monitor-color-accuracy',
+    path: '/guides/check-monitor-color-accuracy/',
+    navLabel: 'Check Monitor Color Accuracy',
+    title: 'How to Check Monitor Color Accuracy and Balance by Eye',
+    metaTitle: 'How to Check Monitor Color Accuracy by Eye | WhiteScreen.vip',
     metaDescription:
       'Test your monitor for color tinting, banding, gamma shifts, and contrast balance. Step-by-step screen color testing guide for PC, Mac, and mobile displays.',
     readingTime: '6 min read',
@@ -207,7 +207,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'sRGB is the standard color space for web content and office work. DCI-P3 covers a 25% wider color spectrum and is used for HDR cinema and modern smartphone displays. For general web work, locking your monitor to sRGB prevents oversaturation.',
       },
     ],
-    relatedSlugs: ['dead-pixel-test', 'screen-uniformity-test', 'monitor-test', 'oled-burn-in-prevention'],
+    relatedSlugs: ['how-to-check-dead-pixels', 'screen-uniformity-test', 'how-to-test-a-new-monitor', 'oled-burn-in-prevention'],
   },
 
   // 3. Screen Uniformity Test
@@ -285,7 +285,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'No. OLED displays have self-emissive subpixels and do not use a backlight sheet. Black pixels turn off completely, yielding infinite contrast with zero backlight bleed or IPS glow.',
       },
     ],
-    relatedSlugs: ['dead-pixel-test', 'screen-color-test', 'oled-burn-in-prevention', 'monitor-test'],
+    relatedSlugs: ['how-to-check-dead-pixels', 'check-monitor-color-accuracy', 'oled-burn-in-prevention', 'how-to-test-a-new-monitor'],
   },
 
   // 4. Clean Laptop Screen
@@ -361,7 +361,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'Tap water contains dissolved minerals such as calcium, magnesium, and chlorine. When tap water evaporates from the screen, it leaves chalky mineral streaks that can scratch delicate optical films when wiped.',
       },
     ],
-    relatedSlugs: ['dead-pixel-test', 'screen-uniformity-test', 'screen-color-test', 'monitor-test'],
+    relatedSlugs: ['how-to-check-dead-pixels', 'screen-uniformity-test', 'check-monitor-color-accuracy', 'how-to-test-a-new-monitor'],
   },
 
   // 5. OLED Burn-In Prevention
@@ -441,16 +441,16 @@ export const GUIDES: readonly GuideArticle[] = [
           'Only run deep panel refresh cycles when prompted by your monitor manufacturer (typically once every 500 to 1,500 hours of operation) or if severe image retention persists. Running deep refreshers excessively accelerates panel wear.',
       },
     ],
-    relatedSlugs: ['screen-uniformity-test', 'dead-pixel-test', 'screen-color-test', 'monitor-test'],
+    relatedSlugs: ['screen-uniformity-test', 'how-to-check-dead-pixels', 'check-monitor-color-accuracy', 'how-to-test-a-new-monitor'],
   },
 
   // 6. Monitor Test (Comprehensive Diagnostic Bench Test)
   {
-    slug: 'monitor-test',
-    path: '/guides/monitor-test/',
-    navLabel: 'Monitor Test',
-    title: 'Complete Monitor Test Guide: Benchmarking New Screens for Faults, Color, and Speed',
-    metaTitle: 'Monitor Test Guide – How to Benchmark Any Display | WhiteScreen.vip',
+    slug: 'how-to-test-a-new-monitor',
+    path: '/guides/how-to-test-a-new-monitor/',
+    navLabel: 'How to Test a New Monitor',
+    title: 'How to Test a New Monitor: Check for Faults, Color, and Speed Step by Step',
+    metaTitle: 'How to Test a New Monitor, Step by Step | WhiteScreen.vip',
     metaDescription:
       'A complete diagnostic guide to testing a new or existing computer monitor for dead pixels, sharpness, gamma, contrast, backlight bleed, and response time.',
     readingTime: '6 min read',
@@ -503,7 +503,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'Overdrive applies extra voltage to liquid crystal subpixels to speed up transitions and reduce motion blur. Setting Overdrive too high causes "inverse ghosting" (bright halos trailing behind moving objects). The "Normal" or "Fast" preset is typically best, while "Extreme" almost always creates severe overshoot.',
       },
     ],
-    relatedSlugs: ['dead-pixel-test', 'screen-color-test', 'screen-uniformity-test', 'clean-laptop-screen'],
+    relatedSlugs: ['how-to-check-dead-pixels', 'check-monitor-color-accuracy', 'screen-uniformity-test', 'clean-laptop-screen'],
   },
 
   // 7. Video Call & Zoom Lighting
@@ -555,7 +555,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'On LCD/LED panels, displaying a solid white screen causes zero harm and negligible extra wear. On OLED panels, keep brightness moderate (around 50%–70%) to minimize thermal buildup.',
       },
     ],
-    relatedSlugs: ['clean-laptop-screen', 'screen-color-test', 'dead-pixel-test'],
+    relatedSlugs: ['clean-laptop-screen', 'check-monitor-color-accuracy', 'how-to-check-dead-pixels'],
   },
 
   // 8. Tracing & Drawing
@@ -600,7 +600,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'Tablet glass (such as Gorilla Glass) is significantly harder than graphite pencil lead and will not scratch from normal pencil contact. However, avoid hard pressure and ensure your paper has no grit or sand underneath.',
       },
     ],
-    relatedSlugs: ['clean-laptop-screen', 'screen-color-test', 'dead-pixel-test'],
+    relatedSlugs: ['clean-laptop-screen', 'check-monitor-color-accuracy', 'how-to-check-dead-pixels'],
   },
 
   // 9. Best Monitor Settings for Eye Strain
@@ -644,7 +644,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'Dark mode reduces overall light emission in dim rooms, which helps reduce glare. However, for reading long text in well-lit rooms, black text on a clean, softly calibrated white background provides higher visual contrast and faster reading comprehension.',
       },
     ],
-    relatedSlugs: ['screen-color-test', 'screen-uniformity-test', 'monitor-test'],
+    relatedSlugs: ['check-monitor-color-accuracy', 'screen-uniformity-test', 'how-to-test-a-new-monitor'],
   },
 
   // 10. General Display Problems Diagnostics
@@ -687,7 +687,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'Brief 1–2 second blackouts are almost always caused by Display Stream Compression (DSC) bandwidth renegotiation, electromagnetic interference (such as a nearby refrigerator or fan switching on), or a low-grade HDMI/DP cable failing at high refresh rates.',
       },
     ],
-    relatedSlugs: ['monitor-test', 'dead-pixel-test', 'screen-uniformity-test'],
+    relatedSlugs: ['how-to-test-a-new-monitor', 'how-to-check-dead-pixels', 'screen-uniformity-test'],
   },
   // 11. Maximum brightness on every device
   {
@@ -1018,7 +1018,7 @@ export const GUIDES: readonly GuideArticle[] = [
           'Yes. Put the white screen fullscreen on the monitor beside or behind your camera and turn its brightness up. The Zoom Lighting tool lets you warm or cool the light to suit your skin tone.',
       },
     ],
-    relatedSlugs: ['browser-fullscreen', 'max-brightness', 'screen-color-test'],
+    relatedSlugs: ['browser-fullscreen', 'max-brightness', 'check-monitor-color-accuracy'],
   },
 ] as const
 
@@ -1027,10 +1027,10 @@ export const GUIDES: readonly GuideArticle[] = [
  */
 export const GUIDE_SLUG_ALIASES: Record<string, string> = {
   // Aliases for 1: Dead Pixel Test
-  'how-to-test-monitor-dead-pixels': 'dead-pixel-test',
-  'spot-stuck-pixels-vs-dead-pixels': 'dead-pixel-test',
+  'how-to-test-monitor-dead-pixels': 'how-to-check-dead-pixels',
+  'spot-stuck-pixels-vs-dead-pixels': 'how-to-check-dead-pixels',
   // Aliases for 2: Screen Color Test
-  'test-monitor-colors-and-uniformity': 'screen-color-test',
+  'test-monitor-colors-and-uniformity': 'check-monitor-color-accuracy',
   // Aliases for 3: Screen Uniformity Test
   'check-ips-glow-and-backlight-bleed': 'screen-uniformity-test',
   // Aliases for 4: Clean Laptop Screen

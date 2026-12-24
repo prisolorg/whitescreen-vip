@@ -50,11 +50,11 @@ export function FlipClockGuideDe() {
         <p className={p}>Suchst du einen Flip-Timer? Diese Uhr zeigt immer die aktuelle Uhrzeit. Um etwas zu stoppen, nimm eines dieser Tools:</p>
         <ul className={ul}>
           <li>
-            <Link href="/countdown-timer" className={link}>Vollbild-Countdown</Link>: zählt von jeder Länge herunter, mit Vorlagen wie 5, 10 und
+            <Link href="/countdown-timer" className={link}>Online-Countdown</Link>: zählt von jeder Länge herunter, mit Vorlagen wie 5, 10 und
             25 Minuten.
           </li>
           <li>
-            <Link href="/stopwatch" className={link}>Vollbild-Stoppuhr</Link>: zählt hoch und speichert Runden.
+            <Link href="/stopwatch" className={link}>Online-Stoppuhr</Link>: zählt hoch und speichert Runden.
           </li>
           <li>
             <Link href="/pomodoro-timer" className={link}>Pomodoro-Timer</Link>: Fokus- und Pausenphasen fürs Lernen oder Arbeiten.

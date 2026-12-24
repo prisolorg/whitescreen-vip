@@ -1,6 +1,7 @@
 import { ENGLISH_ONLY_PREFIXES, SUPPORTED_LOCALES, isEnglishOnlyPath } from './locale-routing'
 import { buildSlugMap, translatedSlugPairs } from './localized-slugs'
 import { BACKGROUND_ITEMS } from './backgrounds-data'
+import { GUIDE_SLUG_ALIASES } from './guides-content'
 
 /** Localized URL for an English path, using the build-time slug maps (this file also loads in astro.config). */
 function localized(path: string, lang: (typeof SUPPORTED_LOCALES)[number]) {
@@ -39,7 +40,7 @@ export const LEGACY_REDIRECTS: Record<string, string> = {
   '/about-us/': '/about/',
   '/windows-10-fake-update-screen/': '/fake-windows-update-screen/',
   '/fake-broken-screen/': '/broken-screen/',
-  '/how-to-check-dead-pixels-on-any-device/': '/guides/dead-pixel-test/',
+  '/how-to-check-dead-pixels-on-any-device/': '/guides/how-to-check-dead-pixels/',
   '/category/blog/': '/guides/',
   // Off-white shade pages: the homepage white screen (with its custom color picker) replaces them.
   ...Object.fromEntries(
@@ -109,6 +110,27 @@ const REMOVED_TRANSLATED: [from: Record<string, string>, to: string][] = [
   [{ id: 'layar-google-meet-palsu' }, '/fake-google-meet/'],
   [{ id: 'layar-biru-kematian-palsu' }, '/fake-blue-screen-of-death/'],
   [{ id: 'layar-radar-palsu' }, '/fake-radar-screen/'],
+  // German and Spanish tool pages renamed (Dec 2026) to the words people search for: their old translated addresses.
+  [{ de: 'bildrate-test', es: 'prueba-de-fps' }, '/frame-rate-test/'],
+  [{ de: 'bildwiederholrate-test', es: 'prueba-de-frecuencia-de-actualizacion' }, '/screen-refresh-rate-test/'],
+  [{ de: 'vollbild-countdown' }, '/countdown-timer/'],
+  [{ de: 'oled-grautest', es: 'prueba-gris-para-oled' }, '/oled-gray-test/'],
+  [{ de: 'vollbild-stoppuhr', es: 'cronometro-pantalla-completa' }, '/stopwatch/'],
+  [{ de: 'bildschirm-einbrenn-test' }, '/screen-burn-in-test/'],
+  [{ de: 'windows-update-simulation' }, '/fake-windows-update-screen/'],
+  [{ de: 'verlaufsbildschirm', es: 'pantalla-de-degradado' }, '/gradient-screen/'],
+  [{ de: 'displayschaden-effekt' }, '/broken-screen/'],
+  [{ de: 'bildschirm-aufloesungstest', es: 'prueba-de-resolucion' }, '/screen-resolution-test/'],
+  [{ de: 'bildschirm-farbtest', es: 'prueba-de-color-de-pantalla' }, '/screen-color-test/'],
+  [{ de: 'hacker-tippsimulation', es: 'escritura-hacker' }, '/hacker-typer/'],
+  [{ de: 'visuelles-rauschen' }, '/visual-noise/'],
+  [{ de: 'farbzyklus' }, '/color-cycle/'],
+  [{ de: 'mac-update-simulation' }, '/fake-mac-update/'],
+  [{ de: 'violetter-bildschirm', es: 'pantalla-purpura' }, '/purple-screen/'],
+  [{ es: 'prueba-de-ghosting-del-monitor' }, '/monitor-ghosting-test/'],
+  [{ es: 'pantalla-sin-senal' }, '/no-signal-screen/'],
+  [{ es: 'prueba-de-pantalla-tactil' }, '/touch-screen-test/'],
+  [{ es: 'pantalla-de-radar-falsa' }, '/fake-radar-screen/'],
 ]
 for (const [slugs, to] of REMOVED_TRANSLATED) {
   for (const lang of SUPPORTED_LOCALES) {
@@ -154,4 +176,61 @@ for (const lang of SUPPORTED_LOCALES) {
 for (const lang of SUPPORTED_LOCALES) {
   if (lang === 'en') continue
   for (const prefix of ENGLISH_ONLY_PREFIXES) LEGACY_REDIRECTS[`/${lang}${prefix}/`] = `${prefix}/`
+}
+
+// German and Spanish articles and guides renamed (Dec 2026) to the words people search for: their old translated addresses.
+const RENAMED_ARTICLES: [lang: (typeof SUPPORTED_LOCALES)[number], from: string, to: string][] = [
+  ['de', 'bildschirmprobleme/bildnachleuchten', '/screen-problems/image-retention/'],
+  ['de', 'bildschirmprobleme/bildschirmflackern', '/screen-problems/screen-flickering/'],
+  ['de', 'bildschirmprobleme/haengender-pixel', '/screen-problems/stuck-pixel/'],
+  ['de', 'bildschirmprobleme/heisser-pixel', '/screen-problems/hot-pixel/'],
+  ['de', 'bildschirmprobleme/einbrennen', '/screen-problems/screen-burn-in/'],
+  ['de', 'hintergruende/aesthetischer-hintergrund', '/backgrounds/aesthetic-background/'],
+  ['de', 'hintergruende/virtueller-buero-hintergrund', '/backgrounds/virtual-office/'],
+  ['de', 'hintergruende/verlaufshintergrund', '/backgrounds/gradient-background/'],
+  ['de', 'ratgeber/bildschirm-homogenitaetstest', '/guides/screen-uniformity-test/'],
+  ['de', 'ratgeber/monitortest', '/guides/how-to-test-a-new-monitor/'],
+  // Spanish (Dec 2026).
+  ['es', 'problemas-de-pantalla/fuga-de-retroiluminacion', '/screen-problems/backlight-bleed/'],
+  ['es', 'problemas-de-pantalla/brillo-ips', '/screen-problems/ips-glow/'],
+  ['es', 'problemas-de-pantalla/parpadeo-de-pantalla', '/screen-problems/screen-flickering/'],
+  ['es', 'problemas-de-pantalla/tearing-de-pantalla', '/screen-problems/screen-tearing/'],
+  ['es', 'glosario/frecuencia-de-actualizacion', '/glossary/refresh-rate/'],
+  ['es', 'fondos/fondo-estetico', '/backgrounds/aesthetic-background/'],
+  ['es', 'fondos/fondo-de-oficina-virtual', '/backgrounds/virtual-office/'],
+  ['es', 'fondos/fondo-de-papel-cuadriculado', '/backgrounds/graph-paper/'],
+  ['es', 'guias/prueba-de-uniformidad-de-pantalla', '/guides/screen-uniformity-test/'],
+  ['es', 'guias/pantalla-blanca-para-calcar-y-dibujar', '/guides/fullscreen-white-screen-for-drawing-and-tracing/'],
+  ['es', 'guias/prueba-de-pixeles-muertos', '/guides/how-to-check-dead-pixels/'],
+  ['es', 'guias/prueba-de-monitor', '/guides/how-to-test-a-new-monitor/'],
+]
+for (const [lang, from, to] of RENAMED_ARTICLES) LEGACY_REDIRECTS[`/${lang}/${from}/`] = localized(to, lang)
+
+// Old English guide addresses (e.g. /guides/how-to-test-monitor-dead-pixels/) 301 to the guide in every language.
+for (const [alias, slug] of Object.entries(GUIDE_SLUG_ALIASES)) {
+  for (const lang of SUPPORTED_LOCALES) {
+    if (lang === 'en') LEGACY_REDIRECTS[`/guides/${alias}/`] = `/guides/${slug}/`
+    else LEGACY_REDIRECTS[localized(`/guides/${alias}/`, lang)] = localized(`/guides/${slug}/`, lang)
+  }
+}
+
+// English guides renamed (Dec 2026) so they stop competing with the tool pages of the same name
+// (/dead-pixel-test/, /monitor-test/, /screen-color-test/): the old guide address in every language.
+const RENAMED_GUIDE_SLUGS: Record<string, string> = {
+  'dead-pixel-test': 'how-to-check-dead-pixels',
+  'monitor-test': 'how-to-test-a-new-monitor',
+  'screen-color-test': 'check-monitor-color-accuracy',
+}
+for (const [old, slug] of Object.entries(RENAMED_GUIDE_SLUGS)) {
+  for (const lang of SUPPORTED_LOCALES) {
+    const from = lang === 'en' ? `/guides/${old}/` : `/${lang}/${buildSlugMap(lang).get('guides') ?? 'guides'}/${old}/`
+    LEGACY_REDIRECTS[from] = localized(`/guides/${slug}/`, lang)
+  }
+}
+
+// Collapse chains (A → B → C becomes A → C) so every old address is one 301 from its final page.
+for (const from of Object.keys(LEGACY_REDIRECTS)) {
+  let to = LEGACY_REDIRECTS[from]
+  for (let hops = 0; LEGACY_REDIRECTS[to] && LEGACY_REDIRECTS[to] !== from && hops < 5; hops++) to = LEGACY_REDIRECTS[to]
+  LEGACY_REDIRECTS[from] = to
 }

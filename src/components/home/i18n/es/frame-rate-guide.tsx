@@ -2,14 +2,14 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Prueba de FPS (español). Búsquedas en español: test de FPS / prueba de FPS / fotogramas por segundo →
+ * Test de FPS (español). Búsquedas en español: test de FPS / prueba de FPS / fotogramas por segundo →
  * qué aspecto tiene cada tasa → FPS frente a Hz → FPS en juegos.
  * Los controles se llaman como en la interfaz española: Tu pantalla, Velocidad, Pausa.
  */
 export function FrameRateGuideEs() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Prueba de FPS: compara tasas de fotogramas lado a lado">
+      <Section wide id="how-heading" title="Test de FPS: compara tasas de fotogramas lado a lado">
         <p className={p}>
           Esta prueba de FPS, o test de fotogramas por segundo, mueve el mismo bloque por cinco carriles, cada uno a una tasa distinta, para que
           veas la diferencia con tus propios ojos:
@@ -50,7 +50,7 @@ export function FrameRateGuideEs() {
         <p className={p}>Comprobación rápida: si el carril máximo no se ve más fluido que el de 60, tu pantalla probablemente funciona a 60 Hz.</p>
       </Section>
 
-      <Section wide id="hz-heading" title="Prueba de FPS frente a prueba de frecuencia de actualización">
+      <Section wide id="hz-heading" title="Test de FPS frente a test de Hz">
         <p className={p}>
           La tasa de fotogramas (FPS) es cuántos fotogramas se dibujan por segundo; la frecuencia de actualización (Hz) es cada cuánto puede tu
           monitor mostrar uno nuevo. Una pantalla no puede mostrar más FPS que sus Hz, así que en la prueba de FPS el carril máximo está
@@ -63,7 +63,7 @@ export function FrameRateGuideEs() {
         </p>
       </Section>
 
-      <Section wide id="games-heading" title="Prueba de FPS para juegos">
+      <Section wide id="games-heading" title="Test de FPS para juegos">
         <p className={p}>
           Las herramientas online miden el navegador, no tus juegos, y esta prueba de FPS no puede ver dentro de ellos. Para ver los FPS dentro
           del juego, usa una superposición:

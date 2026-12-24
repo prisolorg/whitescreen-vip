@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Prueba de Color de Pantalla (español). Búsquedas en español: test de colores / prueba de color de pantalla →
+ * Test de Colores (español). Búsquedas en español: test de colores / prueba de color de pantalla →
  * cómo hacerla → monitor, TV y móvil → límites (precisión y decoloración).
  * Los patrones se llaman como en la interfaz española: Barras de color, Rampas RGB, Espectro de tonos, Escalones de saturación,
  * Rojo, Verde, Azul, Cambio automático.

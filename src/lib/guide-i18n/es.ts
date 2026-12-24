@@ -1,11 +1,11 @@
 import type { GuideTranslation } from './types'
 
 export const es: Record<string, GuideTranslation> = {
-  'dead-pixel-test': {
-    slug: 'prueba-de-pixeles-muertos',
-    navLabel: 'Prueba de píxeles muertos',
-    title: 'Prueba de píxeles muertos: cómo detectar píxeles muertos, atascados y calientes en cualquier pantalla',
-    metaTitle: 'Prueba de píxeles muertos: detecta píxeles muertos y atascados',
+  'how-to-check-dead-pixels': {
+    slug: 'pixeles-muertos',
+    navLabel: 'Píxeles muertos',
+    title: 'Píxeles muertos: cómo saber si tu pantalla los tiene (y distinguirlos de atascados y calientes)',
+    metaTitle: 'Píxeles muertos: cómo saber si tu pantalla los tiene',
     metaDescription:
       'Aprende a hacer una prueba de píxeles muertos en Windows, Mac, iPhone y Android. Detecta píxeles muertos, atascados y calientes con colores primarios a pantalla completa, paso a paso.',
     readingTime: '6 min de lectura',
@@ -80,7 +80,7 @@ export const es: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'screen-color-test': {
+  'check-monitor-color-accuracy': {
     slug: 'prueba-de-color-de-pantalla',
     navLabel: 'Prueba de color de pantalla',
     title: 'Prueba de color de pantalla: cómo evaluar la precisión y el equilibrio de color de tu monitor',
@@ -144,10 +144,10 @@ export const es: Record<string, GuideTranslation> = {
     ],
   },
   'screen-uniformity-test': {
-    slug: 'prueba-de-uniformidad-de-pantalla',
-    navLabel: 'Uniformidad de pantalla',
-    title: 'Prueba de uniformidad de pantalla: cómo detectar fugas de luz, IPS glow y nubes',
-    metaTitle: 'Prueba de uniformidad: fugas de luz e IPS glow',
+    slug: 'test-de-backlight-bleeding',
+    navLabel: 'Test de backlight bleeding',
+    title: 'Test de backlight bleeding: fugas de luz, IPS glow y nubes',
+    metaTitle: 'Test de backlight bleeding: fugas de luz e IPS glow',
     metaDescription:
       'Comprueba si tu monitor tiene fugas de luz, IPS glow, nubes, viñeteado o efecto de pantalla sucia (DSE) con pantallas de prueba grises y negras.',
     readingTime: '6 min de lectura',
@@ -338,11 +338,11 @@ export const es: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'monitor-test': {
-    slug: 'prueba-de-monitor',
-    navLabel: 'Prueba de monitor',
-    title: 'Guía completa para probar un monitor: defectos, color y velocidad',
-    metaTitle: 'Guía para probar un monitor nuevo paso a paso',
+  'how-to-test-a-new-monitor': {
+    slug: 'probar-monitor-nuevo',
+    navLabel: 'Probar un monitor nuevo',
+    title: 'Cómo probar un monitor nuevo: defectos, color y velocidad paso a paso',
+    metaTitle: 'Cómo probar un monitor nuevo paso a paso',
     metaDescription:
       'Guía completa para probar un monitor nuevo o usado: píxeles muertos, nitidez, gamma, contraste, fugas de luz y tiempo de respuesta.',
     readingTime: '6 min de lectura',
@@ -429,10 +429,10 @@ export const es: Record<string, GuideTranslation> = {
     ],
   },
   'fullscreen-white-screen-for-drawing-and-tracing': {
-    slug: 'pantalla-blanca-para-calcar-y-dibujar',
-    navLabel: 'Dibujo y calco',
-    title: 'Cómo usar tu tableta o monitor como mesa de luz digital para calcar y dibujar',
-    metaTitle: 'Usa tu tableta o monitor como mesa de luz para calcar',
+    slug: 'pantalla-blanca-para-calcar',
+    navLabel: 'Pantalla para calcar',
+    title: 'Pantalla blanca para calcar: usa tu tableta o monitor como mesa de luz para dibujar',
+    metaTitle: 'Pantalla blanca para calcar: tu tableta como mesa de luz',
     metaDescription:
       'Aprende a convertir tu iPad, tableta Android o portátil en una mesa de luz digital brillante para calcar bocetos, caligrafía y negativos.',
     readingTime: '5 min de lectura',

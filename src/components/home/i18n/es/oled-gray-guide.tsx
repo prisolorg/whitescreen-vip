@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Prueba Gris para OLED (español). Búsquedas en español: test OLED / prueba de gris OLED / escala de grises →
+ * Test OLED (español). Búsquedas en español: test OLED / prueba de gris OLED / escala de grises →
  * qué buscar (mura, bandas) → frente al test de quemado → pantalla gris.
  * Los controles se llaman como en la interfaz española: Rampa casi negra.
  */

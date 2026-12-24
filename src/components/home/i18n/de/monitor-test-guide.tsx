@@ -45,7 +45,7 @@ export function MonitorTestGuideDe() {
       <Section wide id="color-heading" title="Monitortest für Farbe und Kalibrierung">
         <p className={p}>
           Im Monitortest zeigen Farbbalken und das Gamma-Muster deutliche Farb- und Gamma-Probleme mit bloßem Auge. Für einen vollständigen
-          Farbtest mit Vollfarben und RGB-Verläufen nimm den <Link href="/screen-color-test" className={link}>Bildschirm-Farbtest</Link>.
+          Farbtest mit Vollfarben und RGB-Verläufen nimm den <Link href="/screen-color-test" className={link}>Farbtest</Link>.
         </p>
         <p className={p}>
           Echte Farbgenauigkeit braucht ein Hardware-Kolorimeter; keine Website kann sie messen. Für eine einfache Farbkalibrierung des Monitors
@@ -63,11 +63,11 @@ export function MonitorTestGuideDe() {
           head={['Wenn du prüfen willst', 'Mach den']}
           rows={[
             ['Tote oder hängende Pixel (LCD-Test)', <Link key="dp" href="/dead-pixel-test" className={link}>Pixelfehlertest</Link>],
-            ['Bildwiederholrate (Hz)', <Link key="hz" href="/screen-refresh-rate-test" className={link}>Bildwiederholrate-Test</Link>],
+            ['Bildwiederholrate (Hz)', <Link key="hz" href="/screen-refresh-rate-test" className={link}>Hz-Test</Link>],
             ['Reaktionszeit und Schlieren', <Link key="gh" href="/monitor-ghosting-test" className={link}>Monitor-Ghosting-Test</Link>],
             ['Backlight Bleeding und Schwarz-Gleichmäßigkeit', <Link key="un" href="/gray-screen" className={link}>Bildschirm-Homogenitätstest</Link>],
-            ['Geisterbilder, die auf dem Bildschirm bleiben', <Link key="bi" href="/screen-burn-in-test" className={link}>Bildschirm-Einbrenn-Test</Link>],
-            ['Deine Bildschirmauflösung', <Link key="rs" href="/screen-resolution-test" className={link}>Bildschirm-Auflösungstest</Link>],
+            ['Geisterbilder, die auf dem Bildschirm bleiben', <Link key="bi" href="/screen-burn-in-test" className={link}>Burn-in-Test</Link>],
+            ['Deine Bildschirmauflösung', <Link key="rs" href="/screen-resolution-test" className={link}>Auflösungstest</Link>],
           ]}
         />
       </Section>

@@ -2,14 +2,14 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Vollbild-Countdown (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
+ * Online-Countdown (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
  * Countdown Timer / Countdown-Uhr → Countdown bis Datum / Tage zählen → Countdown online → Einsatzideen → verwandte Timer.
  * Schaltflächen heißen so wie in der deutschen Oberfläche des Tools.
  */
 export function CountdownTimerGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Vollbild-Countdown: So benutzt du ihn">
+      <Section wide id="how-heading" title="Countdown online: So benutzt du ihn">
         <ul className={ul}>
           <li>Tippe unter „Timer“ auf eine Länge: 1, 5, 10, 15, 25, 45 oder 60 Minuten.</li>
           <li>Brauchst du eine andere Länge? Klicke oder tippe auf Stunden, Minuten oder Sekunden auf dem Bildschirm und gib eine beliebige Zeit ein, bis zu 99 Stunden.</li>
@@ -20,7 +20,7 @@ export function CountdownTimerGuideDe() {
         <p className={p}>Drück F oder tippe auf „Vollbild“ für einen riesigen Countdown-Timer, den du quer durch den Raum lesen kannst.</p>
       </Section>
 
-      <Section wide id="date-heading" title="Vollbild-Countdown bis zu einem Datum: Tage, Stunden, Minuten">
+      <Section wide id="date-heading" title="Countdown online bis zu einem Datum: Tage, Stunden, Minuten">
         <p className={p}>
           Zählst du die Tage bis zu einem Geburtstag, einer Hochzeit, dem Urlaub, einer Prüfung oder einem Launch? Wähle unter „Timer“{' '}
           <strong className="text-foreground">Countdown bis zu einem Datum</strong>, such Datum und Uhrzeit im Kalender aus, gib dem Ereignis
@@ -35,7 +35,7 @@ export function CountdownTimerGuideDe() {
         </ul>
       </Section>
 
-      <Section wide id="online-heading" title="Vollbild-Countdown online: kostenlos, ohne App">
+      <Section wide id="online-heading" title="Countdown online: kostenlos, ohne App">
         <p className={p}>
           Dieser Countdown-Timer läuft online in jedem Browser auf Computer, Tablet, Handy oder Smart-TV. Er ist kostenlos, ohne Anmeldung und
           ohne Installation. Am Computer kannst du in einen anderen Tab wechseln, während er läuft: Die Restzeit steht im Tab-Titel, und der
@@ -44,9 +44,9 @@ export function CountdownTimerGuideDe() {
         </p>
       </Section>
 
-      <Section wide id="uses-heading" title="Ideen für den Vollbild-Countdown">
+      <Section wide id="uses-heading" title="Ideen für den Online-Countdown">
         <Table
-          caption="So kannst du den Vollbild-Countdown nutzen"
+          caption="So kannst du den Online-Countdown nutzen"
           head={['Einsatz', 'Länge']}
           rows={[
             ['Aufgaben und Tests im Unterricht', '10, 15 oder 45 Minuten am Beamer'],
@@ -60,10 +60,10 @@ export function CountdownTimerGuideDe() {
         />
       </Section>
 
-      <Section wide id="more-heading" title="Vollbild-Countdown, Stoppuhr oder Pomodoro?">
+      <Section wide id="more-heading" title="Countdown online, Stoppuhr oder Pomodoro?">
         <ul className={ul}>
           <li>
-            Willst du hoch- statt herunterzählen? Nimm die <Link href="/stopwatch" className={link}>Vollbild-Stoppuhr</Link>.
+            Willst du hoch- statt herunterzählen? Nimm die <Link href="/stopwatch" className={link}>Online-Stoppuhr</Link>.
           </li>
           <li>
             Arbeitest oder lernst du in Blöcken? Der <Link href="/pomodoro-timer" className={link}>Pomodoro-Timer</Link> wiederholt 25-minütige

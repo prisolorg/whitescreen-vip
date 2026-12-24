@@ -2,19 +2,19 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Bildschirm-Auflösungstest (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
+ * Bildschirmauflösung (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
  * Bildschirmauflösung herausfinden / welche Auflösung hat mein Bildschirm → Auflösung in den Einstellungen prüfen →
  * Handy-Auflösung → übliche Auflösungen bis 4K. Anzeigen heißen so wie in der deutschen Oberfläche des Tools.
  */
 export function ScreenResolutionGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="read-heading" title="Bildschirm-Auflösungstest: Was jede Zahl bedeutet">
+      <Section wide id="read-heading" title="Bildschirmauflösung: Was jede Zahl bedeutet">
         <p className={p}>
           Welche Auflösung hat mein Bildschirm? Diese Seite antwortet von selbst, ohne dass du einen Knopf drücken musst. Das zeigt jeder Wert:
         </p>
         <Table
-          caption="Werte im Bildschirm-Auflösungstest"
+          caption="Werte im Auflösungstest"
           head={['Wert', 'Was er bedeutet']}
           rows={[
             ['Bildschirmauflösung', 'Deine Bildschirmgröße in CSS-Pixeln, nach der Anzeigeskalierung'],
@@ -31,9 +31,9 @@ export function ScreenResolutionGuideDe() {
         </p>
       </Section>
 
-      <Section wide id="check-heading" title="Bildschirm-Auflösungstest und deine Anzeigeeinstellungen">
+      <Section wide id="check-heading" title="Bildschirmauflösung und deine Anzeigeeinstellungen">
         <p className={p}>
-          Der Bildschirm-Auflösungstest liest, was dein Browser sieht. So prüfst oder änderst du die Monitorauflösung in den Systemeinstellungen:
+          Der Auflösungstest liest, was dein Browser sieht. So prüfst oder änderst du die Monitorauflösung in den Systemeinstellungen:
         </p>
         <Table
           caption="Wo du die Einstellung für die Bildschirmauflösung findest"
@@ -51,14 +51,14 @@ export function ScreenResolutionGuideDe() {
         </p>
       </Section>
 
-      <Section wide id="phone-heading" title="Bildschirm-Auflösungstest am Handy: Welche Auflösung hat mein Handy?">
+      <Section wide id="phone-heading" title="Bildschirmauflösung am Handy: Welche Auflösung hat mein Handy?">
         <p className={p}>
           Handys melden eine kleine Auflösung wie 390 × 844, weil sie alles für scharfen Text hochskalieren. Die echte Auflösung deines Handys ist
           der Wert „Physische Pixel“: 390 × 844 bei einem Pixelverhältnis von 3 ergibt zum Beispiel 1170 × 2532.
         </p>
       </Section>
 
-      <Section wide id="common-heading" title="Übliche Werte im Bildschirm-Auflösungstest: HD bis 4K">
+      <Section wide id="common-heading" title="Übliche Werte im Auflösungstest: HD bis 4K">
         <Table
           caption="Übliche Bildschirmauflösungen"
           head={['Name', 'Auflösung', 'Typische Bildschirme']}

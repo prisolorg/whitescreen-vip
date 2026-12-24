@@ -1,7 +1,7 @@
 import type { GuideTranslation } from './types'
 
 export const nl: Record<string, GuideTranslation> = {
-  'dead-pixel-test': {
+  'how-to-check-dead-pixels': {
     slug: 'dode-pixel-test',
     navLabel: 'Dode-pixeltest',
     title: 'Dode-pixeltest: dode, vastgelopen en hete pixels vinden op elk scherm',
@@ -80,7 +80,7 @@ export const nl: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'screen-color-test': {
+  'check-monitor-color-accuracy': {
     slug: 'scherm-kleurentest',
     navLabel: 'Scherm-kleurentest',
     title: 'Scherm-kleurentest: kleurnauwkeurigheid en kleurbalans van je monitor beoordelen',
@@ -338,7 +338,7 @@ export const nl: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'monitor-test': {
+  'how-to-test-a-new-monitor': {
     slug: 'monitortest',
     navLabel: 'Monitortest',
     title: 'Complete monitortest: nieuwe schermen controleren op fouten, kleur en snelheid',

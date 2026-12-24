@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Prueba de Resolución (español). Búsquedas en español: cuál es mi resolución de pantalla / resolución de pantalla →
+ * Resolución de Pantalla (español). Búsquedas en español: cuál es mi resolución de pantalla / resolución de pantalla →
  * ajustes de pantalla → resolución del móvil → resoluciones habituales (HD a 4K).
  * Las lecturas se llaman como en la interfaz española: Resolución de pantalla, Píxeles físicos, Área visible del navegador,
  * Área disponible, Proporción de píxeles, Profundidad de color.

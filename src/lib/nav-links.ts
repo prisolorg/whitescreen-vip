@@ -6,12 +6,12 @@
 import type { BackgroundCategory } from './backgrounds-data'
 
 export const HEADER_GUIDES = [
-  { label: 'Dead Pixel Test', slug: 'dead-pixel-test', path: '/guides/dead-pixel-test/' },
-  { label: 'Screen Color Test', slug: 'screen-color-test', path: '/guides/screen-color-test/' },
+  { label: 'How to Check for Dead Pixels', slug: 'how-to-check-dead-pixels', path: '/guides/how-to-check-dead-pixels/' },
+  { label: 'Check Monitor Color Accuracy', slug: 'check-monitor-color-accuracy', path: '/guides/check-monitor-color-accuracy/' },
   { label: 'Screen Uniformity', slug: 'screen-uniformity-test', path: '/guides/screen-uniformity-test/' },
   { label: 'Clean Laptop Screen', slug: 'clean-laptop-screen', path: '/guides/clean-laptop-screen/' },
   { label: 'OLED Burn-In', slug: 'oled-burn-in-prevention', path: '/guides/oled-burn-in-prevention/' },
-  { label: 'Monitor Test', slug: 'monitor-test', path: '/guides/monitor-test/' },
+  { label: 'How to Test a New Monitor', slug: 'how-to-test-a-new-monitor', path: '/guides/how-to-test-a-new-monitor/' },
 ] as const
 
 export const BACKGROUND_CATEGORIES: { id: BackgroundCategory | 'all'; label: string; description: string }[] = [

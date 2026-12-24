@@ -1,8 +1,8 @@
 export const de2: Record<string, readonly string[]> = {
   'screen-flickering': [
-    "Bildschirmflackern: Hardware- und Software-Ursachen mit Checkliste",
-    "Bildschirmflackern",
-    "Checkliste und Lösungen bei Bildschirmflackern | WhiteScreen.vip",
+    "Monitor flackert: Hardware- und Software-Ursachen mit Checkliste",
+    "Monitor flackert",
+    "Monitor flackert? Checkliste und Lösungen | WhiteScreen.vip",
     "Behebe Bildschirmflackern an PC und Mac. Finde falsche Bildwiederholraten, defekte HDMI-/DisplayPort-Kabel, GPU-Treiberprobleme und PWM-Flackern der Hintergrundbeleuchtung.",
     "Bildschirmflackern reicht von feinen, hochfrequenten Helligkeitsschwankungen bis zu zufälligen Aussetzern und horizontalen Streifen. Ursachen sind begrenzte Kabelbandbreite, nicht passende Bildwiederholraten oder eine pulsierende Hintergrundbeleuchtung.",
     "Testpaket für Bewegungsschärfe und Flackern",
@@ -212,7 +212,7 @@ export const de2: Record<string, readonly string[]> = {
     "Banding auf einem 6-Bit-Panel ist normales Produktverhalten, kein Mangel. Für farbkritische Fotografie oder Video-Grading kaufe ein IPS-Display mit echten 8 oder 10 Bit.",
     "Verlaufshintergrund",
     "Teste die Darstellung glatter linearer Verläufe mit mehreren Farbstopps.",
-    "Bildschirm-Farbtest",
+    "Farbtest",
     "Beurteile die Farbtreue über das gesamte Spektrum.",
     "Ratgeber zu Auflösung und Bittiefe",
     "So wirken sich Display-Spezifikationen auf die Schärfe aus.",

@@ -49,7 +49,7 @@ export function FakeBsodGuideDe() {
         <p className={p}>
           Für eine größere Reaktion öffnest du zuerst die <Link href="/fake-windows-update-screen" className={link}>Windows 10 Update Simulation</Link>{' '}
           und tippst dann auf „BSOD-Streich auslösen“, damit das Update in einen Windows-Absturzbildschirm „abstürzt“. Auf Handy oder Tablet
-          funktioniert der <Link href="/broken-screen" className={link}>Displayschaden-Effekt</Link> besser.
+          funktioniert der <Link href="/broken-screen" className={link}>Kaputter-Bildschirm-Effekt</Link> besser.
         </p>
       </Section>
 

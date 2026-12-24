@@ -138,7 +138,7 @@ export const BASE_TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     effects: 'Efectos',
     visualEffects: 'Efectos visuales',
     screensavers: 'Salvapantallas',
-    fakeScreens: 'Pantallas simuladas',
+    fakeScreens: 'Pantallas falsas',
     otherTools: 'Otras herramientas',
     utilities: 'Utilidades',
     guides: 'Guías',

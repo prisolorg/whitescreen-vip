@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Prueba de Frecuencia de Actualización (español). Búsquedas en español: test de Hz / frecuencia de actualización /
+ * Test de Hz (español). Búsquedas en español: test de Hz / frecuencia de actualización /
  * hercios del monitor → ajustes de pantalla → 60, 120 y 144 Hz → frecuencia frente a FPS.
  * Los botones se llaman como en la interfaz española: Medir de nuevo.
  */

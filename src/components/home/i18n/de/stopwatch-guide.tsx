@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Vollbild-Stoppuhr (Deutsch). Deutsche Suchbegriffe: Stoppuhr / Online-Stoppuhr / Stoppuhr online →
+ * Online-Stoppuhr (Deutsch). Deutsche Suchbegriffe: Stoppuhr / Online-Stoppuhr / Stoppuhr online →
  * Stoppuhr mit Runden / Zeit stoppen → Vollbild, digital, Schule → Google-Stoppuhr.
  * Schaltflächen heißen so wie in der deutschen Oberfläche: Start, Pause, Runde, Zurücksetzen, Runden kopieren.
  */

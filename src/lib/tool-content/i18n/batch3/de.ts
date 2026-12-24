@@ -104,7 +104,7 @@ export const de: ToolTranslations = {
   'fake-windows-update-screen': {
     glance: {
       answer:
-        'Eine Windows Update Simulation zeigt „Updates werden bearbeitet“ oder „Windows-Updates werden konfiguriert“ im Stil von Windows 11, 10, 7 oder XP, mit einem langsam steigenden Prozentwert. Im Vollbild sieht es aus, als würde der PC gerade aktualisiert – ein klassischer, harmloser Streich. Mit Esc beendest du ihn.',
+        'Ein Fake Windows Update zeigt „Updates werden bearbeitet“ oder „Windows-Updates werden konfiguriert“ im Stil von Windows 11, 10, 7 oder XP, mit einem langsam steigenden Prozentwert. Im Vollbild sieht es aus, als würde der PC gerade aktualisiert – ein klassischer, harmloser Streich. Mit Esc beendest du ihn.',
       features: ['Windows 11, 10, 7, XP-Setup und XP-Start', 'Dauer 5–120 Min. und Startwert 0–90 %', 'Pause, Neustart und Bluescreen-Wendung', 'Vollbild mit ausgeblendetem Mauszeiger, Esc beendet'],
       benefits: ['Überzeugender, harmloser Bürostreich', 'Requisite für Videos und Tutorials', 'Es wird nichts installiert oder verändert'],
     },

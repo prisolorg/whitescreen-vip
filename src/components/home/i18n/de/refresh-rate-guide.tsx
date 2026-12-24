@@ -2,14 +2,14 @@ import Link from 'next/link'
 import { Section, Table, h3, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Bildwiederholrate-Test (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
+ * Hz-Test (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
  * Hz Test / Bildwiederholfrequenz testen → Bildwiederholrate prüfen unter Windows, Mac, Handy → 60, 120, 144 Hz → FPS-Test.
  * Schaltflächen heißen so wie in der deutschen Oberfläche des Tools.
  */
 export function RefreshRateGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Bildwiederholrate-Test: So funktioniert er">
+      <Section wide id="how-heading" title="Hz-Test: So funktioniert er">
         <p className={p}>
           Browser zeichnen pro Bildschirmaktualisierung ein neues Bild, deshalb verrät die Zeitmessung dieser Bilder deine Bildwiederholrate.
           Dieser Hz-Test startet von selbst und zeigt:
@@ -25,7 +25,7 @@ export function RefreshRateGuideDe() {
         </p>
       </Section>
 
-      <Section wide id="check-heading" title="Bildwiederholrate-Test und deine Anzeigeeinstellungen">
+      <Section wide id="check-heading" title="Hz-Test und deine Anzeigeeinstellungen">
         <p className={p}>Der Test zeigt, womit dein Bildschirm gerade läuft. So siehst oder änderst du die Einstellung für die Bildwiederholfrequenz deines Monitors:</p>
         <Table
           caption="Wo du die Einstellung für die Bildwiederholrate findest"
@@ -45,7 +45,7 @@ export function RefreshRateGuideDe() {
         </ul>
       </Section>
 
-      <Section wide id="rates-heading" title="Ergebnisse im Bildwiederholrate-Test: 60, 120 und 144 Hz">
+      <Section wide id="rates-heading" title="Ergebnisse im Hz-Test: 60, 120 und 144 Hz">
         <Table
           caption="Übliche Bildwiederholraten"
           head={['Rate', 'Zeit pro Bild', 'Typische Bildschirme']}
@@ -59,10 +59,10 @@ export function RefreshRateGuideDe() {
         />
       </Section>
 
-      <Section wide id="fps-heading" title="Bildwiederholrate-Test oder Bildrate-Test?">
+      <Section wide id="fps-heading" title="Hz-Test oder FPS-Test?">
         <p className={p}>
           Die Bildwiederholrate (Hz) gibt an, wie oft dein Bildschirm neu zeichnet; die Bildrate (FPS) gibt an, wie viele Bilder dein Browser oder
-          Spiel erzeugt. Um Bewegung und FPS zu prüfen, mach den <Link href="/frame-rate-test" className={link}>Bildrate-Test</Link>, und für
+          Spiel erzeugt. Um Bewegung und FPS zu prüfen, mach den <Link href="/frame-rate-test" className={link}>FPS-Test</Link>, und für
           Unschärfe und Schlieren probier den <Link href="/monitor-ghosting-test" className={link}>Monitor-Ghosting-Test</Link>.
         </p>
       </Section>

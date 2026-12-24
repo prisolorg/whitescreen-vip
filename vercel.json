@@ -32,7 +32,7 @@
     },
     {
       "source": "/how-to-check-dead-pixels-on-any-device/",
-      "destination": "/guides/dead-pixel-test/",
+      "destination": "/guides/how-to-check-dead-pixels/",
       "permanent": true
     },
     {
@@ -212,7 +212,7 @@
     },
     {
       "source": "/de/windows-10-update-simulation/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -247,7 +247,7 @@
     },
     {
       "source": "/de/windows-11-update-simulation/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -282,7 +282,7 @@
     },
     {
       "source": "/de/windows-xp-setup-simulation/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -322,7 +322,7 @@
     },
     {
       "source": "/de/windows-xp-boot-simulation/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -373,6 +373,151 @@
     {
       "source": "/id/layar-radar-palsu/",
       "destination": "/id/fake-radar-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/prueba-de-fps/",
+      "destination": "/es/test-de-fps/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildrate-test/",
+      "destination": "/de/fps-test/",
+      "permanent": true
+    },
+    {
+      "source": "/es/prueba-de-frecuencia-de-actualizacion/",
+      "destination": "/es/test-de-hz/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildwiederholrate-test/",
+      "destination": "/de/hz-test/",
+      "permanent": true
+    },
+    {
+      "source": "/de/vollbild-countdown/",
+      "destination": "/de/countdown-online/",
+      "permanent": true
+    },
+    {
+      "source": "/es/prueba-gris-para-oled/",
+      "destination": "/es/test-oled/",
+      "permanent": true
+    },
+    {
+      "source": "/de/oled-grautest/",
+      "destination": "/de/oled-test/",
+      "permanent": true
+    },
+    {
+      "source": "/es/cronometro-pantalla-completa/",
+      "destination": "/es/cronometro-online/",
+      "permanent": true
+    },
+    {
+      "source": "/de/vollbild-stoppuhr/",
+      "destination": "/de/stoppuhr-online/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirm-einbrenn-test/",
+      "destination": "/de/burn-in-test/",
+      "permanent": true
+    },
+    {
+      "source": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-de-degradado/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/de/verlaufsbildschirm/",
+      "destination": "/de/farbverlauf/",
+      "permanent": true
+    },
+    {
+      "source": "/de/displayschaden-effekt/",
+      "destination": "/de/kaputter-bildschirm/",
+      "permanent": true
+    },
+    {
+      "source": "/es/prueba-de-resolucion/",
+      "destination": "/es/resolucion-de-pantalla/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirm-aufloesungstest/",
+      "destination": "/de/bildschirmaufloesung/",
+      "permanent": true
+    },
+    {
+      "source": "/es/prueba-de-color-de-pantalla/",
+      "destination": "/es/test-de-colores/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirm-farbtest/",
+      "destination": "/de/farbtest/",
+      "permanent": true
+    },
+    {
+      "source": "/es/escritura-hacker/",
+      "destination": "/es/simulador-hacker/",
+      "permanent": true
+    },
+    {
+      "source": "/de/hacker-tippsimulation/",
+      "destination": "/de/hacker-typer/",
+      "permanent": true
+    },
+    {
+      "source": "/de/visuelles-rauschen/",
+      "destination": "/de/bildrauschen/",
+      "permanent": true
+    },
+    {
+      "source": "/de/farbzyklus/",
+      "destination": "/de/farbwechsel/",
+      "permanent": true
+    },
+    {
+      "source": "/de/mac-update-simulation/",
+      "destination": "/de/fake-mac-update/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-purpura/",
+      "destination": "/es/pantalla-morada/",
+      "permanent": true
+    },
+    {
+      "source": "/de/violetter-bildschirm/",
+      "destination": "/de/lila-bildschirm/",
+      "permanent": true
+    },
+    {
+      "source": "/es/prueba-de-ghosting-del-monitor/",
+      "destination": "/es/test-de-ghosting/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-sin-senal/",
+      "destination": "/es/sin-senal/",
+      "permanent": true
+    },
+    {
+      "source": "/es/prueba-de-pantalla-tactil/",
+      "destination": "/es/test-de-pantalla-tactil/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-de-radar-falsa/",
+      "destination": "/es/radar-falso/",
       "permanent": true
     },
     {
@@ -1057,7 +1202,7 @@
     },
     {
       "source": "/es/backgrounds/sunset-glow/",
-      "destination": "/es/fondos/fondo-estetico/",
+      "destination": "/es/fondos/fondo-aesthetic/",
       "permanent": true
     },
     {
@@ -1067,7 +1212,7 @@
     },
     {
       "source": "/de/backgrounds/sunset-glow/",
-      "destination": "/de/hintergruende/aesthetischer-hintergrund/",
+      "destination": "/de/hintergruende/aesthetic-hintergrund/",
       "permanent": true
     },
     {
@@ -1112,7 +1257,7 @@
     },
     {
       "source": "/de/backgrounds/ocean-breeze/",
-      "destination": "/de/hintergruende/verlaufshintergrund/",
+      "destination": "/de/hintergruende/farbverlauf-hintergrund/",
       "permanent": true
     },
     {
@@ -1147,7 +1292,7 @@
     },
     {
       "source": "/es/backgrounds/blurred-studio/",
-      "destination": "/es/fondos/fondo-de-oficina-virtual/",
+      "destination": "/es/fondos/fondo-para-zoom/",
       "permanent": true
     },
     {
@@ -1157,7 +1302,7 @@
     },
     {
       "source": "/de/backgrounds/blurred-studio/",
-      "destination": "/de/hintergruende/virtueller-buero-hintergrund/",
+      "destination": "/de/hintergruende/teams-und-zoom-hintergrund/",
       "permanent": true
     },
     {
@@ -1237,42 +1382,42 @@
     },
     {
       "source": "/es/screen-uniformity-test/",
-      "destination": "/es/prueba-de-uniformidad/",
+      "destination": "/es/pantalla-gris/",
       "permanent": true
     },
     {
       "source": "/pt-br/screen-uniformity-test/",
-      "destination": "/pt-br/teste-de-uniformidade/",
+      "destination": "/pt-br/tela-cinza/",
       "permanent": true
     },
     {
       "source": "/de/screen-uniformity-test/",
-      "destination": "/de/bildschirm-homogenitaetstest/",
+      "destination": "/de/grauer-bildschirm/",
       "permanent": true
     },
     {
       "source": "/fr/screen-uniformity-test/",
-      "destination": "/fr/test-d-uniformite-d-ecran/",
+      "destination": "/fr/ecran-gris/",
       "permanent": true
     },
     {
       "source": "/it/screen-uniformity-test/",
-      "destination": "/it/test-uniformita-schermo/",
+      "destination": "/it/schermo-grigio/",
       "permanent": true
     },
     {
       "source": "/nl/screen-uniformity-test/",
-      "destination": "/nl/scherm-uniformiteitstest/",
+      "destination": "/nl/grijs-scherm/",
       "permanent": true
     },
     {
       "source": "/id/screen-uniformity-test/",
-      "destination": "/id/uji-keseragaman-layar/",
+      "destination": "/id/layar-abu-abu/",
       "permanent": true
     },
     {
       "source": "/tr/screen-uniformity-test/",
-      "destination": "/tr/ekran-homojenlik-testi/",
+      "destination": "/tr/gri-ekran/",
       "permanent": true
     },
     {
@@ -1292,7 +1437,7 @@
     },
     {
       "source": "/de/fake-windows-10-update/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -1337,7 +1482,7 @@
     },
     {
       "source": "/de/fake-windows-11-update/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -1382,7 +1527,7 @@
     },
     {
       "source": "/de/fake-windows-xp-update/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -1427,7 +1572,7 @@
     },
     {
       "source": "/de/fake-windows-xp-boot/",
-      "destination": "/de/windows-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -1577,7 +1722,7 @@
     },
     {
       "source": "/es/purple-screen/",
-      "destination": "/es/pantalla-purpura/",
+      "destination": "/es/pantalla-morada/",
       "permanent": true
     },
     {
@@ -1607,7 +1752,7 @@
     },
     {
       "source": "/es/oled-gray-test/",
-      "destination": "/es/prueba-gris-para-oled/",
+      "destination": "/es/test-oled/",
       "permanent": true
     },
     {
@@ -1617,17 +1762,17 @@
     },
     {
       "source": "/es/screen-color-test/",
-      "destination": "/es/prueba-de-color-de-pantalla/",
+      "destination": "/es/test-de-colores/",
       "permanent": true
     },
     {
       "source": "/es/screen-resolution-test/",
-      "destination": "/es/prueba-de-resolucion/",
+      "destination": "/es/resolucion-de-pantalla/",
       "permanent": true
     },
     {
       "source": "/es/no-signal-screen/",
-      "destination": "/es/pantalla-sin-senal/",
+      "destination": "/es/sin-senal/",
       "permanent": true
     },
     {
@@ -1652,7 +1797,7 @@
     },
     {
       "source": "/es/hacker-typer/",
-      "destination": "/es/escritura-hacker/",
+      "destination": "/es/simulador-hacker/",
       "permanent": true
     },
     {
@@ -1667,7 +1812,7 @@
     },
     {
       "source": "/es/gradient-screen/",
-      "destination": "/es/pantalla-de-degradado/",
+      "destination": "/es/fondo-degradado/",
       "permanent": true
     },
     {
@@ -1697,7 +1842,7 @@
     },
     {
       "source": "/es/stopwatch/",
-      "destination": "/es/cronometro-pantalla-completa/",
+      "destination": "/es/cronometro-online/",
       "permanent": true
     },
     {
@@ -1757,22 +1902,22 @@
     },
     {
       "source": "/es/touch-screen-test/",
-      "destination": "/es/prueba-de-pantalla-tactil/",
+      "destination": "/es/test-de-pantalla-tactil/",
       "permanent": true
     },
     {
       "source": "/es/screen-refresh-rate-test/",
-      "destination": "/es/prueba-de-frecuencia-de-actualizacion/",
+      "destination": "/es/test-de-hz/",
       "permanent": true
     },
     {
       "source": "/es/monitor-ghosting-test/",
-      "destination": "/es/prueba-de-ghosting-del-monitor/",
+      "destination": "/es/test-de-ghosting/",
       "permanent": true
     },
     {
       "source": "/es/frame-rate-test/",
-      "destination": "/es/prueba-de-fps/",
+      "destination": "/es/test-de-fps/",
       "permanent": true
     },
     {
@@ -1797,7 +1942,7 @@
     },
     {
       "source": "/es/fake-radar-screen/",
-      "destination": "/es/pantalla-de-radar-falsa/",
+      "destination": "/es/radar-falso/",
       "permanent": true
     },
     {
@@ -1806,18 +1951,18 @@
       "permanent": true
     },
     {
-      "source": "/es/guides/dead-pixel-test/",
-      "destination": "/es/guias/prueba-de-pixeles-muertos/",
+      "source": "/es/guides/how-to-check-dead-pixels/",
+      "destination": "/es/guias/pixeles-muertos/",
       "permanent": true
     },
     {
-      "source": "/es/guides/screen-color-test/",
+      "source": "/es/guides/check-monitor-color-accuracy/",
       "destination": "/es/guias/prueba-de-color-de-pantalla/",
       "permanent": true
     },
     {
       "source": "/es/guides/screen-uniformity-test/",
-      "destination": "/es/guias/prueba-de-uniformidad-de-pantalla/",
+      "destination": "/es/guias/test-de-backlight-bleeding/",
       "permanent": true
     },
     {
@@ -1831,8 +1976,8 @@
       "permanent": true
     },
     {
-      "source": "/es/guides/monitor-test/",
-      "destination": "/es/guias/prueba-de-monitor/",
+      "source": "/es/guides/how-to-test-a-new-monitor/",
+      "destination": "/es/guias/probar-monitor-nuevo/",
       "permanent": true
     },
     {
@@ -1842,7 +1987,7 @@
     },
     {
       "source": "/es/guides/fullscreen-white-screen-for-drawing-and-tracing/",
-      "destination": "/es/guias/pantalla-blanca-para-calcar-y-dibujar/",
+      "destination": "/es/guias/pantalla-blanca-para-calcar/",
       "permanent": true
     },
     {
@@ -1882,12 +2027,12 @@
     },
     {
       "source": "/es/screen-problems/backlight-bleed/",
-      "destination": "/es/problemas-de-pantalla/fuga-de-retroiluminacion/",
+      "destination": "/es/problemas-de-pantalla/fuga-de-luz/",
       "permanent": true
     },
     {
       "source": "/es/screen-problems/ips-glow/",
-      "destination": "/es/problemas-de-pantalla/brillo-ips/",
+      "destination": "/es/problemas-de-pantalla/ips-glow/",
       "permanent": true
     },
     {
@@ -1902,12 +2047,12 @@
     },
     {
       "source": "/es/screen-problems/screen-flickering/",
-      "destination": "/es/problemas-de-pantalla/parpadeo-de-pantalla/",
+      "destination": "/es/problemas-de-pantalla/monitor-parpadea/",
       "permanent": true
     },
     {
       "source": "/es/screen-problems/screen-tearing/",
-      "destination": "/es/problemas-de-pantalla/tearing-de-pantalla/",
+      "destination": "/es/problemas-de-pantalla/screen-tearing/",
       "permanent": true
     },
     {
@@ -1927,7 +2072,7 @@
     },
     {
       "source": "/es/glossary/refresh-rate/",
-      "destination": "/es/glosario/frecuencia-de-actualizacion/",
+      "destination": "/es/glosario/tasa-de-refresco/",
       "permanent": true
     },
     {
@@ -1997,12 +2142,12 @@
     },
     {
       "source": "/es/backgrounds/virtual-office/",
-      "destination": "/es/fondos/fondo-de-oficina-virtual/",
+      "destination": "/es/fondos/fondo-para-zoom/",
       "permanent": true
     },
     {
       "source": "/es/backgrounds/graph-paper/",
-      "destination": "/es/fondos/fondo-de-papel-cuadriculado/",
+      "destination": "/es/fondos/hoja-cuadriculada/",
       "permanent": true
     },
     {
@@ -2032,7 +2177,7 @@
     },
     {
       "source": "/es/backgrounds/aesthetic-background/",
-      "destination": "/es/fondos/fondo-estetico/",
+      "destination": "/es/fondos/fondo-aesthetic/",
       "permanent": true
     },
     {
@@ -2391,12 +2536,12 @@
       "permanent": true
     },
     {
-      "source": "/pt-br/guides/dead-pixel-test/",
+      "source": "/pt-br/guides/how-to-check-dead-pixels/",
       "destination": "/pt-br/guias/teste-de-dead-pixel/",
       "permanent": true
     },
     {
-      "source": "/pt-br/guides/screen-color-test/",
+      "source": "/pt-br/guides/check-monitor-color-accuracy/",
       "destination": "/pt-br/guias/teste-de-cores-da-tela/",
       "permanent": true
     },
@@ -2416,7 +2561,7 @@
       "permanent": true
     },
     {
-      "source": "/pt-br/guides/monitor-test/",
+      "source": "/pt-br/guides/how-to-test-a-new-monitor/",
       "destination": "/pt-br/guias/teste-de-monitor/",
       "permanent": true
     },
@@ -2747,7 +2892,7 @@
     },
     {
       "source": "/de/purple-screen/",
-      "destination": "/de/violetter-bildschirm/",
+      "destination": "/de/lila-bildschirm/",
       "permanent": true
     },
     {
@@ -2777,17 +2922,17 @@
     },
     {
       "source": "/de/oled-gray-test/",
-      "destination": "/de/oled-grautest/",
+      "destination": "/de/oled-test/",
       "permanent": true
     },
     {
       "source": "/de/screen-color-test/",
-      "destination": "/de/bildschirm-farbtest/",
+      "destination": "/de/farbtest/",
       "permanent": true
     },
     {
       "source": "/de/screen-resolution-test/",
-      "destination": "/de/bildschirm-aufloesungstest/",
+      "destination": "/de/bildschirmaufloesung/",
       "permanent": true
     },
     {
@@ -2812,27 +2957,22 @@
     },
     {
       "source": "/de/broken-screen/",
-      "destination": "/de/displayschaden-effekt/",
-      "permanent": true
-    },
-    {
-      "source": "/de/hacker-typer/",
-      "destination": "/de/hacker-tippsimulation/",
+      "destination": "/de/kaputter-bildschirm/",
       "permanent": true
     },
     {
       "source": "/de/visual-noise/",
-      "destination": "/de/visuelles-rauschen/",
+      "destination": "/de/bildrauschen/",
       "permanent": true
     },
     {
       "source": "/de/color-cycle/",
-      "destination": "/de/farbzyklus/",
+      "destination": "/de/farbwechsel/",
       "permanent": true
     },
     {
       "source": "/de/gradient-screen/",
-      "destination": "/de/verlaufsbildschirm/",
+      "destination": "/de/farbverlauf/",
       "permanent": true
     },
     {
@@ -2857,22 +2997,17 @@
     },
     {
       "source": "/de/countdown-timer/",
-      "destination": "/de/vollbild-countdown/",
+      "destination": "/de/countdown-online/",
       "permanent": true
     },
     {
       "source": "/de/stopwatch/",
-      "destination": "/de/vollbild-stoppuhr/",
+      "destination": "/de/stoppuhr-online/",
       "permanent": true
     },
     {
       "source": "/de/fake-windows-update-screen/",
-      "destination": "/de/windows-update-simulation/",
-      "permanent": true
-    },
-    {
-      "source": "/de/fake-mac-update/",
-      "destination": "/de/mac-update-simulation/",
+      "destination": "/de/fake-windows-update/",
       "permanent": true
     },
     {
@@ -2927,17 +3062,17 @@
     },
     {
       "source": "/de/screen-refresh-rate-test/",
-      "destination": "/de/bildwiederholrate-test/",
+      "destination": "/de/hz-test/",
       "permanent": true
     },
     {
       "source": "/de/frame-rate-test/",
-      "destination": "/de/bildrate-test/",
+      "destination": "/de/fps-test/",
       "permanent": true
     },
     {
       "source": "/de/screen-burn-in-test/",
-      "destination": "/de/bildschirm-einbrenn-test/",
+      "destination": "/de/burn-in-test/",
       "permanent": true
     },
     {
@@ -2961,18 +3096,18 @@
       "permanent": true
     },
     {
-      "source": "/de/guides/dead-pixel-test/",
+      "source": "/de/guides/how-to-check-dead-pixels/",
       "destination": "/de/ratgeber/pixelfehler-test/",
       "permanent": true
     },
     {
-      "source": "/de/guides/screen-color-test/",
+      "source": "/de/guides/check-monitor-color-accuracy/",
       "destination": "/de/ratgeber/bildschirm-farbtest/",
       "permanent": true
     },
     {
       "source": "/de/guides/screen-uniformity-test/",
-      "destination": "/de/ratgeber/bildschirm-homogenitaetstest/",
+      "destination": "/de/ratgeber/backlight-bleeding-test/",
       "permanent": true
     },
     {
@@ -2986,8 +3121,8 @@
       "permanent": true
     },
     {
-      "source": "/de/guides/monitor-test/",
-      "destination": "/de/ratgeber/monitortest/",
+      "source": "/de/guides/how-to-test-a-new-monitor/",
+      "destination": "/de/ratgeber/neuen-monitor-testen/",
       "permanent": true
     },
     {
@@ -3027,12 +3162,12 @@
     },
     {
       "source": "/de/screen-problems/stuck-pixel/",
-      "destination": "/de/bildschirmprobleme/haengender-pixel/",
+      "destination": "/de/bildschirmprobleme/stuck-pixel/",
       "permanent": true
     },
     {
       "source": "/de/screen-problems/hot-pixel/",
-      "destination": "/de/bildschirmprobleme/heisser-pixel/",
+      "destination": "/de/bildschirmprobleme/hot-pixel/",
       "permanent": true
     },
     {
@@ -3047,17 +3182,17 @@
     },
     {
       "source": "/de/screen-problems/screen-burn-in/",
-      "destination": "/de/bildschirmprobleme/einbrennen/",
+      "destination": "/de/bildschirmprobleme/burn-in/",
       "permanent": true
     },
     {
       "source": "/de/screen-problems/image-retention/",
-      "destination": "/de/bildschirmprobleme/bildnachleuchten/",
+      "destination": "/de/bildschirmprobleme/image-retention/",
       "permanent": true
     },
     {
       "source": "/de/screen-problems/screen-flickering/",
-      "destination": "/de/bildschirmprobleme/bildschirmflackern/",
+      "destination": "/de/bildschirmprobleme/monitor-flackert/",
       "permanent": true
     },
     {
@@ -3122,7 +3257,7 @@
     },
     {
       "source": "/de/backgrounds/gradient-background/",
-      "destination": "/de/hintergruende/verlaufshintergrund/",
+      "destination": "/de/hintergruende/farbverlauf-hintergrund/",
       "permanent": true
     },
     {
@@ -3152,7 +3287,7 @@
     },
     {
       "source": "/de/backgrounds/virtual-office/",
-      "destination": "/de/hintergruende/virtueller-buero-hintergrund/",
+      "destination": "/de/hintergruende/teams-und-zoom-hintergrund/",
       "permanent": true
     },
     {
@@ -3187,7 +3322,7 @@
     },
     {
       "source": "/de/backgrounds/aesthetic-background/",
-      "destination": "/de/hintergruende/aesthetischer-hintergrund/",
+      "destination": "/de/hintergruende/aesthetic-hintergrund/",
       "permanent": true
     },
     {
@@ -3541,12 +3676,12 @@
       "permanent": true
     },
     {
-      "source": "/fr/guides/dead-pixel-test/",
+      "source": "/fr/guides/how-to-check-dead-pixels/",
       "destination": "/fr/guides/test-de-pixels-morts/",
       "permanent": true
     },
     {
-      "source": "/fr/guides/screen-color-test/",
+      "source": "/fr/guides/check-monitor-color-accuracy/",
       "destination": "/fr/guides/test-des-couleurs-d-ecran/",
       "permanent": true
     },
@@ -3566,7 +3701,7 @@
       "permanent": true
     },
     {
-      "source": "/fr/guides/monitor-test/",
+      "source": "/fr/guides/how-to-test-a-new-monitor/",
       "destination": "/fr/guides/test-de-moniteur/",
       "permanent": true
     },
@@ -4116,12 +4251,12 @@
       "permanent": true
     },
     {
-      "source": "/it/guides/dead-pixel-test/",
+      "source": "/it/guides/how-to-check-dead-pixels/",
       "destination": "/it/guide/test-pixel-morti/",
       "permanent": true
     },
     {
-      "source": "/it/guides/screen-color-test/",
+      "source": "/it/guides/check-monitor-color-accuracy/",
       "destination": "/it/guide/test-colori-schermo/",
       "permanent": true
     },
@@ -4141,7 +4276,7 @@
       "permanent": true
     },
     {
-      "source": "/it/guides/monitor-test/",
+      "source": "/it/guides/how-to-test-a-new-monitor/",
       "destination": "/it/guide/test-del-monitor/",
       "permanent": true
     },
@@ -4651,12 +4786,12 @@
       "permanent": true
     },
     {
-      "source": "/nl/guides/dead-pixel-test/",
+      "source": "/nl/guides/how-to-check-dead-pixels/",
       "destination": "/nl/gidsen/dode-pixel-test/",
       "permanent": true
     },
     {
-      "source": "/nl/guides/screen-color-test/",
+      "source": "/nl/guides/check-monitor-color-accuracy/",
       "destination": "/nl/gidsen/scherm-kleurentest/",
       "permanent": true
     },
@@ -4676,7 +4811,7 @@
       "permanent": true
     },
     {
-      "source": "/nl/guides/monitor-test/",
+      "source": "/nl/guides/how-to-test-a-new-monitor/",
       "destination": "/nl/gidsen/monitortest/",
       "permanent": true
     },
@@ -5191,12 +5326,12 @@
       "permanent": true
     },
     {
-      "source": "/id/guides/dead-pixel-test/",
+      "source": "/id/guides/how-to-check-dead-pixels/",
       "destination": "/id/panduan/tes-piksel-mati/",
       "permanent": true
     },
     {
-      "source": "/id/guides/screen-color-test/",
+      "source": "/id/guides/check-monitor-color-accuracy/",
       "destination": "/id/panduan/uji-warna-layar/",
       "permanent": true
     },
@@ -5216,7 +5351,7 @@
       "permanent": true
     },
     {
-      "source": "/id/guides/monitor-test/",
+      "source": "/id/guides/how-to-test-a-new-monitor/",
       "destination": "/id/panduan/uji-monitor/",
       "permanent": true
     },
@@ -5781,12 +5916,12 @@
       "permanent": true
     },
     {
-      "source": "/tr/guides/dead-pixel-test/",
+      "source": "/tr/guides/how-to-check-dead-pixels/",
       "destination": "/tr/rehberler/olu-piksel-testi/",
       "permanent": true
     },
     {
-      "source": "/tr/guides/screen-color-test/",
+      "source": "/tr/guides/check-monitor-color-accuracy/",
       "destination": "/tr/rehberler/ekran-renk-testi/",
       "permanent": true
     },
@@ -5806,7 +5941,7 @@
       "permanent": true
     },
     {
-      "source": "/tr/guides/monitor-test/",
+      "source": "/tr/guides/how-to-test-a-new-monitor/",
       "destination": "/tr/rehberler/monitor-testi/",
       "permanent": true
     },
@@ -6052,7 +6187,7 @@
     },
     {
       "source": "/es/backgrounds/graph-paper-background/",
-      "destination": "/es/fondos/fondo-de-papel-cuadriculado/",
+      "destination": "/es/fondos/hoja-cuadriculada/",
       "permanent": true
     },
     {
@@ -6628,6 +6763,521 @@
     {
       "source": "/tr/backgrounds/light-pink-background/",
       "destination": "/backgrounds/light-pink-background/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirmprobleme/bildnachleuchten/",
+      "destination": "/de/bildschirmprobleme/image-retention/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirmprobleme/bildschirmflackern/",
+      "destination": "/de/bildschirmprobleme/monitor-flackert/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirmprobleme/haengender-pixel/",
+      "destination": "/de/bildschirmprobleme/stuck-pixel/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirmprobleme/heisser-pixel/",
+      "destination": "/de/bildschirmprobleme/hot-pixel/",
+      "permanent": true
+    },
+    {
+      "source": "/de/bildschirmprobleme/einbrennen/",
+      "destination": "/de/bildschirmprobleme/burn-in/",
+      "permanent": true
+    },
+    {
+      "source": "/de/hintergruende/aesthetischer-hintergrund/",
+      "destination": "/de/hintergruende/aesthetic-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/de/hintergruende/virtueller-buero-hintergrund/",
+      "destination": "/de/hintergruende/teams-und-zoom-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/de/hintergruende/verlaufshintergrund/",
+      "destination": "/de/hintergruende/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/bildschirm-homogenitaetstest/",
+      "destination": "/de/ratgeber/backlight-bleeding-test/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/monitortest/",
+      "destination": "/de/ratgeber/neuen-monitor-testen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/problemas-de-pantalla/fuga-de-retroiluminacion/",
+      "destination": "/es/problemas-de-pantalla/fuga-de-luz/",
+      "permanent": true
+    },
+    {
+      "source": "/es/problemas-de-pantalla/brillo-ips/",
+      "destination": "/es/problemas-de-pantalla/ips-glow/",
+      "permanent": true
+    },
+    {
+      "source": "/es/problemas-de-pantalla/parpadeo-de-pantalla/",
+      "destination": "/es/problemas-de-pantalla/monitor-parpadea/",
+      "permanent": true
+    },
+    {
+      "source": "/es/problemas-de-pantalla/tearing-de-pantalla/",
+      "destination": "/es/problemas-de-pantalla/screen-tearing/",
+      "permanent": true
+    },
+    {
+      "source": "/es/glosario/frecuencia-de-actualizacion/",
+      "destination": "/es/glosario/tasa-de-refresco/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondos/fondo-estetico/",
+      "destination": "/es/fondos/fondo-aesthetic/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondos/fondo-de-oficina-virtual/",
+      "destination": "/es/fondos/fondo-para-zoom/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondos/fondo-de-papel-cuadriculado/",
+      "destination": "/es/fondos/hoja-cuadriculada/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/prueba-de-uniformidad-de-pantalla/",
+      "destination": "/es/guias/test-de-backlight-bleeding/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/pantalla-blanca-para-calcar-y-dibujar/",
+      "destination": "/es/guias/pantalla-blanca-para-calcar/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/prueba-de-pixeles-muertos/",
+      "destination": "/es/guias/pixeles-muertos/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/prueba-de-monitor/",
+      "destination": "/es/guias/probar-monitor-nuevo/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/how-to-test-monitor-dead-pixels/",
+      "destination": "/guides/how-to-check-dead-pixels/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/how-to-test-monitor-dead-pixels/",
+      "destination": "/es/guias/pixeles-muertos/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/how-to-test-monitor-dead-pixels/",
+      "destination": "/pt-br/guias/teste-de-dead-pixel/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/how-to-test-monitor-dead-pixels/",
+      "destination": "/de/ratgeber/pixelfehler-test/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/how-to-test-monitor-dead-pixels/",
+      "destination": "/fr/guides/test-de-pixels-morts/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/how-to-test-monitor-dead-pixels/",
+      "destination": "/it/guide/test-pixel-morti/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/how-to-test-monitor-dead-pixels/",
+      "destination": "/nl/gidsen/dode-pixel-test/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/how-to-test-monitor-dead-pixels/",
+      "destination": "/id/panduan/tes-piksel-mati/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/how-to-test-monitor-dead-pixels/",
+      "destination": "/tr/rehberler/olu-piksel-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/guides/how-to-check-dead-pixels/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/es/guias/pixeles-muertos/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/pt-br/guias/teste-de-dead-pixel/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/de/ratgeber/pixelfehler-test/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/fr/guides/test-de-pixels-morts/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/it/guide/test-pixel-morti/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/nl/gidsen/dode-pixel-test/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/id/panduan/tes-piksel-mati/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/spot-stuck-pixels-vs-dead-pixels/",
+      "destination": "/tr/rehberler/olu-piksel-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/test-monitor-colors-and-uniformity/",
+      "destination": "/guides/check-monitor-color-accuracy/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/test-monitor-colors-and-uniformity/",
+      "destination": "/es/guias/prueba-de-color-de-pantalla/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/test-monitor-colors-and-uniformity/",
+      "destination": "/pt-br/guias/teste-de-cores-da-tela/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/test-monitor-colors-and-uniformity/",
+      "destination": "/de/ratgeber/bildschirm-farbtest/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/test-monitor-colors-and-uniformity/",
+      "destination": "/fr/guides/test-des-couleurs-d-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/test-monitor-colors-and-uniformity/",
+      "destination": "/it/guide/test-colori-schermo/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/test-monitor-colors-and-uniformity/",
+      "destination": "/nl/gidsen/scherm-kleurentest/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/test-monitor-colors-and-uniformity/",
+      "destination": "/id/panduan/uji-warna-layar/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/test-monitor-colors-and-uniformity/",
+      "destination": "/tr/rehberler/ekran-renk-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/check-ips-glow-and-backlight-bleed/",
+      "destination": "/guides/screen-uniformity-test/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/check-ips-glow-and-backlight-bleed/",
+      "destination": "/es/guias/test-de-backlight-bleeding/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/check-ips-glow-and-backlight-bleed/",
+      "destination": "/pt-br/guias/teste-de-uniformidade-da-tela/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/check-ips-glow-and-backlight-bleed/",
+      "destination": "/de/ratgeber/backlight-bleeding-test/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/check-ips-glow-and-backlight-bleed/",
+      "destination": "/fr/guides/test-d-uniformite-d-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/check-ips-glow-and-backlight-bleed/",
+      "destination": "/it/guide/test-uniformita-schermo/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/check-ips-glow-and-backlight-bleed/",
+      "destination": "/nl/gidsen/scherm-uniformiteitstest/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/check-ips-glow-and-backlight-bleed/",
+      "destination": "/id/panduan/uji-keseragaman-layar/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/check-ips-glow-and-backlight-bleed/",
+      "destination": "/tr/rehberler/ekran-homojenlik-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/guides/clean-laptop-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/es/guias/limpiar-pantalla-portatil/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/pt-br/guias/como-limpar-tela-do-notebook/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/de/ratgeber/laptop-bildschirm-reinigen/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/fr/guides/nettoyer-ecran-ordinateur-portable/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/it/guide/pulire-schermo-portatile/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/nl/gidsen/laptopscherm-schoonmaken/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/id/panduan/cara-membersihkan-layar-laptop/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/how-to-use-white-screen-for-monitor-cleaning/",
+      "destination": "/tr/rehberler/dizustu-ekrani-temizleme/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/guides/oled-burn-in-prevention/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/es/guias/prevenir-quemado-oled/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/pt-br/guias/prevenir-burn-in-oled/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/de/ratgeber/oled-einbrennen-vermeiden/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/fr/guides/prevenir-le-marquage-oled/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/it/guide/prevenire-burn-in-oled/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/nl/gidsen/oled-inbranden-voorkomen/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/id/panduan/mencegah-burn-in-oled/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/oled-screen-burn-in-test-and-prevention/",
+      "destination": "/tr/rehberler/oled-yanmasini-onleme/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/dead-pixel-test/",
+      "destination": "/guides/how-to-check-dead-pixels/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/dead-pixel-test/",
+      "destination": "/es/guias/pixeles-muertos/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/dead-pixel-test/",
+      "destination": "/pt-br/guias/teste-de-dead-pixel/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/dead-pixel-test/",
+      "destination": "/de/ratgeber/pixelfehler-test/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/dead-pixel-test/",
+      "destination": "/fr/guides/test-de-pixels-morts/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/dead-pixel-test/",
+      "destination": "/it/guide/test-pixel-morti/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/dead-pixel-test/",
+      "destination": "/nl/gidsen/dode-pixel-test/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/dead-pixel-test/",
+      "destination": "/id/panduan/tes-piksel-mati/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/dead-pixel-test/",
+      "destination": "/tr/rehberler/olu-piksel-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/monitor-test/",
+      "destination": "/guides/how-to-test-a-new-monitor/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/monitor-test/",
+      "destination": "/es/guias/probar-monitor-nuevo/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/monitor-test/",
+      "destination": "/pt-br/guias/teste-de-monitor/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/monitor-test/",
+      "destination": "/de/ratgeber/neuen-monitor-testen/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/monitor-test/",
+      "destination": "/fr/guides/test-de-moniteur/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/monitor-test/",
+      "destination": "/it/guide/test-del-monitor/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/monitor-test/",
+      "destination": "/nl/gidsen/monitortest/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/monitor-test/",
+      "destination": "/id/panduan/uji-monitor/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/monitor-test/",
+      "destination": "/tr/rehberler/monitor-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/screen-color-test/",
+      "destination": "/guides/check-monitor-color-accuracy/",
+      "permanent": true
+    },
+    {
+      "source": "/es/guias/screen-color-test/",
+      "destination": "/es/guias/prueba-de-color-de-pantalla/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-br/guias/screen-color-test/",
+      "destination": "/pt-br/guias/teste-de-cores-da-tela/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ratgeber/screen-color-test/",
+      "destination": "/de/ratgeber/bildschirm-farbtest/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/guides/screen-color-test/",
+      "destination": "/fr/guides/test-des-couleurs-d-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/it/guide/screen-color-test/",
+      "destination": "/it/guide/test-colori-schermo/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gidsen/screen-color-test/",
+      "destination": "/nl/gidsen/scherm-kleurentest/",
+      "permanent": true
+    },
+    {
+      "source": "/id/panduan/screen-color-test/",
+      "destination": "/id/panduan/uji-warna-layar/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/rehberler/screen-color-test/",
+      "destination": "/tr/rehberler/ekran-renk-testi/",
       "permanent": true
     },
     {

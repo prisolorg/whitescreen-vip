@@ -62,8 +62,8 @@ export function PomodoroTimerGuideDe() {
           <li>Schalte den Ton aus, dann hast du einen lautlosen Pomodoro-Timer für Bibliothek oder Büro.</li>
         </ul>
         <p className={p}>
-          Brauchst du nur einen einzelnen 25-Minuten-Timer? Der <Link href="/countdown-timer" className={link}>Vollbild-Countdown</Link> hat
-          Vorlagen mit einem Tipp, und die <Link href="/stopwatch" className={link}>Vollbild-Stoppuhr</Link> zeigt, wie lange eine Aufgabe wirklich dauert.
+          Brauchst du nur einen einzelnen 25-Minuten-Timer? Der <Link href="/countdown-timer" className={link}>Online-Countdown</Link> hat
+          Vorlagen mit einem Tipp, und die <Link href="/stopwatch" className={link}>Online-Stoppuhr</Link> zeigt, wie lange eine Aufgabe wirklich dauert.
         </p>
       </Section>
 

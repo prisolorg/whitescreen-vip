@@ -35,7 +35,7 @@ export function HowToUse() {
             monitor cleaning
           </Link>{' '}
           and{' '}
-          <Link href="/guides/dead-pixel-test" className="font-semibold text-primary hover:underline">
+          <Link href="/guides/how-to-check-dead-pixels" className="font-semibold text-primary hover:underline">
             dead pixel diagnostics
           </Link>.
         </p>

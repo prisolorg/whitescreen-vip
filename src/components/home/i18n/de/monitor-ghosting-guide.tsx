@@ -48,7 +48,7 @@ export function MonitorGhostingGuideDe() {
           </li>
           <li>
             <strong className="text-foreground">Bildwiederholrate:</strong> Prüf mit dem{' '}
-            <Link href="/screen-refresh-rate-test" className={link}>Bildwiederholrate-Test</Link>, ob sie auf dem Maximum ist. Mehr Hz bedeutet
+            <Link href="/screen-refresh-rate-test" className={link}>Hz-Test</Link>, ob sie auf dem Maximum ist. Mehr Hz bedeutet
             weniger Unschärfe.
           </li>
           <li>
@@ -70,7 +70,7 @@ export function MonitorGhostingGuideDe() {
         </p>
         <p className={p}>
           Mit „Geisterbild“ kann auch ein blasses Bild gemeint sein, das stehen bleibt, wenn sich nichts bewegt. Das ist Image Retention oder
-          Einbrennen, kein Bewegungs-Ghosting; prüf es mit dem <Link href="/screen-burn-in-test" className={link}>Bildschirm-Einbrenn-Test</Link>.
+          Einbrennen, kein Bewegungs-Ghosting; prüf es mit dem <Link href="/screen-burn-in-test" className={link}>Burn-in-Test</Link>.
           Mehr dazu im <Link href="/screen-problems/ghosting" className={link}>Ratgeber zu Ghosting</Link>.
         </p>
       </Section>

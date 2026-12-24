@@ -50,15 +50,13 @@ export const TOOL_GLANCE_HEADING_EN: Record<string, string> = {
 
 /**
  * H1 overrides for translated tool pages: the natural search keyword the translated guide's H2s use, where the
- * tool's translated name is clunkier (e.g. "Vollbild-Stoppuhr" → "Online-Stoppuhr"). URLs and menu names stay.
+ * tool's translated name is clunkier (e.g. "Fake Bluescreen (Blue Screen of Death)" → "Fake Bluescreen"). URLs and menu names stay.
  */
 export const TOOL_H1_I18N: Partial<Record<string, Record<string, string>>> = {
   de: {
-    stopwatch: 'Online-Stoppuhr',
     'fake-blue-screen-of-death': 'Fake Bluescreen',
   },
   es: {
-    stopwatch: 'Cronómetro online',
     'broken-screen': 'Pantalla rota',
     'flip-clock-screensaver': 'Reloj flip',
     'ring-light': 'Aro de luz',

@@ -52,7 +52,7 @@ export function PurpleBackgroundGuideEs() {
       <Section wide id="images-heading" title={"Imágenes de fondo morado HD, gratis"}>
         <p className={p}>
           {"Cada fondo morado se descarga gratis como PNG sin pérdida: 1080p HD, 2K, 4K, Teléfono (1080 × 2400) para fondos de pantalla e historias, o un tamaño personalizado de hasta 8192 × 8192 para miniaturas y banners. ¿Necesitas luz morada en vez de una imagen? Usa la"}{' '}
-          <Link href="/purple-screen" className={link}>{"Pantalla Púrpura"}</Link>{"."}</p>
+          <Link href="/purple-screen" className={link}>{"Pantalla Morada"}</Link>{"."}</p>
       </Section>
     </div>
   )

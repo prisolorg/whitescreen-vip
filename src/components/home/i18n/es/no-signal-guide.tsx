@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Pantalla Sin Señal (español). Búsquedas en español: pantalla sin señal / carta de ajuste / barras de color de TV →
+ * Sin Señal (español). Búsquedas en español: pantalla sin señal / carta de ajuste / barras de color de TV →
  * qué significan las barras → ideas → "sin señal" en tu tele real.
  * Los estilos se llaman como en la interfaz española: Barras de color, Rebotando, Entrada azul.
  */

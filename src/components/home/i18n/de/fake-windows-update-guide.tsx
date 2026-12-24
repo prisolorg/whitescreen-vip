@@ -9,7 +9,7 @@ import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 export function FakeWindowsUpdateGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Windows Update Simulation: fünf Versionen">
+      <Section wide id="how-heading" title="Fake Windows Update: fünf Versionen">
         <p className={p}>
           Wähle den Look unter Windows-Version in der Einstellungskarte. Jeder bildet einen echten Update-Bildschirm seiner Zeit nach, und nichts wird heruntergeladen oder installiert.
         </p>
@@ -22,7 +22,7 @@ export function FakeWindowsUpdateGuideDe() {
         </ul>
       </Section>
 
-      <Section wide id="prank-heading" title="Windows-Update-Streich mit der Windows Update Simulation">
+      <Section wide id="prank-heading" title="Windows-Update-Streich mit dem Fake Windows Update">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Wähle die Windows-Version, die zum Computer passt.</li>
           <li>Stelle Update-Dauer und Start bei ein, zum Beispiel 60 Min. ab 10 % oder 10 Min. ab 80 % für ein schnelles Ende.</li>
@@ -45,17 +45,17 @@ export function FakeWindowsUpdateGuideDe() {
         <p className={p}>Bei 100 % bleibt der Bildschirm drei Sekunden stehen und beginnt dann von vorn, das Update wird also nie fertig.</p>
         <p className={p}>
           Willst du nur den Absturz? Nimm den <Link href="/fake-blue-screen-of-death" className={link}>Fake Bluescreen</Link> oder lass das Glas
-          mit dem <Link href="/broken-screen" className={link}>Displayschaden-Effekt</Link> springen.
+          mit dem <Link href="/broken-screen" className={link}>Kaputter-Bildschirm-Effekt</Link> springen.
         </p>
       </Section>
 
-      <Section wide id="systems-heading" title="Windows Update Simulation und andere Systeme">
+      <Section wide id="systems-heading" title="Fake Windows Update und andere Systeme">
         <Table
           caption="Falsche Update-Bildschirme für jedes System"
           head={['System', 'Fake-Update-Bildschirm']}
           rows={[
             ['Windows 11, 10, 7, XP', 'Diese Seite: Auswahl der Windows-Version'],
-            ['Mac', <Link key="mac" href="/fake-mac-update" className={link}>Mac Update Simulation</Link>],
+            ['Mac', <Link key="mac" href="/fake-mac-update" className={link}>Fake Mac Update</Link>],
             ['Chromebook', <Link key="cros" href="/fake-chrome-os-update" className={link}>Chrome OS Update Simulation</Link>],
             ['Ubuntu / Linux', <Link key="ub" href="/fake-ubuntu-update" className={link}>Ubuntu Terminal Update</Link>],
             ['Android', <Link key="and" href="/fake-android-update" className={link}>Android Update Simulation</Link>],
@@ -63,7 +63,7 @@ export function FakeWindowsUpdateGuideDe() {
         />
       </Section>
 
-      <Section wide id="real-heading" title="Windows Update Simulation oder hängt ein echtes Update?">
+      <Section wide id="real-heading" title="Fake Windows Update oder hängt ein echtes Update?">
         <p className={p}>
           Wenn ein echter Windows-Update-Bildschirm oder Windows-Ladebildschirm zu hängen scheint, kann diese Seite das nicht beheben. Diese
           Schritte helfen aber meistens:

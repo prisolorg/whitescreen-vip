@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Prueba de Pantalla Táctil (español). Búsquedas en español: test de pantalla táctil / probar pantalla táctil →
+ * Test de Pantalla Táctil (español). Búsquedas en español: test de pantalla táctil / probar pantalla táctil →
  * toques fantasma y multitáctil → iPhone, Android y Samsung → siguientes pasos.
  * Los modos y botones se llaman como en la interfaz española: Cuadrícula de zonas muertas, Dibujar, Multitáctil, Cubierto, Toques, Máx., Borrar.
  */

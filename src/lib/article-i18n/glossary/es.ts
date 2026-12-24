@@ -1,9 +1,9 @@
 export const es: Record<string, readonly string[]> = {
   'refresh-rate': [
-    "Frecuencia de actualización (Hz): guía de frecuencia, ritmo de fotogramas y latencia",
-    "Frecuencia de actualización",
+    "Tasa de refresco (Hz): frecuencia de actualización, ritmo de fotogramas y latencia",
+    "Tasa de refresco (Hz)",
     "La frecuencia de actualización, expresada en hercios (Hz), es el número exacto de veces por segundo que el controlador de hardware de un monitor redibuja en pantalla todo el fotograma de píxeles.",
-    "¿Qué es la frecuencia de actualización? (Guía de 60 Hz, 120 Hz, 144 Hz y 240 Hz) | WhiteScreen.vip",
+    "¿Qué es la tasa de refresco? (Guía de 60 Hz, 120 Hz, 144 Hz y 240 Hz) | WhiteScreen.vip",
     "Guía técnica sobre la frecuencia de actualización del monitor (Hz): tiempos de fotograma, persistencia del movimiento, VRR (G-Sync/FreeSync) y cómo probar altas frecuencias.",
     "Todo panel digital funciona con un reloj interno que recorre líneas de píxeles de forma secuencial, de arriba a la izquierda hacia abajo a la derecha. La frecuencia de actualización determina con qué rapidez el hardware lee los nuevos datos de color de su búfer de fotogramas interno y aplica el voltaje eléctrico que cambia el estado del cristal líquido o del diodo orgánico.",
     "Un monitor tradicional de 60 Hz redibuja la pantalla cada 16,67 milisegundos. Al pasar a un panel gaming de 144 Hz, el intervalo se reduce a 6,94 milisegundos, y una pantalla de esports de 240 Hz se actualiza cada 4,17 milisegundos. Esta gran reducción acorta el tiempo físico que un objeto en movimiento permanece estático en la retina y disminuye el desenfoque de movimiento por retención de imagen (sample-and-hold).",
@@ -214,10 +214,10 @@ export const es: Record<string, readonly string[]> = {
     "Revisa los niveles de negro en las sombras y los halos de las zonas de atenuación local en paneles HDR.",
   ],
   'resolution': [
-    "Resolución de pantalla: densidad de píxeles (PPI), áreas de visualización y escalado",
+    "Resolución y densidad de píxeles (PPI): áreas de visualización y escalado",
     "Resolución (1080p, 2K, 4K)",
     "La resolución de pantalla es el número total de píxeles físicos dispuestos en los ejes horizontal y vertical de una matriz de pantalla, y determina el detalle, la densidad de píxeles (PPI) y el espacio de trabajo del escritorio.",
-    "Guía de resolución de pantalla: 1080p vs 1440p (2K) vs 4K UHD | WhiteScreen.vip",
+    "Resolución 1080p vs 1440p (2K) vs 4K UHD: guía de PPI | WhiteScreen.vip",
     "Guía técnica detallada sobre resoluciones, relaciones de aspecto (16:9, 21:9), densidad de píxeles (PPI), distancias de visión retina y escalado del sistema.",
     "Toda pantalla plana digital está formada por una matriz activa de elementos de imagen discretos (píxeles). Una resolución como 3840 × 2160 indica que la matriz contiene 3840 columnas y 2160 filas de píxeles, es decir, 8 294 400 píxeles direccionables en todo el panel.",
     "Sin embargo, el número de píxeles por sí solo no determina la nitidez. La nitidez depende de la densidad de píxeles, medida en píxeles por pulgada (PPI). Un monitor 4K de 27 pulgadas tiene 163 PPI, mientras que un televisor 4K de 55 pulgadas solo tiene 80 PPI. Con más PPI, cada píxel se vuelve microscópico: las curvas se ven suaves, la tipografía muy nítida y desaparece el efecto de rejilla visible.",

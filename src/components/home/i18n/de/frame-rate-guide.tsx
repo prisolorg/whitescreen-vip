@@ -2,16 +2,16 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Bildrate-Test (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
+ * FPS-Test (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
  * FPS Test / FPS testen → Bildraten im Vergleich → Bildwiederholrate (verlinkt) → FPS in Spielen.
  * Schaltflächen heißen so wie in der deutschen Oberfläche des Tools.
  */
 export function FrameRateGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Bildrate-Test: FPS nebeneinander vergleichen">
+      <Section wide id="how-heading" title="FPS-Test: FPS nebeneinander vergleichen">
         <p className={p}>
-          Dieser Bildrate-Test, auch FPS-Test genannt, bewegt denselben Block über fünf Bahnen, jede mit einer anderen Bildrate, damit du den
+          Dieser FPS-Test, auch FPS-Test genannt, bewegt denselben Block über fünf Bahnen, jede mit einer anderen Bildrate, damit du den
           Unterschied selbst siehst:
         </p>
         <ul className={ul}>
@@ -35,7 +35,7 @@ export function FrameRateGuideDe() {
         <p className={p}>{"Für den Aussetzer-Test fotografierst du den Bildschirm mit langer Belichtung (etwa 1/10 s). Jedes Quadrat der Reihe sollte gleich hell sein; eine Lücke bedeutet einen übersprungenen Frame."}</p>
       </Section>
 
-      <Section wide id="results-heading" title="Ergebnisse im Bildrate-Test: So sieht jede Bildrate aus">
+      <Section wide id="results-heading" title="Ergebnisse im FPS-Test: So sieht jede Bildrate aus">
         <Table
           caption="Übliche Bildraten"
           head={['Bildrate', 'Zeit pro Bild', 'Wo du sie siehst']}
@@ -50,20 +50,20 @@ export function FrameRateGuideDe() {
         <p className={p}>Schneller FPS-Check: Wirkt die Max-Bahn nicht flüssiger als 60, läuft dein Bildschirm wahrscheinlich mit 60 Hz.</p>
       </Section>
 
-      <Section wide id="hz-heading" title="Bildrate-Test oder Bildwiederholrate-Test?">
+      <Section wide id="hz-heading" title="FPS-Test oder Hz-Test?">
         <p className={p}>
           Die Bildrate (FPS) gibt an, wie viele Bilder pro Sekunde gezeichnet werden; die Bildwiederholrate (Hz), wie oft dein Monitor ein neues
-          zeigen kann. Ein Bildschirm kann nicht mehr FPS zeigen, als er Hz hat, deshalb ist die Max-Bahn im Bildrate-Test durch deine
+          zeigen kann. Ein Bildschirm kann nicht mehr FPS zeigen, als er Hz hat, deshalb ist die Max-Bahn im FPS-Test durch deine
           Bildwiederholrate begrenzt.
         </p>
         <p className={p}>
           Um die Bildwiederholrate genau zu prüfen, mit Frame-Zeiten und verspäteten Frames, mach den{' '}
-          <Link href="/screen-refresh-rate-test" className={link}>Bildwiederholrate-Test</Link>. Für Schlieren hinter bewegten Objekten probier den{' '}
+          <Link href="/screen-refresh-rate-test" className={link}>Hz-Test</Link>. Für Schlieren hinter bewegten Objekten probier den{' '}
           <Link href="/monitor-ghosting-test" className={link}>Monitor-Ghosting-Test</Link>.
         </p>
       </Section>
 
-      <Section wide id="games-heading" title="Bildrate-Test für Spiele">
+      <Section wide id="games-heading" title="FPS-Test für Spiele">
         <p className={p}>
           Online-Tools messen den Browser, nicht deine Spiele, und dieser FPS-Tester kann nicht in sie hineinsehen. Für die FPS im Spiel nutzt du ein
           Overlay:

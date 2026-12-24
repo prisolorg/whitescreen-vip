@@ -2,14 +2,14 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Bildschirm-Einbrenn-Test (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
+ * Burn-in-Test (Deutsch). Übersetzt aus dem englischen Leitfaden, mit deutschen Suchbegriffen:
  * eingebranntes Bild / Burn-in Test / Einbrennen testen → Einbrennen oder Image Retention → Fixer → Handy, LCD, Monitor.
  * Schaltflächen heißen so wie in der deutschen Oberfläche des Tools.
  */
 export function ScreenBurnInGuideDe() {
   return (
     <div className="space-y-12 py-10 sm:space-y-16 sm:py-14">
-      <Section wide id="how-heading" title="Bildschirm-Einbrenn-Test: So prüfst du deinen Bildschirm">
+      <Section wide id="how-heading" title="Burn-in-Test: So prüfst du deinen Bildschirm">
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-foreground/40 sm:text-[15px]">
           <li>Wähle „Auf Einbrennen prüfen“ und tippe doppelt für Vollbild. Dreh die Helligkeit hoch.</li>
           <li>Fang mit „50 % Grau“ an, der Fläche, auf der Einbrennen am deutlichsten zu sehen ist, und probier dann „20 % Grau“.</li>
@@ -17,15 +17,15 @@ export function ScreenBurnInGuideDe() {
           <li>Achte auf blasse Formen, die nicht dorthin gehören: eine Taskleiste, eine Tastatur, App-Symbole, eine Uhr oder ein Senderlogo.</li>
         </ol>
         <p className={p}>
-          Der Bildschirm-Einbrenn-Test ist am einfachsten, wenn du weißt, wo du hinschauen musst: Einbrennen entspricht meist dem, was am längsten
+          Der Burn-in-Test ist am einfachsten, wenn du weißt, wo du hinschauen musst: Einbrennen entspricht meist dem, was am längsten
           auf dem Bildschirm steht.
         </p>
       </Section>
 
-      <Section wide id="results-heading" title="Ergebnisse im Bildschirm-Einbrenn-Test: Einbrennen oder Image Retention?">
+      <Section wide id="results-heading" title="Ergebnisse im Burn-in-Test: Einbrennen oder Image Retention?">
         <p className={p}>
           Was ist Einbrennen? Ein Bild, das sich in den Bildschirm eingebrannt hat, nachdem lange dasselbe Bild zu sehen war. Der
-          Bildschirm-Einbrenn-Test zeigt beide Arten, und die Zeit unterscheidet sie:
+          Burn-in-Test zeigt beide Arten, und die Zeit unterscheidet sie:
         </p>
         <Table
           caption="Einbrennen und Image Retention im Vergleich"
@@ -43,7 +43,7 @@ export function ScreenBurnInGuideDe() {
         </p>
       </Section>
 
-      <Section wide id="fix-heading" title="Fixer im Bildschirm-Einbrenn-Test: Lässt sich Einbrennen beheben?">
+      <Section wide id="fix-heading" title="Fixer im Burn-in-Test: Lässt sich Einbrennen beheben?">
         <p className={p}>
           Wähle „Einbrenn-Fixer“, drück „Fixer starten“ und lass den Bildschirm laufen. Unter „Mehr“ wählst du das Muster und lässt es 1 bis 60
           Minuten laufen (standardmäßig 10):
@@ -54,16 +54,16 @@ export function ScreenBurnInGuideDe() {
           <li><strong className="text-foreground">Farbrauschen:</strong> zufällige farbige Pixel.</li>
         </ul>
         <p className={p}>
-          Farbwechsel und Farbrauschen blinken; nimm den weißen Wischer, wenn dich blinkendes Licht stört. Mach danach den Bildschirm-Einbrenn-Test
+          Farbwechsel und Farbrauschen blinken; nimm den weißen Wischer, wenn dich blinkendes Licht stört. Mach danach den Burn-in-Test
           noch einmal. Ist das Bild nach mehreren Durchläufen noch da, ist es wahrscheinlich dauerhaftes Einbrennen. Zur Vorbeugung senkst du die
           Helligkeit, blendest statische Leisten aus und nutzt eine automatische Bildschirmabschaltung.
         </p>
       </Section>
 
-      <Section wide id="devices-heading" title="Bildschirm-Einbrenn-Test am Handy, LCD oder Monitor">
+      <Section wide id="devices-heading" title="Burn-in-Test am Handy, LCD oder Monitor">
         <ul className={ul}>
           <li>
-            Handy und iPhone: Einbrennen zeigt sich hier als Umriss der Tastatur oder Statusleiste. Öffne den Bildschirm-Einbrenn-Test im Browser
+            Handy und iPhone: Einbrennen zeigt sich hier als Umriss der Tastatur oder Statusleiste. Öffne den Burn-in-Test im Browser
             und prüf die grauen Flächen bei voller Helligkeit.
           </li>
           <li>LCD-Monitore und Laptops: Echtes Einbrennen ist bei LCD selten; ein Test findet meist Image Retention, die der Fixer entfernen kann.</li>

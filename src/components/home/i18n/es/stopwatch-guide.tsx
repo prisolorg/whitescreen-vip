@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Cronómetro Pantalla Completa (español). Búsquedas en español: cronómetro / cronómetro online →
+ * Cronómetro Online (español). Búsquedas en español: cronómetro / cronómetro online →
  * cronómetro con vueltas / contar hacia arriba → cronómetro digital a pantalla completa, para clase → cronómetro de Google.
  * Los botones se llaman como en la interfaz española: Iniciar, Pausa, Vuelta, Reiniciar, Copiar vueltas.
  */

@@ -1,7 +1,7 @@
 import type { GuideTranslation } from './types'
 
 export const de: Record<string, GuideTranslation> = {
-  'dead-pixel-test': {
+  'how-to-check-dead-pixels': {
     slug: 'pixelfehler-test',
     navLabel: 'Pixelfehler-Test',
     title: 'Pixelfehler-Test: tote, hängende und heiße Pixel auf jedem Bildschirm finden',
@@ -80,7 +80,7 @@ export const de: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'screen-color-test': {
+  'check-monitor-color-accuracy': {
     slug: 'bildschirm-farbtest',
     navLabel: 'Bildschirm-Farbtest',
     title: 'Bildschirm-Farbtest: Farbgenauigkeit und Farbbalance deines Monitors prüfen',
@@ -144,10 +144,10 @@ export const de: Record<string, GuideTranslation> = {
     ],
   },
   'screen-uniformity-test': {
-    slug: 'bildschirm-homogenitaetstest',
-    navLabel: 'Bildschirm-Homogenität',
-    title: 'Homogenitätstest: Backlight Bleeding, IPS-Glow und Clouding prüfen',
-    metaTitle: 'Homogenitätstest: Backlight Bleeding und IPS-Glow',
+    slug: 'backlight-bleeding-test',
+    navLabel: 'Backlight-Bleeding-Test',
+    title: 'Backlight-Bleeding-Test: IPS-Glow und Clouding prüfen',
+    metaTitle: 'Backlight-Bleeding-Test: IPS-Glow und Clouding prüfen',
     metaDescription:
       'Prüfe deinen Monitor auf Backlight Bleeding, IPS-Glow, Clouding, Vignettierung und Dirty Screen Effect (DSE) mit grauen und schwarzen Testbildern.',
     readingTime: '6 Min. Lesezeit',
@@ -338,11 +338,11 @@ export const de: Record<string, GuideTranslation> = {
       },
     ],
   },
-  'monitor-test': {
-    slug: 'monitortest',
-    navLabel: 'Monitortest',
-    title: 'Der komplette Monitortest: neue Bildschirme auf Fehler, Farbe und Tempo prüfen',
-    metaTitle: 'Monitortest: so prüfst du jeden neuen Bildschirm',
+  'how-to-test-a-new-monitor': {
+    slug: 'neuen-monitor-testen',
+    navLabel: 'Neuen Monitor testen',
+    title: 'Neuen Monitor testen: Pixelfehler, Farbe und Tempo Schritt für Schritt prüfen',
+    metaTitle: 'Neuen Monitor testen: Schritt-für-Schritt-Anleitung',
     metaDescription:
       'Kompletter Ratgeber zum Testen neuer oder gebrauchter Monitore: Pixelfehler, Schärfe, Gamma, Kontrast, Backlight Bleeding und Reaktionszeit.',
     readingTime: '6 Min. Lesezeit',

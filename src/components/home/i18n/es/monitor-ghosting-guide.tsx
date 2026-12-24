@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Section, Table, link, p, ul } from '@/components/home/guide-parts'
 
 /**
- * Prueba de Ghosting del Monitor (español). Búsquedas en español: test de ghosting / ghosting monitor →
+ * Test de Ghosting (español). Búsquedas en español: test de ghosting / ghosting monitor →
  * qué significan las estelas → cómo quitar el ghosting (overdrive) → portátil, TV y otras pantallas.
  * Los ajustes se llaman como en la interfaz española: Velocidad, Pausa, Cuadrícula de referencia.
  */

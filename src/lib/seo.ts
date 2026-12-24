@@ -18,7 +18,7 @@ import { hasToolTranslation } from './tool-content/i18n'
 import { COLOR_HUB_NAMES, HUBS, getHub } from './hubs'
 import { getCategory } from './tool-categories'
 import { AUTHOR, SOCIAL_PROFILES } from './author'
-import { GUIDES, GUIDE_SLUG_ALIASES, getGuideBySlug } from './guides-content'
+import { GUIDES, getGuideBySlug } from './guides-content'
 import { BACKGROUND_ITEMS, getBackgroundBySlug } from './backgrounds-data'
 import { SCREEN_PROBLEMS } from './screen-problems-data'
 import { GLOSSARY_ITEMS } from './glossary-data'
@@ -74,7 +74,7 @@ export { isEnglishOnlyPath }
  * exist in a language once their reading content is translated (colors and the rest: all).
  */
 export function pageLocales(cleanPath: string): LanguageCode[] {
-  if (isEnglishOnlyPath(cleanPath)) return ['en']
+  if (isEnglishOnlyPath(cleanPath)) return NO_DEMAND_PATHS.en?.has(cleanPath) ? [] : ['en']
   const slug = cleanPath.slice(1)
   const locales = TOOLS.some((tool) => tool.slug === slug && !tool.swatch)
     ? SUPPORTED_LOCALES.filter((lang) => hasToolTranslation(slug, lang))
@@ -87,6 +87,13 @@ export function pageLocales(cleanPath: string): LanguageCode[] {
  * noindexed and left out of the sitemap and hreflang, like an untranslated page.
  */
 const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
+  // English, worldwide (Dec 2026): fake slack huddle 0, fake ubuntu update 20, fake chromebook / chrome os update 90 / 0;
+  // white screen for video calls 0 (light for video calls belongs to /zoom-lighting), monitor settings for eye strain 70,
+  // and the multi-monitor guide (dual monitor setup searches are about connecting monitors, not this page).
+  en: new Set([
+    '/fake-slack-huddle', '/fake-ubuntu-update', '/fake-chrome-os-update',
+    '/guides/white-screen-for-video-calls-and-zoom', '/guides/best-monitor-settings-for-eye-strain', '/guides/multi-monitor-setup',
+  ]),
   // sarı/sari ekran, camgöbeği/turkuaz/cyan ekran, macenta/eflatun/magenta ekran: 0 searches in Turkey.
   // Prank screens: sahte windows 10 / 11 / mac / android / chrome os / ubuntu güncelleme, sahte mavi ekran, windows xp açılış,
   // sahte zoom / teams / google meet / slack huddle: 0 searches; windows xp güncelleme, sahte radar: ~10/month, too little to index.
@@ -115,6 +122,10 @@ const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
   // actualización falsa windows 11, reunión falsa de teams / teams falso, slack huddle falso: 0 searches;
   // google meet falso: ~10/month, too little to index.
   es: new Set([
+    // Guides with no Spanish search demand (Dec 2026): pantalla blanca para videollamadas 0, ajustes de monitor fatiga visual 0,
+    // problemas comunes del monitor 0, prueba de color de pantalla 0 (overlaps the "Test de Colores" tool).
+    '/guides/white-screen-for-video-calls-and-zoom', '/guides/best-monitor-settings-for-eye-strain',
+    '/guides/common-monitor-display-problems-diagnostics', '/guides/check-monitor-color-accuracy',
     '/cyan-screen',
     '/magenta-screen',
     '/fake-windows-11-update',
@@ -128,6 +139,9 @@ const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
     '/fake-teams-meeting',
     '/fake-google-meet',
     '/fake-slack-huddle',
+    '/motivational-quote-screensaver', // salvapantallas frases motivadoras: 0 (Dec 2026)
+    '/color-cycle', // ciclo de colores: 0, cambio de colores ~140 (Dec 2026)
+    '/zoom-lighting', // luz para videollamadas / videoconferencia: ~70 each (Dec 2026)
   ]),
   // schermo/schermata ciano, schermo magenta: 0 searches in Italy.
   // Prank screens: finto/falso aggiornamento mac, android, chrome os, ubuntu; finta riunione zoom, teams; finto google meet;
@@ -161,15 +175,20 @@ const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
     '/fake-mac-update',
     '/hacked-screen',
   ]),
-  // grüner bildschirm / bildschirm grün, gelber bildschirm / bildschirm gelb, oranger/orangener bildschirm (bildschirm orange ~20/month),
+  // grüner bildschirm / bildschirm grün, oranger/orangener bildschirm (bildschirm orange ~20/month),
   // cyan bildschirm / bildschirm cyan, magenta bildschirm / bildschirm magenta: 0 searches in Germany.
+  // gelber bildschirm is indexed: ~140/month in Germany (Dec 2026).
+  // zitate bildschirmschoner ~10/month; beleuchtung videokonferenz ~50, videokonferenz licht ~40, zoom beleuchtung 0 (Dec 2026): too little to index.
   // Prank screens: fake chrome os / chromebook update, fake slack huddle, windows xp update fake: 0 searches in Germany;
   // fake ubuntu update: ~20/month, too little to index. fake android update (~170, android update fake 0) and
   // windows xp boot (~480, mostly the real boot screen; windows xp startbildschirm ~40): owner chose noindex.
   de: new Set([
-    '/green-screen', '/yellow-screen', '/orange-screen', '/cyan-screen', '/magenta-screen',
+    '/green-screen', '/orange-screen', '/cyan-screen', '/magenta-screen',
     '/fake-chrome-os-update', '/fake-slack-huddle', '/fake-windows-xp-update', '/fake-ubuntu-update',
     '/fake-android-update', '/fake-windows-xp-boot',
+    '/motivational-quote-screensaver', '/zoom-lighting',
+    // Guides with no German search demand (Dec 2026): weißer bildschirm videoanruf 0, monitor einstellungen augen 0, monitor probleme 10.
+    '/guides/white-screen-for-video-calls-and-zoom', '/guides/best-monitor-settings-for-eye-strain', '/guides/common-monitor-display-problems-diagnostics',
   ]),
   // écran cyan, écran turquoise, écran magenta, écran fuchsia: 0 searches in France
   // (fond cyan ~170, fond magenta ~90 are background-image searches, not full-screen colour).
@@ -256,6 +275,28 @@ type Meta = {
   pageType?: 'AboutPage' | 'ContactPage' | 'WebPage' | 'ProfilePage'
 }
 
+/** The "All tools" page title in each language (it used to end in English everywhere). */
+const ALL_TOOLS_TITLES: Record<LanguageCode, string> = {
+  en: 'All Tools – 50+ Free Screen Tests & Effects',
+  es: 'Todas las herramientas de pantalla – más de 50 pruebas y efectos gratis',
+  'pt-br': 'Todas as ferramentas de tela – mais de 50 testes e efeitos grátis',
+  de: 'Alle Bildschirm-Tools – über 50 kostenlose Tests und Effekte',
+  fr: "Tous les outils d'écran – plus de 50 tests et effets gratuits",
+  it: 'Tutti gli strumenti per lo schermo – oltre 50 test ed effetti gratis',
+  nl: 'Alle schermtools – meer dan 50 gratis tests en effecten',
+  id: 'Semua Alat Layar – 50+ tes dan efek layar gratis',
+  tr: 'Tüm Ekran Araçları – 50+ ücretsiz ekran testi ve efekti',
+}
+
+/** Hub page titles written for a search (Dec 2026); other hubs use "{name} – Free Online, No Sign-Up". */
+const HUB_META_TITLES: Partial<Record<LanguageCode, Record<string, string>>> = {
+  // temporizador online ~135,000/month worldwide; pantalla falsa ~720 (pantallas de broma / simuladas: 0).
+  es: {
+    '/online-timers': 'Temporizador online gratis: cronómetro, cuenta atrás y pomodoro',
+    '/prank-screens': 'Pantallas falsas para bromas – gratis online, sin registro',
+  },
+}
+
 function resolveMeta(cleanPath: string, search: string, language: LanguageCode): Meta {
   const t = translator(language)
   const notFound = (): Meta => {
@@ -278,7 +319,7 @@ function resolveMeta(cleanPath: string, search: string, language: LanguageCode):
       }
     case '/tools':
       return {
-        title: t('allTools', 'All Tools') + ' – 50+ Free Screen Tests & Effects' + SUFFIX,
+        title: ALL_TOOLS_TITLES[language] + SUFFIX,
         description: t(
           'allToolsDesc',
           'Browse all free screen tools, monitor diagnostic checkups, solid color screens, and visual effects.',
@@ -327,9 +368,10 @@ function resolveMeta(cleanPath: string, search: string, language: LanguageCode):
   const hub = getHub(cleanPath)
   if (hub) {
     if (language === 'en') return { title: hub.metaTitle, description: hub.metaDescription }
+    const custom = HUB_META_TITLES[language]?.[hub.path]
     const [name, description] =
       hub.group === 'colors' ? COLOR_HUB_NAMES[language] : [getLocalizedCategory(getCategory(hub.group), language).name, getLocalizedCategory(getCategory(hub.group), language).description]
-    return { title: withSuffix(t('toolMetaTitle', '{name} – Free Online, No Sign-Up').replace('{name}', name)), description }
+    return { title: withSuffix(custom ?? t('toolMetaTitle', '{name} – Free Online, No Sign-Up').replace('{name}', name)), description }
   }
 
   if (cleanPath.startsWith('/guides/')) {
@@ -450,7 +492,8 @@ export function getPageSeo(cleanPath: string, search: string, language: Language
             hreflang: locale === 'pt-br' ? 'pt-BR' : locale,
             href: `${SITE_URL}${getLocalizedPath(canonicalPath, locale)}`,
           })),
-          { hreflang: 'x-default', href: `${SITE_URL}${getLocalizedPath(canonicalPath, 'en')}` },
+          // x-default is the English page, only while that page is indexed.
+          ...(locales.includes('en') ? [{ hreflang: 'x-default', href: `${SITE_URL}${getLocalizedPath(canonicalPath, 'en')}` }] : []),
         ]
 
   const jsonLd: Record<string, unknown>[] = []
@@ -588,11 +631,11 @@ export { LEGACY_REDIRECTS } from './legacy-redirects'
 
 /**
  * Legacy URLs that still work. They are prerendered, canonicalize to the real page and stay out of the sitemap.
+ * (Old English guide slugs used to be here too; they now 301, see legacy-redirects.)
  * Old background slugs only exist as English pages; in other languages they 301 (see legacy-redirects).
  */
 export function getAliasRoutes(language: LanguageCode): string[] {
   return [
-    ...Object.keys(GUIDE_SLUG_ALIASES).map((slug) => `/guides/${slug}`),
     ...(language === 'en' ? BACKGROUND_ITEMS.flatMap((item) => (item.aliases ?? []).map((slug) => `/backgrounds/${slug}`)) : []),
   ]
 }

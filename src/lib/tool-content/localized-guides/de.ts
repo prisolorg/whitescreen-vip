@@ -115,11 +115,11 @@ export const de: LanguageGuides = {
       Guide: BrokenScreenGuideDe,
       faqs: [
         {
-          question: 'Kann der Displayschaden-Effekt meinen Bildschirm beschädigen?',
+          question: 'Kann der Kaputter-Bildschirm-Effekt meinen Bildschirm beschädigen?',
           answer: 'Nein. Es ist nur ein Bild, das in deinem Browser gezeichnet wird. Drück Esc oder schließ den Tab, und der Bildschirm ist wieder normal.',
         },
         {
-          question: 'Funktioniert der Displayschaden-Effekt auf einem Chromebook?',
+          question: 'Funktioniert der Kaputter-Bildschirm-Effekt auf einem Chromebook?',
           answer:
             'Ja. Er funktioniert in jedem modernen Browser, auch auf Chromebooks, Windows- und Mac-Computern, Handys, Tablets und im Browser von Smart-TVs. Es wird nichts installiert.',
         },
@@ -165,7 +165,7 @@ export const de: LanguageGuides = {
           answer: 'Fünf: Windows 11, Windows 10, Windows 7, XP-Setup und XP-Start. Du wechselst sie unter Windows-Version in der Einstellungskarte.',
         },
         {
-          question: 'Funktioniert die Windows Update Simulation auf einem Mac oder Chromebook?',
+          question: 'Funktioniert das Fake Windows Update auf einem Mac oder Chromebook?',
           answer: 'Ja. Sie läuft in jedem modernen Browser, du kannst ein falsches Windows-Update also auch auf einem Mac, Chromebook oder Tablet zeigen.',
         },
       ],
@@ -209,7 +209,7 @@ export const de: LanguageGuides = {
       Guide: FakeMacUpdateGuideDe,
       faqs: [
         {
-          question: 'Ist diese Mac Update Simulation von Apple?',
+          question: 'Ist dieses Fake Mac Update von Apple?',
           answer:
             'Nein. Es ist eine unabhängige Simulation eines Update-Bildschirms im macOS-Stil und steht in keiner Verbindung zu Apple. An deinem Mac wird nichts installiert oder verändert.',
         },
@@ -319,7 +319,7 @@ export const de: LanguageGuides = {
       Guide: RefreshRateGuideDe,
       faqs: [
         {
-          question: 'Wie genau ist der Bildwiederholrate-Test?',
+          question: 'Wie genau ist der Hz-Test?',
           answer:
             'Bei den meisten Bildschirmen sehr genau. Er misst Hunderte Frames und rundet auf die nächste übliche Rate. Volle Tabs, Energiesparen oder ein langsamer Computer können den Wert senken, also schließ andere Apps und drück „Erneut messen“.',
         },
@@ -329,7 +329,7 @@ export const de: LanguageGuides = {
             'Das Display ist wahrscheinlich auf 60 Hz eingestellt. Wähle die höhere Rate in deinen Anzeigeeinstellungen und nutze Kabel und Anschluss, die sie unterstützen, etwa DisplayPort oder ein High-Speed-HDMI-Kabel.',
         },
         {
-          question: 'Funktioniert der Bildwiederholrate-Test auf Handys?',
+          question: 'Funktioniert der Hz-Test auf Handys?',
           answer: 'Ja. Öffne ihn im Browser deines Handys. Schalte vorher den Energiesparmodus aus, denn er begrenzt den Bildschirm oft auf 60 Hz.',
         },
       ],
@@ -401,10 +401,10 @@ export const de: LanguageGuides = {
         {
           question: 'Wie lange sollte ich den Einbrenn-Fixer laufen lassen?',
           answer:
-            'Fang mit 10 bis 30 Minuten an und mach dann den Bildschirm-Einbrenn-Test noch einmal. Wiederhole das ein paar Mal; ändert sich nichts, ist das Einbrennen wahrscheinlich dauerhaft.',
+            'Fang mit 10 bis 30 Minuten an und mach dann den Burn-in-Test noch einmal. Wiederhole das ein paar Mal; ändert sich nichts, ist das Einbrennen wahrscheinlich dauerhaft.',
         },
         {
-          question: 'Funktioniert der Bildschirm-Einbrenn-Test auf Handys?',
+          question: 'Funktioniert der Burn-in-Test auf Handys?',
           answer:
             'Ja. Öffne ihn im Browser deines Handys, dreh die Helligkeit hoch und tippe doppelt für Vollbild. Für OLED- und AMOLED-Handys probier auch den [OLED Burn-In Test](/oled-burn-in-test).',
         },
@@ -419,7 +419,7 @@ export const de: LanguageGuides = {
             'Wegen der Anzeigeskalierung. Bei 150 % Skalierung meldet ein Monitor mit 2560 × 1440 dem Browser 1707 × 960. Der Wert „Physische Pixel“ multipliziert mit dem Pixelverhältnis und zeigt die echte Zahl.',
         },
         {
-          question: 'Ist der Bildschirm-Auflösungstest genau?',
+          question: 'Ist der Auflösungstest genau?',
           answer: 'Er zeigt genau, was dein Browser meldet. Lass den Zoom auf 100 %, damit die Zahl der physischen Pixel zu deinem Display passt.',
         },
         {
@@ -432,13 +432,13 @@ export const de: LanguageGuides = {
       Guide: ScreenColorGuideDe,
       faqs: [
         {
-          question: 'Ist der Bildschirm-Farbtest kostenlos?',
+          question: 'Ist der Farbtest kostenlos?',
           answer: 'Ja. Er läuft in deinem Browser auf jedem Monitor, Laptop, Fernseher oder Handy, ohne Download oder Anmeldung.',
         },
         {
           question: 'Warum sehen Farben auf meinem Handy und Monitor unterschiedlich aus?',
           answer:
-            'Bildschirme unterscheiden sich in Paneltyp, Farbmodus und Kalibrierung. Mach den Bildschirm-Farbtest auf beiden mit ausgeschaltetem Nachtmodus und vergleiche die RGB-Verläufe.',
+            'Bildschirme unterscheiden sich in Paneltyp, Farbmodus und Kalibrierung. Mach den Farbtest auf beiden mit ausgeschaltetem Nachtmodus und vergleiche die RGB-Verläufe.',
         },
         {
           question: 'Kann ein Farbtest die Farben meines Bildschirms reparieren?',
@@ -458,14 +458,14 @@ export const de: LanguageGuides = {
         {
           question: 'Warum zeigt der FPS-Test auf meinem 144-Hz-Monitor 60?',
           answer:
-            'Der Monitor ist wahrscheinlich auf 60 Hz eingestellt, das Kabel schafft nicht mehr, oder der Laptop spart Strom. Prüf deine Anzeigeeinstellungen und mach den Bildrate-Test noch einmal.',
+            'Der Monitor ist wahrscheinlich auf 60 Hz eingestellt, das Kabel schafft nicht mehr, oder der Laptop spart Strom. Prüf deine Anzeigeeinstellungen und mach den FPS-Test noch einmal.',
         },
         {
           question: 'Kann das menschliche Auge mehr als 60 FPS sehen?',
           answer: 'Ja. Die meisten Menschen bemerken bei 120 FPS und mehr eine flüssigere Bewegung. Vergleiche auf einem Bildschirm mit hoher Bildwiederholrate die 60-FPS-Bahn mit der Max-Bahn.',
         },
         {
-          question: 'Funktioniert der Bildrate-Test auf Handys?',
+          question: 'Funktioniert der FPS-Test auf Handys?',
           answer: 'Ja. Öffne ihn im Browser deines Handys und tippe doppelt für Vollbild. Handys mit 90- oder 120-Hz-Bildschirm zeigen eine flüssigere Max-Bahn.',
         },
       ],
@@ -478,7 +478,7 @@ export const de: LanguageGuides = {
           answer: 'Ja. Leichte Flecken auf den Flächen mit 1 % bis 5 % sind üblich. Ein Problem ist es nur, wenn du sie in normalen Filmen und Spielen bemerkst.',
         },
         {
-          question: 'Funktioniert der OLED-Grautest auf LCD-Bildschirmen?',
+          question: 'Funktioniert der OLED-Test auf LCD-Bildschirmen?',
           answer:
             'Ja, aber LCDs zeigen auf Dunkelgrau stattdessen Leuchten und Lichthöfe der Hintergrundbeleuchtung. Dafür passt der [Bildschirm-Homogenitätstest](/gray-screen) besser.',
         },
@@ -841,26 +841,26 @@ export const de: LanguageGuides = {
     stopwatch: 'Was ist eine Online-Stoppuhr?',
     'black-screen': 'Was ist ein schwarzer Bildschirm?',
     'dvd-screensaver': 'Was ist ein DVD-Bildschirmschoner?',
-    'broken-screen': 'Was ist ein Displayschaden-Effekt?',
+    'broken-screen': 'Was ist ein Kaputter-Bildschirm-Effekt?',
     'fake-zoom-meeting': 'Was ist ein Fake-Zoom-Meeting-Bildschirm?',
-    'fake-windows-update-screen': 'Was ist eine Windows Update Simulation?',
+    'fake-windows-update-screen': 'Was ist ein Fake Windows Update?',
     'fake-windows-11-update': 'Was ist eine Windows 11 Update Simulation?',
     'fake-blue-screen-of-death': 'Was ist ein Fake Bluescreen?',
-    'fake-mac-update': 'Was ist eine Mac Update Simulation?',
+    'fake-mac-update': 'Was ist ein Fake Mac Update?',
     'pomodoro-timer': 'Was ist ein Pomodoro-Timer?',
     'flip-clock-screensaver': 'Was ist ein Klappuhr-Bildschirmschoner?',
     'zoom-lighting': 'Was ist eine Beleuchtung für Videoanrufe?',
-    'countdown-timer': 'Was ist ein Vollbild-Countdown?',
+    'countdown-timer': 'Was ist ein Online-Countdown?',
     'ring-light': 'Was ist ein Online-Ringlicht?',
-    'screen-refresh-rate-test': 'Was ist ein Bildwiederholrate-Test?',
+    'screen-refresh-rate-test': 'Was ist ein Hz-Test?',
     'touch-screen-test': 'Was ist ein Touchscreen-Test?',
     'monitor-ghosting-test': 'Was ist ein Monitor-Ghosting-Test?',
     'monitor-test': 'Was ist ein Monitortest?',
-    'screen-burn-in-test': 'Was ist ein Bildschirm-Einbrenn-Test?',
-    'screen-resolution-test': 'Was ist ein Bildschirm-Auflösungstest?',
-    'screen-color-test': 'Was ist ein Bildschirm-Farbtest?',
-    'frame-rate-test': 'Was ist ein Bildrate-Test?',
-    'oled-gray-test': 'Was ist ein OLED-Grautest?',
+    'screen-burn-in-test': 'Was ist ein Burn-in-Test?',
+    'screen-resolution-test': 'Was ist ein Auflösungstest?',
+    'screen-color-test': 'Was ist ein Farbtest?',
+    'frame-rate-test': 'Was ist ein FPS-Test?',
+    'oled-gray-test': 'Was ist ein OLED-Test?',
     'hacked-screen': 'Was ist ein Gehackter-Bildschirm-Simulator?',
     'no-signal-screen': 'Was ist ein Kein-Signal-Bildschirm?',
     'white-screen': 'Was ist ein weißer Bildschirm?',

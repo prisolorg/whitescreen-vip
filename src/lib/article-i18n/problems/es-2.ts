@@ -1,8 +1,8 @@
 export const es2: Record<string, readonly string[]> = {
   'screen-flickering': [
-    "Parpadeo de pantalla: causas de hardware y software y lista de soluciones",
-    "Parpadeo de pantalla",
-    "Lista de diagnóstico y soluciones del parpadeo de pantalla | WhiteScreen.vip",
+    "Monitor o pantalla parpadea: causas de hardware y software y lista de soluciones",
+    "Monitor parpadea",
+    "¿Tu monitor parpadea? Diagnóstico y soluciones | WhiteScreen.vip",
     "Soluciona el parpadeo de pantalla en PC y Mac. Diagnostica desajustes de frecuencia, cables HDMI/DisplayPort defectuosos, controladores de GPU y parpadeo PWM de la retroiluminación.",
     "El parpadeo de pantalla abarca desde sutiles oscilaciones de brillo de alta frecuencia hasta apagones aleatorios y líneas horizontales. Se debe a limitaciones de ancho de banda del cable, desajustes de sincronización de la frecuencia o pulsos de la retroiluminación.",
     "Conjunto de pruebas de nitidez de movimiento y parpadeo",
@@ -58,9 +58,9 @@ export const es2: Record<string, readonly string[]> = {
     "Apunta la cámara del móvil a la pantalla con una velocidad de obturación de 1/1000 s o en modo de vídeo a cámara lenta. Las bandas horizontales oscuras en movimiento indican parpadeo PWM de la retroiluminación.",
   ],
   'screen-tearing': [
-    "Tearing de pantalla: sincronización de fotogramas, frecuencias y soluciones con G-Sync",
-    "Tearing de pantalla",
-    "Tearing de pantalla vs ghosting: cómo solucionar el tearing | WhiteScreen.vip",
+    "Screen tearing: sincronización de fotogramas, frecuencias y soluciones con G-Sync",
+    "Screen tearing",
+    "Screen tearing vs ghosting: cómo solucionar el tearing | WhiteScreen.vip",
     "Cómo se ve el tearing en movimiento, qué relación hay entre los fotogramas de la GPU y la frecuencia de la pantalla, y cómo lo corrigen V-Sync, G-Sync y FreeSync.",
     "El tearing de pantalla es una distorsión visual en la que cortes horizontales atraviesan la pantalla durante los movimientos de cámara. Ocurre cuando la tarjeta gráfica envía un fotograma nuevo a mitad del barrido y el monitor muestra partes de dos fotogramas a la vez.",
     "Prueba de nitidez de movimiento y sincronización",

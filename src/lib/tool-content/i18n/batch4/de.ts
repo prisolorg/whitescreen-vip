@@ -56,7 +56,7 @@ function call(brand: string, glance: LocalizedToolContent['glance'], extra?: Too
 export const de: ToolTranslations = {
   'oled-gray-test': {
     glance: {
-      answer: 'Ein OLED-Grautest zeigt sehr dunkle Graustufen nahe Schwarz, wo OLED-Panels am häufigsten Probleme zeigen. Er macht Banding nahe Schwarz, Mura (fleckige Stellen), senkrechte Linien und ungleichmäßige Schattierung sichtbar, die helle Inhalte auf OLED-Fernsehern, -Monitoren und -Handys verbergen.',
+      answer: 'Ein OLED-Test zeigt sehr dunkle Graustufen nahe Schwarz, wo OLED-Panels am häufigsten Probleme zeigen. Er macht Banding nahe Schwarz, Mura (fleckige Stellen), senkrechte Linien und ungleichmäßige Schattierung sichtbar, die helle Inhalte auf OLED-Fernsehern, -Monitoren und -Handys verbergen.',
       features: ['Graustufen nahe Schwarz von 1 % bis 20 %, plus Verlauf', 'Vollbildflächen ohne Einblendungen', 'Manuelles Weiterschalten zum ruhigen Vergleich', 'Für Handys, Fernseher und OLED-Monitore'],
       benefits: ['Neues OLED innerhalb der Rückgabefrist prüfen', 'Banding vor dem Kalibrieren finden', 'Kostenlos und schnell'],
     },
@@ -151,7 +151,7 @@ export const de: ToolTranslations = {
   },
   'screen-color-test': {
     glance: {
-      answer: 'Ein Bildschirm-Farbtest zeigt Farbbalken, RGB-Verläufe und Sättigungsmuster, damit du beurteilst, wie genau dein Display Farben wiedergibt. Achte auf Banding in Verläufen, ausgefressene Lichter, fehlende Abstufungen und Farbstiche, um zu entscheiden, ob du die Bildeinstellungen anpassen solltest.',
+      answer: 'Ein Farbtest zeigt Farbbalken, RGB-Verläufe und Sättigungsmuster, damit du beurteilst, wie genau dein Display Farben wiedergibt. Achte auf Banding in Verläufen, ausgefressene Lichter, fehlende Abstufungen und Farbstiche, um zu entscheiden, ob du die Bildeinstellungen anpassen solltest.',
       features: ['Farbbalken im SMPTE-Stil', 'Rot-, Grün-, Blau- und Grauverläufe', 'Sättigungs- und Hauttonmuster', 'Vollbild mit Tastatursteuerung'],
       benefits: ['Banding und Farbstiche schnell erkennen', 'Bildmodi vergleichen', 'Kostenlos, ohne Kalibriergerät'],
     },
@@ -246,7 +246,7 @@ export const de: ToolTranslations = {
   },
   'visual-noise': {
     glance: {
-      answer: 'Visuelles Rauschen füllt den Bildschirm mit animierten, weich fließenden Mustern: sanfter Nebel, farbiges Plasma und feine Körnung. Es dient als Hintergrund für Videos und Streams, als Vorlage für Design-Texturen und als ruhiges Bild zum Entspannen.',
+      answer: 'Bildrauschen füllt den Bildschirm mit animierten, weich fließenden Mustern: sanfter Nebel, farbiges Plasma und feine Körnung. Es dient als Hintergrund für Videos und Streams, als Vorlage für Design-Texturen und als ruhiges Bild zum Entspannen.',
       features: ['Stile Nebel, Plasma und feine Körnung', 'Skalierung, Tempo und Farbpalette', 'Pause, um ein Bild einzufrieren', 'Startet pausiert, wenn du weniger Bewegung bevorzugst'],
       benefits: ['Ruhige bewegte Hintergründe für Videos und Streams', 'Textur-Vorlage für Design', 'Kostenlos und leichtgewichtig'],
     },
