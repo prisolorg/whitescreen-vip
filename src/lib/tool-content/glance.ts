@@ -380,6 +380,13 @@ export const TOOL_GLANCE: Record<string, ToolGlance> = {
     benefits: ['Keeps meetings and classes on schedule', 'Readable from the back of a room', 'Free, no app'],
     sources: [WIKI('Timer')],
   },
+  'new-year-countdown': {
+    answer:
+      'A New Year countdown shows the days, hours, minutes and seconds left until midnight on 1 January. This one counts to midnight in your own time zone or in a city you choose, fills the screen for the final 10 seconds and celebrates with fireworks at zero, so you can put it on a TV or projector for a New Year’s Eve party.',
+    features: ['Live days, hours, minutes and seconds to midnight', 'Your time zone or 12 cities around the world', 'Giant final 10 seconds, then fireworks', 'Optional ticks and a chime at midnight', 'Night sky, Gold, Black and White styles', 'Preview the ending before the party'],
+    benefits: ['Everyone counts down together from one big screen', 'Stays accurate to your device clock', 'Free, no app or sign-up'],
+    sources: [WIKI('New_Year%27s_Eve', 'New Year’s Eve')],
+  },
   'contrast-checker': {
     answer:
       'A color contrast checker compares a text color with its background and gives the contrast ratio, from 1:1 (no contrast) to 21:1 (black on white). WCAG 2 asks for at least 4.5:1 for normal text and 3:1 for large text and UI components at level AA, and 7:1 and 4.5:1 at level AAA.',

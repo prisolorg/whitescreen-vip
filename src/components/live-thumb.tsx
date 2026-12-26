@@ -315,6 +315,12 @@ function scene(slug: string, hacked: string): ReactNode {
           <Clock>04:5<Tick down /></Clock>
         </span>
       )
+    case 'new-year-countdown':
+      return (
+        <span className="lt-c" style={{ background: 'radial-gradient(ellipse at top,#1e2a5a,#03040a)' }}>
+          <Clock style={{ color: '#fcd34d' }}>23:59:5<Tick down /></Clock>
+        </span>
+      )
     case 'pomodoro-timer':
       return (
         <span className="lt-c" style={{ background: '#b91c1c' }}>

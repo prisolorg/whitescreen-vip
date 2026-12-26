@@ -36,6 +36,7 @@ const OTHER_TOOL_SLUGS = [
   'pomodoro-timer',
   'fake-radar-screen',
   'countdown-timer',
+  'new-year-countdown',
   'stopwatch',
   'fake-blue-screen-of-death',
   'fake-windows-update-screen',

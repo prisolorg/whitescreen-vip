@@ -3,6 +3,9 @@
  * Titles follow "Keyword – action or benefit + modifier" and stay within 60 characters;
  * descriptions lead with the keyword, say what you can do, and end with a reason to click.
  */
+/** The year the New Year countdown is heading for, as of the build (it rolls over with the next build after New Year). */
+const NEXT_YEAR = new Date().getFullYear() + 1
+
 export const TOOL_META: Record<string, [title: string, description: string]> = {
   'white-screen': [
     'White Screen – Go Full Screen at 100% Brightness (Free)',
@@ -167,6 +170,10 @@ export const TOOL_META: Record<string, [title: string, description: string]> = {
   'countdown-timer': [
     'Countdown Timer – Big Fullscreen Online Timer (Free)',
     'Start a big fullscreen countdown timer for classes, meetings, workouts or exams. Set minutes and seconds, get an alarm at zero. Free, no app.',
+  ],
+  'new-year-countdown': [
+    `New Year Countdown ${NEXT_YEAR} – Live Fullscreen Clock (Free)`,
+    `Live New Year countdown to midnight in your time zone or any city: days, hours, minutes and seconds, a giant final 10 seconds and fireworks. Free.`,
   ],
   'contrast-checker': [
     'Color Contrast Checker – WCAG AA & AAA Contrast Ratio (Free)',

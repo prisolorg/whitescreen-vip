@@ -50,6 +50,23 @@ export const utilitiesContent: Record<string, ToolContent> = {
       },
     ],
   },
+  'new-year-countdown': {
+    title: 'New Year Countdown – Live Fullscreen Clock',
+    intro:
+      'A live countdown to midnight on New Year’s Eve for your TV, projector or computer. It counts in your time zone or any of 12 cities, fills the screen for the last 10 seconds and shows fireworks at midnight.',
+    steps: [
+      'Open the page: the countdown to midnight starts by itself.',
+      'Pick a city under Count to midnight in, or keep your own time zone.',
+      'Choose a style and turn on Sound if you want ticks and a chime.',
+      'Press F for fullscreen. Press Esc to exit.',
+    ],
+    useCases: [
+      { title: 'New Year’s Eve parties', description: 'Put the countdown on the TV so everyone counts down together.' },
+      { title: 'Friends abroad', description: 'Count to midnight in another city and celebrate with them.' },
+      { title: 'Bars and events', description: 'A big, clear countdown on a projector or venue screen.' },
+    ],
+    faqs: [],
+  },
   stopwatch: {
     details: [
       {

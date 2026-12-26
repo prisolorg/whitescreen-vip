@@ -72,6 +72,10 @@ export function CountdownTimerGuide() {
       <Section wide id="more-heading" title="Countdown Timer, Stopwatch or Pomodoro?">
         <ul className={ul}>
           <li>
+            Waiting for midnight on New Year&apos;s Eve? The <Link href="/new-year-countdown" className={link}>New Year countdown</Link> counts
+            to midnight in your time zone and ends with fireworks.
+          </li>
+          <li>
             Counting up instead of down? Use the <Link href="/stopwatch" className={link}>stopwatch</Link>.
           </li>
           <li>

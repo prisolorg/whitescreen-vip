@@ -71,6 +71,8 @@ const Utilities = lazy(() => import('@/components/tools/utilities').then(m => ({
   }
 })))
 
+const NewYear = lazy(() => import('@/components/tools/new-year-countdown').then((m) => ({ default: m.NewYearCountdown })))
+
 const FakeScreens = lazy(() => import('@/components/tools/fake-screens').then(m => ({
   default: ({ slug }: { slug: string }) => {
     if (slug === 'fake-windows-update-screen') return <m.FakeUpdateScreen os="win10" />
@@ -161,6 +163,14 @@ export function renderToolComponent(slug: string): React.ReactNode {
     return (
       <Suspense fallback={<ToolLoadingFallback />}>
         <Utilities slug={slug} />
+      </Suspense>
+    )
+  }
+
+  if (slug === 'new-year-countdown') {
+    return (
+      <Suspense fallback={<ToolLoadingFallback />}>
+        <NewYear />
       </Suspense>
     )
   }

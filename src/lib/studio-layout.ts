@@ -24,7 +24,7 @@ export const PRANK_SIDEBAR_SLUGS: ReadonlySet<string> = new Set(['fake-mac-updat
 export const TEST_SIDEBAR_SLUGS: ReadonlySet<string> = new Set(['dead-pixel-test', 'monitor-test', 'frame-rate-test', 'contrast-checker', 'screen-refresh-rate-test', 'monitor-ghosting-test', 'screen-color-test', 'touch-screen-test', 'oled-burn-in-test', 'oled-gray-test', 'screen-resolution-test', 'screen-burn-in-test'])
 
 /** Online timers moving, one at a time, to the same sidebar layout; their card ends in Go fullscreen. */
-export const UTILITY_SIDEBAR_SLUGS: ReadonlySet<string> = new Set(['countdown-timer', 'stopwatch', 'pomodoro-timer'])
+export const UTILITY_SIDEBAR_SLUGS: ReadonlySet<string> = new Set(['countdown-timer', 'new-year-countdown', 'stopwatch', 'pomodoro-timer'])
 
 /** Screensavers on the same sidebar layout; their card ends in Go fullscreen. */
 export const SCREENSAVER_SIDEBAR_SLUGS: ReadonlySet<string> = new Set(['matrix-screensaver', 'flip-clock-screensaver', 'dvd-screensaver', 'motivational-quote-screensaver'])

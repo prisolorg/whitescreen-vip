@@ -11,6 +11,7 @@ import { PomodoroTimerGuide } from '@/components/home/pomodoro-timer-guide'
 import { FlipClockGuide } from '@/components/home/flip-clock-guide'
 import { ZoomLightingGuide } from '@/components/home/zoom-lighting-guide'
 import { CountdownTimerGuide } from '@/components/home/countdown-timer-guide'
+import { NewYearCountdownGuide } from '@/components/home/new-year-countdown-guide'
 
 type Faq = { question: string; answer: string }
 
@@ -266,6 +267,30 @@ export const TOOL_KEYWORD_GUIDES: Record<string, { Guide: ComponentType; faqs: F
       {
         question: 'Is It Free?',
         answer: 'Yes. It is free in any browser, with no app or sign-up.',
+      },
+    ],
+  },
+  'new-year-countdown': {
+    Guide: NewYearCountdownGuide,
+    faqs: [
+      {
+        question: 'Does the New Year countdown use my time zone?',
+        answer:
+          'Yes. It reads your device’s clock and time zone and counts to midnight where you are. To count to midnight somewhere else, choose a city such as Sydney, London or New York under Count to midnight in.',
+      },
+      {
+        question: 'What happens at midnight?',
+        answer:
+          'The last 10 seconds fill the screen, then it shows Happy New Year with fireworks for two minutes. With Sound on you hear a tick each second and a chime at zero. Afterwards it starts counting to the next New Year.',
+      },
+      {
+        question: 'Can I test it before the party?',
+        answer:
+          'Yes. Press Preview the ending to jump to 10 seconds before midnight and see the final countdown and fireworks. It goes back to the real time by itself.',
+      },
+      {
+        question: 'Is the New Year countdown free?',
+        answer: 'Yes. It runs free in any browser on a computer, phone, tablet or smart TV, with no app or sign-up.',
       },
     ],
   },

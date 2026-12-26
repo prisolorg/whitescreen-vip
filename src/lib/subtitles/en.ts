@@ -56,6 +56,7 @@ export const TOOL_SUBTITLE_EN: Record<string, string> = {
 
   // Timers and utilities
   'countdown-timer': 'Choose a preset or set your own time, then press Start.',
+  'new-year-countdown': 'Live countdown to midnight. Press Fullscreen for the TV or projector.',
   'pomodoro-timer': 'Press Start for 25 minutes of focus, then take a 5-minute break.',
   stopwatch: 'Press Space to start timing and L to record a lap.',
   'contrast-checker': 'Pick text and background colors to see if they pass WCAG.',

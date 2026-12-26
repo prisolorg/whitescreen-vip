@@ -338,6 +338,7 @@ export const TOOL_TRANSLATIONS: Record<LanguageCode, Record<string, ToolText>> =
     'dvd-screensaver': { name: 'DVD Screensaver', description: 'The classic bouncing DVD logo that changes color on every bounce, with a corner-hit counter.' },
     'motivational-quote-screensaver': { name: 'Motivational Quote Screensaver', description: 'Rotating inspirational quotes in large type on calm backgrounds, with a timer, shuffle and an optional clock.' },
     'countdown-timer': { name: 'Countdown Timer', description: 'A big fullscreen countdown timer with presets, pause and resume, and a sound and visual alert.' },
+    'new-year-countdown': { name: 'New Year Countdown', description: 'A live fullscreen countdown to midnight on New Year’s Eve, with a giant final 10 seconds, fireworks and a chime at zero.' },
     'stopwatch': { name: 'Stopwatch', description: 'A precise fullscreen stopwatch with start, stop, reset and lap times you can review.' },
     'contrast-checker': { name: 'Color Contrast Checker', description: 'Check the contrast ratio between text and background colors against WCAG AA and AAA.' },
     'fake-windows-update-screen': { name: 'Fake Windows Update', description: 'A harmless fake Windows update screen: Windows 10, 11, 7, XP setup or XP boot, with an update time, starting percentage and pause you control.' },

@@ -10,6 +10,7 @@ import {
   Flame,
   Grid3x3,
   Hourglass,
+  PartyPopper,
   Image,
   Laptop,
   Lightbulb,
@@ -485,6 +486,16 @@ export const TOOLS: readonly Tool[] = [
     icon: Hourglass,
     keywords: ['countdown', 'timer', 'fullscreen timer', 'presentation timer', 'alarm'],
     related: ['stopwatch', 'pomodoro-timer'],
+  },
+  {
+    slug: 'new-year-countdown',
+    name: 'New Year Countdown',
+    category: 'utilities',
+    description:
+      'A live fullscreen countdown to midnight on New Year’s Eve, with a giant final 10 seconds, fireworks and a chime at zero.',
+    icon: PartyPopper,
+    keywords: ['new year countdown', 'new years countdown', 'countdown to new year', 'new year countdown clock', 'new year countdown timer'],
+    related: ['countdown-timer', 'flip-clock-screensaver', 'stopwatch'],
   },
   {
     slug: 'pomodoro-timer',

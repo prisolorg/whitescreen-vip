@@ -14,6 +14,7 @@ export const H1_KEYWORD_VOLUME: Record<string, number> = {
   'white-screen': 454000,
   'hacker-typer': 158820,
   'countdown-timer': 144000,
+  'new-year-countdown': 60500, // "new year countdown", ~550K in December
   'broken-screen': 104000, // "broken screen"
   'dead-pixel-test': 86480,
   'dvd-screensaver': 57000,
