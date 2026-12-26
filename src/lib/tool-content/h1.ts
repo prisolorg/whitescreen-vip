@@ -29,6 +29,8 @@ export const TOOL_H1_EN: Record<string, string> = {
     'fake-chrome-os-update': 'Fake Chromebook Update Screen',
   // "apple update screen" 170, "mac update screen" 110 vs "fake mac update" 50.
   'fake-mac-update': 'Fake Mac Update Screen',
+  // "new year countdown 2027" 2.9K and "2027 countdown" 2.9K. The year comes from the build, so it moves on with the first build after New Year.
+  'new-year-countdown': `New Year Countdown ${new Date().getFullYear() + 1}`,
 }
 
 /** English "Quick answer" headings where "What is the {H1}?" would read badly. */
