@@ -237,6 +237,11 @@ const USES: { title: string; body: ReactNode[] }[] = [
     title: 'Tracing, Flipbooks and Animation Frames',
     body: [
       'A bright white screen can act as a virtual lightbox. Lay paper over a tablet at full brightness to trace sketches, practice calligraphy or cut stencils; tape the paper down and trace gently without pressing hard on the screen.',
+      <>
+        To stop accidental taps while tracing, turn on your tablet's built-in touch lock (in its Accessibility or Security
+        settings) so pencil pressure can't exit fullscreen. For the full setup, including paper weight and pencil choice, see the{' '}
+        <Link href="/guides/fullscreen-white-screen-for-drawing-and-tracing/" className={link}>step-by-step tracing guide</Link>.
+      </>,
       'Animators use the same even light to align drawings frame by frame and spot errors before flipping through the pages, which is how a flipbook creates the illusion of movement.',
     ],
   },
@@ -267,6 +272,7 @@ const USES: { title: string; body: ReactNode[] }[] = [
     title: 'Viewing X-Ray Films and Negatives',
     body: [
       'Need a quick backlight to look at an X-ray film or a film negative? This tool, with adjustable brightness, turns a laptop, tablet or monitor into a simple, portable viewer, which can help students, dental and veterinary staff, photographers, or anyone looking at their own films at home.',
+      'To view an X-ray on your screen, set the Brightness slider and your device brightness to full, choose Cool for a neutral white, and press F for fullscreen. Turn on Keep screen awake, dim the room lights, and hold the film flat against the screen.',
       'It is a convenience, not a medical device: for diagnosis, rely on a proper viewer or the digital images and your clinician’s reading.',
     ],
   },

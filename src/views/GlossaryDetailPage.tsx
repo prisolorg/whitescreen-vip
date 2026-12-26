@@ -94,6 +94,14 @@ export function GlossaryDetailPage({ slug }: { slug: string }) {
           </div>
         </header>
 
+        {/* Plain answer to the main question people search for this term */}
+        {item.quickAnswer && (
+          <section className="mb-10 space-y-3">
+            <h2 className="text-lg sm:text-xl font-bold text-foreground">{item.quickAnswer.heading}</h2>
+            <p className="text-sm sm:text-base leading-relaxed text-foreground/90">{item.quickAnswer.body}</p>
+          </section>
+        )}
+
         {/* Related WhiteScreen.vip Tools */}
         {item.relatedTools.length > 0 && (
           <section className="mb-10 rounded-2xl border border-border bg-card p-5 sm:p-6 shadow-xs">

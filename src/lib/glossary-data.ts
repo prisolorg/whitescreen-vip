@@ -3,6 +3,8 @@ export type GlossaryItem = {
   title: string
   shortLabel: string
   definition: string
+  /** Optional plain answer shown under the definition, as its own H2. */
+  quickAnswer?: { heading: string; body: string }
   metaTitle: string
   metaDescription: string
   howItWorks: string[]
@@ -136,6 +138,10 @@ export const GLOSSARY_ITEMS: readonly GlossaryItem[] = [
     shortLabel: 'OLED vs LCD',
     definition:
       'OLED and LCD are the two dominant display panel architectures, differing fundamentally in whether pixels produce their own light (self-emissive OLED) or rely on an external LED backlight shining through liquid crystals (transmissive LCD).',
+    quickAnswer: {
+      heading: 'OLED or LCD: Which Is Better?',
+      body: 'OLED is better for contrast, true black, viewing angles and fast motion, which makes it the better pick for movies and dark rooms. LCD usually gets brighter across the whole screen, has no burn-in risk and costs less, so it suits bright offices and static work like spreadsheets.',
+    },
     metaTitle: 'OLED vs LCD Displays: Technical Comparison Guide | WhiteScreen.vip',
     metaDescription:
       'Comprehensive architectural breakdown of OLED vs LCD (IPS, VA): infinite contrast, true black levels, response times, text clarity, and burn-in prevention.',
@@ -250,7 +256,7 @@ export const GLOSSARY_ITEMS: readonly GlossaryItem[] = [
     title: 'HDR (High Dynamic Range): Standards, Peak Luminance, and Color Gamuts',
     shortLabel: 'HDR',
     definition:
-      'High Dynamic Range (HDR) is a video mastering and display reproduction standard that dramatically expands both the peak contrast ratio (luminance range) and color gamut volume to mirror real-world visual perception.',
+      'HDR (high dynamic range) lets a screen show brighter highlights, deeper shadows and more colors than standard video (SDR). You only see the difference when the video, the app and the display all support HDR. On a dim, entry-level panel, HDR content can look darker or more washed out than SDR.',
     metaTitle: 'What is HDR? High Dynamic Range Monitor Guide | WhiteScreen.vip',
     metaDescription:
       'Master HDR display technology: peak nits, VESA DisplayHDR tiers, 10-bit color depth, DCI-P3 color spaces, EOTF tone mapping, and calibration.',

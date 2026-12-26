@@ -64,13 +64,20 @@ const backgroundStrings = (lang: LanguageCode): Strings | undefined =>
 
 const caches = /* @__PURE__ */ new Map<string, unknown[]>()
 
+// Fields written for English search only (e.g. a glossary quickAnswer). Translations have no strings for them, so they are dropped.
+function withoutEnglishOnly<T>(item: T): T {
+  if (!item || typeof item !== 'object' || !('quickAnswer' in item)) return item
+  const { quickAnswer: _quickAnswer, ...rest } = item as T & { quickAnswer?: unknown }
+  return rest as T
+}
+
 function localized<T extends { slug: string }>(kind: string, items: readonly T[], strings: Strings | undefined, lang: LanguageCode): readonly T[] {
   if (lang === 'en' || !strings) return items
   const key = `${kind}/${lang}`
   let list = caches.get(key) as T[] | undefined
   if (!list) {
     // Articles without translated strings yet are English-only (see ENGLISH_ONLY_PREFIXES), so they are left out here.
-    list = items.filter((item) => strings[item.slug]).map((item) => applyStrings(item, strings[item.slug], `${lang}/${item.slug}`))
+    list = items.filter((item) => strings[item.slug]).map((item) => applyStrings(withoutEnglishOnly(item), strings[item.slug], `${lang}/${item.slug}`))
     caches.set(key, list)
   }
   return list
