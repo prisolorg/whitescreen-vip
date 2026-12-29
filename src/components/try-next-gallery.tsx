@@ -62,7 +62,6 @@ const GLYPHS: Record<string, string> = {
   'pomodoro-timer': '25:00',
   'screen-refresh-rate-test': 'Hz',
   'frame-rate-test': 'FPS',
-  'hacked-screen': 'HACKED',
   'dvd-screensaver': 'DVD',
   'motivational-quote-screensaver': '“ ”',
   'countdown-timer': '05:00',
@@ -95,11 +94,11 @@ function tilesFor(tab: GalleryTabId, currentSlug: string): Tool[] {
 }
 
 export function ToolThumb({ tool, className }: { tool: Tool; className?: string }) {
-  // Prank screens are little scenes, drawn as files in public/thumbs (made by dev-tools/prank-thumbs.py).
+  // Prank screens show a real fullscreen screenshot of each screen (public/thumbs/<slug>.webp, 640×320).
   const isPrank = tool.category === 'fake-screens'
-  const background = isPrank ? `#111 url(/thumbs/${tool.slug}.svg) center / cover` : tool.swatch ?? THUMBS[tool.slug]
-  const { t } = useTranslation()
-  const glyph = tool.slug === 'hacked-screen' ? t('hackedGlyph', GLYPHS[tool.slug]) : GLYPHS[tool.slug]
+  const background = isPrank ? `#111 url(/thumbs/${tool.slug}.webp) center / cover` : tool.swatch ?? THUMBS[tool.slug]
+  // The screenshot already shows the screen, so prank tiles get no drawn label on top.
+  const glyph = isPrank ? undefined : GLYPHS[tool.slug]
   const Icon = tool.icon
   return (
     <span
@@ -117,7 +116,6 @@ export function ToolThumb({ tool, className }: { tool: Tool; className?: string 
           data-glyph={glyph}
           className={cn(
             'font-mono text-[11px] font-bold text-white/90 before:content-[attr(data-glyph)]',
-            isPrank && 'mt-[3%] text-[15px] font-black leading-none tracking-tight text-white [text-shadow:1px_0_#ff1f3d,-1px_0_#22d3ee,0_0_8px_#ff1f3d]',
           )}
         />
       ) : !background ? (
@@ -180,7 +178,7 @@ export function TryNextGallery({
                   video ? 'gap-2 rounded-xl' : 'gap-1.5 rounded-xl border bg-card p-1.5 hover:-translate-y-0.5 hover:border-foreground/25 hover:shadow-md',
                 )}
               >
-                {toolLayout && hasLiveThumb(tool.slug) ? <LiveThumb tool={tool} className={VIDEO_THUMB} /> : (
+                {toolLayout && tool.category !== 'fake-screens' && hasLiveThumb(tool.slug) ? <LiveThumb tool={tool} className={VIDEO_THUMB} /> : (
                   <ToolThumb tool={tool} className={video ? VIDEO_THUMB : 'h-12 w-full sm:h-14'} />
                 )}
                 <span className={cn('line-clamp-2 text-xs font-semibold leading-snug sm:text-[13px]', video ? 'px-0.5' : 'px-1 pb-0.5')}>
@@ -277,7 +275,7 @@ export function TryNextGallery({
                   video ? 'gap-2 rounded-xl' : 'gap-1.5 rounded-xl border bg-card p-1.5 hover:-translate-y-0.5 hover:border-foreground/25 hover:shadow-md',
                 )}
               >
-                {toolLayout && hasLiveThumb(tool.slug) ? <LiveThumb tool={tool} className={VIDEO_THUMB} /> : (
+                {toolLayout && tool.category !== 'fake-screens' && hasLiveThumb(tool.slug) ? <LiveThumb tool={tool} className={VIDEO_THUMB} /> : (
                   <ToolThumb tool={tool} className={video ? VIDEO_THUMB : 'h-12 w-full sm:h-14'} />
                 )}
                 <span className={cn('line-clamp-2 text-xs font-semibold leading-snug sm:text-[13px]', video ? 'px-0.5' : 'px-1 pb-0.5')}>
