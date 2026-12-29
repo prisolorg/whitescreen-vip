@@ -38,7 +38,7 @@ export const TERM_SLUGS: Partial<Record<LanguageCode, Record<string, string>>> =
   it: /* @__PURE__ */ zip(TERM_KEYS, ['frequenza-di-aggiornamento', 'oled-vs-lcd', 'hdr', 'risoluzione', 'chroma-key']),
   nl: /* @__PURE__ */ zip(TERM_KEYS, ['verversingssnelheid', 'oled-vs-lcd', 'hdr', 'resolutie', 'chroma-key']),
   id: /* @__PURE__ */ zip(TERM_KEYS, ['refresh-rate', 'oled-vs-lcd', 'hdr', 'resolusi', 'chroma-key']),
-  tr: /* @__PURE__ */ zip(TERM_KEYS, ['yenileme-hizi', 'oled-ve-lcd', 'hdr', 'cozunurluk', 'chroma-key']),
+  tr: /* @__PURE__ */ zip(TERM_KEYS, ['yenileme-hizi', 'oled-vs-lcd', 'hdr', 'cozunurluk', 'chroma-key']),
 }
 
 export const BACKGROUND_SLUGS: Partial<Record<LanguageCode, Record<string, string>>> = {

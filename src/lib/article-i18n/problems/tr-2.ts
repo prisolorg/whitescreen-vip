@@ -60,7 +60,7 @@ export const tr2: Record<string, readonly string[]> = {
   'screen-tearing': [
     "Ekran yırtılması: kare eşitleme, yenileme hızları ve G-Sync çözümleri",
     "Ekran yırtılması",
-    "Ekran yırtılması ve gölgelenme: yırtılma nasıl giderilir | WhiteScreen.vip",
+    "Screen Tearing (Ekran Yırtılması): nasıl giderilir | WhiteScreen.vip",
     "Ekran yırtılmasının hareket hâlinde nasıl göründüğü, GPU kare hızıyla ekran yenileme hızının ilişkisi ve V-Sync, G-Sync ile FreeSync'in bunu nasıl çözdüğü.",
     "Ekran yırtılması, kamera hareketi sırasında yatay kesiklerin ekranı böldüğü görsel bir bozulmadır. Grafik kartı tarama ortasında yeni kare verisi gönderdiğinde oluşur ve monitör aynı anda iki farklı karenin parçalarını gösterir.",
     "Hareket netliği ve eşitleme testi",
@@ -114,7 +114,7 @@ export const tr2: Record<string, readonly string[]> = {
   'ghosting': [
     "Monitör gölgelenmesi: piksel tepki süresi, overdrive ve çözümler",
     "Gölgelenme",
-    "Monitör gölgelenmesi ve overdrive aşması rehberi | WhiteScreen.vip",
+    "Monitör Ghosting Nedir? Gölgelenme ve overdrive rehberi | WhiteScreen.vip",
     "Oyun monitörlerinde hareket gölgelenmesini ve koyu izleri teşhis edin. Overdrive ayarını, GtG tepki sürelerini öğrenin ve izleri giderin.",
     "Monitör gölgelenmesi, ekranda hızlı hareket eden nesnelerin arkasında bulanık izler, lekeler veya art görüntüler olarak görünür. Nedeni, yüksek yenileme hızlarına yetişemeyen yavaş sıvı kristal tepki süreleridir (GtG).",
     "Hareket netliği ve gölgelenme testi",

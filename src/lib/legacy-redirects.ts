@@ -131,6 +131,31 @@ const REMOVED_TRANSLATED: [from: Record<string, string>, to: string][] = [
   [{ es: 'pantalla-sin-senal' }, '/no-signal-screen/'],
   [{ es: 'prueba-de-pantalla-tactil' }, '/touch-screen-test/'],
   [{ es: 'pantalla-de-radar-falsa' }, '/fake-radar-screen/'],
+  // Italian tool pages renamed (Dec 2026) to the words people search for: their old translated addresses.
+  [{ it: 'test-grigi-per-oled' }, '/oled-gray-test/'],
+  [{ it: 'test-burn-in-schermo' }, '/screen-burn-in-test/'],
+  [{ it: 'test-frequenza-di-aggiornamento' }, '/screen-refresh-rate-test/'],
+  [{ it: 'schermo-nessun-segnale' }, '/no-signal-screen/'],
+  [{ it: 'rumore-visivo' }, '/visual-noise/'],
+  [{ it: 'salvaschermo-dvd' }, '/dvd-screensaver/'],
+  // French tool pages renamed (Dec 2026) to the words people search for: their old translated addresses.
+  [{ fr: 'test-de-frequence-de-rafraichissement' }, '/screen-refresh-rate-test/'],
+  [{ fr: 'test-de-ghosting-d-ecran' }, '/monitor-ghosting-test/'],
+  [{ fr: 'ecran-aucun-signal' }, '/no-signal-screen/'],
+  [{ fr: 'generateur-de-bruit-marron' }, '/brown-noise-generator/'],
+  [{ fr: 'bruit-visuel-anime' }, '/visual-noise/'],
+  [{ fr: 'chronometre-plein-ecran' }, '/stopwatch/'],
+  [{ fr: 'ecran-de-veille-dvd' }, '/dvd-screensaver/'],
+  [{ fr: 'simulation-de-frappe-hacker' }, '/hacker-typer/'],
+  // Turkish tool pages renamed (Dec 2026) to the words people search for: their old translated addresses.
+  [{ tr: 'monitor-golgelenme-testi' }, '/monitor-ghosting-test/'],
+  [{ tr: 'kare-hizi-testi' }, '/frame-rate-test/'],
+  [{ tr: 'goruntulu-gorusme-isigi' }, '/zoom-lighting/'],
+  [{ tr: 'dvd-ekran-koruyucu' }, '/dvd-screensaver/'],
+  [{ tr: 'pomodoro-zamanlayici' }, '/pomodoro-timer/'],
+  [{ tr: 'kahverengi-gurultu-uretici' }, '/brown-noise-generator/'],
+  [{ tr: 'pembe-gurultu-uretici' }, '/pink-noise-generator/'],
+  [{ tr: 'gorsel-piksel-paraziti' }, '/visual-noise/'],
 ]
 for (const [slugs, to] of REMOVED_TRANSLATED) {
   for (const lang of SUPPORTED_LOCALES) {
@@ -203,6 +228,7 @@ const RENAMED_ARTICLES: [lang: (typeof SUPPORTED_LOCALES)[number], from: string,
   ['es', 'guias/pantalla-blanca-para-calcar-y-dibujar', '/guides/fullscreen-white-screen-for-drawing-and-tracing/'],
   ['es', 'guias/prueba-de-pixeles-muertos', '/guides/how-to-check-dead-pixels/'],
   ['es', 'guias/prueba-de-monitor', '/guides/how-to-test-a-new-monitor/'],
+  ['tr', 'sozluk/oled-ve-lcd', '/glossary/oled-vs-lcd/'],
 ]
 for (const [lang, from, to] of RENAMED_ARTICLES) LEGACY_REDIRECTS[`/${lang}/${from}/`] = localized(to, lang)
 

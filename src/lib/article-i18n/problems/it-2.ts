@@ -60,7 +60,7 @@ export const it2: Record<string, readonly string[]> = {
   'screen-tearing': [
     "Tearing dello schermo: sincronizzazione dei fotogrammi, frequenze e soluzioni G-Sync",
     "Tearing dello schermo",
-    "Tearing vs ghosting: come risolvere il tearing | WhiteScreen.vip",
+    "Screen Tearing: cos’è e come risolverlo | WhiteScreen.vip",
     "Come appare il tearing in movimento, che rapporto c’è tra i fotogrammi della GPU e la frequenza dello schermo, e come lo risolvono V-Sync, G-Sync e FreeSync.",
     "Il tearing dello schermo è una distorsione visiva in cui tagli orizzontali attraversano lo schermo durante i movimenti di camera. Si verifica quando la scheda grafica invia un nuovo fotogramma a metà scansione e il monitor mostra parti di due fotogrammi insieme.",
     "Test di nitidezza del movimento e sincronizzazione",
@@ -165,7 +165,7 @@ export const it2: Record<string, readonly string[]> = {
   'color-banding': [
     "Bande di colore: profondità in bit, dithering e soluzioni per le sfumature",
     "Bande di colore",
-    "Test delle bande di colore e guida alla profondità in bit | WhiteScreen.vip",
+    "Color Banding (bande di colore): test e profondità in bit | WhiteScreen.vip",
     "Elimina le strisce a gradini in cieli e sfumature. Diagnostica colore a 6, 8 e 10 bit, RGB limitato della GPU ed errori nei profili ICC.",
     "Le bande di colore appaiono come strisce nette a gradini, orizzontali o circolari, in quelle che dovrebbero essere sfumature continue. Si verificano quando lo schermo o la catena grafica non hanno abbastanza profondità in bit per rappresentare i passaggi tonali sottili.",
     "Test di sfumatura al tramonto con più tonalità",

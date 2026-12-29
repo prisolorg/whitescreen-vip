@@ -639,7 +639,7 @@ export const it: Record<string, readonly string[]> = {
   'gold-background': [
     "Sfondo dorato",
     "Sfondo dorato: sfondo con sfumatura oro metallico e PNG",
-    "Sfondo dorato: scarica un PNG HD gratis o a schermo intero",
+    "Sfondo oro (dorato): scarica un PNG HD gratis o a schermo intero",
     "Scarica gratis uno sfondo dorato in PNG HD o 4K, o mostralo a schermo intero. Scegli oro brillante, oro rosa o oro bianco per inviti, attestati e feste.",
     "Sfumature",
     "Sfumatura oro metallico dal riflesso brillante, per grafiche di lusso, inviti e celebrazioni.",
@@ -678,7 +678,7 @@ export const it: Record<string, readonly string[]> = {
   'aesthetic-background': [
     "Sfondo estetico",
     "Sfondo estetico: sfumatura morbida di pesca, rosa e blu",
-    "Sfondo estetico: scarica un PNG HD gratis con sfumatura tenue",
+    "Sfondo aesthetic (estetico): scarica un PNG HD gratis",
     "Scarica gratis uno sfondo estetico in PNG HD o 4K, o mostralo a schermo intero. Scegli pesca, lavanda, salvia o rosa per sfondi, storie e design.",
     "Estetico e minimale",
     "Sfumatura sognante da pesca a rosa e blu per sfondi estetici, storie e moodboard.",

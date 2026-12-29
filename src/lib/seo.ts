@@ -99,12 +99,9 @@ const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
   // sahte zoom / teams / google meet / slack huddle: 0 searches; windows xp güncelleme, sahte radar: ~10/month, too little to index.
   // Kept: kirik ekran ~18,100, sinyal yok ~1,900, hacker ekranı ~880 (hacker-typer, hacked-screen).
   tr: new Set([
-    '/yellow-screen',
     '/cyan-screen',
     '/magenta-screen',
-    '/fake-windows-update-screen',
     '/fake-windows-11-update',
-    '/fake-blue-screen-of-death',
     '/fake-mac-update',
     '/fake-android-update',
     '/fake-windows-xp-update',
@@ -116,6 +113,13 @@ const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
     '/fake-google-meet',
     '/fake-slack-huddle',
     '/fake-radar-screen',
+    // Turkish pages with no search demand (Keywords Everywhere TR, Dec 2026) and no clicks in Search Console (3 months).
+    '/hacked-screen', '/color-cycle', '/gradient-screen', '/motivational-quote-screensaver',
+    '/guides/how-to-check-dead-pixels', '/guides/check-monitor-color-accuracy', '/guides/screen-uniformity-test',
+    '/guides/oled-burn-in-prevention', '/guides/common-monitor-display-problems-diagnostics',
+    '/backgrounds/red-background', '/backgrounds/gradient-background', '/backgrounds/neon-background', '/backgrounds/green-screen-background',
+    '/backgrounds/graph-paper', '/backgrounds/gold-background', '/backgrounds/aesthetic-background', '/backgrounds/pastel-background',
+    '/screen-problems/hot-pixel', '/screen-problems/image-retention', '/screen-problems/color-banding', '/screen-problems/yellow-tint-on-screen',
   ]),
   // pantalla cian / cyan / color cian: 0 searches worldwide; pantalla magenta: ~70/month, too little to index.
   // Prank screens: actualización falsa mac/android/chrome os/ubuntu, instalación/arranque falso windows xp,
@@ -154,9 +158,12 @@ const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
     '/fake-chrome-os-update',
     '/fake-ubuntu-update',
     '/fake-zoom-meeting',
-    '/fake-teams-meeting',
     '/fake-google-meet',
     '/fake-slack-huddle',
+    // Italian pages with no search demand (Keywords Everywhere IT, Dec 2026) and no clicks in Search Console (3 months).
+    '/color-cycle', '/gradient-screen', '/zoom-lighting',
+    '/guides/screen-uniformity-test', '/guides/oled-burn-in-prevention', '/guides/how-to-test-a-new-monitor', '/guides/white-screen-for-video-calls-and-zoom',
+    '/backgrounds/virtual-office', '/screen-problems/hot-pixel', '/screen-problems/image-retention',
   ]),
   // paars/paarse scherm, cyaan scherm/achtergrond, magenta scherm/achtergrond: 0 searches in the Netherlands and Belgium;
   // geel scherm: ~70/month, too little to index.
@@ -201,10 +208,12 @@ const NO_DEMAND_PATHS: Partial<Record<LanguageCode, Set<string>>> = {
     '/magenta-screen',
     '/fake-mac-update',
     '/fake-zoom-meeting',
-    '/fake-google-meet',
     '/fake-chrome-os-update',
     '/fake-ubuntu-update',
     '/fake-slack-huddle',
+    // French pages with no search demand (Keywords Everywhere FR, Dec 2026) and almost no clicks in Search Console (3 months).
+    '/color-cycle', '/gradient-screen', '/fake-android-update',
+    '/guides/screen-uniformity-test', '/guides/oled-burn-in-prevention', '/guides/how-to-test-a-new-monitor', '/guides/common-monitor-display-problems-diagnostics',
   ]),
   // tela ciano, tela magenta: 0 searches in Brazil (every other "tela <cor>" has 3,600+/month).
   // Prank screens: noindexed by the owner's decision, except hacker typer (450,000/month) and broken screen (tela quebrada 18,100). Most Portuguese terms have 0 searches in Brazil, and

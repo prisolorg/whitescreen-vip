@@ -2,7 +2,7 @@ export const tr1: Record<string, readonly string[]> = {
   'stuck-pixel': [
     "Takılı piksel: belirtiler, nedenler ve alt pikselleri kurtarma",
     "Takılı piksel",
-    "Takılı piksel testi ve sorun giderme rehberi | WhiteScreen.vip",
+    "Stuck Pixel (Takılı Piksel): test ve sorun giderme rehberi | WhiteScreen.vip",
     "Takılı ve ölü pikselleri ayırt etmeyi, RGB renkleri değiştirmeyi ve yavaş alt pikselleri kurtarmak için güvenli yöntemleri öğrenin.",
     "Takılı piksel, zıt arka planlarda yanık kalan parlak kırmızı, yeşil veya mavi kalıcı küçük bir nokta olarak görünür. Tamamen ölü piksellerin aksine takılı pikseller hâlâ güç alır, bu yüzden bazen yazılımla çalıştırılarak düzeltilebilir.",
     "Ölü piksel teşhis testi",
@@ -118,7 +118,7 @@ export const tr1: Record<string, readonly string[]> = {
   'backlight-bleed': [
     "Arka ışık sızıntısı: tespit, IPS parlamasından farkı ve RMA kuralları",
     "Arka ışık sızıntısı",
-    "Arka ışık sızıntısı testi ve IPS parlamasından farkı | WhiteScreen.vip",
+    "Backlight Bleeding (Arka Işık Sızıntısı): test ve IPS glow farkı | WhiteScreen.vip",
     "Monitör kenarlarında arka ışık sızıntısını inceleyin. Karanlık oda testini, IPS parlamasından ayırmayı ve RMA'yı ne zaman isteyeceğinizi öğrenin.",
     "Arka ışık sızıntısı bir montaj sorunudur: monitörün dahili LED arka ışığı, sıvı kristal panelin kenarlarından veya köşelerinden kaçarak karanlık ekranlarda bölgesel sarı ya da beyaz ışık lekeleri oluşturur.",
     "Karanlık oda incelemesi için gerçek siyah alan",
@@ -176,7 +176,7 @@ export const tr1: Record<string, readonly string[]> = {
   'ips-glow': [
     "IPS parlaması: neden olur, nasıl azaltılır ve yanlış inanışlar",
     "IPS parlaması",
-    "IPS parlaması ve arka ışık sızıntısı: eksiksiz rehber | WhiteScreen.vip",
+    "IPS Glow (IPS Parlaması): neden olur, nasıl azaltılır | WhiteScreen.vip",
     "IPS parlamasının in-plane switching monitörlerde neden oluştuğunu, kusurlardan farkını ve köşe ışıltısını azaltan pratik ayarları öğrenin.",
     "IPS parlaması, tüm In-Plane Switching panellere özgü doğal bir optik olgudur. Az ışıkta eksen dışı bir açıdan bakıldığında polarize olmayan ışık sıvı kristal moleküllerinden saçılır ve köşelerde yumuşak holografik bir ışıltı oluşturur.",
     "Gerçek siyah açı inceleme aracı",
@@ -219,7 +219,7 @@ export const tr1: Record<string, readonly string[]> = {
   'screen-burn-in': [
     "Ekran yanması: OLED ve LCD, önleme ve kurtarma sınırları",
     "Ekran yanması",
-    "Ekran yanması ve görüntü kalıntısı: eksiksiz rehber | WhiteScreen.vip",
+    "Burn-in (Ekran Yanması): OLED ve LCD rehberi | WhiteScreen.vip",
     "Kalıcı yanmanın ne olduğunu, geçici görüntü kalıntısından farkını, düz renkleri nasıl inceleyeceğinizi ve yazılımın gerçek sınırlarını öğrenin.",
     "Ekran yanması, sabit ve parlak öğelerin uzun süre gösterilmesi nedeniyle organik veya fosfor alt piksellerin kalıcı, geri dönüşsüz bozulmasıdır. Panele kalıcı olarak işlenmiş soluk hayalet siluetler bırakır.",
     "OLED tekdüzelik ve yanma inceleme paketi",

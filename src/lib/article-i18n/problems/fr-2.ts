@@ -60,7 +60,7 @@ export const fr2: Record<string, readonly string[]> = {
   'screen-tearing': [
     "Tearing d’écran : synchronisation d’images, fréquences et solutions G-Sync",
     "Tearing d’écran",
-    "Tearing d’écran vs ghosting : comment corriger le tearing | WhiteScreen.vip",
+    "Screen Tearing (tearing d’écran) : comment le corriger | WhiteScreen.vip",
     "À quoi ressemble le tearing en mouvement, quel lien entre les images du GPU et la fréquence de l’écran, et comment V-Sync, G-Sync et FreeSync le corrigent.",
     "Le tearing d’écran est une distorsion visuelle où des coupures horizontales traversent l’image lors des mouvements de caméra. Il survient quand la carte graphique envoie une nouvelle image en plein balayage : l’écran affiche alors des morceaux de deux images à la fois.",
     "Test de netteté de mouvement et de synchronisation",

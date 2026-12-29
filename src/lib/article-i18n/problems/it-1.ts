@@ -2,7 +2,7 @@ export const it1: Record<string, readonly string[]> = {
   'stuck-pixel': [
     "Pixel bloccato: sintomi, cause e come sbloccare i subpixel",
     "Pixel bloccato",
-    "Test dei pixel bloccati e guida alla risoluzione | WhiteScreen.vip",
+    "Stuck Pixel (pixel bloccato): test e guida alla risoluzione | WhiteScreen.vip",
     "Impara a distinguere pixel bloccati e pixel morti, ad alternare i colori RGB e scopri metodi sicuri per provare a sbloccare i subpixel lenti.",
     "Un pixel bloccato appare come un minuscolo punto permanente di rosso, verde o blu brillante che resta acceso sugli sfondi a contrasto. A differenza dei pixel completamente morti, quelli bloccati ricevono ancora corrente e quindi a volte si possono trattare con esercizi via software.",
     "Test diagnostico dei pixel morti",

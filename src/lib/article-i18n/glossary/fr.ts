@@ -148,7 +148,7 @@ export const fr: Record<string, readonly string[]> = {
     "HDR (High Dynamic Range) : normes, luminance maximale et gammes de couleurs",
     "HDR",
     "Le High Dynamic Range (HDR) est une norme de mastering et de restitution vidéo qui élargit fortement le contraste maximal (plage de luminance) et le volume de la gamme de couleurs pour se rapprocher de la perception visuelle réelle.",
-    "Qu’est-ce que le HDR ? Guide des écrans à haute plage dynamique | WhiteScreen.vip",
+    "HDR : c’est quoi ? Guide des écrans à haute plage dynamique | WhiteScreen.vip",
     "Maîtrisez la technologie HDR : nits maximaux, niveaux VESA DisplayHDR, couleur 10 bits, espaces DCI-P3, mappage des tons EOTF et calibrage.",
     "La vidéo à plage dynamique standard (SDR) a été conçue autour de la physique des anciens tubes cathodiques (CRT), définie par la norme ITU-R BT.709 avec 8 bits de profondeur de couleur (16,7 millions de couleurs) et une luminosité cible maximale d’environ 100 à 250 nits. En SDR, les reflets intenses comme les éclats de soleil, les explosions et le chrome sont écrêtés en aplats blancs.",
     "Le High Dynamic Range dépasse ces limites grâce à la fonction de transfert électro-optique (EOTF) Perceptual Quantizer (PQ / SMPTE ST 2084). La courbe PQ encode des valeurs de luminance absolues jusqu’à 10 000 nits, ce qui préserve les détails subtils dans les ombres d’une ruelle sombre tout en poussant les hautes lumières à des niveaux éblouissants.",

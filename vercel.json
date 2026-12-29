@@ -521,6 +521,116 @@
       "permanent": true
     },
     {
+      "source": "/it/test-grigi-per-oled/",
+      "destination": "/it/test-oled/",
+      "permanent": true
+    },
+    {
+      "source": "/it/test-burn-in-schermo/",
+      "destination": "/it/test-burn-in/",
+      "permanent": true
+    },
+    {
+      "source": "/it/test-frequenza-di-aggiornamento/",
+      "destination": "/it/test-hz/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-nessun-segnale/",
+      "destination": "/it/no-signal/",
+      "permanent": true
+    },
+    {
+      "source": "/it/rumore-visivo/",
+      "destination": "/it/tv-static/",
+      "permanent": true
+    },
+    {
+      "source": "/it/salvaschermo-dvd/",
+      "destination": "/it/dvd-screensaver/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/test-de-frequence-de-rafraichissement/",
+      "destination": "/fr/test-hz/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/test-de-ghosting-d-ecran/",
+      "destination": "/fr/test-ghosting/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-aucun-signal/",
+      "destination": "/fr/no-signal/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/generateur-de-bruit-marron/",
+      "destination": "/fr/brown-noise/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/bruit-visuel-anime/",
+      "destination": "/fr/neige-tv/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/chronometre-plein-ecran/",
+      "destination": "/fr/chronometre-en-ligne/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-de-veille-dvd/",
+      "destination": "/fr/dvd-screensaver/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/simulation-de-frappe-hacker/",
+      "destination": "/fr/hacker-typer/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/monitor-golgelenme-testi/",
+      "destination": "/tr/monitor-ghosting-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/kare-hizi-testi/",
+      "destination": "/tr/fps-testi/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/goruntulu-gorusme-isigi/",
+      "destination": "/tr/zoom-isigi/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/dvd-ekran-koruyucu/",
+      "destination": "/tr/dvd-screensaver/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/pomodoro-zamanlayici/",
+      "destination": "/tr/pomodoro-timer/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/kahverengi-gurultu-uretici/",
+      "destination": "/tr/brown-noise/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/pembe-gurultu-uretici/",
+      "destination": "/tr/pink-noise/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/gorsel-piksel-paraziti/",
+      "destination": "/tr/tv-karincalanma/",
+      "permanent": true
+    },
+    {
       "source": "/white-screen/",
       "destination": "/",
       "permanent": true
@@ -632,12 +742,12 @@
     },
     {
       "source": "/fr/custom-dvd-screensaver/",
-      "destination": "/fr/ecran-de-veille-dvd/",
+      "destination": "/fr/dvd-screensaver/",
       "permanent": true
     },
     {
       "source": "/it/custom-dvd-screensaver/",
-      "destination": "/it/salvaschermo-dvd/",
+      "destination": "/it/dvd-screensaver/",
       "permanent": true
     },
     {
@@ -652,7 +762,7 @@
     },
     {
       "source": "/tr/custom-dvd-screensaver/",
-      "destination": "/tr/dvd-ekran-koruyucu/",
+      "destination": "/tr/dvd-screensaver/",
       "permanent": true
     },
     {
@@ -812,7 +922,7 @@
     },
     {
       "source": "/fr/brown-noise-screen/",
-      "destination": "/fr/generateur-de-bruit-marron/",
+      "destination": "/fr/brown-noise/",
       "permanent": true
     },
     {
@@ -832,7 +942,7 @@
     },
     {
       "source": "/tr/brown-noise-screen/",
-      "destination": "/tr/kahverengi-gurultu-uretici/",
+      "destination": "/tr/brown-noise/",
       "permanent": true
     },
     {
@@ -877,7 +987,7 @@
     },
     {
       "source": "/tr/pink-noise-screen/",
-      "destination": "/tr/pembe-gurultu-uretici/",
+      "destination": "/tr/pink-noise/",
       "permanent": true
     },
     {
@@ -3502,7 +3612,7 @@
     },
     {
       "source": "/fr/no-signal-screen/",
-      "destination": "/fr/ecran-aucun-signal/",
+      "destination": "/fr/no-signal/",
       "permanent": true
     },
     {
@@ -3512,7 +3622,7 @@
     },
     {
       "source": "/fr/brown-noise-generator/",
-      "destination": "/fr/generateur-de-bruit-marron/",
+      "destination": "/fr/brown-noise/",
       "permanent": true
     },
     {
@@ -3526,13 +3636,8 @@
       "permanent": true
     },
     {
-      "source": "/fr/hacker-typer/",
-      "destination": "/fr/simulation-de-frappe-hacker/",
-      "permanent": true
-    },
-    {
       "source": "/fr/visual-noise/",
-      "destination": "/fr/bruit-visuel-anime/",
+      "destination": "/fr/neige-tv/",
       "permanent": true
     },
     {
@@ -3556,11 +3661,6 @@
       "permanent": true
     },
     {
-      "source": "/fr/dvd-screensaver/",
-      "destination": "/fr/ecran-de-veille-dvd/",
-      "permanent": true
-    },
-    {
       "source": "/fr/motivational-quote-screensaver/",
       "destination": "/fr/ecran-de-veille-citations-motivantes/",
       "permanent": true
@@ -3572,7 +3672,7 @@
     },
     {
       "source": "/fr/stopwatch/",
-      "destination": "/fr/chronometre-plein-ecran/",
+      "destination": "/fr/chronometre-en-ligne/",
       "permanent": true
     },
     {
@@ -3637,12 +3737,12 @@
     },
     {
       "source": "/fr/screen-refresh-rate-test/",
-      "destination": "/fr/test-de-frequence-de-rafraichissement/",
+      "destination": "/fr/test-hz/",
       "permanent": true
     },
     {
       "source": "/fr/monitor-ghosting-test/",
-      "destination": "/fr/test-de-ghosting-d-ecran/",
+      "destination": "/fr/test-ghosting/",
       "permanent": true
     },
     {
@@ -4052,7 +4152,7 @@
     },
     {
       "source": "/it/oled-gray-test/",
-      "destination": "/it/test-grigi-per-oled/",
+      "destination": "/it/test-oled/",
       "permanent": true
     },
     {
@@ -4072,7 +4172,7 @@
     },
     {
       "source": "/it/no-signal-screen/",
-      "destination": "/it/schermo-nessun-segnale/",
+      "destination": "/it/no-signal/",
       "permanent": true
     },
     {
@@ -4102,7 +4202,7 @@
     },
     {
       "source": "/it/visual-noise/",
-      "destination": "/it/rumore-visivo/",
+      "destination": "/it/tv-static/",
       "permanent": true
     },
     {
@@ -4123,11 +4223,6 @@
     {
       "source": "/it/flip-clock-screensaver/",
       "destination": "/it/salvaschermo-orologio-a-palette/",
-      "permanent": true
-    },
-    {
-      "source": "/it/dvd-screensaver/",
-      "destination": "/it/salvaschermo-dvd/",
       "permanent": true
     },
     {
@@ -4207,7 +4302,7 @@
     },
     {
       "source": "/it/screen-refresh-rate-test/",
-      "destination": "/it/test-frequenza-di-aggiornamento/",
+      "destination": "/it/test-hz/",
       "permanent": true
     },
     {
@@ -4222,7 +4317,7 @@
     },
     {
       "source": "/it/screen-burn-in-test/",
-      "destination": "/it/test-burn-in-schermo/",
+      "destination": "/it/test-burn-in/",
       "permanent": true
     },
     {
@@ -5747,12 +5842,12 @@
     },
     {
       "source": "/tr/brown-noise-generator/",
-      "destination": "/tr/kahverengi-gurultu-uretici/",
+      "destination": "/tr/brown-noise/",
       "permanent": true
     },
     {
       "source": "/tr/pink-noise-generator/",
-      "destination": "/tr/pembe-gurultu-uretici/",
+      "destination": "/tr/pink-noise/",
       "permanent": true
     },
     {
@@ -5767,7 +5862,7 @@
     },
     {
       "source": "/tr/visual-noise/",
-      "destination": "/tr/gorsel-piksel-paraziti/",
+      "destination": "/tr/tv-karincalanma/",
       "permanent": true
     },
     {
@@ -5788,11 +5883,6 @@
     {
       "source": "/tr/flip-clock-screensaver/",
       "destination": "/tr/yaprak-saat-ekran-koruyucu/",
-      "permanent": true
-    },
-    {
-      "source": "/tr/dvd-screensaver/",
-      "destination": "/tr/dvd-ekran-koruyucu/",
       "permanent": true
     },
     {
@@ -5857,7 +5947,7 @@
     },
     {
       "source": "/tr/zoom-lighting/",
-      "destination": "/tr/goruntulu-gorusme-isigi/",
+      "destination": "/tr/zoom-isigi/",
       "permanent": true
     },
     {
@@ -5877,22 +5967,17 @@
     },
     {
       "source": "/tr/monitor-ghosting-test/",
-      "destination": "/tr/monitor-golgelenme-testi/",
+      "destination": "/tr/monitor-ghosting-testi/",
       "permanent": true
     },
     {
       "source": "/tr/frame-rate-test/",
-      "destination": "/tr/kare-hizi-testi/",
+      "destination": "/tr/fps-testi/",
       "permanent": true
     },
     {
       "source": "/tr/screen-burn-in-test/",
       "destination": "/tr/ekran-yanma-testi/",
-      "permanent": true
-    },
-    {
-      "source": "/tr/pomodoro-timer/",
-      "destination": "/tr/pomodoro-zamanlayici/",
       "permanent": true
     },
     {
@@ -6042,7 +6127,7 @@
     },
     {
       "source": "/tr/glossary/oled-vs-lcd/",
-      "destination": "/tr/sozluk/oled-ve-lcd/",
+      "destination": "/tr/sozluk/oled-vs-lcd/",
       "permanent": true
     },
     {
@@ -6873,6 +6958,11 @@
     {
       "source": "/es/guias/prueba-de-monitor/",
       "destination": "/es/guias/probar-monitor-nuevo/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/sozluk/oled-ve-lcd/",
+      "destination": "/tr/sozluk/oled-vs-lcd/",
       "permanent": true
     },
     {

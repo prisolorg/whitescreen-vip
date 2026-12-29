@@ -118,7 +118,7 @@ export const fr1: Record<string, readonly string[]> = {
   'backlight-bleed': [
     "Fuites de rétroéclairage : détection, différences avec le halo IPS et règles de RMA",
     "Fuites de rétroéclairage",
-    "Test de fuites de rétroéclairage et différences avec le halo IPS | WhiteScreen.vip",
+    "Backlight Bleeding (fuite de lumière) : test et différence avec l’IPS glow | WhiteScreen.vip",
     "Inspectez les bords de l’écran à la recherche de fuites de lumière. Apprenez à faire un test en pièce sombre, à les distinguer du halo IPS et à savoir quand demander un RMA.",
     "Les fuites de rétroéclairage sont un problème d’assemblage : la lumière du rétroéclairage LED interne s’échappe par les bords ou les coins de la dalle à cristaux liquides et crée des taches de lumière jaune ou blanche sur les écrans sombres.",
     "Fond de vrai noir pour le contrôle en pièce sombre",
@@ -176,7 +176,7 @@ export const fr1: Record<string, readonly string[]> = {
   'ips-glow': [
     "Halo IPS : pourquoi il apparaît, comment le réduire et les idées reçues",
     "Halo IPS",
-    "Halo IPS vs fuites de rétroéclairage : guide complet | WhiteScreen.vip",
+    "IPS Glow (halo IPS) : causes et comment le réduire | WhiteScreen.vip",
     "Comprenez pourquoi le halo IPS apparaît sur les écrans in-plane switching, en quoi il diffère d’un défaut et quels réglages pratiques réduisent le reflet des coins.",
     "Le halo IPS est un phénomène optique naturel propre à toutes les dalles In-Plane Switching. Vue de biais et avec peu de lumière, la lumière non polarisée se disperse à travers les molécules de cristaux liquides et crée un doux reflet holographique dans les coins.",
     "Outil de contrôle d’angle en vrai noir",
@@ -219,7 +219,7 @@ export const fr1: Record<string, readonly string[]> = {
   'screen-burn-in': [
     "Marquage d’écran : OLED vs LCD, prévention et limites de récupération",
     "Marquage d’écran",
-    "Marquage d’écran vs rémanence d’image : guide complet | WhiteScreen.vip",
+    "Burn-in (marquage d’écran) : OLED, LCD et rémanence | WhiteScreen.vip",
     "Découvrez ce qu’est le marquage permanent, en quoi il diffère de la rémanence temporaire, comment contrôler des couleurs uniformes et les limites réelles des logiciels.",
     "Le marquage d’écran désigne la dégradation permanente et irréversible des sous-pixels organiques ou au phosphore, causée par l’affichage prolongé d’éléments fixes très lumineux. Il laisse de faibles silhouettes fantômes gravées à jamais dans la dalle.",
     "Suite de contrôle d’uniformité et de marquage OLED",

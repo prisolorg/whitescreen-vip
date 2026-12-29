@@ -432,7 +432,7 @@ export const fr: Record<string, GuideTranslation> = {
     slug: 'ecran-blanc-pour-decalquer-et-dessiner',
     navLabel: 'Dessin et décalque',
     title: 'Utiliser une tablette ou un moniteur comme table lumineuse pour décalquer et dessiner',
-    metaTitle: 'Une tablette ou un écran comme table lumineuse',
+    metaTitle: 'Écran blanc comme table lumineuse pour décalquer',
     metaDescription:
       'Transformez votre iPad, tablette Android ou portable en table lumineuse numérique pour décalquer croquis, calligraphie et négatifs.',
     readingTime: '5 min de lecture',
