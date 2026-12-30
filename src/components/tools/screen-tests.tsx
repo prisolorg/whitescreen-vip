@@ -1,6 +1,7 @@
 'use client'
 
 import { PatternCycler, type Pattern } from '@/components/tool-kit/pattern-cycler'
+import { OledGrayStepper } from './oled-gray-stepper'
 
 const solid = (id: string, label: string, hex: string, tone: 'light' | 'dark' = 'dark'): Pattern => ({
   id,
@@ -58,34 +59,8 @@ export function UniformityTest() {
   )
 }
 
-const OLED_PATTERNS: Pattern[] = [
-  ...[1, 2, 3, 5, 10, 15, 20].map((percent) => ({
-    id: `oled-${percent}`,
-    label: `${percent}%`,
-    background: grayLevel(percent),
-    swatch: grayLevel(percent),
-  })),
-  {
-    id: 'ramp',
-    label: 'Near-black ramp',
-    background: `linear-gradient(90deg, ${[0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20]
-      .map((percent, index, list) => {
-        const start = (index / list.length) * 100
-        const end = ((index + 1) / list.length) * 100
-        return `${grayLevel(percent)} ${start}% ${end}%`
-      })
-      .join(', ')})`,
-  },
-]
-
 export function OledGrayTest() {
-  return (
-    <PatternCycler
-      label="OLED near-black gray test"
-      patterns={OLED_PATTERNS}
-      note="Use a dark room. The ramp shows 0–20% in steps; each step should be just visibly different from the next."
-    />
-  )
+  return <OledGrayStepper />
 }
 
 const BURN_IN_PATTERNS: Pattern[] = [
