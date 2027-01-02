@@ -2,13 +2,14 @@
 
 import { tx } from '@/lib/tx'
 import { useEffect, useRef, useState } from 'react'
-import { Pause, Play, RotateCcw } from 'lucide-react'
+import { Check, Copy, Pause, Play, RotateCcw } from 'lucide-react'
 import { ToolStage } from '@/components/tool-kit/tool-stage'
 import { CompactSelect } from '@/components/tool-kit/compact'
 import { ActionButton, ControlRow, PANEL_ROW, Segmented, Slider, Toggle } from '@/components/tool-kit/controls'
 import { cn } from '@/lib/utils'
 import { useAnimationFrame, useCanvasSize, usePrefersReducedMotion } from '@/components/tool-kit/hooks'
 import { StageArrows, useStageHeading } from '@/components/screen-stage/stage-parts'
+import { compareToRated, RatedRefreshPicker, useRatedRefresh, verdictText } from '@/components/tools/rated-refresh-picker'
 
 /** Median frame time over recent frames, which is how the display's refresh rate shows up in a browser. */
 function useFrameTimes(size = 120) {
@@ -34,7 +35,7 @@ function useFrameTimes(size = 120) {
   return { push, stats, reset }
 }
 
-const STANDARD_RATES = [30, 50, 60, 72, 75, 90, 100, 120, 144, 165, 170, 180, 200, 240, 280, 360, 480]
+const STANDARD_RATES = [30, 50, 60, 72, 75, 90, 100, 120, 144, 165, 170, 180, 200, 240, 280, 360, 480, 500, 540, 1000]
 const nearestRate = (hz: number) => STANDARD_RATES.reduce((best, rate) => (Math.abs(rate - hz) < Math.abs(best - hz) ? rate : best), 60)
 
 /* ---------------- Touch screen test ---------------- */
@@ -258,6 +259,9 @@ export function TouchScreenTest() {
 
 /* ---------------- Refresh rate test ---------------- */
 
+const VERDICT_PILL = { match: 'bg-emerald-500/20 text-emerald-300', below: 'bg-amber-500/20 text-amber-300', above: 'bg-sky-500/20 text-sky-300' } as const
+const VERDICT_TEXT = { match: 'text-emerald-600 dark:text-emerald-400', below: 'text-amber-600 dark:text-amber-400', above: 'text-sky-600 dark:text-sky-400' } as const
+
 export function RefreshRateTest() {
   const sidebar = Boolean(useStageHeading()?.sidebar)
   const { canvasRef, width, height, dpr } = useCanvasSize(2)
@@ -267,6 +271,7 @@ export function RefreshRateTest() {
   const sinceUpdate = useRef(0)
   const warmup = useRef(0)
   const x = useRef(0)
+  const rated = useRatedRefresh()
 
   const restart = () => {
     frames.reset()
@@ -274,6 +279,38 @@ export function RefreshRateTest() {
     setReading(null)
     setRange(null)
   }
+
+  // Entering or leaving fullscreen (or resizing) disturbs the frames, so start a clean reading at the new size.
+  useEffect(() => {
+    if (width) restart()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [width, height])
+
+  const [copied, setCopied] = useState(false)
+  const copyResult = () => {
+    if (!reading) return
+    const measured = Math.round(reading.hz)
+    const parts = [
+      `${measured} Hz`,
+      rated.rated ? verdictText(compareToRated(reading.hz, rated.rated), rated.rated) : `${tx('Likely display')}: ${nearestRate(reading.hz)} Hz`,
+      `${tx('Frame time')}: ${reading.median.toFixed(2)} ms`,
+      `${tx('Late frames')}: ${Math.round(reading.late * 100)}%`,
+    ]
+    const text = `${parts.join(' · ')} — ${window.location.origin}${window.location.pathname}`
+    navigator.clipboard
+      ?.writeText(text)
+      .then(() => {
+        setCopied(true)
+        window.setTimeout(() => setCopied(false), 2000)
+      })
+      .catch(() => {})
+  }
+  const copyButton = (
+    <ActionButton onClick={copyResult} aria-live="polite">
+      {copied ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
+      {copied ? tx('Copied') : tx('Copy result')}
+    </ActionButton>
+  )
 
   // Hidden tabs are throttled by the browser, so start over when the page becomes visible again.
   useEffect(() => {
@@ -325,6 +362,8 @@ export function RefreshRateTest() {
   })
 
   const hz = reading ? Math.round(reading.hz) : null
+  const verdict = hz && rated.rated ? compareToRated(reading!.hz, rated.rated) : null
+  const picker = <RatedRefreshPicker rated={rated.rated} mobile={rated.mobile} onRated={rated.setRated} onMobile={rated.setMobile} panel={sidebar} />
   return (
     <ToolStage
       label="Refresh rate test"
@@ -348,9 +387,12 @@ export function RefreshRateTest() {
         sidebar ? (
           // Settings card (sidebar layout): the live readings, then Measure again; the tip sits under the card's rows.
           <ControlRow>
+            {picker}
             {(
               [
-                ['Likely display', reading ? `${nearestRate(reading.hz)} Hz` : '…'],
+                rated.rated
+                  ? ['Measured vs rated', `${hz ?? '…'} / ${rated.rated} Hz`]
+                  : ['Likely display', reading ? `${nearestRate(reading.hz)} Hz` : '…'],
                 ['Frame time', reading ? `${reading.median.toFixed(2)} ms` : '…'],
                 ['Late frames', reading ? `${Math.round(reading.late * 100)}%` : '…'],
                 ['Range seen', range ? `${range.low}–${range.high} Hz` : '…'],
@@ -358,21 +400,24 @@ export function RefreshRateTest() {
             ).map(([label, value]) => (
               <div key={label} className={PANEL_ROW}>
                 <span>{tx(label)}</span>
-                <span className="font-mono text-[13px] tabular-nums text-muted-foreground">{value}</span>
+                <span className={cn('font-mono text-[13px] tabular-nums', label === 'Measured vs rated' && verdict ? VERDICT_TEXT[verdict] : 'text-muted-foreground')}>{value}</span>
               </div>
             ))}
             <ActionButton onClick={restart}>
               <RotateCcw aria-hidden="true" />
               {tx('Measure again')}
             </ActionButton>
+            {copyButton}
           </ControlRow>
         ) : (
         <>
+          {picker}
           <ControlRow>
             <ActionButton onClick={restart}>
               <RotateCcw aria-hidden="true" />
               {tx('Measure again')}
             </ActionButton>
+            {copyButton}
             <p className="pb-2 font-mono text-xs text-muted-foreground">
               {range ? tx('Seen: {low}–{high} Hz').replace('{low}', String(range.low)).replace('{high}', String(range.high)) : tx('Measuring…')}
             </p>
@@ -394,6 +439,14 @@ export function RefreshRateTest() {
               ? tx('≈ {hz} Hz display · {ms} ms per frame · {late}% late frames').replace('{hz}', String(nearestRate(reading.hz))).replace('{ms}', reading.median.toFixed(2)).replace('{late}', String(Math.round(reading.late * 100)))
               : tx('Measuring your display…')}
           </p>
+          {verdict && rated.rated && (
+            <>
+              <p className={cn('mt-3 rounded-full px-3 py-1 text-xs font-semibold sm:text-sm', VERDICT_PILL[verdict])}>{verdictText(verdict, rated.rated)}</p>
+              {verdict === 'below' && (
+                <p className="mt-2 hidden max-w-md px-3 text-xs text-white/60 sm:block">{tx('Check the refresh rate in your display settings. Battery saver, the cable or the port can also cap it.')}</p>
+              )}
+            </>
+          )}
         </div>
       </div>
     </ToolStage>
